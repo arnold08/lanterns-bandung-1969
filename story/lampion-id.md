@@ -455,9 +455,9 @@ Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah
 
 *Pilihan 1: Bagaimana aku pergi ke sekolah*
 
-- Bemo: *Aku masih naik bemo, dan masih melipat diriku seperti kertas lipat supaya muat. Rasanya tahun itulah aku belajar bahwa selalu ada tempat untuk satu orang lagi, asal semua mau bergeser sedikit.*
-- Becak: *Aku masih ingat naik becak pagi itu, pelan dan mahal, melewati bemo yang penuh sesak. Papa pasti bilang itu pemborosan. Padahal tidak. Ada pagi-pagi ketika kita perlu sampai dengan pelan.*
-- Jalan kaki bersama Yenny: *Kadang aku dan Yenny masih jalan kaki bersama. Dia akan jadi dokter, persis seperti katanya dulu. Dari dia aku belajar, dua puluh menit jalan kaki bisa membuat kita lebih kenal seseorang daripada setahun di kelas yang sama.*
+- Bemo: *Aku masih naik bemo, terlipat seperti kertas lipat di antara orang-orang asing. Setiap kali, aku teringat tahun itu, waktu kami bertujuh masih di bawah satu atap, berdesakan tapi selalu ada tempat.*
+- Becak: *Aku masih teringat naik becak pagi itu, pelan dan mahal, melewati bemo yang penuh sesak. Suatu hari nanti, kalau aku sudah berhasil, aku mau naik becak ke mana saja aku suka, tanpa menghitung rupiah.*
+- Jalan kaki bersama Yenny: *Kadang aku dan Yenny masih jalan kaki bersama, dan dia selalu datang kalau aku butuh teman. Apa pun yang terjadi, aku tahu sahabat-sahabatku akan selalu ada untukku, seperti Yenny pagi itu.*
 
 *Pilihan 2: Apa yang kulakukan di meja makan*
 

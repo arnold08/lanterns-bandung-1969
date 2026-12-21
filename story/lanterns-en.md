@@ -417,9 +417,9 @@ That night, Alin sat at the table above the shop and wrote back. She had promise
 
 *Choice 1: How Alin got to school*
 
-- Bemo: *I still take the bemo, and I still fold myself up like paper to fit. I think that was the year I learned there’s always room for one more, if everyone shifts a little.*
-- Becak: *I still remember that becak ride, slow and dear, past the packed bemo. Papa would call it a waste. It wasn’t. Some mornings you need to arrive gently.*
-- Walk with Yenny: *Yenny and I still walk together some mornings. She’s going to be a doctor, just as she always said. Walking with her taught me you can know someone better in twenty minutes on foot than in a year in the same classroom.*
+- Bemo: *I still take the bemo, folded up like paper between strangers. Every time, it takes me back to that year, when all seven of us were still under one roof, squeezed in together and never short of room.*
+- Becak: *I still think about that becak ride, slow and dear, past the packed bemo. One day, when I’ve made something of myself, I’ll ride a becak anywhere I like and never count the rupiah.*
+- Walk with Yenny: *Yenny and I still walk together some mornings, and she always turns up when I need company. Whatever happens, I know my best friends will be there for me, just as she was that morning.*
 
 *Choice 2: What Alin did at the table*
 
