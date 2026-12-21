@@ -1,0 +1,17 @@
+# Playable prototype · Act One
+
+The game version of Act One: the scale game, the street pins, the side paths, the character cards, the notebook and the epilogue letter. Open `index.html` in a browser to play it. It needs no build step.
+
+## Where the words live
+
+| File | What to edit there |
+| --- | --- |
+| [`people.js`](people.js) | The character cards: each person's name, who they are, the other names people call them (`aka`), and Alin's words about them (`voice`), in English (`en`) and Indonesian (`id`). |
+| [`ui-text.js`](ui-text.js) | Buttons and labels, the scale game's instructions and Bu Imas's lines at the scale (`w1`, `w2`, `wOk`, `wOver`, `sE`, `scaleTry`), and the keepsakes in Alin's notebook (`NOTES`). |
+| [`content.js`](content.js) | The story pages, choices, side paths and epilogue lines. It is made from the story's `content.py`, so ask Claude to change story text rather than editing this file by hand. |
+
+To edit on GitHub, open a file, click the pencil icon, change only the text between the quotes, and commit. Keep the quotes, commas and brackets as they are: one missing quote stops the whole game from loading.
+
+## Pictures
+
+`img/` holds the scene pictures (`scene1.jpg`, `street.jpg`, `scene3.jpg`, `scene4.jpg`, `scene5.jpg`, `roof.jpg`, `title.jpg`, `leiden.jpg`) and the round portraits (`p-<name>.jpg`). A new picture with the same name replaces the old one.
