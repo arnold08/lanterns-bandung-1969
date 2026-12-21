@@ -26,4 +26,3 @@ Notes on the reader:
 ## Not included
 
 - The period reference photos collected for the Visual bible. Each one is marked where it would appear.
-- Suggested edits still waiting in the working draft (the 17 Agustus passage in scene 12).

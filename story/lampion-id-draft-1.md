@@ -205,6 +205,8 @@ Gambar di aula itu adalah halaman pertama dari sesuatu, meskipun Alin belum tahu
 
 Sepanjang akhir Juli sampai Agustus, Alin mengantar pesanan. Ke tukang jahit di Jalan Pasar Selatan, ke rumah makan dekat Alun-alun, ke keluarga Sunda di tepi Sungai Cikapundung yang membayar dengan uang receh terbungkus saputangan. Setiap tempat masuk ke buku sketsa: Masjid Agung di seberang alun-alun, etalase tukang jahit, sungai dengan ibu-ibu yang mencuci baju. Di bawah setiap gambar ia menuliskan sebaris kalimat untuk Cici.
 
+Pertengahan Agustus, seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintang di atas jalan, dan pada tanggal tujuh belas barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus mereka yang paling putih, dan Alin berbaris di deret ketiga. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya Alin menggambar mereka berdua, berdampingan. Di bawahnya ia menulis: *Tujuh belasan tahun depan, Cici di mana?* Ia tidak tahu jawabannya. Ia hanya tahu, bukan di sini.
+
 Ia mencatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang.
 
 Setiap malam ia menumpahkan uang recehnya di atas kasur dan menghitungnya, lalu menghitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikannya menghitung sampai tiga kali.
