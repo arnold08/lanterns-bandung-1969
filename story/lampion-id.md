@@ -6,9 +6,9 @@
 
 ### 1. Toko Halim
 
-Toko Halim selalu bangun lebih pagi daripada Jalan Kiaracondong.
+Toko Halim selalu bangun paling pagi di seluruh Jalan Kiaracondong.
 
-Pukul enam pagi pintu-pintu lipatnya sudah didorong ke samping, berderak seperti orang tua yang menggeliat, dan cahaya pertama jatuh miring ke atas ember-ember di depan meja. Beras tiga macam, dari yang pera sampai yang pulen. Kacang merah, kacang hijau, kacang tanah yang kulitnya rontok kalau disentuh. Cabe merah, kemiri, bunga lawang yang bentuknya seperti bintang kecil yang lupa pulang. Kalau ada yang bertanya aroma masa kecilku, jawabannya bukan masakan Mama. Aroma masa kecilku adalah karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang.
+Jam enam tepat, pintu-pintu lipatnya sudah didorong ke samping, berderak seperti orang tua yang menggeliat, dan cahaya fajar menyelusup dan menyebar ke atas ember-ember di depan meja. Beras tiga macam, dari yang pera sampai yang pulen. Kacang merah, kacang hijau, kacang tanah yang kulitnya rontok kalau disentuh. Cabe merah, kemiri, bunga lawang yang bentuknya seperti bintang kecil. Kalau ada yang bertanya aroma masa kecilku, jawabannya bukan masakan Mama. Aroma masa kecilku adalah karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang.
 
 Pagi itu aku berdiri di balik meja dengan blus seragam tertutup celemek, menimbang kacang hijau untuk Bu Imas, tetangga dua pintu dari kami. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang.
 
@@ -22,21 +22,21 @@ Aku tertegun. Disamakan dengan Cici adalah pujian tertinggi.
 
 Timbangan itu lebih tua daripada aku. Konon Engkong membelinya dari pedagang yang sudah pulang ke Negeri Belanda. Dia tukar dengan tiga karung gula dan sebuah janji yang tidak pernah ditagih. Papa tidak pernah membenarkan cerita itu, tapi juga tidak pernah membantahnya, dan di keluarga kami begitulah sebuah cerita menjadi benar.
 
-Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang ujung kirinya, menutup aksara Tionghoa yang dulu ada di situ, sehingga yang tersisa hanya TOKO HALIM dengan huruf yang dicat rapi. Tapi cat itu tidak pernah benar-benar menang. Kalau kamu berdiri di tempat yang tepat dan matahari datang dari sudut yang pas, huruf-huruf lama itu masih samar terlihat, seperti bekas telapak tangan di kaca jendela. Aku suka mencarinya. Di rumah tidak ada yang membicarakannya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu lama sekali. “Mungkin suatu hari bisa kita cat lagi nama aslinya,” katanya.
+Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang ujung kirinya, menutup aksara Tionghoa yang dulu ada di situ, sehingga yang tersisa hanya TOKO HALIM dengan huruf yang dicat rapi. Tapi cat itu tidak pernah benar-benar menang. Kalau kamu berdiri di tempat yang tepat dan matahari datang dari sudut tertentu, huruf-huruf lama itu masih samar terlihat, seperti bekas telapak tangan di kaca jendela. Aku suka mencarinya. Di rumah tidak ada yang membicarakannya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” katanya.
 
 Ada hal-hal yang di rumah yang tidak kami bicarakan. Bukan karena tidak penting, tapi karena terlalu penting.
 
-Di pojok ruangan, Mama menyusurkan jarinya di sepanjang *buku bon*, buku hutang para tetangga yang ditulis dengan pensil supaya bisa dihapus kalau sudah lunas. “Bu Imas, empat puluh rupiah yang minggu kemarin,” katanya lembut. Bu Imas tertawa dan berjanji hari Jumat. Selalu hari Jumat. Kurasa di seluruh Kiaracondong tidak ada hari yang memikul janji sebanyak hari Jumat. Di bangku dekat laci uang, *Pikiran Rakyat* milik Papa terlipat di halaman berita tentang Repelita, rencana pembangunan lima tahun yang baru: jalan, beras, pupuk, kemajuan. Papa membaca berita semacam itu setiap pagi, seperti membaca ramalan cuaca, dengan harapan dan sedikit sangsi.
+Di pojok ruangan, Mama menyusurkan jarinya di sepanjang *buku bon*, buku hutang para tetangga yang ditulis dengan pensil, supaya bisa dihapus kalau sudah lunas. “Bu Imas, empat puluh rupiah yang minggu kemarin,” katanya lembut. Bu Imas tertawa dan berjanji hari Jumat. Selalu hari Jumat. Kurasa di seluruh Kiaracondong tidak ada hari yang menyeret janji sebanyak hari Jumat. Di bangku dekat laci uang, *Pikiran Rakyat* milik Papa terlipat di halaman berita tentang Repelita, rencana pembangunan lima tahun yang baru: jalan, beras, pupuk, kemajuan. Papa membaca berita semacam itu setiap pagi, seperti membaca ramalan cuaca, dengan harapan dan sedikit sangsi.
 
-Lalu Cici turun tangga dengan buku-buku hukum di kepitan lengannya. Ia mencium pipi Mama, mencomot sebutir kacang dari ember, dan mengedipkan mata kepadaku. “Jangan telat, Lin. Nanti Suster Fransiska menyuruhmu menulis seratus kalimat.”
+Lalu Cici turun tangga dengan buku-buku sekolah hukum di kepitan lengannya. Ia mencium pipi Mama, mencomot sebutir kacang dari ember, dan mengedipkan mata kepadaku. “Jangan telat, Lin. Nanti Suster Fransiska menyuruhmu menulis seratus kalimat.”
 
 Di lantai atas, sarapan berjalan seperti biasa, artinya seperti pasar kecil. Ci Hwa sudah menempelkan daftar minggu ini di dinding: siapa menyapu toko, siapa mengambil air, siapa mengantar Bun Bun ke sekolah. Ia mencocokkan rantang bekal dengan daftar itu satu per satu, bibirnya bergerak tanpa suara. Ci Hwa percaya pada daftar seperti Papa percaya pada timbangannya.
 
 Koko duduk di ujung meja, makan nasi dengan satu tangan sementara tangan yang lain membolak-balik gembok rusak. Ia mengerutkan dahi ke arah gembok itu seolah-olah gembok itu baru saja menanyakan sesuatu yang kurang sopan. Bun Bun memasang kacamata baca Papa di ujung hidungnya, mengangkat koran terbalik, dan berkata “Hm. Hm. Harga-harga,” dengan suara Papa yang paling berat. Bahkan Koko pun mendengus ke dalam nasinya.
 
-Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok, seperti suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura tersedak, lengkap dengan kaki menendang-nendang. Koko menelan bagiannya tanpa mengangkat mata dari gembok. “Cuci tangan,” tambahku. “Koko, gembok itu sudah dipegang-pegang dari subuh.”
+Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok, seperti suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura tersedak, lengkap dengan kaki menendang-nendang. Koko menelan bagiannya tanpa mengangkat mata dari gembok. “Cuci tangan,” tambahku. “Koko, gembok itu sudah diutak-atik dari subuh.”
 
-Minyak ikan itu amis, dan sepertinya semua anak di Bandung tidak suka. Tapi aku suka memegang sendoknya. Menolong orang-orang untuk hidup sehat rasanya menenangkan, seperti panggilan hidup.
+Minyak ikan itu rasanya unik, dan sepertinya tidak semua anak di Bandung suka. Tapi aku suka memegang sendoknya. Menolong orang-orang untuk hidup sehat rasanya menenangkan, seperti panggilan hidup.
 
 Lalu Cici berkata, “*Ayo*, semua. Telat,” dan semua orang bergerak sekaligus. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah semestinya sedari dulu.
 
@@ -60,7 +60,7 @@ Bemo datang terbatuk-batuk dengan moncongnya yang pendek dan asap birunya. Sudah
 
 Aku selalu menoleh ke Gedung Merdeka. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di dalamnya. Kata Papa, seluruh kota digosok dan dicat untuk menyambut mereka. Papa berdiri di tepi Jalan Asia Afrika dengan Cici di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Cici waktu itu delapan tahun. Aku bahkan belum lahir.
 
-Kadang-kadang rasanya Cici sudah lebih dulu berada di mana-mana. Aku selalu datang sesudahnya, seperti tamu yang datang ke pesta waktu setengah makanannya sudah habis.
+Kadang-kadang rasanya Cici sudah lebih dulu berada di mana-mana, mengalami segala sesuatu. Aku selalu datang sesudahnya, seperti tamu yang datang ke pesta waktu setengah makanannya sudah habis.
 
 ### 3. Santa Angela
 
@@ -68,11 +68,11 @@ Santa Angela berdiri di Jalan Merdeka dengan lorong-lorongnya yang panjang dan p
 
 Suster Fransiska datang dari Negeri Belanda sebelum perang dan tidak pernah pulang lagi. Ia mengetukkan kapur ke papan tulis. “*Cita-citaku*,” tulisnya. “Dua halaman. Dikumpulkan akhir Agustus. Saya ingin tahu kalian ingin menjadi siapa.”
 
-Yenny, di bangku sebelah, sudah tahu jawabannya: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Aku menatap kertas kosong. Cici akan menjadi ahli hukum. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin. Aku akan menjadi... Alin.
+Yenny, di bangku sebelah, sudah tahu jawabannya: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Aku menatap kertas kosong. Cici akan menjadi sarjana hukum, mungkin jaksa atau pengacara, atau mungkin notaris. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi... Alin.
 
 Kutulis namaku di bagian atas kertas. “Theresia Yuliana”. Lalu, kosong.
 
-Ternyata kertas kosong bisa lebih berisik daripada pasar.
+Ternyata kertas kosong bisa lebih berisik daripada Pasar Kosambi.
 
 Selepas makan siang datang rombongan juru vaksin membawa kotak pendingin, disambut sebaris anak perempuan yang mendadak pucat. Pemerintah sedang berusaha memberantas cacar, jelas ibu mantri, satu desa dan satu sekolah demi satu. Seperti biasa, aku yang pertama menggulung lengan baju. Sementara ia bekerja, aku bertanya, “Bu, nanti suatu hari tidak ada lagi orang yang kena cacar, ya?”
 
@@ -82,13 +82,13 @@ Ia mengatakannya dengan yakin sekali, seperti Bu Imas berkata soal hari Jumat. B
 
 ### 4. Meja Makan
 
-Makan malam di keluarga Halim selalu ramai. Nasi, sayur asem, tempe goreng, sedikit ikan asin, dan tujuh orang yang bicara bersamaan di ruang atas toko. Ralat: enam. Koko biasanya datang, menyimpan raket bulutangkisnya, dan menyimak obrolan di meja, hanya sesekali menyahut. Bun Bun sedang menjelaskan soal semut baris-berbaris yang dia lihat tadi pagi, penuh semangat, ke semua yang mau mendengar.
+Makan malam di keluarga Halim selalu ramai. Nasi, sayur asem, tempe goreng, ikan asin, dan tujuh orang yang bicara bersamaan di ruang atas toko. Ralat: enam. Koko biasanya datang, menyimpan raket bulutangkisnya, dan menyimak obrolan di meja, hanya sesekali menyahut. Bun Bun sedang menjelaskan soal semut baris-berbaris yang dia lihat tadi pagi, penuh semangat, matanya memburu tatapan, mencari perhatian siapa pun yang mau mendengar.
 
 Lalu Papa mengetuk gelasnya dengan sumpit.
 
 Papa tidak pernah melakukan itu sebelumnya. Papa adalah orang yang membiarkan meja makan ribut seperti membiarkan hujan turun.
 
-Cici meletakkan sendoknya. Pipinya merona, dan suaranya bergetar, sekali saja. “Aku diterima,” katanya. “Di Leiden. Untuk melanjutkan kuliah hukum. Bulan Agustus aku berangkat.”
+Cici meletakkan sendoknya. Suaranya bergetar, sekali saja. “Aku diterima,” katanya. “Di Leiden. Untuk melanjutkan kuliah hukum. Bulan Agustus aku berangkat.”
 
 Sejenak tidak ada yang bersuara. Bahkan sendok-sendok pun diam.
 
@@ -108,7 +108,7 @@ Belakangan aku tahu, begitulah rasanya akan ditinggal. Mula-mula hanya sunyi. Pe
 
 Malam itu kami bertiga berbaring di kasur masing-masing, di kamar yang kami tempati bersama. Ci Hwa langsung tertidur begitu kepalanya menyentuh bantal, seperti biasa, dengan daftar untuk besok terselip di bawahnya. Aku sering curiga Ci Hwa bisa tidur secepat itu justru karena semua yang perlu ia pikirkan sudah ditulis. Dari jendela terdengar penjual bajigur yang lewat larut malam, dan dentang kereta di stasiun Kiaracondong, jauh di sana.
 
-“Lin-Lin,” bisik Cici. “Kamu diam saja tadi.”
+“Lin-Lin,” bisik Cici. “Kamu masih bangun?”
 
 Lin-Lin. Hanya Cici yang memanggilku begitu, dan hanya kalau lampu sudah padam.
 
@@ -120,21 +120,23 @@ Lin-Lin. Hanya Cici yang memanggilku begitu, dan hanya kalau lampu sudah padam.
 
 “Dingin sekali. Kata Oma Lies, kalau musim dingin kanal-kanalnya membeku dan orang-orang main sepatu es di atasnya.” Cici tertawa pelan. “Bayangkan aku pakai sepatu es.”
 
-Aku membayangkannya. Cici, yang seumur hidupnya belum pernah terjatuh dari apa pun, terduduk di atas es di negeri orang. Aku tertawa sedikit, lalu berhenti. Rasanya tidak adil membayangkan Cici jatuh di tempat yang tidak bisa kulihat.
+Aku membayangkannya. Cici, yang seumur hidupnya belum pernah terjatuh dari apa pun, terpeleset di atas es di luar negeri. Aku tertawa sedikit, lalu berhenti. Rasanya tidak adil membayangkan Cici jatuh di tempat yang tidak bisa kulihat.
 
-Di bawah ranjang Cici ada sebuah kaleng biskuit yang sudah kukenal seumur hidupku. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus tingkat merah di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkannya waktu ia lebih kecil daripada Bun Bun. Kalau sedang sedih, ia mengeluarkan kaleng itu dan menjajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang salah satu tempat di dalam kaleng itu akan menjadi sungguhan.
+"Agustus masih zomer. Musim panas. Kesempatan buatku menyesuaikan diri dan menyiapkan tempat tinggal dan pakaian-pakaian."
+
+Di bawah ranjang Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus *double decker* di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkannya waktu ia lebih kecil daripada Bun Bun. Kalau sedang sedih, ia mengeluarkan kaleng itu dan menjajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang, salah satu tempat di dalam kaleng itu akan menjadi nyata.
 
 Malam itu, untuk pertama kalinya, aku iri pada sebuah kaleng biskuit.
 
-“Cici bakal kirim surat setiap minggu?” bisikku.
+“Cici bakal kirim surat setiap bulan?” bisikku.
 
-“Setiap minggu.” Cici diam sebentar. “Tahu tidak, apa yang paling kuinginkan? Telepon yang ada televisi kecilnya, supaya kita bisa saling lihat muka waktu bicara, biarpun dipisahkan laut. Seperti di komik.”
+“Setiap bulan.” Cici diam sebentar. “Kamu tahu, apa yang paling aku pingin? Telepon yang ada televisi kecilnya, supaya kita bisa saling lihat sambil bicara di telepon, biarpun kita di dua ujung dunia. Seperti di komik-komik.”
 
 Aku cekikikan ke dalam bantal. Itu hal paling konyol yang pernah kudengar.
 
-Tapi aku tidak bisa membayangkannya. Aku tidak bisa membayangkan kamar ini tanpa suara napas Cici. Setelah ia tertidur, aku masih terjaga lama sekali, menghitung retak-retak di langit-langit yang sudah kuhafal, dan memutuskan sesuatu.
+Tapi aku tidak bisa membayangkannya. Aku tidak bisa membayangkan kamar ini tanpa suara napas Cici. Setelah ia tertidur, aku masih terjaga lama sekali, menghitung retak-retak di langit-langit yang sudah kuhafal, dan membulatkan niat.
 
-Cici tidak boleh meninggalkan Bandung dengan tangan kosong. Aku akan memberinya hadiah. Hadiah yang sungguhan. Sesuatu yang akan membuatnya teringat rumah setiap hari, bahkan di negeri yang kanal-kanalnya membeku.
+Cici tidak boleh meninggalkan Bandung dengan tangan kosong. Aku akan memberinya hadiah. Kenang-kenangan. Sesuatu yang akan mengingatkan dia akan kampung halamannya, setiap hari, biarpun di tengah kanal-kanal yang membeku atau kincir-kincir angin di ladang tulip.
 
 ## Cabang Bab I
 
@@ -148,7 +150,7 @@ Aku naik, dan tukang becak mengayuh santai melewati bemo yang penuh sesak sambil
 
 Tukang becaknya seorang bapak tua berkaus kutang pudar dan bertopi caping. “Ke Santa Angela, Neng? Pelan-pelan asal selamat.”
 
-Memang pelan. Tapi di persimpangan berikutnya ia membelok dari Jalan Ahmad Yani ke Jalan Gudang Utara, lewat jalan yang tidak bisa dilalui bemo, lalu menyusuri Jalan Jawa, dan tiba-tiba keramaian lenyap. “Bemo mah harus muter jauh,” katanya, bangga. “Becak bisa lewat mana saja.”
+Memang pelan. Tapi di persimpangan berikutnya ia membelok dari Jalan Ahmad Yani ke Jalan Gudang Utara, lewat jalan yang tidak biasa dilalui bemo, lalu menyusuri Jalan Jawa, dan tiba-tiba keramaian lenyap. “Bemo mah harus muter jauh,” katanya, bangga. “Becak bisa lewat mana saja.”
 
 * * *
 
@@ -170,7 +172,7 @@ Kembali ke *3. Santa Angela*.
 
 Aku berlari menghampirinya, dan Yenny langsung menggandeng tanganku.
 
-“Jalan sama aku, yuk,” kata Yenny. “Lebih enak daripada dilipat-lipat di bemo.”
+“Jalan sama aku, yuk,” kata Yenny. “Daripada dempet-dempetan di bemo.”
 
 Kami berjalan ke barat menyusuri Jalan Ahmad Yani sambil mengayun-ayunkan tas, melewati warung nasi dan tukang jahit yang baru membuka pintu tokonya. Seperti biasa, Yenny bicara sepanjang jalan.
 
@@ -200,13 +202,15 @@ Kata-kata itu keluar sebelum sempat kutahan, dan seluruh meja menoleh kepadaku.
 
 Bun Bun berhenti bercerita tentang semut. Senyum Cici goyah.
 
-“Ci Hwa yang bantu,” kata Mama pelan, sesudah sejenak. “Kita semua bantu.” Di seberang meja, Ci Hwa hanya mengangguk, seperti caranya mengangguk pada daftar, seolah-olah semua itu sudah ia catat.
+“Ada Koko, ada Ci Hwa,” kata Mama pelan. “Kita semua bantu.” Di seberang meja, Ci Hwa hanya mengangguk, seperti caranya mengangguk pada daftar, seolah-olah semua itu sudah ia catat. Koko, sepertinya aku lihat dia mengedipkan mata kepadaku. Sebuah peristiwa langka. Mungkin dia simpan sinyal-sinyal seperti ini untuk menenangkanku, saat aku betul-betul perlu. Seperti *superhero* di komik-komik.
 
 * * *
 
-Mukaku panas. Kukumpulkan mangkuk-mangkuk kosong lalu aku kabur ke dapur, menggosok panci nasi jauh lebih keras daripada perlunya.
+Mukaku panas. Kukumpulkan mangkuk-mangkuk kosong lalu aku kabur ke dapur, langsung masuk semua ke wastafel dapur. Aku gosok panci nasi lebih keras daripada biasanya, seakan-akan semua ini salah dia.
 
-Tidak lama kemudian Koko masuk, mengambil lap dari gantungan, dan mulai mengeringkan piring di sebelahku. Ia tidak bicara. Waktu mangkuk terakhir selesai, ia menyenggol bahuku dengan bahunya, sekali saja, lalu keluar lagi.
+Tidak lama kemudian Koko masuk, mengambil lap dari gantungan, dan mulai mengeringkan piring di sebelahku. 
+
+"Jangan khawatir," dia bilang. "Cici itu hebat."
 
 Itu kalimat terpanjang yang ia ucapkan kepadaku minggu itu.
 
@@ -216,21 +220,21 @@ Kembali ke *5. Lampu Padam*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-L
 
 *Meninggalkan meja dan naik ke atap*
 
-Aku menyelinap naik ke atap, ke tempat bunga-bunga Cici.
+Aku naik ke atap, ke tempat bunga-bunga Cici.
 
-Di atap gelap dan harum melati. Tanaman-tanaman Cici berdiri di kaleng-kaleng biskuit di sepanjang tembok pembatas, seperti sederet pendengar kecil yang sabar.
+Hari mulai gelap dan harum melati semakin semerbak. Tanaman-tanaman Cici berdiri di kaleng-kaleng biskuit di sepanjang tembok pembatas, seperti sederet pendengar kecil yang sabar.
 
-Aku duduk di antara mereka dan menceritakan semuanya: bahwa aku bangga dan aku takut, bahwa Leiden terlalu jauh, bahwa aku tidak tahu aku akan jadi siapa kalau tidak ada Cici untuk kuikuti dari belakang. Melati-melati itu tidak menjawab. Mereka hanya terus harum, dan ternyata itu lebih menolong daripada yang kukira.
+Aku duduk di antara mereka dan menceritakan semuanya: bahwa aku bangga dan aku takut, bahwa Negeri Belanda itu sangat jauh, bahwa aku tidak tahu aku akan jadi siapa kalau tidak ada Cici untuk jadi pedomanku. Bunga-bunga melati itu tidak menjawab. Mereka hanya terus harum, dan ternyata itu lebih menolong daripada yang kukira.
 
 * * *
 
 Tidak lama kemudian tangga berderit. Cici naik membawa dua piring nasi dan tempe, duduk di sebelahku, dan menyodorkan satu.
 
-“Kamu nggak usah ngomong apa-apa,” kata Cici.
+“Lin. Kamu nggak usah ngomong apa-apa,” kata Cici.
 
 Jadi aku diam saja. Kami makan dalam gelap, berdampingan, sementara lampu-lampu Kiaracondong menyala satu per satu.
 
-Kembali ke *5. Lampu Padam*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-Lin,” bisik Cici. “Makasih, ya, sudah turun lagi.”
+Kembali ke *5. Lampu Padam*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-Lin,” bisik Cici. “Makasih, ya, sudah makan sama aku di atap tadi.”
 
 ## Hadiah
 
