@@ -23,14 +23,14 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Toko Halim selalu bangun lebih dulu daripada Jalan Kiaracondong.",
-      "Pukul enam pagi pintu-pintu lipatnya sudah didorong ke samping, berderak seperti orang tua yang menggeliat, dan cahaya pertama jatuh miring ke atas ember-ember di depan meja. Beras tiga macam, dari yang pera sampai yang pulen. Kacang merah, kacang hijau, kacang tanah yang kulit arinya rontok kalau disentuh. Cabai kering, kemiri, bunga lawang yang bentuknya seperti bintang kecil yang lupa pulang."
+      "Toko Halim selalu bangun lebih pagi daripada Jalan Kiaracondong.",
+      "Pukul enam pagi pintu-pintu lipatnya sudah didorong ke samping, berderak seperti orang tua yang menggeliat, dan cahaya pertama jatuh miring ke atas ember-ember di depan meja. Beras tiga macam, dari yang pera sampai yang pulen. Kacang merah, kacang hijau, kacang tanah yang kulitnya rontok kalau disentuh. Cabe merah, kemiri, bunga lawang yang bentuknya seperti bintang kecil yang lupa pulang."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Kalau ada yang bertanya bau masa kecilku, jawabannya bukan masakan Mama. Bau masa kecilku adalah karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang.",
+      "Kalau ada yang bertanya aroma masa kecilku, jawabannya bukan masakan Mama. Aroma masa kecilku adalah karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang.",
       "Pagi itu aku berdiri di balik meja dengan blus seragam tertutup celemek, menimbang kacang hijau untuk Bu Imas, tetangga dua pintu dari kami. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang."
      ]
     },
@@ -39,38 +39,39 @@ window.LANTERNS = {
      "paras": [
       "“Pas,” kataku.",
       "“Euleuh, Neng Alin,” kata Bu Imas, mengintip jarum itu seakan tidak percaya. “Tanganmu sudah secekatan Neng Maggie.”",
-      "Aku senang sampai ke ujung kaki. Di rumah kami, disamakan dengan Cici adalah pujian tertinggi, dan sebelum pagi itu aku belum pernah mendapatkannya."
+      "Aku tertegun. Disamakan dengan Cici adalah pujian tertinggi.",
+      "“Terima kasih,” jawabku singkat."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Timbangan itu lebih tua daripada aku. Konon Engkong membelinya dari seorang Belanda yang pulang ke negerinya, ditukar dengan tiga karung gula dan sebuah janji yang tidak pernah ditagih. Papa tidak pernah membenarkan cerita itu, tapi juga tidak pernah membantahnya, dan di keluarga kami begitulah sebuah cerita menjadi benar."
+      "Timbangan itu lebih tua daripada aku. Konon Engkong membelinya dari pedagang yang sudah pulang ke Negeri Belanda. Dia tukar dengan tiga karung gula dan sebuah janji yang tidak pernah ditagih. Papa tidak pernah membenarkan cerita itu, tapi juga tidak pernah membantahnya, dan di keluarga kami begitulah sebuah cerita menjadi benar."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang ujung kirinya, menutup aksara Tionghoa yang dulu ada di situ, sehingga yang tersisa hanya TOKO HALIM dengan huruf putih yang rapi. Tapi cat itu tidak pernah benar-benar menang. Kalau kamu berdiri di tempat yang tepat dan matahari datang dari sudut yang pas, bentuk-bentuk lama itu masih terlihat di bawahnya, samar seperti bekas telapak tangan di kaca jendela. Aku suka mencarinya."
+      "Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang ujung kirinya, menutup aksara Tionghoa yang dulu ada di situ, sehingga yang tersisa hanya TOKO HALIM dengan huruf yang dicat rapi. Tapi cat itu tidak pernah benar-benar menang. Kalau kamu berdiri di tempat yang tepat dan matahari datang dari sudut yang pas, huruf-huruf lama itu masih samar terlihat, seperti bekas telapak tangan di kaca jendela. Aku suka mencarinya."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Di rumah tidak ada yang membicarakannya, kecuali sekali. Aku pernah memergoki Mama berdiri di tengah jalan, menengadah ke papan itu lama sekali. “Mungkin suatu hari bisa kita cat lagi,” katanya, lebih kepada dirinya sendiri, lalu masuk tanpa menoleh.",
-      "Ada hal-hal yang di rumah kami tidak dibicarakan. Bukan karena tidak penting. Justru karena terlalu penting."
+      "Di rumah tidak ada yang membicarakannya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu lama sekali. “Mungkin suatu hari bisa kita cat lagi nama aslinya,” katanya.",
+      "Ada hal-hal yang di rumah yang tidak kami bicarakan. Bukan karena tidak penting, tapi karena terlalu penting."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Di sudut, Mama menyusurkan jarinya di sepanjang buku bon, buku utang para tetangga yang ditulis dengan pensil supaya bisa dihapus kalau sudah lunas. “Bu Imas, empat puluh rupiah yang minggu kemarin,” katanya lembut. Bu Imas tertawa dan berjanji hari Jumat. Selalu hari Jumat. Kurasa di seluruh Kiaracondong tidak ada hari yang memikul janji sebanyak hari Jumat."
+      "Di pojok ruangan, Mama menyusurkan jarinya di sepanjang buku bon, buku hutang para tetangga yang ditulis dengan pensil supaya bisa dihapus kalau sudah lunas. “Bu Imas, empat puluh rupiah yang minggu kemarin,” katanya lembut. Bu Imas tertawa dan berjanji hari Jumat. Selalu hari Jumat. Kurasa di seluruh Kiaracondong tidak ada hari yang memikul janji sebanyak hari Jumat."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Di bangku dekat laci uang, Pikiran Rakyat milik Papa terlipat di halaman berita tentang Repelita, rencana pembangunan lima tahun yang baru: jalan, beras, pupuk, kemajuan. Papa membaca berita semacam itu setiap pagi seperti membaca ramalan cuaca, dengan harapan dan sedikit curiga.",
+      "Di bangku dekat laci uang, Pikiran Rakyat milik Papa terlipat di halaman berita tentang Repelita, rencana pembangunan lima tahun yang baru: jalan, beras, pupuk, kemajuan. Papa membaca berita semacam itu setiap pagi, seperti membaca ramalan cuaca, dengan harapan dan sedikit sangsi.",
       "Lalu Cici turun tangga dengan buku-buku hukum di kepitan lengannya. Ia mencium pipi Mama, mencomot sebutir kacang dari ember, dan mengedipkan mata kepadaku. “Jangan telat, Lin. Nanti Suster Fransiska menyuruhmu menulis seratus kalimat.”"
      ]
     },
@@ -89,15 +90,15 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Aku berkeliling meja membawa botol cokelat minyak ikan dan sebuah sendok, seperti suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura mati, lengkap dengan kaki menendang-nendang. Koko menelan bagiannya tanpa mengangkat mata dari gembok. “Cuci tangan,” tambahku. “Koko, gembok itu sudah dipegang-pegang dari subuh.”",
-      "Minyak ikan itu amis, dan setiap anak di Bandung membencinya. Tapi aku suka memegang sendoknya. Ada sesuatu yang menenangkan dari memastikan semua orang baik-baik saja."
+      "Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok, seperti suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura tersedak, lengkap dengan kaki menendang-nendang. Koko menelan bagiannya tanpa mengangkat mata dari gembok. “Cuci tangan,” tambahku. “Koko, gembok itu sudah dipegang-pegang dari subuh.”",
+      "Minyak ikan itu amis, dan sepertinya semua anak di Bandung tidak suka. Tapi aku suka memegang sendoknya. Menolong orang-orang untuk hidup sehat rasanya menenangkan, seperti panggilan hidup."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Lalu Cici berkata, “Ayo, semua. Telat,” dan semua orang bergerak sekaligus. Kalau Cici bicara, orang mendengarkan. Dari dulu begitu.",
-      "Sebelum sarapan, Cici sudah naik ke atap datar di atas toko untuk menyiram bunga-bunganya: melati, dua pohon mawar, sederet krisan di kaleng-kaleng biskuit bekas, dan sebatang anggrek pemberian Mama bertahun-tahun lalu. Mama sudah menanam bunga di belakang toko sejak sebelum kami lahir, dan Cici mewarisi tangan dingin-nya. Apa saja yang ia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga begitu. Diam-diam pula aku curiga tidak."
+      "Lalu Cici berkata, “Ayo, semua. Telat,” dan semua orang bergerak sekaligus. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah semestinya sedari dulu.",
+      "Sebelum sarapan, Cici sudah naik ke atap datar di atas toko untuk menyiram bunga-bunganya: melati, dua pohon mawar, sederet krisan di kaleng-kaleng biskuit bekas, dan sebatang anggrek pemberian Mama bertahun-tahun lalu. Mama sudah menanam bunga di belakang toko sejak sebelum kami lahir, dan Cici mewarisi bakat berkebun-nya. Apa saja yang ia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin dia. Diam-diam pula aku ragu."
      ]
     }
    ],

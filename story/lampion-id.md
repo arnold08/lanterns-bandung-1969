@@ -16,9 +16,9 @@ Pagi itu aku berdiri di balik meja dengan blus seragam tertutup celemek, menimba
 
 “*Euleuh*, Neng Alin,” kata Bu Imas, mengintip jarum itu seakan tidak percaya. “Tanganmu sudah secekatan Neng Maggie.”
 
-Aku tertegun. Disamakan dengan Cici adalah pujian tertinggi. 
+Aku tertegun. Disamakan dengan Cici adalah pujian tertinggi.
 
-"Terima kasih," jawabku singkat.
+“Terima kasih,” jawabku singkat.
 
 Timbangan itu lebih tua daripada aku. Konon Engkong membelinya dari pedagang yang sudah pulang ke Negeri Belanda. Dia tukar dengan tiga karung gula dan sebuah janji yang tidak pernah ditagih. Papa tidak pernah membenarkan cerita itu, tapi juga tidak pernah membantahnya, dan di keluarga kami begitulah sebuah cerita menjadi benar.
 
