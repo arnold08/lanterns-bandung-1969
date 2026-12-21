@@ -101,7 +101,8 @@ window.LANTERNS = {
      ]
     }
    ],
-   "slot": "Gambar menyusul: Toko Halim pukul enam pagi, aku di depan timbangan"
+   "img": "images/scene1-shop.png",
+   "alt": "Pagi di Toko Halim, Bandung, 1969: aku tersenyum sambil menaruh anak timbangan kuningan di timbangan penuh kacang hijau, Bu Imas tertawa di sebelahku, pintu toko terbuka ke jalan."
   },
   {
    "eyebrow": "Adegan 2 dari 17 · Bemo",

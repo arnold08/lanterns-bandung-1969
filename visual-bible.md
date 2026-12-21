@@ -171,6 +171,8 @@ early morning inside a small dry-goods shop in Bandung, 1969, photographed from 
 
 Then: `the girl behind the counter is the first girl, the woman watching the scale is the second --edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png`
 
+**Chosen:** [Toko Halim in the morning](https://cdn.midjourney.com/a0526959-f1b3-4c79-9839-e9f0d8e24b13/0_1.png): Alin in her blouse and apron setting a weight on the brass scale heaped with mung beans, Bu Imas laughing beside her, the shop door open to the street and low sun across the counter. It is on the scene 1 screens in both languages.
+
 **Scene 3, Santa Angela.** Seen from Alin’s desk: her blank page in front, Yenny leaning over, Suster Fransiska at the board.
 
 ```

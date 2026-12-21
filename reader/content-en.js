@@ -76,7 +76,8 @@ window.LANTERNS = {
      ]
     }
    ],
-   "slot": "Picture to come: Toko Halim at six in the morning, Alin at the scale"
+   "img": "images/scene1-shop.png",
+   "alt": "Early morning in Toko Halim, Bandung, 1969: Alin smiling as she sets a brass weight on the scale heaped with mung beans, Bu Imas laughing beside her, the shop door open to the street."
   },
   {
    "eyebrow": "Scene 2 of 17 · The bemo",
