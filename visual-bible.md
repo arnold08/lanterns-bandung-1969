@@ -163,7 +163,7 @@ the girl waving in the foreground is this girl, two loose plaits tied with white
 
 The Act 1 screens on the design canvas have picture slots for scenes 1, 3, 4 and 5; drop each finished picture onto its slot. All four follow the scene 2 recipe: say where the camera is, one person close to the reader, a few layers behind. Generate each with the prompt, then put the right faces in with `--edit` (the scene first, then the portraits).
 
-**Scene 1, Toko Halim.** Alin at the scale, Bu Entin watching.
+**Scene 1, Toko Halim.** Alin at the scale, Bu Imas watching.
 
 ```
 early morning inside a small dry-goods shop in Bandung, 1969, photographed from the customer side of a worn wooden counter, a teenage Chinese-Indonesian girl close to the camera behind the counter, seen from the waist up, white short-sleeved school blouse under a cotton apron, shoulder-length black hair worn loose and tucked behind her ears, concentrating as she sets a small brass weight on an old brass balance scale heaped with mung beans, a quiet pleased smile; beside the counter, slightly out of focus, a Sundanese woman in her fifties in a batik sarong and faded kebaya leaning in to watch the needle; behind them open burlap sacks and enamel buckets of rice and beans, shelves of tins and bottles, two folding wooden shutter doors open to a bright street, low morning sunlight slanting in, dust in the light, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, plastic, borders, frame
@@ -409,7 +409,7 @@ portrait of a Dutch Catholic nun in her early sixties teaching in Bandung, 1969,
 portrait of a Sundanese spice seller in his sixties at Pasar Baru market in Bandung, 1969, lean weathered face, deep laugh lines, twinkling eyes, a thin grey moustache, a black peci cap, faded checked shirt and a sarong, sitting cross-legged like a king among open sacks of cloves, nutmeg and white pepper, a small brass hand scale beside him, parcels tied in brown paper and string, dim market hall with shafts of light, head and shoulders, vibrant colour photograph, clean and sharp, 1969, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
 ```
 
-**Bu Entin.** The Sundanese neighbour from two doors down who buys on credit, laughs, and always promises Friday.
+**Bu Imas.** The Sundanese neighbour from two doors down who buys on credit, laughs, and always promises Friday.
 
 ```
 portrait of a Sundanese woman in her fifties in Bandung, 1969, round cheerful face, a hearty laugh, a few gold-capped teeth, black hair pulled back in a bun, a simple batik sarong and a faded kebaya blouse with a brooch, a woven shopping basket on her arm, leaning on a wooden shop counter with brass weights, head and shoulders, morning light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
@@ -491,6 +491,6 @@ Character references keep faces close, not identical, especially for teenagers a
 | Group | Items |
 | --- | --- |
 | Family | Done: all five portraits are chosen (see The rest of the family) |
-| Others | Done: Yenny and Oma Lies. Still to make: Suster Fransiska, Mang Ujang, Bu Entin |
+| Others | Done: Yenny and Oma Lies. Still to make: Suster Fransiska, Mang Ujang, Bu Imas |
 | Places | Reference images for each row of the Locations tables above |
 | Props | The pen on green velvet, the marbled sketchbook, Cici’s biscuit tin of postcards, the odd button, the chicken and cat piggy banks, the pale-blue airmail letter, the credit book |

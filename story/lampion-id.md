@@ -10,11 +10,11 @@ Toko Halim selalu bangun lebih dulu daripada Jalan Kiaracondong.
 
 Pukul enam pagi pintu-pintu lipatnya sudah didorong ke samping, berderak seperti orang tua yang menggeliat, dan cahaya pertama jatuh miring ke atas ember-ember di depan meja. Beras tiga macam, dari yang pera sampai yang pulen. Kacang merah, kacang hijau, kacang tanah yang kulit arinya rontok kalau disentuh. Cabai kering, kemiri, bunga lawang yang bentuknya seperti bintang kecil yang lupa pulang. Kalau ada yang bertanya bau masa kecilku, jawabannya bukan masakan Mama. Bau masa kecilku adalah karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang.
 
-Pagi itu aku berdiri di balik meja dengan blus seragam tertutup celemek, menimbang kacang hijau untuk Bu Entin, tetangga dua pintu dari kami. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang.
+Pagi itu aku berdiri di balik meja dengan blus seragam tertutup celemek, menimbang kacang hijau untuk Bu Imas, tetangga dua pintu dari kami. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang.
 
 “Pas,” kataku.
 
-“*Euleuh*, Neng Alin,” kata Bu Entin, mengintip jarum itu seakan tidak percaya. “Tanganmu sudah secekatan Neng Maggie.”
+“*Euleuh*, Neng Alin,” kata Bu Imas, mengintip jarum itu seakan tidak percaya. “Tanganmu sudah secekatan Neng Maggie.”
 
 Aku senang sampai ke ujung kaki. Di rumah kami, disamakan dengan Cici adalah pujian tertinggi, dan sebelum pagi itu aku belum pernah mendapatkannya.
 
@@ -24,7 +24,7 @@ Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang uju
 
 Ada hal-hal yang di rumah kami tidak dibicarakan. Bukan karena tidak penting. Justru karena terlalu penting.
 
-Di sudut, Mama menyusurkan jarinya di sepanjang *buku bon*, buku utang para tetangga yang ditulis dengan pensil supaya bisa dihapus kalau sudah lunas. “Bu Entin, empat puluh rupiah yang minggu kemarin,” katanya lembut. Bu Entin tertawa dan berjanji hari Jumat. Selalu hari Jumat. Kurasa di seluruh Kiaracondong tidak ada hari yang memikul janji sebanyak hari Jumat. Di bangku dekat laci uang, *Pikiran Rakyat* milik Papa terlipat di halaman berita tentang Repelita, rencana pembangunan lima tahun yang baru: jalan, beras, pupuk, kemajuan. Papa membaca berita semacam itu setiap pagi seperti membaca ramalan cuaca, dengan harapan dan sedikit curiga.
+Di sudut, Mama menyusurkan jarinya di sepanjang *buku bon*, buku utang para tetangga yang ditulis dengan pensil supaya bisa dihapus kalau sudah lunas. “Bu Imas, empat puluh rupiah yang minggu kemarin,” katanya lembut. Bu Imas tertawa dan berjanji hari Jumat. Selalu hari Jumat. Kurasa di seluruh Kiaracondong tidak ada hari yang memikul janji sebanyak hari Jumat. Di bangku dekat laci uang, *Pikiran Rakyat* milik Papa terlipat di halaman berita tentang Repelita, rencana pembangunan lima tahun yang baru: jalan, beras, pupuk, kemajuan. Papa membaca berita semacam itu setiap pagi seperti membaca ramalan cuaca, dengan harapan dan sedikit curiga.
 
 Lalu Cici turun tangga dengan buku-buku hukum di kepitan lengannya. Ia mencium pipi Mama, mencomot sebutir kacang dari ember, dan mengedipkan mata kepadaku. “Jangan telat, Lin. Nanti Suster Fransiska menyuruhmu menulis seratus kalimat.”
 
@@ -76,7 +76,7 @@ Selepas makan siang datang rombongan juru vaksin membawa kotak pendingin, disamb
 
 “Memang itu maksudnya, Neng,” kata ibu mantri. “Makanya kami datang.”
 
-Ia mengatakannya dengan yakin sekali, seperti Bu Entin mengatakan hari Jumat. Bedanya, aku percaya pada ibu mantri.
+Ia mengatakannya dengan yakin sekali, seperti Bu Imas mengatakan hari Jumat. Bedanya, aku percaya pada ibu mantri.
 
 ### 4. Kabar di Meja Makan
 
@@ -393,11 +393,11 @@ Bun Bun bertanya apa ia boleh jadi pilotnya. Kata Papa boleh, asal ia berjanji t
 
 Bulan September hujan datang lebih awal. Toko Halim berbau karung basah dan cengkih, dan air menetes dari ujung tenda ke ember yang sengaja diletakkan Ci Hwa di bawahnya.
 
-Aku berdiri di balik meja, menimbang kacang merah untuk Bu Entin. Anak timbangan berdenting. Jarumnya diam.
+Aku berdiri di balik meja, menimbang kacang merah untuk Bu Imas. Anak timbangan berdenting. Jarumnya diam.
 
 “Pas,” kataku.
 
-“Persis Neng Maggie,” kata Bu Entin.
+“Persis Neng Maggie,” kata Bu Imas.
 
 “Bukan,” kata Mama dari sudut, tanpa mengangkat mata dari bukunya. “Persis Alin.”
 

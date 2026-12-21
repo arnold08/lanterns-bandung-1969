@@ -40,15 +40,15 @@ Scenes are numbered so branches can rejoin the main path at fixed moments: the a
 
 The shop woke before the street did. By six o’clock the shutters of Toko Halim were folded back, and the morning light from Jalan Kiaracondong fell across the buckets: rice in three grades, red beans, mung beans, peanuts with their papery skins, dried chillies, candlenuts, star anise. The whole shop smelled of sacks and spices.
 
-Alin stood behind the counter in her school blouse, an apron over the top, weighing out mung beans for Bu Entin from two doors down. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.
+Alin stood behind the counter in her school blouse, an apron over the top, weighing out mung beans for Bu Imas from two doors down. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.
 
 “Pas,” she said. Exact.
 
-“Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Entin said in Sundanese, and Alin felt pleased all the way down to her shoes.
+“Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Imas said in Sundanese, and Alin felt pleased all the way down to her shoes.
 
 Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat white letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them. Nobody in the family talked about it, except once. Alin had caught Mama standing in the street, looking up at the sign. “Maybe one day we can paint them back,” Mama had said, mostly to herself, and gone inside.
 
-In the corner, Mama ran her finger down the *buku bon*, the credit book, where the neighbours’ debts were written in pencil. “Bu Entin, Rp 40 for last week,” Mama said gently. Bu Entin laughed and promised Friday. It was always Friday. On the stool beside the till, Papa’s copy of *Pikiran Rakyat* lay folded open to a headline about the government’s new Five-Year Plan: roads, rice, fertiliser, progress.
+In the corner, Mama ran her finger down the *buku bon*, the credit book, where the neighbours’ debts were written in pencil. “Bu Imas, Rp 40 for last week,” Mama said gently. Bu Imas laughed and promised Friday. It was always Friday. On the stool beside the till, Papa’s copy of *Pikiran Rakyat* lay folded open to a headline about the government’s new Five-Year Plan: roads, rice, fertiliser, progress.
 
 Cici came down the stairs with her law books under one arm, kissed Mama, stole a peanut from the bucket and winked at Alin. “Don’t be late, Alin. Suster Fransiska will make you write lines.”
 
@@ -359,11 +359,11 @@ Bun Bun asked if he could be the pilot. Papa said only if he promised not to tel
 
 In September the rains came early. Toko Halim smelled of wet sacks and cloves.
 
-Alin stood behind the counter, weighing red beans for Bu Entin. The weights clinked. The needle settled.
+Alin stood behind the counter, weighing red beans for Bu Imas. The weights clinked. The needle settled.
 
 “Pas,” she said.
 
-“Just like Neng Maggie,” said Bu Entin.
+“Just like Neng Maggie,” said Bu Imas.
 
 “No,” said Mama from the corner, without looking up from the book. “Just like Alin.”
 

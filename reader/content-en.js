@@ -29,9 +29,9 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Alin stood behind the counter in her school blouse, an apron over the top, weighing out mung beans for Bu Entin from two doors down. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.",
+      "Alin stood behind the counter in her school blouse, an apron over the top, weighing out mung beans for Bu Imas from two doors down. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.",
       "“Pas,” she said. Exact.",
-      "“Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Entin said in Sundanese, and Alin felt pleased all the way down to her shoes."
+      "“Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Imas said in Sundanese, and Alin felt pleased all the way down to her shoes."
      ]
     },
     {
@@ -44,7 +44,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "In the corner, Mama ran her finger down the buku bon, the credit book, where the neighbours’ debts were written in pencil. “Bu Entin, Rp 40 for last week,” Mama said gently. Bu Entin laughed and promised Friday. It was always Friday.",
+      "In the corner, Mama ran her finger down the buku bon, the credit book, where the neighbours’ debts were written in pencil. “Bu Imas, Rp 40 for last week,” Mama said gently. Bu Imas laughed and promised Friday. It was always Friday.",
       "On the stool beside the till, Papa’s copy of Pikiran Rakyat lay folded open to a headline about the government’s new Five-Year Plan: roads, rice, fertiliser, progress."
      ]
     },

@@ -8,15 +8,15 @@
 
 Toko Halim selalu bangun lebih dulu daripada jalan di depannya. Pukul enam pagi pintu-pintu lipatnya sudah terbuka, dan cahaya pagi dari Jalan Kiaracondong jatuh ke deretan ember: beras tiga macam, kacang merah, kacang hijau, kacang tanah yang kulit arinya tipis seperti kertas, cabai kering, kemiri, bunga lawang. Seisi toko berbau karung dan rempah.
 
-Alin berdiri di balik meja dengan blus sekolah dan celemek di atasnya, menimbang kacang hijau untuk Bu Entin, tetangga dua rumah dari situ. Anak timbangan dari kuningan berdenting di piringan. Setengah kilo. Sejumput lagi. Kebanyakan, kurangi sedikit. Jarumnya diam.
+Alin berdiri di balik meja dengan blus sekolah dan celemek di atasnya, menimbang kacang hijau untuk Bu Imas, tetangga dua rumah dari situ. Anak timbangan dari kuningan berdenting di piringan. Setengah kilo. Sejumput lagi. Kebanyakan, kurangi sedikit. Jarumnya diam.
 
 “Pas,” katanya.
 
-“Euleuh, Neng Alin, tangannya sudah secekatan Neng Maggie,” kata Bu Entin, dan Alin merasa senang sampai ke ujung kaki.
+“Euleuh, Neng Alin, tangannya sudah secekatan Neng Maggie,” kata Bu Imas, dan Alin merasa senang sampai ke ujung kaki.
 
 Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat huruf-huruf Tionghoa di salah satu ujungnya, dan sekarang yang terbaca hanya TOKO HALIM dalam huruf yang rapi. Tapi kalau berdiri di tempat yang pas, waktu cahaya jatuh dari samping, bentuk-bentuk lama itu masih kelihatan samar di bawah cat. Alin suka mencarinya. Di rumah tidak ada yang pernah membicarakannya, kecuali sekali. Waktu itu Alin melihat Mama berdiri di tengah jalan, menengadah ke papan itu. “Mungkin suatu hari kita bisa melukisnya lagi,” kata Mama, lebih kepada dirinya sendiri, lalu masuk.
 
-Di sudut, Mama menelusuri *buku bon* dengan jarinya, buku tempat utang para tetangga dicatat dengan pensil. “Bu Entin, minggu lalu empat puluh rupiah,” kata Mama pelan. Bu Entin tertawa dan berjanji hari Jumat. Selalu hari Jumat. Di bangku dekat laci uang, koran *Pikiran Rakyat* milik Papa terlipat di halaman berita tentang Repelita, rencana pembangunan lima tahun yang baru dari pemerintah: jalan, beras, pupuk, kemajuan.
+Di sudut, Mama menelusuri *buku bon* dengan jarinya, buku tempat utang para tetangga dicatat dengan pensil. “Bu Imas, minggu lalu empat puluh rupiah,” kata Mama pelan. Bu Imas tertawa dan berjanji hari Jumat. Selalu hari Jumat. Di bangku dekat laci uang, koran *Pikiran Rakyat* milik Papa terlipat di halaman berita tentang Repelita, rencana pembangunan lima tahun yang baru dari pemerintah: jalan, beras, pupuk, kemajuan.
 
 Cici turun tangga dengan buku-buku hukum dikepit di lengan, mencium pipi Mama, mencomot sebutir kacang dari ember, lalu mengedip ke arah Alin. “Jangan telat, Lin. Nanti Suster Fransiska menyuruhmu menulis hukuman seratus kali.”
 
@@ -327,11 +327,11 @@ Bun Bun bertanya apa ia boleh jadi pilotnya. Kata Papa boleh, asal ia berjanji t
 
 Bulan September hujan datang lebih awal. Toko Halim berbau karung basah dan cengkih.
 
-Alin berdiri di balik meja, menimbang kacang merah untuk Bu Entin. Anak timbangan berdenting. Jarumnya diam.
+Alin berdiri di balik meja, menimbang kacang merah untuk Bu Imas. Anak timbangan berdenting. Jarumnya diam.
 
 “Pas,” katanya.
 
-“Persis Neng Maggie,” kata Bu Entin.
+“Persis Neng Maggie,” kata Bu Imas.
 
 “Bukan,” kata Mama dari sudut, tanpa mengangkat mata dari bukunya. “Persis Alin.”
 

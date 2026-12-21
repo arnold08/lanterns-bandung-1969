@@ -31,14 +31,14 @@ window.LANTERNS = {
      "kind": "text",
      "paras": [
       "Kalau ada yang bertanya bau masa kecilku, jawabannya bukan masakan Mama. Bau masa kecilku adalah karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang.",
-      "Pagi itu aku berdiri di balik meja dengan blus seragam tertutup celemek, menimbang kacang hijau untuk Bu Entin, tetangga dua pintu dari kami. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang."
+      "Pagi itu aku berdiri di balik meja dengan blus seragam tertutup celemek, menimbang kacang hijau untuk Bu Imas, tetangga dua pintu dari kami. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang."
      ]
     },
     {
      "kind": "text",
      "paras": [
       "“Pas,” kataku.",
-      "“Euleuh, Neng Alin,” kata Bu Entin, mengintip jarum itu seakan tidak percaya. “Tanganmu sudah secekatan Neng Maggie.”",
+      "“Euleuh, Neng Alin,” kata Bu Imas, mengintip jarum itu seakan tidak percaya. “Tanganmu sudah secekatan Neng Maggie.”",
       "Aku senang sampai ke ujung kaki. Di rumah kami, disamakan dengan Cici adalah pujian tertinggi, dan sebelum pagi itu aku belum pernah mendapatkannya."
      ]
     },
@@ -64,7 +64,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Di sudut, Mama menyusurkan jarinya di sepanjang buku bon, buku utang para tetangga yang ditulis dengan pensil supaya bisa dihapus kalau sudah lunas. “Bu Entin, empat puluh rupiah yang minggu kemarin,” katanya lembut. Bu Entin tertawa dan berjanji hari Jumat. Selalu hari Jumat. Kurasa di seluruh Kiaracondong tidak ada hari yang memikul janji sebanyak hari Jumat."
+      "Di sudut, Mama menyusurkan jarinya di sepanjang buku bon, buku utang para tetangga yang ditulis dengan pensil supaya bisa dihapus kalau sudah lunas. “Bu Imas, empat puluh rupiah yang minggu kemarin,” katanya lembut. Bu Imas tertawa dan berjanji hari Jumat. Selalu hari Jumat. Kurasa di seluruh Kiaracondong tidak ada hari yang memikul janji sebanyak hari Jumat."
      ]
     },
     {
@@ -224,7 +224,7 @@ window.LANTERNS = {
      "kind": "text",
      "paras": [
       "“Memang itu maksudnya, Neng,” kata ibu mantri. “Makanya kami datang.”",
-      "Ia mengatakannya dengan yakin sekali, seperti Bu Entin mengatakan hari Jumat. Bedanya, aku percaya pada ibu mantri."
+      "Ia mengatakannya dengan yakin sekali, seperti Bu Imas mengatakan hari Jumat. Bedanya, aku percaya pada ibu mantri."
      ]
     }
    ],
