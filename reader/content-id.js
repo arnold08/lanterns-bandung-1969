@@ -295,7 +295,8 @@ window.LANTERNS = {
      ]
     }
    ],
-   "slot": "Gambar menyusul: makan malam di atas toko, aku di dekat kamera, Cici berdiri hendak bicara"
+   "img": "images/scene4-dinner.png",
+   "alt": "Makan malam di atas toko, Bandung, 1969: aku di sebelah kiri dekat kamera, tersenyum diam-diam, Cici di seberang meja berblus bunga-bunga baru saja bicara, keluarga mengelilingi meja di bawah lampu, raket bulu tangkis di dinding dan senja di atas gunung di luar jendela."
   },
   {
    "eyebrow": "Adegan 5 dari 17 · Lampu Padam",

@@ -191,6 +191,8 @@ dinner on the upper floor above a shop in Bandung, 1969, warm evening lamplight,
 
 Then: `the girl in the foreground is the first girl, the young woman speaking across the table is the second --edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png`
 
+**Chosen for now:** [dinner above the shop](https://cdn.midjourney.com/32cfbe6b-72e8-475c-9590-1c010e70191f/0_3.png): Alin close by on the left, quietly smiling, and Cici across the table, mid-sentence. Bun Bun, a laughing girl who can be Ci Hwa, and a young man who can be Koko are behind; the racket hangs on the wall and Tangkuban Perahu shows at sunset through the window. **Still off:** there is no clear Mama in her forties or Papa in his fifties. The two people in glasses at the far left both look young, and blurred extra diners fill the foreground. To fix it, use Vary (Region) on the far-left pair with `a Chinese-Indonesian shopkeeper in his early fifties, short greying hair, thin metal-rimmed glasses, blinking up at the ceiling, beside his wife in her mid-forties laughing and wiping her eyes`, then `--edit` with [Papa](https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png) and [Mama](https://cdn.midjourney.com/53c1772b-58e1-4251-9599-111eef8e7183/0_0.png). It is on the scene 4 screens in both languages.
+
 **Scene 5, lights out.** The sisters’ room at night, Alin awake, Cici whispering.
 
 ```

@@ -260,7 +260,8 @@ window.LANTERNS = {
      ]
     }
    ],
-   "slot": "Picture to come: dinner above the shop, Alin close by, Cici standing to speak"
+   "img": "images/scene4-dinner.png",
+   "alt": "Evening dinner above the shop, Bandung, 1969: Alin close by on the left, quietly smiling, Cici across the table in a floral blouse just after speaking, the family around the lamplit table, a badminton racket on the wall and a sunset over the mountains through the window."
   },
   {
    "eyebrow": "Scene 5 of 17 · Lights out",
