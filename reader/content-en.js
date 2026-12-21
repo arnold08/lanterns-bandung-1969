@@ -13,7 +13,7 @@ window.LANTERNS = {
   "endnote": "End of Act One",
   "offpath": "This path isn’t written yet, so the mockup carries on along the main path.",
   "pins_h2": "How will Alin get to school?",
-  "pins_text": "Three ways to get to school, and coins for only one. The bemo is packed to the door. A becak would be slow, and dear. And there’s Yenny. “Morning,” she says. She’s walking to school."
+  "pins_text": "Three ways to get to school, and coins for only one. The bemo is packed to the door. A becak would be slow and dear, but comfortable. And there’s Yenny. “Morning,” she says. She’s walking to school."
  },
  "scenes": [
   {
@@ -31,14 +31,14 @@ window.LANTERNS = {
      "paras": [
       "Alin stood behind the counter in her school blouse, an apron over the top, weighing out mung beans for Bu Imas from two doors down. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.",
       "“Pas,” she said. Exact.",
-      "“Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Imas said in Sundanese, and Alin felt pleased all the way down to her shoes."
+      "“Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Imas said in Sundanese. Alin stopped short. Being compared to Cici was the highest praise there was. “Thank you,” was all she said."
      ]
     },
     {
      "kind": "text",
      "paras": [
       "Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat white letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them.",
-      "Nobody in the family talked about it, except once. Alin had caught Mama standing in the street, looking up at the sign. “Maybe one day we can paint them back,” Mama had said, mostly to herself, and gone inside."
+      "Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the real name back,” she said."
      ]
     },
     {
@@ -64,8 +64,8 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to die. Koko swallowed his without looking up from the padlock. “And wash your hands,” Alin added. “Koko, you’ve had that lock in your fingers all morning.”",
-      "Then Cici said “Ayo, everyone. Late,” and everybody moved at once. When Cici spoke, people listened. They always had."
+      "Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. Koko swallowed his without looking up from the padlock. “And wash your hands,” Alin added. “Koko, you’ve had that lock in your fingers all morning.” Every child in Bandung seemed to hate cod liver oil, but Alin liked holding the spoon. Helping everyone stay healthy felt calming, like a calling.",
+      "Then Cici said “Ayo, everyone. Late,” and everybody moved at once. When Cici spoke, they all listened, as if it had always been meant to be that way."
      ]
     },
     {
@@ -93,7 +93,7 @@ window.LANTERNS = {
     },
     {
      "kind": "pins",
-     "text": "Three ways to get to school, and coins for only one. The bemo is packed to the door. A becak would be slow, and dear. And there’s Yenny. “Morning,” she says. She’s walking to school.",
+     "text": "Three ways to get to school, and coins for only one. The bemo is packed to the door. A becak would be slow and dear, but comfortable. And there’s Yenny. “Morning,” she says. She’s walking to school.",
      "q": "How will Alin get to school?",
      "opts": [
       {
@@ -203,7 +203,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Santa Angela stood on Jalan Merdeka with its long white corridors and its green shutters. St Peter’s Cathedral was just along the road, and its bells marked the hours. The Ursuline sisters moved through the corridors in their habits, quick and quiet."
+      "Santa Angela stood on Jalan Merdeka with its long white corridors and its green shutters. St Peter’s Cathedral was just along the road, and its bells marked the hours. You hardly ever saw the church from school, but you always heard it. The Ursuline sisters moved through the corridors in their habits, quick and quiet."
      ]
     },
     {
@@ -216,7 +216,7 @@ window.LANTERNS = {
      "kind": "text",
      "paras": [
       "Yenny, at the next desk, already knew: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin stared at the empty page. Cici was going to be a lawyer. Koko was going to be something with machines. Alin was going to be… Alin.",
-      "She wrote her name at the top of the page, then nothing."
+      "She wrote her name at the top of the page, “Theresia Yuliana”. Then, nothing."
      ]
     },
     {
@@ -237,8 +237,8 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Dinner at the Halims’ was loud. Rice, sayur asem, fried tempe, a little salted fish, and seven people talking over each other above the shop. Well, six. Koko had his badminton racquet propped against his chair and said nothing, as usual. Bun Bun was explaining ants.",
-      "Then Papa tapped his glass with his chopsticks, which he never did."
+      "Dinner at the Halims’ was loud. Rice, sayur asem, fried tempe, a little salted fish, and seven people talking over each other above the shop. Well, six. Koko had come in and put his badminton racquet away, and was listening to the talk, only now and then putting in a word. Bun Bun was explaining, with great excitement, the column of ants he had seen that morning, to anyone who would listen.",
+      "Then Papa tapped his glass with his chopsticks, which he had never done before."
      ]
     },
     {
@@ -250,7 +250,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "For a moment nobody said anything. Then Mama started to cry and laugh at the same time. Papa looked at the ceiling and blinked very hard. Koko, who never said much, reached across and squeezed Cici’s shoulder. Ah Hwa was already asking practical questions: when exactly, by plane or by ship, and what you wore when canals froze. Bun Bun asked where Leiden was, and whether it had ants."
+      "For a moment nobody said anything. Bun Bun cheered first. Then Mama smiled and hugged Cici, and the younger ones began to understand, and to wonder. Papa smiled proudly, a smile that held who knew how many hundred feelings. Koko, who never said much, reached across and squeezed Cici’s shoulder. Ah Hwa was already asking practical questions: when exactly, by plane or by ship, and what you wore when canals froze."
      ]
     },
     {
@@ -261,12 +261,12 @@ window.LANTERNS = {
     },
     {
      "kind": "list",
-     "q": "What does Alin do at the table?",
+     "q": "What does Alin do?",
      "opts": [
       {
        "id": "o0",
        "key": "A",
-       "label": "Say congratulations, and keep the quiet feeling to herself",
+       "label": "Say congratulations",
        "hint": "Main path",
        "main": true,
        "echo": "Alin hugs Cici and says congratulations. The quiet feeling she keeps to herself."
@@ -274,7 +274,7 @@ window.LANTERNS = {
       {
        "id": "o1",
        "key": "B",
-       "label": "Ask, too loudly, “But who will help Mama with the books?”",
+       "label": "Ask, maybe too loudly, “But who will help Mama with the house?”",
        "hint": "",
        "main": false,
        "echo": "The words are out before she can stop them, and the whole table turns to look.",

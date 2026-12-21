@@ -44,9 +44,9 @@ Alin stood behind the counter in her school blouse, an apron over the top, weigh
 
 “Pas,” she said. Exact.
 
-“Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Imas said in Sundanese, and Alin felt pleased all the way down to her shoes.
+“Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Imas said in Sundanese. Alin stopped short. Being compared to Cici was the highest praise there was. “Thank you,” was all she said.
 
-Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat white letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them. Nobody in the family talked about it, except once. Alin had caught Mama standing in the street, looking up at the sign. “Maybe one day we can paint them back,” Mama had said, mostly to herself, and gone inside.
+Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat white letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them. Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the real name back,” she said.
 
 In the corner, Mama ran her finger down the *buku bon*, the credit book, where the neighbours’ debts were written in pencil. “Bu Imas, Rp 40 for last week,” Mama said gently. Bu Imas laughed and promised Friday. It was always Friday. On the stool beside the till, Papa’s copy of *Pikiran Rakyat* lay folded open to a headline about the government’s new Five-Year Plan: roads, rice, fertiliser, progress.
 
@@ -54,9 +54,9 @@ Cici came down the stairs with her law books under one arm, kissed Mama, stole a
 
 Upstairs, breakfast ran the way it always did. Ah Hwa had already pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school. She was checking the lunch tins against it, one by one. Koko sat at the end of the table, saying nothing, eating rice with one hand and turning a broken padlock over in the other. He frowned at it as though it had asked him a question. Bun Bun put Papa’s reading glasses on the end of his nose, held up a newspaper upside down and said “Hmm. Hmm. Prices,” in Papa’s deepest voice. Even Koko snorted into his rice.
 
-Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to die. Koko swallowed his without looking up from the padlock. “And wash your hands,” Alin added. “Koko, you’ve had that lock in your fingers all morning.”
+Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. Koko swallowed his without looking up from the padlock. “And wash your hands,” Alin added. “Koko, you’ve had that lock in your fingers all morning.” Every child in Bandung seemed to hate cod liver oil, but Alin liked holding the spoon. Helping everyone stay healthy felt calming, like a calling.
 
-Then Cici said “*Ayo*, everyone. Late,” and everybody moved at once. When Cici spoke, people listened. They always had.
+Then Cici said “*Ayo*, everyone. Late,” and everybody moved at once. When Cici spoke, they all listened, as if it had always been meant to be that way.
 
 Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago. Mama had grown flowers behind the shop since before any of the children were born. Cici had her hands for it. Alin hoped she did too.
 
@@ -68,11 +68,11 @@ At the corner, Bun Bun was crouched by the gutter watching a column of ants, his
 
 Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip. Three ways to get to school, and only enough coins in her pocket for one of them.
 
-**◆ Branch point 1: How does Alin get to school?**
+**◆ Branch point 1: How does Alin get to school today?**
 
-- **Squeeze into the bemo (main path)**
-- Take a becak, an extravagance, because it looks like rain
-- Walk part of the way with Yenny, who lives near Jalan Ahmad Yani
+- **Squeeze into the bemo**
+- Take a becak: dear and slow, but comfortable
+- Walk with Yenny, who lives near Jalan Ahmad Yani
 
 The bemo came puttering up with its little snout and its blue smoke, already full, and the driver waved her in anyway. She folded herself onto the bench between a lady with a basket of salted fish and a schoolboy reading a comic. The bemo rattled west along Jalan Ahmad Yani, which became Jalan Asia Afrika. They passed the Savoy Homann Hotel, white and curved like the bow of a ship. Then they passed Gedung Merdeka.
 
@@ -80,13 +80,13 @@ Alin always looked at Gedung Merdeka. In 1955, before she could remember, the le
 
 ### 3. Santa Angela
 
-Santa Angela stood on Jalan Merdeka with its long white corridors and its green shutters. St Peter’s Cathedral was just along the road, and its bells marked the hours. The Ursuline sisters moved through the corridors in their habits, quick and quiet.
+Santa Angela stood on Jalan Merdeka with its long white corridors and its green shutters. St Peter’s Cathedral was just along the road, and its bells marked the hours. You hardly ever saw the church from school, but you always heard it. The Ursuline sisters moved through the corridors in their habits, quick and quiet.
 
 Suster Fransiska had come from Holland before the war and had never gone back. She tapped the blackboard. “*Cita-citaku*,” she wrote. My ambition. “Two pages. Due at the end of August. I want to know who you will become.”
 
 Yenny, at the next desk, already knew: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin stared at the empty page. Cici was going to be a lawyer. Koko was going to be something with machines. Alin was going to be... Alin.
 
-She wrote her name at the top of the page, then nothing.
+She wrote her name at the top of the page, “Theresia Yuliana”. Then, nothing.
 
 After lunch a vaccination team arrived with a cool box and a queue of nervous girls. The government was trying to stamp out smallpox, the nurse explained, one village and one school at a time. Alin rolled up her sleeve first, as she always did. While the nurse worked, she asked, “Do you think one day nobody will get smallpox at all?”
 
@@ -94,20 +94,20 @@ After lunch a vaccination team arrived with a cool box and a queue of nervous gi
 
 ### 4. The announcement
 
-Dinner at the Halims’ was loud. Rice, *sayur asem*, fried tempe, a little salted fish, and seven people talking over each other above the shop. Well, six. Koko had his badminton racquet propped against his chair and said nothing, as usual. Bun Bun was explaining ants.
+Dinner at the Halims’ was loud. Rice, *sayur asem*, fried tempe, a little salted fish, and seven people talking over each other above the shop. Well, six. Koko had come in and put his badminton racquet away, and was listening to the talk, only now and then putting in a word. Bun Bun was explaining, with great excitement, the column of ants he had seen that morning, to anyone who would listen.
 
-Then Papa tapped his glass with his chopsticks, which he never did.
+Then Papa tapped his glass with his chopsticks, which he had never done before.
 
 Cici put down her spoon. Her cheeks were pink, and her voice wobbled, only once. “I’ve been accepted,” she said. “Leiden. To continue my law studies. I leave in August.”
 
-For a moment nobody said anything. Then Mama started to cry and laugh at the same time. Papa looked at the ceiling and blinked very hard. Koko, who never said much, reached across and squeezed Cici’s shoulder. Ah Hwa was already asking practical questions: when exactly, by plane or by ship, and what you wore when canals froze. Bun Bun asked where Leiden was, and whether it had ants.
+For a moment nobody said anything. Bun Bun cheered first. Then Mama smiled and hugged Cici, and the younger ones began to understand, and to wonder. Papa smiled proudly, a smile that held who knew how many hundred feelings. Koko, who never said much, reached across and squeezed Cici’s shoulder. Ah Hwa was already asking practical questions: when exactly, by plane or by ship, and what you wore when canals froze.
 
 Alin smiled because everyone was smiling. Inside, something went very quiet, like a shop at night with the shutters down.
 
-**◆ Branch point 2: What does Alin do at the table?**
+**◆ Branch point 2: What does Alin do?**
 
-- **Say congratulations and keep the quiet feeling to herself (main path)**
-- Ask, too loudly, “But who will help Mama with the books?”
+- **Say congratulations**
+- Ask, maybe too loudly, “But who will help Mama with the house?”
 - Leave the table and go up to the roof
 
 ### 5. Lights out
@@ -192,7 +192,7 @@ Rejoins at *3. Santa Angela*.
 
 ### After *4. The announcement*: Asking too loudly
 
-*Ask, too loudly, “But who will help Mama with the books?”*
+*Ask, maybe too loudly, “But who will help Mama with the house?”*
 
 The words are out before she can stop them, and the whole table turns to look.
 
