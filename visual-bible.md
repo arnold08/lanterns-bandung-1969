@@ -174,10 +174,10 @@ Then: `the girl behind the counter is this girl --edit [scene link] https://cdn.
 **Scene 3, Santa Angela.** Seen from Alin’s desk: her blank page in front, Yenny leaning over, Suster Fransiska at the board.
 
 ```
-a high-ceilinged Catholic school classroom in Bandung, 1969, photographed from a pupil’s wooden desk, an open exercise book with a blank page and a fountain pen in the foreground, a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, two loose plaits tied with white ribbon bows, white short-sleeved school blouse, leaning across from the next desk with a quick confident smile; in the background a Dutch nun in a white tropical habit with a white wimple and short black veil writing on a blackboard, rows of girls in white blouses at wooden desks, tall windows with green shutters open to bright morning light, a ceiling fan, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+a high-ceilinged Catholic school classroom in Bandung, 1969, photographed from a pupil’s wooden desk, an open exercise book with a blank page and a fountain pen in the foreground, a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, two loose plaits tied with white ribbon bows, white short-sleeved school blouse, leaning across from the next desk with a quick confident smile; in the background a Dutch nun in a white tropical habit with a white wimple and white veil, round wire-rimmed glasses, writing on a blackboard, rows of girls in white blouses at wooden desks, tall windows with green shutters open to bright morning light, a ceiling fan, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
 ```
 
-Then: `the girl leaning across is this girl --edit [scene link] https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png`
+Then: `the girl leaning across is the first girl, the nun at the blackboard is the second --edit [scene link] https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png https://cdn.midjourney.com/38b07d96-bd9c-4663-866f-93ceb49fa148/0_0.png`
 
 **Scene 4, the announcement.** Alin in front, smiling with everyone but quiet inside; Cici across the table, just after speaking.
 
@@ -403,6 +403,8 @@ head-and-shoulders portrait of a Chinese-Indonesian teenage girl in Bandung, 196
 portrait of a Dutch Catholic nun in her early sixties teaching in Bandung, 1969, pale skin warmed by decades of tropical sun, clear grey-blue eyes behind round wire-rimmed glasses, a firm mouth that softens into a small smile, white tropical habit with a white wimple and short black veil, a plain wooden crucifix on a cord, a stick of chalk in her fingers, standing by a blackboard in a high-ceilinged classroom with tall green shutters, head and shoulders, soft morning light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
 ```
 
+**Chosen:** [Suster Fransiska](https://cdn.midjourney.com/38b07d96-bd9c-4663-866f-93ceb49fa148/0_0.png): round wire-rimmed glasses, pale blue eyes, an all-white habit and veil with a wide collar, a wooden crucifix on a cord, green shutters behind. The habit came out all white rather than with a black veil, so the scene prompts now ask for a white veil to match. The chalk in her hand looks a lot like a cigarette; in her scenes, write “a long stick of white chalk raised to the blackboard” and `--edit` her portrait together with the scene.
+
 **Mang Ujang.** The spice seller at Pasar Baru who has supplied Toko Halim since before Alin was born. He sits cross-legged among his sacks like a king; Alin’s drawing of him starts everything.
 
 ```
@@ -491,6 +493,6 @@ Character references keep faces close, not identical, especially for teenagers a
 | Group | Items |
 | --- | --- |
 | Family | Done: all five portraits are chosen (see The rest of the family) |
-| Others | Done: Yenny and Oma Lies. Still to make: Suster Fransiska, Mang Ujang, Bu Imas |
+| Others | Done: Yenny, Oma Lies and Suster Fransiska. Still to make: Mang Ujang, Bu Imas |
 | Places | Reference images for each row of the Locations tables above |
 | Props | The pen on green velvet, the marbled sketchbook, Cici’s biscuit tin of postcards, the odd button, the chicken and cat piggy banks, the pale-blue airmail letter, the credit book |
