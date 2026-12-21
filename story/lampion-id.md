@@ -44,33 +44,33 @@ Sebelum sarapan, Cici sudah naik ke atap datar di atas toko untuk menyiram bunga
 
 ### 2. Bemo
 
-Di tikungan, Bun Bun berjongkok di pinggir selokan, memperhatikan barisan semut. Celana seragamnya sudah berdebu padahal sekolah belum dimulai.
+Di tikungan, Bun Bun berjongkok di pinggir selokan, memperhatikan barisan semut. Celana seragamnya sudah berdebu padahal sekolah belum mulai.
 
-“Antar dia sampai ujung jalan,” seru Mama dari pintu. “Baru kamu berangkat.”
+“Tolong antar dia sampai ujung jalan,” seru Mama dari pintu. “Baru kamu berangkat.”
 
 Kuantar ia sampai gerbang sekolahnya, lalu bergegas kembali ke jalan besar, tas memukul-mukul pinggulku. Ada tiga cara untuk sampai ke sekolah, dan uang di sakuku hanya cukup untuk satu.
 
-**◆ Pilihan 1: Bagaimana Alin pergi ke sekolah?**
+**◆ Pilihan 1: Bagaimana Alin pergi ke sekolah hari ini?**
 
-- **Berdesakan di bemo (jalur utama)**
-- Naik becak, sebuah kemewahan, karena langit kelihatan mau hujan
-- Jalan kaki sebagian jalan bersama Yenny, yang tinggal dekat Jalan Ahmad Yani
+- **Berdesakan di bemo**
+- Naik becak, mahal dan pelan, tapi nyaman
+- Jalan kaki bersama Yenny, yang tinggal dekat Jalan Ahmad Yani
 
-Bemo datang terbatuk-batuk dengan moncongnya yang pendek dan asap birunya. Sudah penuh, tapi sopirnya tetap melambai menyuruhku naik. Di Bandung, bemo tidak pernah benar-benar penuh. Selalu ada tempat untuk satu orang lagi, asal orang itu mau melipat dirinya. Aku melipat diri di bangku, di antara seorang ibu dengan keranjang ikan asin dan seorang anak laki-laki yang asyik membaca komik silat. Bemo berderak ke barat menyusuri Jalan Ahmad Yani, yang di ujungnya berganti nama menjadi Jalan Asia Afrika. Kami melewati Hotel Savoy Homann, putih dan melengkung seperti haluan kapal yang sedang berlayar entah ke mana. Lalu Gedung Merdeka.
+Bemo datang terbatuk-batuk dengan moncongnya yang pendek dan asap birunya. Sudah penuh, tapi sopirnya tetap melambai menyuruhku naik. Di Bandung, bemo tidak pernah benar-benar penuh. Selalu ada tempat untuk satu orang lagi, asal orang itu mau melipat dirinya seperti kertas lipat. Aku melipat diri di bangku, di antara seorang ibu dengan keranjang ikan asin dan seorang anak laki-laki yang asyik membaca komik silat. Bemo berderak ke barat menyusuri Jalan Ahmad Yani, yang di ujungnya berganti nama menjadi Jalan Asia Afrika. Kami melewati Hotel Savoy Homann, putih dan melengkung seperti haluan kapal yang sedang berlayar entah ke mana. Lalu Gedung Merdeka.
 
 Aku selalu menoleh ke Gedung Merdeka. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di dalamnya. Kata Papa, seluruh kota digosok dan dicat untuk menyambut mereka. Papa berdiri di tepi Jalan Asia Afrika dengan Cici di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Cici waktu itu delapan tahun. Aku bahkan belum lahir.
 
-Kadang-kadang rasanya Cici sudah lebih dulu berada di mana-mana. Aku selalu datang sesudahnya, seperti tamu yang tiba di pesta ketika kuenya tinggal remah.
+Kadang-kadang rasanya Cici sudah lebih dulu berada di mana-mana. Aku selalu datang sesudahnya, seperti tamu yang datang ke pesta waktu setengah makanannya sudah habis.
 
 ### 3. Santa Angela
 
-Santa Angela berdiri di Jalan Merdeka dengan lorong-lorongnya yang panjang dan putih, dan jendela-jendela berdaun hijau. Katedral Santo Petrus hanya beberapa langkah dari situ, dan loncengnya menandai jam demi jam, sehingga di sekolah kami waktu bukan sesuatu yang dilihat, melainkan didengar. Para suster Ursulin melintas di lorong dengan jubah mereka, cepat dan tanpa suara, seperti burung yang tahu persis ke mana harus terbang.
+Santa Angela berdiri di Jalan Merdeka dengan lorong-lorongnya yang panjang dan putih, dan jendela-jendela berdaun hijau. Katedral Santo Petrus hanya beberapa langkah dari situ, dan loncengnya menandai jam demi jam. Walaupun kita jarang melihat gereja itu dari sekolah, kita selalu mendengarnya. Para suster Ursulin melintas di lorong dengan jubah mereka, cepat dan tanpa suara, seperti burung yang melesat ke mana mereka harus terbang.
 
-Suster Fransiska datang dari Negeri Belanda sebelum perang dan tidak pernah pulang lagi. Ia mengetukkan kapur ke papan tulis. “*Cita-citaku*,” tulisnya. “Dua halaman. Dikumpulkan akhir Agustus. Saya ingin tahu kalian akan menjadi siapa.”
+Suster Fransiska datang dari Negeri Belanda sebelum perang dan tidak pernah pulang lagi. Ia mengetukkan kapur ke papan tulis. “*Cita-citaku*,” tulisnya. “Dua halaman. Dikumpulkan akhir Agustus. Saya ingin tahu kalian ingin menjadi siapa.”
 
 Yenny, di bangku sebelah, sudah tahu jawabannya: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Aku menatap kertas kosong. Cici akan menjadi ahli hukum. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin. Aku akan menjadi... Alin.
 
-Kutulis namaku di bagian atas kertas. Lalu tidak ada apa-apa lagi.
+Kutulis namaku di bagian atas kertas. "Theresia Yuliana". Lalu, kosong.
 
 Ternyata kertas kosong bisa lebih berisik daripada pasar.
 
@@ -78,30 +78,30 @@ Selepas makan siang datang rombongan juru vaksin membawa kotak pendingin, disamb
 
 “Memang itu maksudnya, Neng,” kata ibu mantri. “Makanya kami datang.”
 
-Ia mengatakannya dengan yakin sekali, seperti Bu Imas mengatakan hari Jumat. Bedanya, aku percaya pada ibu mantri.
+Ia mengatakannya dengan yakin sekali, seperti Bu Imas berkata soal hari Jumat. Bedanya, aku percaya pada ibu mantri.
 
-### 4. Kabar di Meja Makan
+### 4. Meja Makan
 
-Makan malam di keluarga Halim selalu ramai. Nasi, sayur asem, tempe goreng, sedikit ikan asin, dan tujuh orang yang bicara bersamaan di ruang atas toko. Ralat: enam. Koko menyandarkan raket bulu tangkisnya di kursi dan tidak bicara, seperti biasa. Bun Bun sedang menjelaskan soal semut kepada siapa saja yang mau mendengar, yaitu tidak seorang pun.
+Makan malam di keluarga Halim selalu ramai. Nasi, sayur asem, tempe goreng, sedikit ikan asin, dan tujuh orang yang bicara bersamaan di ruang atas toko. Ralat: enam. Koko biasanya datang, menyimpan raket bulutangkisnya, dan menyimak obrolan di meja, hanya sesekali menyahut. Bun Bun sedang menjelaskan soal semut baris-berbaris yang dia lihat tadi pagi, penuh semangat, ke semua yang mau mendengar.
 
 Lalu Papa mengetuk gelasnya dengan sumpit.
 
-Papa tidak pernah melakukan itu. Papa adalah orang yang membiarkan meja makan ribut seperti membiarkan hujan turun.
+Papa tidak pernah melakukan itu sebelumya. Papa adalah orang yang membiarkan meja makan ribut seperti membiarkan hujan turun.
 
 Cici meletakkan sendoknya. Pipinya merona, dan suaranya bergetar, sekali saja. “Aku diterima,” katanya. “Di Leiden. Untuk melanjutkan kuliah hukum. Bulan Agustus aku berangkat.”
 
 Sejenak tidak ada yang bersuara. Bahkan sendok-sendok pun diam.
 
-Lalu Mama menangis dan tertawa sekaligus. Papa menatap langit-langit dan mengerjap-ngerjap kuat sekali, seolah ada debu yang hanya jatuh ke matanya. Koko, yang jarang sekali bicara, mengulurkan tangan menyeberangi meja dan meremas bahu Cici. Ci Hwa langsung mengajukan pertanyaan praktis: kapan persisnya, naik pesawat atau kapal, dan apa yang dipakai orang kalau kanal-kanal membeku. Bun Bun bertanya Leiden itu di mana, dan apa di sana ada semut.
+Bun Bun yang pertama bersorak. Lalu Mama tersenyum dan memeluk Cici, adik-adiknya mulai sadar dan bertanya-tanya. Papa tersenyum bangga, di balik senyum yang menyimpan entah berapa ratus macam emosi. Koko, yang jarang sekali bicara, mengulurkan tangan menyeberangi meja dan meremas bahu Cici. Ci Hwa langsung mengajukan pertanyaan praktis: kapan persisnya, naik pesawat atau kapal, dan apa yang dipakai orang kalau kanal-kanal membeku.
 
 Aku tersenyum karena semua orang tersenyum. Di dalam, ada sesuatu yang mendadak sunyi, seperti toko pada malam hari, ketika pintu-pintu lipat sudah ditutup, lampu sudah dimatikan, dan yang tersisa hanya bau karung.
 
-Belakangan aku tahu, begitulah rasanya akan ditinggal. Mula-mula tidak sakit. Hanya sunyi. Sakitnya datang kemudian, kalau sudah tidak ada yang melihat.
+Belakangan aku tahu, begitulah rasanya akan ditinggal. Mula-mula hanya sunyi. Perasaannya datang kemudian, kalau sudah tidak ada yang melihat.
 
-**◆ Pilihan 2: Apa yang Alin lakukan di meja makan?**
+**◆ Pilihan 2: Apa yang Alin lakukan?**
 
-- **Mengucapkan selamat, dan menyimpan rasa sunyi itu sendiri (jalur utama)**
-- Bertanya, terlalu keras, “Terus siapa yang bantu Mama mengurus buku?”
+- **Mengucapkan selamat**
+- Bertanya, mungkin terlalu keras, “Terus siapa yang bantu Mama mengurus rumah?”
 - Meninggalkan meja dan naik ke atap
 
 ### 5. Lampu Padam
