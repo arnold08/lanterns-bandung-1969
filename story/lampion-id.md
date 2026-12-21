@@ -122,7 +122,7 @@ Lin-Lin. Hanya Cici yang memanggilku begitu, dan hanya kalau lampu sudah padam.
 
 Aku membayangkannya. Cici, yang seumur hidupnya belum pernah terjatuh dari apa pun, terpeleset di atas es di luar negeri. Aku tertawa sedikit, lalu berhenti. Rasanya tidak adil membayangkan Cici jatuh di tempat yang tidak bisa kulihat.
 
-"Agustus masih zomer. Musim panas. Kesempatan buatku menyesuaikan diri dan menyiapkan tempat tinggal dan pakaian-pakaian."
+“Agustus masih *zomer*. Musim panas. Kesempatan buatku menyesuaikan diri dan menyiapkan tempat tinggal dan pakaian-pakaian.”
 
 Di bawah ranjang Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus *double decker* di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkannya waktu ia lebih kecil daripada Bun Bun. Kalau sedang sedih, ia mengeluarkan kaleng itu dan menjajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang, salah satu tempat di dalam kaleng itu akan menjadi nyata.
 
@@ -208,9 +208,9 @@ Bun Bun berhenti bercerita tentang semut. Senyum Cici goyah.
 
 Mukaku panas. Kukumpulkan mangkuk-mangkuk kosong lalu aku kabur ke dapur, langsung masuk semua ke wastafel dapur. Aku gosok panci nasi lebih keras daripada biasanya, seakan-akan semua ini salah dia.
 
-Tidak lama kemudian Koko masuk, mengambil lap dari gantungan, dan mulai mengeringkan piring di sebelahku. 
+Tidak lama kemudian Koko masuk, mengambil lap dari gantungan, dan mulai mengeringkan piring di sebelahku.
 
-"Jangan khawatir," dia bilang. "Cici itu hebat."
+“Jangan khawatir,” dia bilang. “Cici itu hebat.”
 
 Itu kalimat terpanjang yang ia ucapkan kepadaku minggu itu.
 
