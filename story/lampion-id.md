@@ -447,6 +447,53 @@ Di dalamnya ada selembar foto. Cici dengan mantel musim dingin yang panjang, ber
 
 Seminggu penuh Bun Bun tidak tertahankan sombongnya.
 
+Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah janji akan membalas lebih cepat.
+
+*Ci, sekarang aku sudah tujuh belas tahun. Kadang aku masih merasa empat belas, tapi tidak sesering dulu. Akhir-akhir ini aku sering teringat tahun 1969.*
+
+**◆ Suratku berlanjut dengan satu bagian untuk setiap pilihan yang dibuat pembaca:**
+
+*Pilihan 1: Bagaimana aku pergi ke sekolah*
+
+- Bemo: *Aku masih naik bemo, dan masih melipat diriku seperti kertas lipat supaya muat. Rasanya tahun itulah aku belajar bahwa selalu ada tempat untuk satu orang lagi, asal semua mau bergeser sedikit.*
+- Becak: *Aku masih ingat naik becak pagi itu, pelan dan mahal, melewati bemo yang penuh sesak. Papa pasti bilang itu pemborosan. Padahal tidak. Ada pagi-pagi ketika kita perlu sampai dengan pelan.*
+- Jalan kaki bersama Yenny: *Kadang aku dan Yenny masih jalan kaki bersama. Dia akan jadi dokter, persis seperti katanya dulu. Dari dia aku belajar, dua puluh menit jalan kaki bisa membuat kita lebih kenal seseorang daripada setahun di kelas yang sama.*
+
+*Pilihan 2: Apa yang kulakukan di meja makan*
+
+- Mengucapkan selamat: *Malam itu aku mengucapkan selamat dan menyimpan sunyiku sendiri. Sekarang aku tahu, aku boleh bilang sedih dan bangga sekaligus. Cici pasti mengerti. Cici selalu mengerti.*
+- Bertanya terlalu keras: *Aku masih ingat bertanya terlalu keras siapa yang akan bantu Mama mengurus rumah. Sebenarnya bukan rumah yang kutanyakan. Aku bertanya siapa yang akan menemaniku. Sekarang aku berani mengakuinya.*
+- Naik ke atap: *Maaf, malam itu aku meninggalkan meja dan naik ke atap. Sekarang aku sudah lebih besar, dan lebih bisa tetap duduk walaupun hatiku sakit. Tapi kurasa melati-melati itu mendengar semua yang tidak sanggup kuucapkan.*
+
+*Pilihan 3: Apa yang menarik perhatianku di luar Pasar Baru*
+
+- Gambarnya sendiri (Cerita A): *Sejak hari itu di Pasar Baru, aku tidak pernah berhenti menggambar. Mang Ujang masih suka meledekku soal potretnya. Dulu aku tidak tahu sebatang pensil bisa berubah jadi rencana, tapi ternyata bisa: map untuk ITB ada di meja selagi aku menulis surat ini.*
+- Studio foto (Cerita B): *Aku masih teringat potret-potret keluarga di etalase studio foto itu. Foto tidak bisa membuat orang tetap diam di tempatnya. Foto hanya membantu kita ingat bagaimana mereka dulu berdiri bersama.*
+- Penjual kue (Cerita C): *Berjualan kue bersama teman-teman mengajariku berhitung, lebih dari timbangan Papa. Aku juga jadi tahu, aku lebih berani kalau tanganku memegang nampan.*
+- Angklung (Cerita D): *Kalau mendengar angklung, aku masih suka berhenti berjalan. Satu bambu saja bunyinya tipis. Baru kalau dimainkan bersama, jadilah lagu. Keluarga kita juga begitu.*
+- Apotek (Cerita E): *Aku masih suka mampir ke apotek di sebelah pasar, hanya untuk melihat. Harus ada orang yang dengan sabar menjelaskan kepada mereka yang sedang takut. Kurasa aku ingin jadi orang itu.*
+
+*Pilihan 4: Di mana aku mendengar pendaratan di bulan*
+
+- Aula sekolah: *Aku mendengar pendaratan di bulan di aula sekolah, terjepit di antara Yenny dan jendela. Seorang manusia nun jauh di sana, dan kami semua menahan napas bersama-sama. Sampai sekarang aku masih memikirkannya.*
+- Di rumah: *Aku masih agak malu karena pura-pura sakit waktu pendaratan di bulan. Tapi aku mendengarnya bersama separuh tetangga di depan radio toko, dan Mama pura-pura tidak tahu. Ada rahasia yang jadi milik semua orang.*
+
+*Pilihan 5: Apa yang kulakukan dengan uang dan gagasanku*
+
+- Buku sketsa: *Setiap kali melihat buku sketsa itu di kepitan lengan Cici, aku senang dulu aku membuatnya sendiri dan memakai uangnya untuk kita semua. Hadiah yang paling baik memang butuh waktu lebih lama daripada belanja.*
+- Buku harian tulip: *Akhirnya aku membelikan Cici buku harian bergambar tulip dari Braga itu. Dulu aku sempat ragu, jangan-jangan itu jalan pintas. Sekarang aku berharap Cici menulis di dalamnya setiap hari, karena kalau begitu, hadiah itu memang tepat.*
+- Uang untuk Mama: *Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.*
+
+*Pilihan 6: Kata-kata terakhirku kepada Cici*
+
+- “Tulis duluan”: *Cici menulis duluan, persis seperti yang kuminta. Dan aku membalasnya malam ini juga, persis seperti janjiku.*
+- Kanal: *Cici ternyata tidak pernah kecebur kanal. Setiap surat kuperiksa, siapa tahu. Aku senang dulu aku mengucapkan sesuatu yang konyol di stasiun. Lelucon lebih mudah diingat daripada perpisahan.*
+- Berlari di samping kereta: *Di stasiun aku tidak berkata apa-apa. Aku hanya berlari sampai peronnya habis. Sekarang aku punya kata-katanya: aku tidak mau jadi orang yang berhenti duluan.*
+
+Sesudah itu, suratku kututup:
+
+*Melatinya sudah merambat sampai ujung tembok. Pulanglah dan lihat sendiri. Lin-Lin.*
+
 Foto itu masih kusimpan sampai sekarang. Sudah banyak gedung yang kugambar sejak itu, dan beberapa di antaranya sungguh-sungguh berdiri. Tapi kalau ada yang bertanya kapan aku mulai menjadi arsitek, jawabanku selalu sama: di bemo pulang dari Pasar Baru, di balik selembar jadwal pelajaran, waktu aku menggambar Mang Ujang tanpa disuruh siapa-siapa.
 
 Nah, sebelum kamu menutup buku ini, ada sedikit pesan untukmu.

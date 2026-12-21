@@ -409,6 +409,53 @@ Inside was a photograph. There was Cici, in a long winter coat, standing in fron
 
 Bun Bun was unbearable for a week.
 
+That night, Alin sat at the table above the shop and wrote back. She had promised to write back faster.
+
+*Ci, I’m seventeen now. Some days I still feel fourteen, but not as often. I’ve been thinking about 1969.*
+
+**◆ Her letter goes on with one passage for each choice the reader made:**
+
+*Choice 1: How Alin got to school*
+
+- Bemo: *I still take the bemo, and I still fold myself up like paper to fit. I think that was the year I learned there’s always room for one more, if everyone shifts a little.*
+- Becak: *I still remember that becak ride, slow and dear, past the packed bemo. Papa would call it a waste. It wasn’t. Some mornings you need to arrive gently.*
+- Walk with Yenny: *Yenny and I still walk together some mornings. She’s going to be a doctor, just as she always said. Walking with her taught me you can know someone better in twenty minutes on foot than in a year in the same classroom.*
+
+*Choice 2: What Alin did at the table*
+
+- Said congratulations: *I said congratulations that night and kept the quiet to myself. I know now I could have told you I was sad and proud at the same time. You’d have understood. You always did.*
+- Asked too loudly: *I still remember asking, far too loudly, who would help Mama run the house. I wasn’t really asking about the house. I was asking who would stay with me. I can say that now.*
+- Left for the roof: *I’m sorry I left the table and went up to the roof. I’m older now, and better at staying in the room when something hurts. But I think the jasmine heard everything I couldn’t say.*
+
+*Choice 3: What caught Alin’s eye outside Pasar Baru*
+
+- Her drawing (Storyline A): *I never stopped drawing after that day at Pasar Baru. Mang Ujang still teases me about his portrait. I didn’t know then that a pencil could turn into a plan, but it did: the folder for ITB is on the table as I write.*
+- Photo studio (Storyline B): *I still think about the family portraits in that studio window. A photograph doesn’t keep people still. It just helps you remember how they stood together.*
+- Kue seller (Storyline C): *Selling kue with my friends taught me sums Papa’s scale never did. It also taught me I’m braver with a tray in my hands than without one.*
+- Angklung (Storyline D): *When I hear angklung, I still stop walking. One bamboo on its own sounds thin. Only together do they make a song. Our family is like that too.*
+- Apotek (Storyline E): *I still go into the apotek by the market just to watch. Somebody has to explain things patiently to people who are frightened. I think I’d like that somebody to be me.*
+
+*Choice 4: Where Alin heard the moon landing*
+
+- School hall: *I heard the moon landing in the school hall, squashed between Yenny and the window. A man so far away, and all of us holding our breath together. I still think about it.*
+- At home: *I’m still a little ashamed that I pretended to be sick for the moon landing. Then again, I heard it with half the street around the shop radio, and Mama pretended not to know. Some secrets belong to everyone.*
+
+*Choice 5: What Alin did with her money and her idea*
+
+- Sketchbook: *Every time I see the sketchbook under your arm, I’m glad I made it myself and spent the money on all of us. The best gifts take longer than shopping.*
+- Tulip diary: *In the end I bought you the tulip diary from Braga. I used to wonder if that was the easy way out. Now I hope you write in it every day, because then it was the right gift after all.*
+- Money to Mama: *I gave the money to Mama for the shop and gave you only a hug. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you.*
+
+*Choice 6: Alin’s last words to Cici*
+
+- “Write first”: *You wrote first, just as I asked. And here I am writing back the same night, just as I promised.*
+- The canals: *You never did fall into a canal. I check every letter, just in case. I’m glad I said something silly at the station. A joke is easier to remember than a goodbye.*
+- Ran alongside the train: *I didn’t say anything at the station. I just ran until the platform ran out. I have the words for it now: I didn’t want to be the one who stopped first.*
+
+After those lines, the letter ends:
+
+*The jasmine has reached the end of the wall. Come home and see it. Lin-Lin.*
+
 ---
 
 And now, before you close this book, a word just for you.
