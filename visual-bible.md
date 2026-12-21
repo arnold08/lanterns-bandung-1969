@@ -203,6 +203,8 @@ Then: `the girl in the foreground is the first girl, the young woman whispering 
 
 If Midjourney refuses the bedroom scene, reframe it as a family snapshot: the sisters sitting up on their mattresses with the lamp between them, the moment before lights out.
 
+**Chosen:** [lights out](https://cdn.midjourney.com/03a0ae47-682f-4533-8e32-9e06c40eb456/0_1.png): Alin close by on her mattress, awake and thoughtful; Cici on the next mattress, smiling with a hand to her cheek; Ci Hwa asleep on a low bed beyond them with a paper beside her pillow; a candle on a biscuit tin and postcards pinned to the wall. **Still off:** a pair of oversized bare feet fills the bottom of the frame. The text card hides most of them on the screens, but crop or Vary (Region) them out before using the picture full-size. The light is a candle rather than the oil lamp in the story, which is fine. It is on the scene 5 screens in both languages.
+
 ## Alin (Theresia Yuliana Halim)
 
 Fourteen, slight, Chinese-Indonesian. Earnest and watchful: she notices things before she says them. She has a quick, shy smile, and goes still and serious when she is thinking.

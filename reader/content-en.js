@@ -305,7 +305,8 @@ window.LANTERNS = {
      ]
     }
    ],
-   "slot": "Picture to come: the sisters’ room at night, lamplight, Cici whispering"
+   "img": "images/scene5-bedroom.png",
+   "alt": "The sisters’ room at night, Bandung, 1969: Alin lying awake on her mattress close by, Cici on the next mattress smiling as she whispers, Ci Hwa asleep beyond them, a candle on a biscuit tin and postcards pinned to the wall."
   }
  ]
 };

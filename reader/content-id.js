@@ -348,7 +348,8 @@ window.LANTERNS = {
      ]
     }
    ],
-   "slot": "Gambar menyusul: kamar kami bertiga di malam hari, cahaya lampu, Cici berbisik"
+   "img": "images/scene5-bedroom.png",
+   "alt": "Kamar kami bertiga di malam hari, Bandung, 1969: aku berbaring terjaga di kasur paling dekat, Cici di kasur sebelah tersenyum sambil berbisik, Ci Hwa tertidur di belakang, lilin di atas kaleng biskuit dan kartu pos tertempel di dinding."
   }
  ]
 };

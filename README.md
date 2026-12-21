@@ -20,7 +20,7 @@ To read it online, turn on GitHub Pages for this repository (Settings → Pages 
 
 Notes on the reader:
 
-- Scenes 1 to 4 have their pictures so far. Scene 5 shows a placeholder saying what the picture will be; the prompts for them are in the Visual bible under "Act 1 scenes".
+- All five Act 1 scenes have their pictures. The prompts that made them are in the Visual bible under "Act 1 scenes".
 - Every choice continues along the main path for now; picks off the main path say so.
 
 ## Not included
