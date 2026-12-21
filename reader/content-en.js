@@ -1,0 +1,308 @@
+window.LANTERNS = {
+ "lang": "en",
+ "ui": {
+  "lang": "en",
+  "next": "Turn the page →",
+  "prev": "Previous page",
+  "size": "Change text size",
+  "choose": "Choose one to continue",
+  "tap": "Tap a pin in the picture.",
+  "pick": "Choose one.",
+  "nextscene": "Next scene →",
+  "end": "Back to the start of Act One",
+  "endnote": "End of Act One",
+  "offpath": "This path isn’t written yet, so the mockup carries on along the main path.",
+  "pins_h2": "How will Alin get to school?",
+  "pins_text": "Three ways to get to school, and coins for only one. The bemo is packed to the door. A becak would be slow, and dear. And there’s Yenny. “Morning,” she says. She’s walking to school."
+ },
+ "scenes": [
+  {
+   "eyebrow": "Scene 1 of 17 · Toko Halim",
+   "title": "Scene 1: Toko Halim",
+   "pages": [
+    {
+     "kind": "text",
+     "paras": [
+      "The shop woke before the street did. By six o’clock the shutters of Toko Halim were folded back, and the morning light from Jalan Kiaracondong fell across the buckets: rice in three grades, red beans, mung beans, peanuts with their papery skins, dried chillies, candlenuts, star anise. The whole shop smelled of sacks and spices."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Alin stood behind the counter in her school blouse, an apron over the top, weighing out mung beans for Bu Entin from two doors down. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.",
+      "“Pas,” she said. Exact.",
+      "“Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Entin said in Sundanese, and Alin felt pleased all the way down to her shoes."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat white letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them.",
+      "Nobody in the family talked about it, except once. Alin had caught Mama standing in the street, looking up at the sign. “Maybe one day we can paint them back,” Mama had said, mostly to herself, and gone inside."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "In the corner, Mama ran her finger down the buku bon, the credit book, where the neighbours’ debts were written in pencil. “Bu Entin, Rp 40 for last week,” Mama said gently. Bu Entin laughed and promised Friday. It was always Friday.",
+      "On the stool beside the till, Papa’s copy of Pikiran Rakyat lay folded open to a headline about the government’s new Five-Year Plan: roads, rice, fertiliser, progress."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Cici came down the stairs with her law books under one arm, kissed Mama, stole a peanut from the bucket and winked at Alin. “Don’t be late, Alin. Suster Fransiska will make you write lines.”",
+      "Upstairs, breakfast ran the way it always did. Ah Hwa had already pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school. She was checking the lunch tins against it, one by one."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Koko sat at the end of the table, saying nothing, eating rice with one hand and turning a broken padlock over in the other. He frowned at it as though it had asked him a question. Bun Bun put Papa’s reading glasses on the end of his nose, held up a newspaper upside down and said “Hmm. Hmm. Prices,” in Papa’s deepest voice. Even Koko snorted into his rice."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to die. Koko swallowed his without looking up from the padlock. “And wash your hands,” Alin added. “Koko, you’ve had that lock in your fingers all morning.”",
+      "Then Cici said “Ayo, everyone. Late,” and everybody moved at once. When Cici spoke, people listened. They always had."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago.",
+      "Mama had grown flowers behind the shop since before any of the children were born. Cici had her hands for it. Alin hoped she did too."
+     ]
+    }
+   ],
+   "slot": "Picture to come: Toko Halim at six in the morning, Alin at the scale"
+  },
+  {
+   "eyebrow": "Scene 2 of 17 · The bemo",
+   "title": "Scene 2: The bemo",
+   "pages": [
+    {
+     "kind": "text",
+     "paras": [
+      "At the corner, Bun Bun was crouched by the gutter watching a column of ants, his school shorts already dusty.",
+      "“Take him to the end of the road,” Mama called. “Then go.”",
+      "Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip. Three ways to get to school, and only enough coins in her pocket for one of them."
+     ]
+    },
+    {
+     "kind": "pins",
+     "text": "Three ways to get to school, and coins for only one. The bemo is packed to the door. A becak would be slow, and dear. And there’s Yenny. “Morning,” she says. She’s walking to school.",
+     "q": "How will Alin get to school?",
+     "opts": [
+      {
+       "id": "bemo",
+       "key": "A",
+       "label": "The bemo",
+       "hint": "Squeeze in",
+       "main": true,
+       "echo": "Alin squeezes in between a basket of salted fish and a boy reading a comic.",
+       "pos": [
+        117,
+        470,
+        -60,
+        39,
+        false
+       ]
+      },
+      {
+       "id": "becak",
+       "key": "B",
+       "label": "A becak",
+       "hint": "A little treat",
+       "main": false,
+       "echo": "Alin climbs in, and the becak man pedals past the packed bemo, ringing his bell.",
+       "pos": [
+        50,
+        458,
+        -46,
+        175,
+        true
+       ]
+      },
+      {
+       "id": "walk",
+       "key": "C",
+       "label": "Yenny",
+       "hint": "Walk together",
+       "main": false,
+       "echo": "Alin runs down the road, and Yenny takes her hand.",
+       "pos": [
+        290,
+        428,
+        -90,
+        4,
+        false
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "The bemo came puttering up with its little snout and its blue smoke, already full, and the driver waved her in anyway. She folded herself onto the bench between a lady with a basket of salted fish and a schoolboy reading a comic."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "The bemo rattled west along Jalan Ahmad Yani, which became Jalan Asia Afrika. They passed the Savoy Homann Hotel, white and curved like the bow of a ship. Then they passed Gedung Merdeka."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Alin always looked at Gedung Merdeka. In 1955, before she could remember, the leaders of twenty-nine nations from Asia and Africa had met inside it. Papa said the whole city had been scrubbed and painted for them. He had stood on Jalan Asia Afrika with Cici on his shoulders, waving a little paper flag as the delegates walked by.",
+      "Cici had been eight. Alin had not even been born. Sometimes it felt as though Cici had been everywhere first."
+     ]
+    }
+   ],
+   "img": "images/scene2-street.png",
+   "alt": "Early morning on a Bandung street in 1969: Yenny waving close by, an orange-and-cream bemo stopped at the kerb, a becak and a cyclist further down the road."
+  },
+  {
+   "eyebrow": "Scene 3 of 17 · Santa Angela",
+   "title": "Scene 3: Santa Angela",
+   "pages": [
+    {
+     "kind": "text",
+     "paras": [
+      "Santa Angela stood on Jalan Merdeka with its long white corridors and its green shutters. St Peter’s Cathedral was just along the road, and its bells marked the hours. The Ursuline sisters moved through the corridors in their habits, quick and quiet."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Suster Fransiska had come from Holland before the war and had never gone back. She tapped the blackboard. “Cita-citaku,” she wrote. My ambition. “Two pages. Due at the end of August. I want to know who you will become.”"
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Yenny, at the next desk, already knew: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin stared at the empty page. Cici was going to be a lawyer. Koko was going to be something with machines. Alin was going to be… Alin.",
+      "She wrote her name at the top of the page, then nothing."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "After lunch a vaccination team arrived with a cool box and a queue of nervous girls. The government was trying to stamp out smallpox, the nurse explained, one village and one school at a time. Alin rolled up her sleeve first, as she always did. While the nurse worked, she asked, “Do you think one day nobody will get smallpox at all?”",
+      "“That’s the idea, Neng,” said the nurse. “That’s why we’re here.”"
+     ]
+    }
+   ],
+   "slot": "Picture to come: the classroom, Yenny at the next desk, Suster Fransiska at the blackboard"
+  },
+  {
+   "eyebrow": "Scene 4 of 17 · The announcement",
+   "title": "Scene 4: The announcement",
+   "pages": [
+    {
+     "kind": "text",
+     "paras": [
+      "Dinner at the Halims’ was loud. Rice, sayur asem, fried tempe, a little salted fish, and seven people talking over each other above the shop. Well, six. Koko had his badminton racquet propped against his chair and said nothing, as usual. Bun Bun was explaining ants.",
+      "Then Papa tapped his glass with his chopsticks, which he never did."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Cici put down her spoon. Her cheeks were pink, and her voice wobbled, only once. “I’ve been accepted,” she said. “Leiden. To continue my law studies. I leave in August.”"
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "For a moment nobody said anything. Then Mama started to cry and laugh at the same time. Papa looked at the ceiling and blinked very hard. Koko, who never said much, reached across and squeezed Cici’s shoulder. Ah Hwa was already asking practical questions: when exactly, by plane or by ship, and what you wore when canals froze. Bun Bun asked where Leiden was, and whether it had ants."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Alin smiled because everyone was smiling. Inside, something went very quiet, like a shop at night with the shutters down."
+     ]
+    },
+    {
+     "kind": "list",
+     "q": "What does Alin do at the table?",
+     "opts": [
+      {
+       "id": "o0",
+       "key": "A",
+       "label": "Say congratulations, and keep the quiet feeling to herself",
+       "hint": "Main path",
+       "main": true,
+       "echo": "Alin hugs Cici and says congratulations. The quiet feeling she keeps to herself."
+      },
+      {
+       "id": "o1",
+       "key": "B",
+       "label": "Ask, too loudly, “But who will help Mama with the books?”",
+       "hint": "",
+       "main": false,
+       "echo": "The words are out before she can stop them, and the whole table turns to look."
+      },
+      {
+       "id": "o2",
+       "key": "C",
+       "label": "Leave the table and go up to the roof",
+       "hint": "",
+       "main": false,
+       "echo": "Alin slips away up the stairs to the roof, where Cici’s flowers are."
+      }
+     ]
+    }
+   ],
+   "slot": "Picture to come: dinner above the shop, Alin close by, Cici standing to speak"
+  },
+  {
+   "eyebrow": "Scene 5 of 17 · Lights out",
+   "title": "Scene 5: Lights out",
+   "pages": [
+    {
+     "kind": "text",
+     "paras": [
+      "That night the three sisters lay on their mattresses in the room they shared. Ah Hwa fell asleep the moment her head touched the pillow, as she always did, with tomorrow’s list tucked underneath it. Through the window came the sound of a late bajigur seller and the distant clank of trains at Kiaracondong station."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "“Lin-Lin,” Cici whispered. “You were very quiet.”",
+      "“I’m happy for you.”",
+      "“I know.” A pause. “It’s far, isn’t it?”",
+      "“Is it cold there?”",
+      "“Very. Oma Lies says the canals freeze in winter and people skate on them.” Cici laughed softly. “Imagine me on skates.”"
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Under Cici’s bed was a biscuit tin that Alin had known about all her life. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London bus, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Now one of those places was going to be real."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "“Will you write every week?” Alin whispered.",
+      "“Every week.” Cici was quiet for a moment. “You know what I’d really like? A telephone with a little television in it, so we could see each other’s faces while we talk, even across the sea. Like in the comics.”",
+      "Alin giggled into her pillow. It was the silliest thing she had ever heard."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Alin could not imagine it. She could not imagine the room without Cici’s breathing in it. She lay awake after Cici fell asleep and decided something.",
+      "Cici would not leave Bandung empty-handed. Alin would give her a gift, a proper one, something that would make her remember home every single day."
+     ]
+    }
+   ],
+   "slot": "Picture to come: the sisters’ room at night, lamplight, Cici whispering"
+  }
+ ]
+};

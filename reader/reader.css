@@ -1,0 +1,94 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #1F1C19; }
+body { display: flex; align-items: center; justify-content: center; }
+button { font: inherit; }
+a { color: #2F5D50; }
+
+.phone {
+  position: relative; overflow: hidden;
+  width: 390px; height: 844px; max-width: 100vw; max-height: 100dvh;
+  background: #3A3631; color: #2B2620;
+  font-family: 'Literata', Georgia, serif;
+  border-radius: 28px; box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+@media (max-width: 430px), (max-height: 860px) {
+  .phone { width: 100vw; height: 100dvh; border-radius: 0; box-shadow: none; }
+}
+
+.picture { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; }
+.slot {
+  position: absolute; inset: 0; background: #6B5E4E; color: #FFF8EC;
+  display: flex; align-items: flex-start; justify-content: center;
+  padding: 150px 40px 0; text-align: center;
+  font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 500; line-height: 1.4;
+}
+
+.topbar { position: absolute; top: 12px; left: 12px; right: 12px; display: flex; justify-content: flex-end; }
+.size {
+  min-width: 44px; height: 44px; border-radius: 22px; border: 0;
+  background: #FFF8EC; color: #2B2620; font-weight: 600; font-size: 16px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.card {
+  position: absolute; left: 16px; right: 16px; background: #FFF8EC; border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+.card.bottom { bottom: 16px; max-height: min(560px, calc(100% - 84px)); display: flex; flex-direction: column; gap: 10px; padding: 16px 18px 14px; }
+.card.top { top: 66px; padding: 14px 18px; }
+.head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 600; }
+.eyebrow { letter-spacing: 0.08em; text-transform: uppercase; color: #2F5D50; }
+.count { color: #5E5346; white-space: nowrap; }
+.text { flex: 1 1 auto; min-height: 0; overflow-y: auto; line-height: 1.5; }
+.text p { margin: 0 0 10px; }
+.card.top p.lead { margin: 6px 0 0; line-height: 1.5; }
+h2 { margin: 0 0 10px; font-size: 19px; font-weight: 700; line-height: 1.3; }
+.card.top .q { margin-top: 12px; padding-top: 10px; border-top: 1px solid #E4DACA; }
+.card.top h2 { margin: 0; }
+.hint { margin: 2px 0 0; font-family: 'Inter', sans-serif; font-size: 14px; color: #5E5346; }
+.echo { margin: 8px 0 0; font-size: 16px; font-style: italic; line-height: 1.45; color: #2F5D50; }
+.note { margin: 4px 0 0; font-family: 'Inter', sans-serif; font-size: 13px; line-height: 1.4; color: #5E5346; }
+.endnote { margin: 6px 0 0; font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #2F5D50; }
+
+.opts { display: flex; flex-direction: column; gap: 8px; }
+.opt {
+  display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 8px 12px 8px 8px;
+  border-radius: 14px; border: 2px solid #D8CDBA; background: #FFF8EC; color: #2B2620; text-align: left; cursor: pointer;
+}
+.badge {
+  width: 32px; height: 32px; flex: none; border-radius: 16px; background: #2F5D50; color: #FFFFFF;
+  display: flex; align-items: center; justify-content: center; font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 600;
+}
+.opt .label { display: block; font-size: 16px; line-height: 1.35; }
+.sub { display: block; font-family: 'Inter', sans-serif; font-size: 12px; line-height: 1.3; color: #5E5346; }
+.opt[aria-pressed="true"], .pinbtn[aria-pressed="true"] { background: #2F5D50; color: #FFFFFF; border-color: #F2C14E; }
+.opt[aria-pressed="true"] .badge, .pinbtn[aria-pressed="true"] .badge { background: #F2C14E; color: #2B2620; }
+.opt[aria-pressed="true"] .sub, .pinbtn[aria-pressed="true"] .sub { color: #D6E6DC; }
+
+.nav { display: flex; align-items: center; gap: 12px; }
+.nav.floating { position: absolute; left: 16px; right: 16px; bottom: 22px; }
+.prev {
+  width: 48px; height: 48px; flex: none; border-radius: 24px; border: 2px solid #2F5D50;
+  background: #FFF8EC; color: #2F5D50; display: flex; align-items: center; justify-content: center; cursor: pointer;
+}
+.prev:disabled { opacity: 0.4; cursor: default; }
+.main {
+  flex: 1; height: 48px; border-radius: 24px; border: 0; display: flex; align-items: center; justify-content: center;
+  font-family: 'Inter', sans-serif; font-size: 16px; font-weight: 600; text-decoration: none;
+  background: #2F5D50; color: #FFFFFF; cursor: pointer;
+}
+.main:disabled { background: transparent; border: 2px dashed #8A7E6E; color: #5E5346; cursor: default; }
+.nav.floating .main:disabled { border-color: #FFF8EC; background: rgba(43,38,32,0.72); color: #FFF8EC; }
+
+.pin { position: absolute; width: 0; height: 0; }
+.dot { position: absolute; left: -5px; top: -5px; width: 11px; height: 11px; border-radius: 6px; background: #FFF8EC; box-shadow: 0 0 0 2px #2B2620; }
+.stem { position: absolute; left: -1px; width: 3px; background: #FFF8EC; box-shadow: 0 0 4px rgba(0,0,0,0.6); }
+.pinbtn {
+  position: absolute; width: max-content; max-width: 164px; min-height: 52px; display: flex; align-items: center; gap: 8px;
+  padding: 6px 12px 6px 6px; border-radius: 26px; border: 2px solid #FFF8EC; background: #FFF8EC; color: #2B2620;
+  text-align: left; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.45); font-family: 'Inter', sans-serif;
+}
+.pinbtn .label { display: block; font-size: 15px; font-weight: 600; line-height: 1.2; }
+.pin.on .dot, .pin.on .stem { background: #F2C14E; }
+
+:focus-visible { outline: 3px solid #F2C14E; outline-offset: 2px; }

@@ -1,0 +1,496 @@
+# Visual bible
+
+Every image in the book follows the style card and the references below, so people, places and props look the same in every scene and every storyline.
+
+## Style card
+
+The look is a bright, vibrant colour photograph of 1969: sunlit, clean and sharp, with saturated Kodachrome colour, warm skin tones and rich reds and greens. The period comes from what is in the picture (the clothes, the bemo, the buildings), not from an aged-photo effect: no heavy grain, scratches, fading or vignette. Every prompt uses --sw 50 so the style reference sets the palette without bringing in its old-print texture.
+
+**Style reference image:** the Scene 2 street photo from Midjourney (Yenny waving on the edge of the road, the orange-and-cream bemo at the kerb, the shophouses receding into the morning haze): [its link](https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png). It is in every prompt as `--sref`. It was made with the real Kosambi and Alun-alun photos as style references, so it carries their palette. If you have Midjourney links for those two photos, add them after it for an even closer match.
+
+**Real-colour period reference:** Jalan Kosambi in the 1960s (Arnold’s photo, source unknown). It is a real colour photograph and the closest thing we have to the look we want: bright, sunny and clean, with colour a little softer than our Midjourney tests. Use it as the yardstick for every street scene.
+
+*(Reference photo not included in this repo: Jalan Kosambi, Bandung, 1960s)*
+
+**What to borrow from it:**
+
+- Two- and three-storey shophouses with **striped canvas awnings** over the pavement
+- **Painted shop signs** in Latin letters, including tall vertical ones (leave them blank in Midjourney; see Lettering)
+- A **tangle of overhead wires** on wooden and steel poles, and **curved streetlamps** arching over the road
+- **Rounded late-1950s cars** in pale blue, cream and two-tone paint, with a becak or two at the kerb
+- Men in **white short-sleeved shirts and dark trousers**; a wide road with room to breathe
+- **Hard, high sunlight**: deep shadow under the awnings, a clean blue sky with a few soft clouds
+- Colour that is **rich but slightly muted**, like Kodachrome a few years on, not freshly saturated
+
+**Street dressing.** Add this to any daytime shopping-street prompt, before the base style wording:
+
+```
+a shopping street of two- and three-storey shophouses, striped canvas awnings shading the pavement, tall painted shop signs left blank, a tangle of overhead power and telephone wires on wooden poles, curved streetlamps arching over the road, a few rounded late-1950s cars in pale blue, cream and two-tone paint, a becak at the kerb, men in white short-sleeved shirts and dark trousers, bright high sun, deep shadows under the awnings, clear blue sky with soft clouds, slightly muted Kodachrome colour,
+```
+
+To use the photo itself as a second style reference, upload it to Midjourney and add its link after the first one: `--sref [scene 2 link] [Kosambi link]`.
+
+**Same street, at pavement level:** “Indonesia, street scene in Bandung” (Arnold’s photo, no date or source). The LACHMAN 57 sign is in both this photo and the Kosambi one, so they show the same street. Real colour again, and the best picture we have of everyday life on the pavement.
+
+*(Reference photo not included in this repo: Street scene in Bandung, 1960s)*
+
+**What to borrow from it:**
+
+- A **fruit seller with a pikulan** walking away from the camera: papayas and green citrus in two round baskets on a shoulder pole, a woven bamboo hat, a checked sarong slung over one shoulder, bare feet
+- **Men gathered at a pavement stall**, goods laid on paper on the ground; striped and checked short-sleeved shirts
+- **Painted signs on the walls themselves** (TOKO WASHINGTON in red down a white pillar, SHIRTS), plus hanging boards and tall vertical signs
+- A **cloth banner strung across the street**, and lines of wires and lamp posts receding into the distance
+- A **powder-blue rounded 1950s sedan** and a lone cyclist in the road
+- **Soft, overcast-bright light** with puddles after rain: a good model for a damp morning or the rainy September in scene 17
+
+With Kosambi, this gives two angles on one street: the wide view and the view from the pavement. Use it for Pasar Baru’s surrounding streets, and for Alin’s delivery rounds in scene 12.
+
+**Quiet-street reference:** Jalan Karapitan in the 1960s (Arnold’s photo, source unknown). Where Kosambi is the busy shopping street, this is the everyday Bandung road: the feel to aim for around Jalan Kiaracondong, the bemo ride in scene 2 and Koko’s bicycle in scene 9. It looks hand-coloured, so trust it for what is in the scene and for the light more than for exact colours.
+
+*(Reference photo not included in this repo: Jalan Karapitan, Bandung, 1960s)*
+
+**What to borrow from it:**
+
+- A **wide, dusty road** of packed earth and worn asphalt, with sandy verges and no kerbs
+- **Big shade trees** (rain trees with spreading crowns) lining the road
+- **Low houses with red clay tile roofs** behind white garden walls with balustrades
+- A **wooden pole with a single curved streetlamp** and a few loose wires
+- **Becaks with green and red hoods** parked at the edge; cyclists in the middle of the road
+- Two **rounded 1950s trucks**, one blue and one green, coming the other way
+- People: a man in a loose short-sleeved shirt on a bicycle, women in kebaya and batik sarongs riding in a becak, a man in a plain shirt and peci walking by the wall
+- **Warm, low late-afternoon light**, long soft shadows across the road, a pale hazy sky
+
+**Quiet-street dressing.** For everyday roads (Kiaracondong, the bemo route, the ride up to Dago), use this in place of the shopping-street line:
+
+```
+a wide dusty road of packed earth and worn asphalt lined with big spreading shade trees, low houses with red clay tile roofs behind white garden walls with balustrades, a wooden pole with a curved streetlamp, becaks with green and red hoods parked at the edge, cyclists in the road, a rounded 1950s truck in the distance, women in kebaya and batik sarongs riding in a becak, warm low afternoon light, long soft shadows, pale hazy sky,
+```
+
+**Bemos and people reference:** the Alun-alun, Bandung, about 1960–70 (Arnold’s photo, captioned “Street scene in Bandung ca. 1960–1970”). A second 1960s photo of the Alun-alun shows the same white building with curved balconies: the Swarha Hotel, beside the Masjid Agung, where journalists stayed during the 1955 conference. A real colour photograph: use it for the bemos, the people and the Alun-alun by day.
+
+*(Reference photo not included in this repo: Street scene in Bandung, about 1960–70)*
+
+**What to borrow from it:**
+
+- A **row of bemos** waiting at the roadside, rounded little Daihatsu vans in **two-tone paint** (orange and cream, blue and cream), with becaks and bicycles squeezed between them
+- **Kerbstones painted in black-and-white stripes**, and dashed white lines on dark asphalt
+- **Royal palms and shade trees** along a wide, open road, and the white Swarha Hotel with its long curved balconies behind
+- **Cyclists close to the camera**: a man in a striped short-sleeved shirt, and a young woman in a sleeveless coral top and white skirt riding beside him with a basket on her handlebars
+- Men in **white trousers and white shirts**; a street seller pushing a cart
+- **Bright, slightly hazy sunlight** and a soft blue sky with a long band of cloud
+
+The two cyclists are a good model for “someone close to the reader”: near, mid-movement, and clearly going somewhere.
+
+**Pavement and signs reference:** pavement sellers (*kaki lima*) in Bandung in the 1950s, from Agus Sachari’s *Halo-Halo Bandung* (the file name gives the source; Arnold’s copy). Black and white and about a decade early, so use it for what is in the scene, not for colour.
+
+*(Reference photo not included in this repo: Kaki lima in Bandung, 1950s)*
+
+**What to borrow from it:**
+
+- **Shop signs before the change:** TOKO MEDAN with a line of Chinese characters above the Latin name, and APOTHEK BANDUNG in the old spelling. This is how Toko Halim’s sign looked before Papa painted the characters over (see Toko Halim)
+- **Sellers on mats along the pavement**, goods laid out in rows: sandals, folded cloth, sarongs, small bundles; a seller kneeling to arrange them
+- **Folding steel grille shutters** across a closed shopfront, with **bicycles leaning against them**
+- A **pikulan carrier** walking with baskets on a shoulder pole; men in loose white shirts and shorts
+- **Tiled pavement**, a covered walkway under the first floor, and a tall pole at the kerb
+- A **boy in a floppy hat** sitting at the corner of a mat, looking straight at the camera: another good model for someone close to the reader
+
+Use for Pasar Baru and Pasar Kosambi spilling onto the street, and for the shop fronts along Kiaracondong.
+
+**Two-wheelers reference:** “Jawa Barat, 1963” (Arnold’s photo; the exact town is not given, and the colour may be added). The answer to what moved on two wheels in the 1960s: scooters and bicycles, not the small Japanese motorbikes of the 1970s.
+
+*(Reference photo not included in this repo: Jawa Barat, 1963)*
+
+**What to borrow from it:**
+
+- **Vespa and Lambretta scooters** in pale blue and mint, ridden by young men in white shirts
+- **Teenage boys on bicycles riding three abreast**, in white and patterned short-sleeved shirts: a good model for Koko, or Alin’s classmates cycling home
+- **Round traffic signs on poles**, black symbols on white discs
+- **Small triangular bunting** strung across the street on the wires, as for a holiday or Independence Day
+- A big **colonial office building** with tall windows on the left, a pedimented building further down, and a crowded pavement
+- A rounded **1950s pick-up or sedan** in blue among the scooters
+
+**Prompt note:** where a street should have two-wheeled traffic, write “Vespa and Lambretta scooters and bicycles” and keep motorbikes in the `--no` list.
+
+**Schoolgirls and a parade:** “Jl Lengkong Besar thn 1966” (Arnold’s photo; small and low resolution). Lengkong Besar runs south of the Alun-alun, in the Pungkur and Dalem Kaum area, not near the cathedral on Jalan Merdeka.
+
+*(Reference photo not included in this repo: Jalan Lengkong Besar, 1966)*
+
+**What to borrow from it:** a line of **schoolgirls in white blouses and pale skirts** walking along the verge, which is the closest real reference we have for the Santa Angela uniform in a crowd; a **uniformed marching group with red-and-white flags** further down the road; a **street seller with a shoulder load** in the foreground; royal palms, tiled roofs and a sandy verge. Good for any scene with schoolgirls out on the street, and for a 17 August procession.
+
+**Base style wording.** Add this to the end of every prompt, before the parameters:
+
+```
+vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph
+```
+
+**Base parameters:**
+
+```
+--sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, signs, watermark, modern clothing, plastic, borders, frame
+```
+
+**Palette to keep returning to:** peach dawn skies, tea-garden greens, brick-red roof tiles, whitewashed walls, sky blue, two-tone bemos (orange and cream for Alin’s, blue and cream for others). From the Kosambi photo: clean midday blue skies, cream and pale-green shop walls, faded red-and-white and green-and-white striped awnings, and car paint in powder blue and cream. Keep colour rich but natural, and on sunny streets a touch muted; avoid neon or a glossy modern finish.
+
+**Lettering:** Midjourney garbles text. Leave signs blank in the image and add lettering afterwards (TOKO HALIM, DJL. AHMAD JANI and so on) in the old 1969 spelling.
+
+**Someone close to the reader:** wherever a scene allows, put at least one person in the near foreground, close enough that the reader can see their face and what they are feeling. Usually this is the character the choice is about, or someone standing with Alin. The place itself sits behind them. Reference sheets of places (the shop interior, the roof) and scenes that are meant to feel empty (the empty window in scene 13) are the exceptions.
+
+### Scene 2 street (board E)
+
+This is the picture behind board E and the house style reference. It took three steps: the street with a placeholder girl, Vary (Region) to fix the bemo, then `--edit` with Yenny’s portrait. **Chosen:** [the street with Yenny](https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png).
+
+**Step 1, the street** (with the Kosambi and Alun-alun photos uploaded as style references):
+
+```
+early morning street photograph taken from the shaded pavement on the edge of Bandung, 1969, the camera standing on the pavement beside a row of shophouses, a teenage Indonesian girl standing on the pavement close to the camera on the right, in front of a shopfront, seen from the waist up, turned toward the camera with one hand raised to wave the viewer over, friendly open smile, black hair in two loose plaits tied with white ribbon bows, white short-sleeved school blouse, canvas satchel strap across her shoulder; to the left of her the wide, flat, slightly dusty road runs away into the distance, in the middle distance a rounded two-tone orange-and-cream three-wheeled bemo has stopped at the kerb to pick up passengers, further along the road a becak with a green hood and a cyclist, a long row of modest one- and two-storey shophouses with red clay tile roofs and folding wooden doors just opening, painted shop signs left blank, kerbstones painted in black-and-white stripes along the edge of the pavement, a wooden pole with a curved streetlamp and sagging wires, big spreading shade trees, soft low golden sunlight, long shadows across the road, pale hazy sky, deep perspective, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid street photograph --ar 6:13 --sw 75 --raw --no text, watermark, motorbikes, modern cars, volcano, mountains, hills, borders, frame, crowd
+```
+
+**Step 2, the bemo.** Midjourney drew a four-wheeled minibus; Vary (Region) on the bemo alone fixed it:
+
+```
+a tiny rounded three-wheeled Daihatsu Midget bemo, single front wheel, short rounded snout, two-tone orange and cream, passengers sitting on side benches in the open back
+```
+
+**Step 3, Yenny’s face:**
+
+```
+the girl waving in the foreground is this girl, two loose plaits tied with white ribbon bows, white short-sleeved school blouse, green canvas satchel strap --edit [street link from step 2] https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png
+```
+
+**Lessons for every scene:** say where the camera stands (on the pavement, in a doorway); give each vehicle its own distance along the road; and in a tall 6:13 frame keep to one main subject and a few clear layers behind her. Bemos tend to come out with four wheels, so check them and fix with Vary (Region).
+
+### Act 1 scenes (reader screens)
+
+The Act 1 screens on the design canvas have picture slots for scenes 1, 3, 4 and 5; drop each finished picture onto its slot. All four follow the scene 2 recipe: say where the camera is, one person close to the reader, a few layers behind. Generate each with the prompt, then put the right faces in with `--edit` (the scene first, then the portraits).
+
+**Scene 1, Toko Halim.** Alin at the scale, Bu Entin watching.
+
+```
+early morning inside a small dry-goods shop in Bandung, 1969, photographed from the customer side of a worn wooden counter, a teenage Chinese-Indonesian girl close to the camera behind the counter, seen from the waist up, white short-sleeved school blouse under a cotton apron, shoulder-length black hair worn loose and tucked behind her ears, concentrating as she sets a small brass weight on an old brass balance scale heaped with mung beans, a quiet pleased smile; beside the counter, slightly out of focus, a Sundanese woman in her fifties in a batik sarong and faded kebaya leaning in to watch the needle; behind them open burlap sacks and enamel buckets of rice and beans, shelves of tins and bottles, two folding wooden shutter doors open to a bright street, low morning sunlight slanting in, dust in the light, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, plastic, borders, frame
+```
+
+Then: `the girl behind the counter is this girl --edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png`
+
+**Scene 3, Santa Angela.** Seen from Alin’s desk: her blank page in front, Yenny leaning over, Suster Fransiska at the board.
+
+```
+a high-ceilinged Catholic school classroom in Bandung, 1969, photographed from a pupil’s wooden desk, an open exercise book with a blank page and a fountain pen in the foreground, a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, two loose plaits tied with white ribbon bows, white short-sleeved school blouse, leaning across from the next desk with a quick confident smile; in the background a Dutch nun in a white tropical habit with a white wimple and short black veil writing on a blackboard, rows of girls in white blouses at wooden desks, tall windows with green shutters open to bright morning light, a ceiling fan, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `the girl leaning across is this girl --edit [scene link] https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png`
+
+**Scene 4, the announcement.** Alin in front, smiling with everyone but quiet inside; Cici across the table, just after speaking.
+
+```
+dinner on the upper floor above a shop in Bandung, 1969, warm evening lamplight, photographed from the end of a crowded wooden table, a teenage Chinese-Indonesian girl close to the camera on the left, seen from the shoulders up, shoulder-length black hair worn loose, smiling along with everyone but her eyes quiet and far away; across the table a young Chinese-Indonesian woman in a simple floral cotton blouse has put down her spoon, cheeks flushed, speaking; around the table a mother in her forties laughing and wiping her eyes, a father in thin metal-rimmed glasses blinking up at the ceiling, a lean teenage boy with a badminton racket propped against his chair, a teenage girl in a pale yellow blouse, a small boy; bowls of rice, sayur asem and fried tempe on enamel plates, a single hanging lamp, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `the girl in the foreground is the first girl, the young woman speaking across the table is the second --edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png`
+
+**Scene 5, lights out.** The sisters’ room at night, Alin awake, Cici whispering.
+
+```
+a small plain bedroom above a shop in Bandung, 1969, at night, soft warm light from a small oil lamp, three thin mattresses on a wooden floor, photographed from low beside the mattresses, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, propped on her pillow under a faded cotton blanket, shoulder-length black hair loose, eyes open and thoughtful; on the next mattress a young woman propped on one elbow, whispering, smiling softly; beyond them a third sister asleep with a folded paper list under her pillow; an old biscuit tin under a low wooden bed with postcards peeking out, a window with a glimpse of night sky, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `the girl in the foreground is the first girl, the young woman whispering is the second --edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png`
+
+If Midjourney refuses the bedroom scene, reframe it as a family snapshot: the sisters sitting up on their mattresses with the lamp between them, the moment before lights out.
+
+## Alin (Theresia Yuliana Halim)
+
+Fourteen, slight, Chinese-Indonesian. Earnest and watchful: she notices things before she says them. She has a quick, shy smile, and goes still and serious when she is thinking.
+
+| Detail | Reference |
+| --- | --- |
+| Face | Round face, soft cheeks, dark eyes under straight brows, small mouth |
+| Hair | Black, shoulder length, worn loose and tucked behind her ears, with a plain clip on school days. No plaits |
+| School clothes | White short-sleeved blouse, navy pleated skirt below the knee, white socks, black strap shoes, canvas satchel |
+| Home clothes | Faded cotton house dress, apron over it when working in the shop |
+| Carries | Pencil behind her ear or in her hand; from Act Two, Oma Lies’s marbled sketchbook |
+| 1972 (epilogue) | Seventeen, taller, hair cut to a short bob, a folder of drawings under her arm |
+
+The Santa Angela uniform here is an assumption; it should be checked against a photo from the late 1960s if one can be found.
+
+**Prompt 1: the anchor portrait.** Generate this first and pick the face you like. That image becomes Alin’s character reference for everything else.
+
+```
+portrait of a 14-year-old Chinese-Indonesian schoolgirl in Bandung, 1969, round face, soft cheeks, dark thoughtful eyes, straight brows, a small shy smile, shoulder-length black hair worn loose and tucked behind her ears, white short-sleeved school blouse, standing in a shop doorway in soft morning light, head and shoulders, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame
+```
+
+**Prompt 2: three angles, and the uniform on its own.** Midjourney’s filter blocks full-length reference sheets of a young teenager however they are worded, so this is split in two. The first prompt shows her head from three angles, using her portrait. The second shows the uniform laid out with nobody wearing it, so every scene can match it.
+
+```
+three head-and-shoulders photographs side by side of the person in the reference image, front view, three-quarter view and side view, plain whitewashed wall behind, shoulder-length black hair worn loose and tucked behind her ears, white short-sleeved blouse with a soft collar, vibrant colour photograph, clean and sharp, 1969, saturated Kodachrome colours, warm skin tones, very fine grain, candid photograph --ar 3:2 --edit https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png --raw --no text, watermark, borders, frame
+```
+
+**Chosen:** [three angles](https://cdn.midjourney.com/efa85594-d540-4356-8d46-78b3d35f6d81/0_1.png). For scenes, put it after `--edit` together with her portrait, so Midjourney sees her from the side as well as the front.
+
+```
+a 1960s Catholic school uniform laid out flat on a scrubbed wooden table, seen from directly above: a white short-sleeved cotton blouse with a soft collar, a long navy pleated skirt, white ankle socks, black strap shoes and a worn canvas satchel, Bandung, 1969, natural daylight, vibrant colour photograph, clean and sharp, saturated Kodachrome colours, very fine grain --ar 3:2 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, people, watermark, borders, frame
+```
+
+**Chosen:** [the uniform](https://cdn.midjourney.com/fecef84a-51c1-4d0e-a59c-928adb6ed5ac/0_2.png): a white blouse with a rounded collar, a long navy pleated skirt, white socks, black strap shoes and a canvas satchel. The street from the style reference crept into the right half, so crop to the left half before using it as a reference. In scene prompts, describe the uniform in those words rather than adding this image after `--edit`, which works best for faces.
+
+**Prompt 3: expressions, one at a time.** Asking for four in one image doesn’t work: with the three-angles picture as a reference, Midjourney copies its three-across layout. Run this once per expression instead, swapping in each line from the list below, and use only the portrait as the reference.
+
+- lost in thought, looking down, a small faraway half-smile
+- laughing, eyes creased, hand half-raised to her mouth
+- brave small smile that doesn’t quite reach her eyes, eyes slightly glassy, chin held steady, dry cheeks, subtle and understated (add tears, crying to the --no list for this one)
+- quietly proud, chin up, a small closed-mouth smile
+
+```
+head-and-shoulders photograph of the person in the reference image, [EXPRESSION], plain whitewashed wall behind, shoulder-length black hair worn loose and tucked behind her ears, white short-sleeved blouse with a rounded collar, vibrant colour photograph, clean and sharp, 1969, saturated Kodachrome colours, warm skin tones, very fine grain, candid photograph --ar 4:5 --edit https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png --raw --no text, watermark, borders, frame, street
+```
+
+**Chosen expressions:**
+
+- Lost in thought: [link](https://cdn.midjourney.com/efd077c7-b10d-4243-acda-c906cd99d97d/0_3.png)
+- Laughing: [link](https://cdn.midjourney.com/78d451bd-e974-427c-89b2-8ba51f275de3/0_0.png) (cleaned-up version, without the stray head behind her)
+- Holding back tears: [link](https://cdn.midjourney.com/0584a8f7-252f-4ad0-b265-40bddf164013/0_2.png)
+- Quietly proud: [link](https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png)
+
+## Cici (Ci Maggie, Margaretha Lestari Halim)
+
+Twenty-two, the eldest and the one everyone turns to. She is composed and capable in public, with a warmth that shows in her eyes before her mouth. She dresses neatly, a little more grown-up and outward-looking than the rest of the family.
+
+| Detail | Reference |
+| --- | --- |
+| Face | Oval face, high cheekbones, calm dark eyes, the family’s straight brows; Alin should look like her younger sister |
+| Hair | Black, just above the shoulders, with a soft late-1960s flip at the ends |
+| Everyday clothes | Simple cotton shift dress or blouse and A-line skirt in a muted floral, flat shoes, a small watch |
+| Carries | Law books under one arm, a structured handbag; at home, a watering can on the roof |
+| Departure day | Travelling outfit: a light coat over her dress, a small hat optional, a suitcase |
+| 1972 (Floriade photo) | Twenty-five, in a long winter coat with one mismatched button, a scarf, the marbled sketchbook under her arm |
+
+**Prompt 1: the anchor portrait.** Alin’s portrait is left out here on purpose: an Edit reference copies a face closely, so it would give Cici Alin’s face. The prompt describes the family likeness instead.
+
+```
+portrait of a 22-year-old Chinese-Indonesian woman in Bandung, 1969, oval face, high cheekbones, calm dark eyes, straight brows, a warm closed-mouth smile, a family likeness to a younger sister but older and more composed, shoulder-length black hair with soft natural movement, the ends turning out just slightly, simple muted floral cotton blouse, small wristwatch, standing among potted jasmine and roses on a flat rooftop in early light, head and shoulders, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, feathered hair, borders, frame, black bars, dust, scratches
+```
+
+**Prompt 2: full figure, three views.** The wide 16:9 frame gives each figure a tall slot of its own, so the proportions stay natural. If the heads still come out too big, run the views one at a time instead with `--ar 2:3`.
+
+```
+character turnaround sheet: three full-length photographs side by side of the same woman from the reference image, front view, three-quarter view, and side profile facing left, each standing relaxed against the same plain whitewashed studio wall, head to toe in frame with space above and below, natural adult proportions, slim, average height, shoulder-length black hair with soft natural movement, the ends turning out just slightly, muted floral cotton shift dress to just below the knee, flat shoes, law books under one arm, small structured handbag, even daylight, vibrant colour photograph, clean and sharp, 1969, saturated Kodachrome colours, warm skin tones, very fine grain, candid photograph --ar 16:9 --edit https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png --raw --no text, watermark, modern clothing, street, other people, oversized head, borders, frame, black bars
+```
+
+**Chosen:** [three views](https://cdn.midjourney.com/d6290471-7990-4e9b-b4d0-6095d19478ce/0_3.png). For scenes, put it after `--edit` together with her portrait.
+
+**Prompt 3: 1972, the Floriade photograph.** This is the picture in the epilogue letter. It can keep a white photo border, since it is shown as a print.
+
+Her portrait has a Bandung street behind her, and the Edit model keeps that scene however the prompt describes Amsterdam. So build this one in two steps. First make the Floriade with nobody in it:
+
+```
+the Floriade 1972 flower show in the brand-new Amstelpark, Amsterdam, April, late morning, a gravel path curving through broad sweeping beds of tulips in red, yellow, pink, white and orange, a sea of colour stretching as far as the eye can see, newly planted young trees with thin trunks, a small narrow-gauge park train in the middle distance, a Ferris wheel and cable-car gondolas on a wire above the gardens, the Riekermolen windmill on the flat bank of the Amstel river beyond, completely flat Dutch land to a low straight horizon, visitors in spring coats and headscarves strolling, a bright pale blue sky with white clouds, crisp clear daylight, vibrant colour photograph, clean and sharp, 1972, saturated Kodachrome colours, very fine grain, white photo border --ar 4:5 --raw --no text, watermark, mountains, volcano, hills, pine trees, large old trees, palm trees, tropical trees, terracotta roofs, sunrise, sunset, dawn, peach sky, pink sky, haze, black bars
+```
+
+Then put Cici into it. The Floriade picture goes first after `--edit`, so it sets the scene; her portrait goes second, for her face only:
+
+```
+the woman from the second image, now 25, standing on the path in the first image and laughing at the camera, long winter coat with one button that does not match the others, wool scarf, a worn sketchbook with a marbled cover under her arm, keep the setting of the first image exactly --ar 4:5 --edit https://cdn.midjourney.com/b26b4444-9cc1-4bed-b8a0-8fac33348599/0_0.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png --raw --no text, watermark
+```
+
+**Chosen:** [Cici at the Floriade](https://cdn.midjourney.com/42d3bbd0-c4f1-4a0e-9880-83b040377ac1/0_0.png), in 4:5.
+
+## Toko Halim
+
+A two-storey corner shophouse on Jalan Kiaracondong: the shop downstairs, the family’s rooms upstairs, and a flat roof with Cici’s flowers. It appears in more scenes than any other place, so all three views need fixing early.
+
+**The sign before 1967:** for a flashback, or for the ghost shapes under the paint, use the TOKO MEDAN sign in the pavement-and-signs reference (Style card) as the model: Chinese characters in a line above the shop name, black on a white board. In 1969 the board says only TOKO HALIM, with the characters painted over but faintly showing through where the light catches.
+
+| Element | Reference |
+| --- | --- |
+| Building | Two storeys, whitewashed plaster gone grey at the base, red clay tile roof over the front, flat concrete roof behind; on a street corner |
+| Shopfront | Folding wooden shutter doors, opened fully in the day; a painted sign board above the door |
+| Sign | Plain board; at one end, Chinese characters painted over in white, still faintly visible in the right light. Add the lettering TOKO HALIM afterwards |
+| Inside | Open sacks and enamel buckets of rice, beans, peanuts and spices on the floor; a wooden counter with a brass balance scale and weights; shelves of tins and bottles; a wall calendar; the credit book by the till |
+| Roof | Pots of jasmine and roses, chrysanthemums in old biscuit tins, an orchid on a shelf, a washing line, a view across tiled roofs to the hills |
+
+**Prompt 1: outside, establishing shot.**
+
+```
+a small two-storey corner shophouse on a street in Bandung, 1969, whitewashed plaster walls weathered grey at the base, red clay tile roof, folding wooden shutter doors fully open, a plain painted sign board above the door with faint painted-over characters at one end, sacks and buckets of rice and beans visible inside, a bicycle leaning on the wall, a becak passing, morning light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 3:2 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, signs, watermark, modern cars, motorbikes, borders, frame
+```
+
+**Chosen:** [Toko Halim, outside](https://cdn.midjourney.com/01a5b0d8-5895-4d9c-926b-0746047edd29/0_1.png): a weathered corner building with two open shopfronts, TOKO HALIM in black on a cream sign over the corner door. The one TV aerial is on the neighbour’s roof. The ghost of old characters under the paint didn’t survive; add it later by hand if wanted.
+
+**Prompt 2: inside the shop.**
+
+```
+interior of a small dry-goods shop in Bandung, 1969, open burlap sacks and enamel buckets of rice, red beans, mung beans, peanuts, dried chillies and spices on a concrete floor, a worn wooden counter with an old brass balance scale and stacked brass weights, shelves of tins and glass bottles, a paper wall calendar, a ledger book by the till, morning light through two open doorways with folding wooden shutters, one on each side of the corner, vibrant colour photograph, clean and sharp, 1969, saturated Kodachrome colours, rich reds and greens, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, people, watermark, plastic, borders, frame
+```
+
+**Chosen:** [Toko Halim, inside](https://cdn.midjourney.com/786abd36-a471-4994-8c08-a906d14739cd/0_1.png). The wall calendars carry garbled writing: blur them, or repaint one as a 1969 calendar page.
+
+**Prompt 3: the flat roof.** Use the same wording later for the epilogue, with the jasmine in full flower.
+
+```
+a flat concrete rooftop above a shop in Bandung, 1969, potted jasmine and roses, chrysanthemums growing in old biscuit tins, orchids in coconut-husk pots hanging from a simple wooden rack and tied to the parapet, white moth orchids and purple dendrobiums in bloom, a watering can, a washing line with cotton clothes, a low parapet wall, a view across red tiled roofs to misty green hills, early morning light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, people, watermark, plastic, borders, frame
+```
+
+**Chosen:** [Toko Halim, roof](https://cdn.midjourney.com/8b77849b-a4a2-4f14-9304-3de14797cc23/0_2.png). The chosen exterior has a pitched tiled roof all over, so treat this as a flat roof terrace at the back of the house, over the kitchen, out of sight from the street.
+
+The two inside views use the phone-screen shape (`--ar 6:13`) so they can go straight in as full-screen backgrounds; the outside view is wider so it can also serve as a reference sheet.
+
+## The rest of the family
+
+One anchor portrait each, made the same way as Alin’s and Cici’s. The family likeness is described in words rather than borrowed from another portrait, so nobody comes out as a copy of Alin. For Ci Hwa and Bun Bun, keep to head and shoulders and leave out exact ages, as with Alin; once a portrait is chosen, use it after `--edit` for that character’s scenes.
+
+**Papa.** Around fifty, the steady centre of the shop.
+
+```
+portrait of a Chinese-Indonesian shopkeeper in his early fifties in Bandung, 1969, broad kind face, deep smile lines, thoughtful eyes behind thin metal-rimmed glasses, short greying black hair neatly combed back, a pencil tucked behind one ear, white short-sleeved cotton shirt with a breast pocket, standing behind a worn wooden shop counter with brass weights and a ledger, head and shoulders, morning light through an open shutter door, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
+```
+
+**Chosen:** [Papa](https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png).
+
+**Mama.** Mid-forties, warm and quick, never without something growing.
+
+```
+portrait of a Chinese-Indonesian woman in her mid-forties in Bandung, 1969, round gentle face, bright amused eyes, a few laugh lines, black hair pulled back into a low neat bun, simple pale blue cotton blouse with short sleeves, a small gold cross on a fine chain, soil on her hands, holding a tin watering can among potted jasmine, roses and hanging orchids on a flat rooftop, head and shoulders, early morning light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
+```
+
+**Chosen:** [Mama](https://cdn.midjourney.com/53c1772b-58e1-4251-9599-111eef8e7183/0_0.png), with the small gold cross.
+
+**Ko Awan (Koko).** Eighteen, quiet, lean from badminton, always working something out.
+
+```
+portrait of an 18-year-old Chinese-Indonesian young man in Bandung, 1969, lean face, calm serious eyes, a faint half-smile as if solving a puzzle, short black hair with a neat side parting, white sports shirt, a wooden badminton racket resting on his shoulder, leaning in a shop doorway, head and shoulders, late afternoon light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
+```
+
+**Chosen:** [Koko](https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png), with the racket redone. In his scenes, keep describing “a slim wooden badminton racket with a small teardrop head, fine stringing and a long thin shaft”, and add a shuttlecock where it fits.
+
+**Ci Hwa.** The middle sister, organised and kind, a list never far away.
+
+```
+head-and-shoulders portrait of a Chinese-Indonesian teenage girl in Bandung, 1969, oval face, steady practical eyes, a patient closed-mouth smile, black hair smoothly tied back with a ribbon, neat, no loose strands, pale yellow short-sleeved cotton blouse with small white buttons, a pencil and a small notebook held against her chest, standing at the top of a narrow wooden staircase, soft morning light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
+```
+
+**Chosen:** [Ci Hwa](https://cdn.midjourney.com/5e355a96-4cba-4de5-b3f3-1582a92e0073/0_0.png), in the pale yellow blouse that sets her apart from Alin.
+
+**Bun Bun.** The youngest and the family clown.
+
+```
+head-and-shoulders portrait of a small Chinese-Indonesian boy in Bandung, 1969, round cheeky face, a wide gap-toothed grin, mischievous eyes, short black hair sticking up at the crown, faded striped cotton T-shirt, peeking around the edge of a wooden shop shutter, bright morning light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
+```
+
+**Chosen:** [Bun Bun](https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png).
+
+## Oma Lies
+
+Nearly eighty, half-Dutch and half-Javanese, a widow who stayed in Bandung when most of the Dutch went home, because Bandung was home. She appears in every storyline, so her face needs to stay steady. Her house is in the Locations table: a white villa in Dago with a red-tiled roof and a garden full of hydrangeas.
+
+```
+portrait of an Indo-European woman of nearly eighty in Bandung, 1969, of mixed Dutch and Javanese descent, light olive skin, fine soft wrinkles, kind shrewd dark eyes, a warm amused smile, silver-white hair pinned up in a soft bun, small pearl earrings, a pale cotton day dress with a small floral print and a lace collar, a cardigan over her shoulders, holding a cup of sweet tea on a shady front veranda with cane chairs, blue and pink hydrangeas around her, head and shoulders, soft late-morning light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
+```
+
+**Chosen:** [Oma Lies](https://cdn.midjourney.com/d61a5f4a-1521-4be5-b095-a7fb618200b1/0_0.png).
+
+## Other recurring faces
+
+**Yenny.** Alin’s best friend, who already knows she will be a doctor like her uncle in Jakarta. Chinese-Indonesian, like Alin. Two neat plaits keep her easy to tell from Alin, who wears her hair loose.
+
+```
+head-and-shoulders portrait of a Chinese-Indonesian teenage girl in Bandung, 1969, bright confident eyes, a quick open smile, black hair in two neat plaits tied with white ribbons, white short-sleeved school blouse with a rounded collar, a canvas satchel strap across her shoulder, standing at a school gate in the morning, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
+```
+
+**Chosen:** [Yenny](https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png): loose plaits tied with small white ribbon bows, a few strands across her face, a wide easy smile, a white short-sleeved blouse and a green canvas satchel strap. In her scenes, keep describing “two loose plaits tied with white ribbon bows”, and `--edit` her portrait together with the scene. The photo is a little warmer and more faded than our house style; the style wording in each scene prompt corrects that.
+
+**Suster Fransiska.** A Dutch Ursuline sister who came out before the war and never went back; strict about lines, curious about who her girls will become. Check a period photograph of the Santa Angela sisters for the exact habit.
+
+```
+portrait of a Dutch Catholic nun in her early sixties teaching in Bandung, 1969, pale skin warmed by decades of tropical sun, clear grey-blue eyes behind round wire-rimmed glasses, a firm mouth that softens into a small smile, white tropical habit with a white wimple and short black veil, a plain wooden crucifix on a cord, a stick of chalk in her fingers, standing by a blackboard in a high-ceilinged classroom with tall green shutters, head and shoulders, soft morning light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
+```
+
+**Mang Ujang.** The spice seller at Pasar Baru who has supplied Toko Halim since before Alin was born. He sits cross-legged among his sacks like a king; Alin’s drawing of him starts everything.
+
+```
+portrait of a Sundanese spice seller in his sixties at Pasar Baru market in Bandung, 1969, lean weathered face, deep laugh lines, twinkling eyes, a thin grey moustache, a black peci cap, faded checked shirt and a sarong, sitting cross-legged like a king among open sacks of cloves, nutmeg and white pepper, a small brass hand scale beside him, parcels tied in brown paper and string, dim market hall with shafts of light, head and shoulders, vibrant colour photograph, clean and sharp, 1969, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
+```
+
+**Bu Entin.** The Sundanese neighbour from two doors down who buys on credit, laughs, and always promises Friday.
+
+```
+portrait of a Sundanese woman in her fifties in Bandung, 1969, round cheerful face, a hearty laugh, a few gold-capped teeth, black hair pulled back in a bun, a simple batik sarong and a faded kebaya blouse with a brooch, a woven shopping basket on her arm, leaning on a wooden shop counter with brass weights, head and shoulders, morning light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
+```
+
+## Locations
+
+Describe each place in the prompt rather than relying on its name: Midjourney tends to show famous buildings as they look today. Places marked **changed** look different now, so check a period photograph before generating them.
+
+### Main path
+
+| Location | Scenes | How it looked in 1969 (wording for prompts) | Watch out |
+| --- | --- | --- | --- |
+| Toko Halim: shop, upstairs table, sisters’ bedroom, flat roof | 1, 4, 5, 7, 12, 15, 17 | See the Toko Halim section above. Bedroom: two thin mattresses on a tiled floor, a wooden wardrobe, one window with shutters, a biscuit tin under one bed | Invented; keep it consistent |
+| Jalan Kiaracondong corner | 1, 2 | A busy low-rise street, single-storey shophouses with tile roofs, open gutters, becaks waiting, a small primary-school gate | Invented corner; no modern shopfronts |
+| The bemo ride along Jalan Ahmad Yani and Asia Afrika | 2 | A crowded, rounded two-tone orange-and-cream three-wheeled bemo, view through its open side of a wide colonial avenue with shade trees | Interior shot; few cars on the road |
+| Gedung Merdeka | 2, 15 | A long white Art Deco building on a corner, flat roofline, tall vertical windows, flagpoles along the front; in 1955, crowds and flags | Largely unchanged; no museum signage (the museum opened in 1980) |
+| Savoy Homann Hotel | 2 | A white streamline Art Deco hotel with a curved, layered facade like the bow of a ship (completed 1939) | Largely unchanged |
+| Santa Angela and St Peter’s Cathedral, Jalan Merdeka | 3, 11 | Long white school corridors, green shutters, a hall with a wooden floor; the cathedral’s tower along the road | Check a photo of the school itself |
+| Jalan Braga | 6, 13 | Two-storey colonial shopfronts with awnings and tall display windows, the Sumber Hidangan bakery, a stationer’s window, a record shop. From the 1972 photo below the table: a curved art deco corner building with a long band of windows and a slim mast on top, low white buildings with hipped tile roofs and arched windows, Land Rovers and jeeps, hooded becaks, and a road that shines after rain | No neon, no modern cafe signage |
+| Pasar Baru | 8 | A large open 1930s market hall, low and long, crowded stalls of spices, dried fish and textiles, chickens in baskets | **Changed:** replaced by the multi-storey Pasar Baru Trade Center, opened in 2003 |
+| Jalan Dago, Gedung Sate and the ITB gates | 9 | A tree-lined road climbing uphill; Gedung Sate’s white facade and tiered central tower; students sitting on a low wall by the ITB gates | Gedung Sate largely unchanged; traffic should be light |
+| Oma Lies’s house in Dago | 10 | A white villa with a red-tiled roof, wide eaves, a garden of hydrangeas, a wooden gate | Invented |
+| Delivery stops: Pasar Selatan tailor, the Cikapundung river | 12 | A tailor’s narrow shopfront; a shallow river with women washing clothes on the rocks | Keep the river natural, not walled |
+| The Alun-alun and the Masjid Agung at night | 14 | An open town square, food carts lit by kerosene lamps, the mosque on the west side. Beside the mosque, the white streamlined Swarha Hotel with long curved balconies; royal palms along the edge of the square; bemos waiting in a row; kerbstones painted in black-and-white stripes (see the “Bemos and people” photo in the Style card, taken by day) | **Changed:** the onion dome added in 1955 was damaged and repaired in 1967 and 1970, and the twin 81-metre minarets date from 2003. The story no longer describes the dome, so the art can follow whatever a 1960s photo shows |
+| Stasiun Bandung | 16 | The south building only: cube-like Art Deco hall, stained glass on the south platform, steam and coal smoke | **Changed:** the north station building dates from 1989; leave it out |
+| Andir airfield, from below | 16 | Only a small propeller plane low over tiled roofs | Sky shot only |
+| The Floriade, Amsterdam | Epilogue | Spring 1972: tulip beds, a cable car over the gardens, Cici in a winter coat | A snapshot with a white border |
+
+**Jalan Braga, 1972** (Arnold’s photo, source unknown). Three years after the story, close enough for scenes 6 and 13. Black and white, so take the buildings, traffic and mood from it, and colour from the Kosambi photo in the Style card. A wet afternoon like this one would also suit scene 13, when Alin finds the window empty and rides home crying.
+
+*(Reference photo not included in this repo: Jalan Braga, Bandung, 1972)*
+
+**The DENIS building, corner of Braga and Naripan** (Arnold’s colour photo, no date or source). Built in 1935 by A. F. Aalbers for the DENIS savings bank, with a tall tower carrying the letters D-E-N-I-S and curved, wave-like bands of windows wrapping the corner. By 1969 it was a regional bank (today’s Bank BJB), and it still stands unchanged. It may also be the curved corner building in the 1972 photo above.
+
+*(Reference photo not included in this repo: The DENIS building, Jalan Braga, Bandung)*
+
+For scenes 6 and 13: a white streamlined building with horizontal bands of windows curving round the corner and a tall slender tower, becaks with fringed canopies circling the junction, a small grey van, a road sign on a pole with a white umbrella-shaped traffic stand beneath it, cool high clouds. Sources: [Wikipedia on Aalbers](https://en.wikipedia.org/wiki/Albert_Aalbers); [Pemkot Bandung](https://www.bandung.go.id/news/read/6812/hutke-77ri-robek-bendera-di-denis-bakar-semangat-warga-kota-bandung?lang=en).
+
+**“Bandung, Strasse”, 1975, photographed by Gustav Neuenschwander** (from an archive listing Arnold found). Place not confirmed; the long white building on the right, lined with flagpoles, may be the side of Gedung Merdeka on Jalan Asia Afrika. Real colour, six years after the story.
+
+*(Reference photo not included in this repo: Bandung street, 1975, by Gustav Neuenschwander)*
+
+**Use with care:** by 1975 motorbikes fill the road. In 1969 there should be far fewer, so keep `--no motorbikes` for most scenes; where you want two-wheelers, ask for Vespa and Lambretta scooters and bicycles instead (see the 1963 two-wheelers reference in the Style card). **Worth borrowing:** the turquoise-and-blue 1960s sedan in the foreground (it looks like an early-1960s Holden) with a black number plate; a row of red-and-white flags along a building; old-spelling shop signs on the left (MEBEL MULIA DJAJA); metal street lamps on tall poles; men in short-sleeved shirts on the pavement; a clean, deep-blue sky with high clouds.
+
+### Branch storylines
+
+| Location | Storyline | How it looked in 1969 | Watch out |
+| --- | --- | --- | --- |
+| A photo studio on Braga | B | A window of wedding and family portraits, a painted backdrop inside, a darkroom with a red lamp | Invented studio |
+| The school bazaar | C | Trestle tables in the Santa Angela courtyard, tins of kue, paper bunting | Invented event |
+| A bamboo workshop in Padasuka | D | An open-sided shed, stacks of bamboo, angklung hanging in rows, children sitting cross-legged | Saung Angklung Udjo opened nearby in 1966; keep this one invented |
+| An apotek near Pasar Baru | E | A wooden counter, rows of brown glass bottles with Latin labels, a mortar and pestle, paper medicine packets | Invented |
+
+### Possible additions
+
+Only places with a reference picture from around the 1960s are listed here.
+
+| Location | Possible use | How it looked (wording for prompts) | Reference |
+| --- | --- | --- | --- |
+| Bosscha Observatory, Lembang | A school trip, or the moon-landing scene | White domed telescope buildings on a hilltop among pine trees, cool mountain air; inside, the great twin refractor and a wooden observing floor | Professor Pik Sin Thé at the twin Zeiss refractor in the early 1960s, Figure 3 in [van den Heuvel 2025](https://www.sciengine.com/doi/pdf/985826AB7EC246FEA4BADC58BE5A16C6). For the outside, see the KITLV photos from about 1930 and 1935 in [BandungBergerak](https://bandungbergerak.id/article/detail/158925/ngulik-bandung-100-years-of-bosscha-observatory-the-largest-in-the-southern-hemisphere); the buildings have changed little |
+| Pasar Kosambi, Jalan Ahmad Yani | The Halims’ everyday market, closer to home than Pasar Baru | A crowded market spilling onto the road, sellers on tarpaulins and plastic sheets by the entrance, becaks and bemos at the kerb. Along Jalan Kosambi itself: shophouses with striped awnings, painted signs, overhead wires and curved streetlamps (use the street dressing in the Style card) | Arnold’s photo from 1976 (shared in chat). **Possible, not confirmed:** use the crowd, the street and the colour, not the building. Its grid-patterned concrete front, the cinema posters on the top floor and the Viva billboard may postdate 1969. If the building shows, the 1972 epilogue fits better. Second photo: Jalan Kosambi in the 1960s, in colour (Arnold’s, source unknown, shown in the Style card); it fits 1969 well and makes this location more likely |
+
+Sources for the changes: Masjid Agung ([Wikipedia](https://en.wikipedia.org/wiki/Grand_Mosque_of_Bandung), [Pojok Satu](https://pojoksatu.id/history/jejak-panjang-masjid-raya-bandung-dari-bale-nyungcung-hingga-simbol-kota-di-alun-alun-asia-afrika)); Pasar Baru ([RRI](https://rri.co.id/voice-of-indonesia/tourism/2753032/bandungs-pasar-baru-trade-center-blends-history-and-shopping)); Stasiun Bandung ([Wikipedia](https://en.wikipedia.org/wiki/Bandung_railway_station), [RRI](https://rri.co.id/en/tourism/2763370/bandung-station-a-historic-railroad-gateway-to-west-java)).
+
+## Using the references
+
+1. The street photo’s link is already in every prompt as `--sref`, so there is nothing to paste.
+2. Both anchor portraits are done and already in their prompts: [Alin](https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png) and [Cici](https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png).
+3. Build each scene from the base style wording plus `--sref`, and put each character’s portrait link after `--edit` (up to four images). There is no weight to set, so describe the clothes in the prompt whenever they differ from the portrait.
+4. Save every chosen image here, under its heading, with the prompt that made it, so the next scene can reuse both.
+
+These prompts are written for Midjourney V9. There, the Edit model (`--edit` followed by up to four image links) replaces character reference (`--cref`) and omni reference (`--oref`), and raw mode is `--raw`. If you switch a scene to V7, use `--oref` with `--ow` and `--style raw` instead.
+
+Character references keep faces close, not identical, especially for teenagers and across ages. Expect to choose between a few results each time and touch up small differences.
+
+## Still to make
+
+| Group | Items |
+| --- | --- |
+| Family | Done: all five portraits are chosen (see The rest of the family) |
+| Others | Done: Yenny and Oma Lies. Still to make: Suster Fransiska, Mang Ujang, Bu Entin |
+| Places | Reference images for each row of the Locations tables above |
+| Props | The pen on green velvet, the marbled sketchbook, Cici’s biscuit tin of postcards, the odd button, the chicken and cat piggy banks, the pale-blue airmail letter, the credit book |
