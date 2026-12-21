@@ -411,6 +411,8 @@ portrait of a Dutch Catholic nun in her early sixties teaching in Bandung, 1969,
 portrait of a Sundanese spice seller in his sixties at Pasar Baru market in Bandung, 1969, lean weathered face, deep laugh lines, twinkling eyes, a thin grey moustache, a black peci cap, faded checked shirt and a sarong, sitting cross-legged like a king among open sacks of cloves, nutmeg and white pepper, a small brass hand scale beside him, parcels tied in brown paper and string, dim market hall with shafts of light, head and shoulders, vibrant colour photograph, clean and sharp, 1969, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
 ```
 
+**Chosen:** [Mang Ujang](https://cdn.midjourney.com/3dc2a8a1-5ff6-4192-bc8b-772b5bdda477/0_2.png): a thin grey moustache and short white stubble, a black peci, a faded brown checked shirt, sitting cross-legged among sacks of cloves, nutmeg and white pepper, tying spices into brown-paper packets with a brass pan scale at his side. A second man’s face shows at the left edge; crop or Vary (Region) it out before using the picture on its own. In his scenes, `--edit` his portrait together with the scene.
+
 **Bu Imas.** The Sundanese neighbour from two doors down who buys on credit, laughs, and always promises Friday.
 
 ```
@@ -493,6 +495,6 @@ Character references keep faces close, not identical, especially for teenagers a
 | Group | Items |
 | --- | --- |
 | Family | Done: all five portraits are chosen (see The rest of the family) |
-| Others | Done: Yenny, Oma Lies and Suster Fransiska. Still to make: Mang Ujang, Bu Imas |
+| Others | Done: Yenny, Oma Lies, Suster Fransiska and Mang Ujang. Still to make: Bu Imas |
 | Places | Reference images for each row of the Locations tables above |
 | Props | The pen on green velvet, the marbled sketchbook, Cici’s biscuit tin of postcards, the odd button, the chicken and cat piggy banks, the pale-blue airmail letter, the credit book |
