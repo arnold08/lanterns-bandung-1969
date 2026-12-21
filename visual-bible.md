@@ -181,6 +181,8 @@ a high-ceilinged Catholic school classroom in Bandung, 1969, photographed from a
 
 Then: `the girl leaning across is the first girl, the nun at the blackboard is the second --edit [scene link] https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png https://cdn.midjourney.com/38b07d96-bd9c-4663-866f-93ceb49fa148/0_0.png`
 
+**Chosen:** [Santa Angela classroom](https://cdn.midjourney.com/22499a50-dcb2-4c5a-af0b-68064387633a/0_0.png), with Suster Fransiska’s face put in afterwards: Yenny smiling back over her shoulder from the next desk, her plaits tied with white bows, Suster Fransiska sitting by the blackboard behind her, green shutters open to the sun, and Alin’s open exercise book and pen in front. The scrawl on the blackboard and the sign over it are garbled; they are small enough to leave. It is on the scene 3 screens in both languages.
+
 **Scene 4, the announcement.** Alin in front, smiling with everyone but quiet inside; Cici across the table, just after speaking.
 
 ```

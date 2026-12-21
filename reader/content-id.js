@@ -229,7 +229,8 @@ window.LANTERNS = {
      ]
     }
    ],
-   "slot": "Gambar menyusul: ruang kelas, Yenny di bangku sebelah, Suster Fransiska di depan papan tulis"
+   "img": "images/scene3-classroom.png",
+   "alt": "Ruang kelas Santa Angela yang terang, Bandung, 1969, dilihat dari bangkuku: buku tulis terbuka dan pena di depan, Yenny tersenyum menoleh dari bangku sebelah, Suster Fransiska di dekat papan tulis, jendela tinggi berdaun jendela hijau."
   },
   {
    "eyebrow": "Adegan 4 dari 17 · Kabar di Meja Makan",
