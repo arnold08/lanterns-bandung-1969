@@ -169,7 +169,7 @@ The Act 1 screens on the design canvas have picture slots for scenes 1, 3, 4 and
 early morning inside a small dry-goods shop in Bandung, 1969, photographed from the customer side of a worn wooden counter, a teenage Chinese-Indonesian girl close to the camera behind the counter, seen from the waist up, white short-sleeved school blouse under a cotton apron, shoulder-length black hair worn loose and tucked behind her ears, concentrating as she sets a small brass weight on an old brass balance scale heaped with mung beans, a quiet pleased smile; beside the counter, slightly out of focus, a Sundanese woman in her fifties in a batik sarong and faded kebaya leaning in to watch the needle; behind them open burlap sacks and enamel buckets of rice and beans, shelves of tins and bottles, two folding wooden shutter doors open to a bright street, low morning sunlight slanting in, dust in the light, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, plastic, borders, frame
 ```
 
-Then: `the girl behind the counter is this girl --edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png`
+Then: `the girl behind the counter is the first girl, the woman watching the scale is the second --edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png`
 
 **Scene 3, Santa Angela.** Seen from Alin’s desk: her blank page in front, Yenny leaning over, Suster Fransiska at the board.
 
@@ -419,6 +419,8 @@ portrait of a Sundanese spice seller in his sixties at Pasar Baru market in Band
 portrait of a Sundanese woman in her fifties in Bandung, 1969, round cheerful face, a hearty laugh, a few gold-capped teeth, black hair pulled back in a bun, a simple batik sarong and a faded kebaya blouse with a brooch, a woven shopping basket on her arm, leaning on a wooden shop counter with brass weights, head and shoulders, morning light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
 ```
 
+**Chosen:** [Bu Imas](https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png): a round face and a big open laugh, black hair in a low bun, a cream kebaya with a gold brooch, a green batik sarong and a woven basket on her arm, leaning on a counter beside a brass scale. The shop behind her has modern-looking packets and posters; that doesn’t matter for her face, but keep them out of her scenes. In her scenes, `--edit` her portrait together with the scene.
+
 ## Locations
 
 Describe each place in the prompt rather than relying on its name: Midjourney tends to show famous buildings as they look today. Places marked **changed** look different now, so check a period photograph before generating them.
@@ -495,6 +497,6 @@ Character references keep faces close, not identical, especially for teenagers a
 | Group | Items |
 | --- | --- |
 | Family | Done: all five portraits are chosen (see The rest of the family) |
-| Others | Done: Yenny, Oma Lies, Suster Fransiska and Mang Ujang. Still to make: Bu Imas |
+| Others | Done: Yenny, Oma Lies, Suster Fransiska, Mang Ujang and Bu Imas |
 | Places | Reference images for each row of the Locations tables above |
 | Props | The pen on green velvet, the marbled sketchbook, Cici’s biscuit tin of postcards, the odd button, the chicken and cat piggy banks, the pale-blue airmail letter, the credit book |
