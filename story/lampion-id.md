@@ -70,7 +70,7 @@ Suster Fransiska datang dari Negeri Belanda sebelum perang dan tidak pernah pula
 
 Yenny, di bangku sebelah, sudah tahu jawabannya: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Aku menatap kertas kosong. Cici akan menjadi ahli hukum. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin. Aku akan menjadi... Alin.
 
-Kutulis namaku di bagian atas kertas. "Theresia Yuliana". Lalu, kosong.
+Kutulis namaku di bagian atas kertas. “Theresia Yuliana”. Lalu, kosong.
 
 Ternyata kertas kosong bisa lebih berisik daripada pasar.
 
@@ -86,7 +86,7 @@ Makan malam di keluarga Halim selalu ramai. Nasi, sayur asem, tempe goreng, sedi
 
 Lalu Papa mengetuk gelasnya dengan sumpit.
 
-Papa tidak pernah melakukan itu sebelumya. Papa adalah orang yang membiarkan meja makan ribut seperti membiarkan hujan turun.
+Papa tidak pernah melakukan itu sebelumnya. Papa adalah orang yang membiarkan meja makan ribut seperti membiarkan hujan turun.
 
 Cici meletakkan sendoknya. Pipinya merona, dan suaranya bergetar, sekali saja. “Aku diterima,” katanya. “Di Leiden. Untuk melanjutkan kuliah hukum. Bulan Agustus aku berangkat.”
 
