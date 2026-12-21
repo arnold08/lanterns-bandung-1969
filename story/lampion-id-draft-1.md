@@ -28,7 +28,7 @@ Alin berkeliling meja membawa botol cokelat minyak ikan dan sendok, seperti sust
 
 Sebelum sarapan Cici sudah naik ke atap datar untuk menyiram bunga-bunganya: melati, dua pot mawar, sederet seruni di kaleng-kaleng biskuit bekas, dan anggrek pemberian Mama bertahun-tahun lalu. Mama sudah menanam bunga di belakang toko sejak sebelum anak-anaknya lahir. Tangan Cici tangan dingin, kata orang; apa pun yang ia tanam pasti tumbuh. Alin berharap tangannya juga begitu.
 
-### 2. Bemo
+### 2. Sekolah
 
 Di ujung gang, Bun Bun sedang berjongkok di tepi selokan, memperhatikan barisan semut. Celana pendek seragamnya sudah berdebu.
 

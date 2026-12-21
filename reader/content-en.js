@@ -80,8 +80,8 @@ window.LANTERNS = {
    "alt": "Early morning in Toko Halim, Bandung, 1969: Alin smiling as she sets a brass weight on the scale heaped with mung beans, Bu Imas laughing beside her, the shop door open to the street."
   },
   {
-   "eyebrow": "Scene 2 of 17 · The bemo",
-   "title": "Scene 2: The bemo",
+   "eyebrow": "Scene 2 of 17 · The way to school",
+   "title": "Scene 2: The way to school",
    "pages": [
     {
      "kind": "text",

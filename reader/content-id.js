@@ -106,8 +106,8 @@ window.LANTERNS = {
    "alt": "Pagi di Toko Halim, Bandung, 1969: aku tersenyum sambil menaruh anak timbangan kuningan di timbangan penuh kacang hijau, Bu Imas tertawa di sebelahku, pintu toko terbuka ke jalan."
   },
   {
-   "eyebrow": "Adegan 2 dari 17 · Bemo",
-   "title": "Adegan 2: Bemo",
+   "eyebrow": "Adegan 2 dari 17 · Sekolah",
+   "title": "Adegan 2: Sekolah",
    "pages": [
     {
      "kind": "text",

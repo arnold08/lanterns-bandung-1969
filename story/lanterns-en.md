@@ -60,7 +60,7 @@ Then Cici said “*Ayo*, everyone. Late,” and everybody moved at once. When Ci
 
 Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago. Mama had grown flowers behind the shop since before any of the children were born. Cici had her hands for it. Alin hoped she did too.
 
-### 2. The bemo
+### 2. The way to school
 
 At the corner, Bun Bun was crouched by the gutter watching a column of ants, his school shorts already dusty.
 
@@ -496,7 +496,7 @@ The book is built as branch and bottleneck, not a gauntlet: no choice is a mista
 
 | # | Scene | Options | Rejoins at |
 | --- | --- | --- | --- |
-| 1 | 2. The bemo | Bemo (main); becak in the rain; walk with Yenny | 3. Santa Angela |
+| 1 | 2. The way to school | Bemo (main); becak in the rain; walk with Yenny | 3. Santa Angela |
 | 2 | 4. The announcement | Stay quiet (main); blurt out a worry; slip up to the roof, where Cici follows her | 5. Lights out |
 | 3 | End of 8. Pasar Baru | The big split into Storylines A to E | Each storyline rejoins at 11, 16 and the epilogue |
 | 4 | 11. The moon | School hall (main); at home around the shop radio | 12 |
@@ -566,7 +566,7 @@ These are period details to place in the scenery of each illustration: headlines
 | Scene | Detail in the background |
 | --- | --- |
 | 1. Toko Halim | *Pikiran Rakyat* on the stool, headline about the Five-Year Plan (Repelita I began in 1969); the painted-over Chinese characters on the shop sign |
-| 2. The bemo | Gedung Merdeka and the Savoy Homann through the bemo window; red-and-white flags left over from a national day |
+| 2. The way to school | Gedung Merdeka and the Savoy Homann through the bemo window; red-and-white flags left over from a national day |
 | 3. Santa Angela | Crucifix and a portrait of President Suharto above the blackboard; Dutch-era green shutters |
 | 4. The announcement | A small radio on a shelf; a wall calendar from a rice supplier |
 | 6. Braga | Hand-painted poster for The Rollies’ *Halo Bandung* record (1969) in a record-shop window; the Sumber Hidangan shopfront |
