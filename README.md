@@ -11,6 +11,7 @@ A choose-your-own-adventure story set in Bandung in 1969. Alin, fourteen, the fo
 | [`story/lampion-id-draft-1.md`](story/lampion-id-draft-1.md) | The first Indonesian draft, in the third person |
 | [`visual-bible.md`](visual-bible.md) | Style card, characters, places and the Midjourney prompts for the illustrations |
 | [`reader/`](reader/) | Act One as a phone-sized reader, in English and Indonesian |
+| [`prototype/`](prototype/) | Act One as a playable game, with the scale game, side paths, character cards and the epilogue letter. Its [README](prototype/README.md) says which files hold which words |
 
 ## Reading Act One
 
