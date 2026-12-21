@@ -124,6 +124,20 @@ window.LANTERNS = {
         -46,
         175,
         true
+       ],
+       "branch": [
+        [
+         "The driver was an old man in a faded singlet and a straw hat. “Santa Angela, Neng? Slow but sure.”",
+         "It was slow. But at the next corner he turned off Jalan Ahmad Yani into Jalan Gudang Utara, where no bemo could follow, and then on through Jalan Jawa, and suddenly the traffic was gone. “The bemo has to go the long way round,” he said, pleased with himself. “A becak goes where it likes.”"
+        ],
+        [
+         "Jalan Jawa was lined with old Dutch houses: white walls, deep verandas, red-tiled roofs, tall windows with their shutters half closed. Some had new names on the gate. Some looked as if nobody lived in them at all.",
+         "Alin wondered who had lived there before. Rich people, surely: Dutch officials and plantation men, families with a cook and a gardener and a driver of their own. Which children had played in those gardens? Did they ever think about Bandung now, wherever they had gone? Engkong had bought the shop’s scale from someone like that."
+        ],
+        [
+         "She sat up high on the cushioned seat with the city sliding past, and one coin’s worth of comfort felt like a small kind of freedom. People who lived in houses like those never had to count their coins, she thought. One day, when I’m successful, I’ll ride a becak anywhere I like and never count them either. Maybe I’ll even live behind one of those verandas.",
+         "The driver rang his bell at the gate of Santa Angela just as the first school bell sounded inside. Alin ran."
+        ]
        ]
       },
       {
@@ -139,6 +153,22 @@ window.LANTERNS = {
         -90,
         4,
         false
+       ],
+       "branch": [
+        [
+         "“Walk with me,” Yenny said. “It’s nicer than being folded up in a bemo.”",
+         "They walked west along Jalan Ahmad Yani, swinging their satchels, past the rice stalls and the tailors pulling up their shutters. Yenny talked the whole way, as she always did."
+        ],
+        [
+         "“I’m going to be a doctor,” she said, as if she were telling Alin the time. “Like my uncle in Jakarta. And I hope lots of our class become doctors too. Then we can run a hospital together, right here in Bandung. Everyone would come.”",
+         "“Who’d be in charge?”",
+         "“Me, obviously.” Yenny laughed. “And you? What will you be?”"
+        ],
+        [
+         "Alin opened her mouth, and nothing came out. “I don’t know yet.”",
+         "Yenny squeezed her hand. “Then we’ll find out together. And whatever it is, there’ll always be a bed for you in my hospital.”",
+         "They were late. Suster Fransiska looked at the two of them over her glasses as they slid into their seats, and said nothing, which was worse."
+        ]
        ]
       }
      ]
@@ -247,7 +277,22 @@ window.LANTERNS = {
        "label": "Ask, too loudly, “But who will help Mama with the books?”",
        "hint": "",
        "main": false,
-       "echo": "The words are out before she can stop them, and the whole table turns to look."
+       "echo": "The words are out before she can stop them, and the whole table turns to look.",
+       "branch": [
+        [
+         "Bun Bun stopped talking about ants. Cici’s smile wavered.",
+         "“Ah Hwa will help,” Mama said gently, after a moment. “We’ll all help.” Across the table, Ah Hwa simply nodded, the way she nodded at a list, as if she had already written it down."
+        ],
+        [
+         "Alin’s face burned. She gathered up the empty bowls and fled to the kitchen, where she scrubbed the rice pot far harder than it needed.",
+         "After a while Koko came in, took a cloth off the hook and began to dry beside her. He didn’t say anything. When the last bowl was done, he bumped her shoulder with his, just once, and went back out.",
+         "It was the most he had said to her all week."
+        ]
+       ],
+       "swap": [
+        "“Lin-Lin,” Cici whispered. “You were very quiet.”",
+        "“Lin-Lin,” Cici whispered. “You were very loud tonight.”"
+       ]
       },
       {
        "id": "o2",
@@ -255,7 +300,22 @@ window.LANTERNS = {
        "label": "Leave the table and go up to the roof",
        "hint": "",
        "main": false,
-       "echo": "Alin slips away up the stairs to the roof, where Cici’s flowers are."
+       "echo": "Alin slips away up the stairs to the roof, where Cici’s flowers are.",
+       "branch": [
+        [
+         "It was dark up on the roof, and it smelled of jasmine. Cici’s plants stood in their biscuit tins along the parapet like a row of small, patient listeners.",
+         "Alin sat down among them and told them everything: that she was proud and that she was frightened, that Leiden was too far, that she didn’t know who she would be without Cici to walk behind. The jasmine didn’t answer. It just kept smelling sweet, which helped more than she expected."
+        ],
+        [
+         "After a while the stairs creaked. Cici came up with two plates of rice and tempe, sat down beside her and handed her one.",
+         "“You don’t have to say anything,” Cici said.",
+         "So Alin didn’t. They ate in the dark, side by side, while the lights of Kiaracondong came on one by one."
+        ]
+       ],
+       "swap": [
+        "“Lin-Lin,” Cici whispered. “You were very quiet.”",
+        "“Lin-Lin,” Cici whispered. “Thank you for coming back down.”"
+       ]
       }
      ]
     }

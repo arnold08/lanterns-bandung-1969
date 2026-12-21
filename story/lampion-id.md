@@ -136,6 +136,102 @@ Tapi aku tidak bisa membayangkannya. Aku tidak bisa membayangkan kamar ini tanpa
 
 Cici tidak boleh meninggalkan Bandung dengan tangan kosong. Aku akan memberinya hadiah. Hadiah yang sungguhan. Sesuatu yang akan membuatnya teringat rumah setiap hari, bahkan di negeri yang kanal-kanalnya membeku.
 
+## Cabang Bab I
+
+Pilihan di luar jalur utama di Bab I. Masing-masing menggantikan sisa adegannya, lalu cerita kembali ke jalur utama.
+
+### Sesudah *2. Sekolah*: Becak
+
+*Becak*
+
+Aku naik, dan tukang becak mengayuh santai melewati bemo yang penuh sesak sambil membunyikan belnya.
+
+Tukang becaknya seorang bapak tua berkaus kutang pudar dan bertopi caping. “Ke Santa Angela, Neng? Pelan-pelan asal selamat.”
+
+Memang pelan. Tapi di persimpangan berikutnya ia membelok dari Jalan Ahmad Yani ke Jalan Gudang Utara, lewat jalan yang tidak bisa dilalui bemo, lalu menyusuri Jalan Jawa, dan tiba-tiba keramaian lenyap. “Bemo mah harus muter jauh,” katanya, bangga. “Becak bisa lewat mana saja.”
+
+* * *
+
+Di sepanjang Jalan Jawa berdiri rumah-rumah Belanda tua: tembok putih, beranda yang dalam, atap genteng merah, jendela-jendela tinggi dengan daun jendela setengah tertutup. Ada yang papan nama di pagarnya sudah berganti. Ada yang seperti tidak berpenghuni sama sekali.
+
+Aku bertanya-tanya siapa yang dulu tinggal di sana. Pasti orang-orang kaya: pejabat Belanda, tuan-tuan kebun, keluarga yang punya koki, tukang kebun, dan sopir sendiri. Anak-anak siapa yang dulu bermain di halaman itu? Apakah mereka masih teringat Bandung, di mana pun mereka sekarang? Engkong membeli timbangan toko kami dari orang seperti itu.
+
+* * *
+
+Aku duduk tinggi di jok yang empuk, kota bergeser pelan di kiri-kananku, dan kenyamanan seharga sekeping uang itu terasa seperti kebebasan kecil. Orang yang tinggal di rumah seperti itu tidak pernah perlu menghitung uang receh, pikirku. Suatu hari nanti, kalau aku sudah berhasil, aku akan naik becak ke mana saja aku suka, tanpa menghitung uang receh juga. Siapa tahu aku malah tinggal di balik salah satu beranda itu.
+
+Bapak itu membunyikan belnya di depan gerbang Santa Angela tepat ketika lonceng sekolah pertama berbunyi. Aku berlari masuk.
+
+Kembali ke *3. Santa Angela*.
+
+### Sesudah *2. Sekolah*: Jalan kaki bersama Yenny
+
+*Yenny*
+
+Aku berlari menghampirinya, dan Yenny langsung menggandeng tanganku.
+
+“Jalan sama aku, yuk,” kata Yenny. “Lebih enak daripada dilipat-lipat di bemo.”
+
+Kami berjalan ke barat menyusuri Jalan Ahmad Yani sambil mengayun-ayunkan tas, melewati warung nasi dan tukang jahit yang baru membuka pintu tokonya. Seperti biasa, Yenny bicara sepanjang jalan.
+
+* * *
+
+“Aku mau jadi dokter,” katanya, seolah-olah sedang memberi tahu jam berapa sekarang. “Kayak omku di Jakarta. Mudah-mudahan banyak anak di kelas kita yang jadi dokter juga. Nanti kita bikin rumah sakit sama-sama, di Bandung sini. Semua orang pasti datang.”
+
+“Siapa yang jadi kepalanya?”
+
+“Ya aku, dong.” Yenny tertawa. “Kalau kamu? Kamu mau jadi apa?”
+
+* * *
+
+Aku membuka mulut, tapi tidak ada yang keluar. “Belum tahu.”
+
+Yenny meremas tanganku. “Ya sudah, kita cari tahu sama-sama. Apa pun nanti jadinya, di rumah sakitku selalu ada tempat buat kamu.”
+
+Kami terlambat. Suster Fransiska memandangi kami berdua dari balik kacamatanya waktu kami menyelinap ke bangku, dan tidak berkata apa-apa. Itu lebih menakutkan.
+
+Kembali ke *3. Santa Angela*.
+
+### Sesudah *4. Meja Makan*: Bertanya terlalu keras
+
+*Bertanya, mungkin terlalu keras, “Terus siapa yang bantu Mama mengurus rumah?”*
+
+Kata-kata itu keluar sebelum sempat kutahan, dan seluruh meja menoleh kepadaku.
+
+Bun Bun berhenti bercerita tentang semut. Senyum Cici goyah.
+
+“Ci Hwa yang bantu,” kata Mama pelan, sesudah sejenak. “Kita semua bantu.” Di seberang meja, Ci Hwa hanya mengangguk, seperti caranya mengangguk pada daftar, seolah-olah semua itu sudah ia catat.
+
+* * *
+
+Mukaku panas. Kukumpulkan mangkuk-mangkuk kosong lalu aku kabur ke dapur, menggosok panci nasi jauh lebih keras daripada perlunya.
+
+Tidak lama kemudian Koko masuk, mengambil lap dari gantungan, dan mulai mengeringkan piring di sebelahku. Ia tidak bicara. Waktu mangkuk terakhir selesai, ia menyenggol bahuku dengan bahunya, sekali saja, lalu keluar lagi.
+
+Itu kalimat terpanjang yang ia ucapkan kepadaku minggu itu.
+
+Kembali ke *5. Lampu Padam*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-Lin,” bisik Cici. “Kamu keras sekali tadi.”
+
+### Sesudah *4. Meja Makan*: Atap
+
+*Meninggalkan meja dan naik ke atap*
+
+Aku menyelinap naik ke atap, ke tempat bunga-bunga Cici.
+
+Di atap gelap dan harum melati. Tanaman-tanaman Cici berdiri di kaleng-kaleng biskuit di sepanjang tembok pembatas, seperti sederet pendengar kecil yang sabar.
+
+Aku duduk di antara mereka dan menceritakan semuanya: bahwa aku bangga dan aku takut, bahwa Leiden terlalu jauh, bahwa aku tidak tahu aku akan jadi siapa kalau tidak ada Cici untuk kuikuti dari belakang. Melati-melati itu tidak menjawab. Mereka hanya terus harum, dan ternyata itu lebih menolong daripada yang kukira.
+
+* * *
+
+Tidak lama kemudian tangga berderit. Cici naik membawa dua piring nasi dan tempe, duduk di sebelahku, dan menyodorkan satu.
+
+“Kamu nggak usah ngomong apa-apa,” kata Cici.
+
+Jadi aku diam saja. Kami makan dalam gelap, berdampingan, sementara lampu-lampu Kiaracondong menyala satu per satu.
+
+Kembali ke *5. Lampu Padam*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-Lin,” bisik Cici. “Makasih, ya, sudah turun lagi.”
+
 ## Hadiah
 
 ### 6. Braga
@@ -456,7 +552,7 @@ Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah
 *Pilihan 1: Bagaimana aku pergi ke sekolah*
 
 - Bemo: *Aku masih naik bemo, terlipat seperti kertas lipat di antara orang-orang asing. Setiap kali, aku teringat tahun itu, waktu kami bertujuh masih di bawah satu atap, berdesakan tapi selalu ada tempat.*
-- Becak: *Aku masih teringat naik becak pagi itu, pelan dan mahal, melewati bemo yang penuh sesak. Suatu hari nanti, kalau aku sudah berhasil, aku mau naik becak ke mana saja aku suka, tanpa menghitung rupiah.*
+- Becak: *Aku masih teringat naik becak pagi itu menyusuri Jalan Jawa, melewati rumah-rumah Belanda besar tempat orang-orang kaya dulu tinggal. Suatu hari nanti, kalau aku sudah berhasil, aku mau naik becak ke mana saja aku suka, tanpa menghitung rupiah. Siapa tahu aku juga punya beranda sendiri.*
 - Jalan kaki bersama Yenny: *Kadang aku dan Yenny masih jalan kaki bersama, dan dia selalu datang kalau aku butuh teman. Apa pun yang terjadi, aku tahu sahabat-sahabatku akan selalu ada untukku, seperti Yenny pagi itu.*
 
 *Pilihan 2: Apa yang kulakukan di meja makan*
