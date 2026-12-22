@@ -1188,19 +1188,22 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Late that afternoon Alin took Bun Bun to Padasuka. She had a feeling everyone would be there, and they were. Mang Udjo had put a radio on the bench in the shelter, and at four o’clock it played the whole broadcast again: the crackle, the long silence, the voice."
-       ]
+       ],
+       "bg": "d11"
       },
       {
        "kind": "text",
        "paras": [
         "When it was over, nobody wanted to go home. One of the children shook a single note, softly, the way you might say something in church. Another answered it. Mang Udjo laughed and stood up with his hands raised, and before long the whole yard was making up a song for the moon, slow and high, with Bun Bun’s tiny angklung at the very top of it like a star. It had no words. It didn’t need any."
-       ]
+       ],
+       "bg": "d11"
       },
       {
        "kind": "text",
        "paras": [
         "That evening, on the back of the bamboo card, Alin wrote in pencil: 21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time."
-       ]
+       ],
+       "bg": "d11"
       }
      ],
      "E": [
@@ -3106,19 +3109,22 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Sore itu aku membawa Bun Bun ke Padasuka. Rasanya semua orang pasti ada di sana, dan memang benar. Mang Udjo menaruh radio di bangku di dalam saung, dan jam empat radio itu memutar seluruh siaran sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu."
-       ]
+       ],
+       "bg": "d11"
       },
       {
        "kind": "text",
        "paras": [
         "Sesudah selesai, tak ada yang mau pulang. Salah seorang anak menggoyang satu nada, pelan, seperti orang berbisik di gereja. Anak lain menjawabnya. Mang Udjo tertawa dan berdiri dengan tangan terangkat, dan tak lama kemudian seisi halaman sudah mengarang lagu untuk bulan, pelan dan tinggi, dengan angklung mungil Bun Bun di puncaknya seperti bintang. Lagu itu tidak ada kata-katanya. Memang tidak perlu."
-       ]
+       ],
+       "bg": "d11"
       },
       {
        "kind": "text",
        "paras": [
         "Malam itu, di balik kartu bambu, kutulis dengan pensil: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu."
-       ]
+       ],
+       "bg": "d11"
       }
      ],
      "E": [
@@ -4069,6 +4075,10 @@ window.BRANCHES = {
      "C": [
       5,
       "c11"
+     ],
+     "D": [
+      5,
+      "d11"
      ]
     }
    }
@@ -4294,6 +4304,10 @@ window.BRANCHES = {
      "C": [
       5,
       "c11"
+     ],
+     "D": [
+      5,
+      "d11"
      ]
     }
    }

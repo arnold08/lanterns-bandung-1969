@@ -41,7 +41,7 @@ CH={
   {"id":"home","key":"B","label":"Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga","hint":"","main":False,"echo":"Aku memegangi perut, dan Mama melirik kalender."}]}}}
 DONE={'braga','store','pasar','bike','veranda','hall','piggy'}
 ALTBG={9:'street',10:'title'}  # storylines B-E keep the old picture until theirs is made
-CODAPIC={'E':'e11','B':'b11','C':'c11'}  # scene 11 codas with their own picture
+CODAPIC={'E':'e11','B':'b11','C':'c11','D':'d11'}  # scene 11 codas with their own picture
 CODAFROM={'B':{'en':'At four o’clock she was in the darkroom','id':'Jam empat sore aku sudah di kamar gelap'}}  # picture starts at this page, not the coda's first
 OPEN12={'B':'b12','C':'c12','E':'e12'}
 PIGGY={'en':'carrying his clay piggy bank','id':'membawa celengan tanahnya'}

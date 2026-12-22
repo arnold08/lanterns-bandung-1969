@@ -619,6 +619,8 @@ Edit the first image only. Make the girl writing in the book look like the girl 
 
 #### Storyline D: the angklung
 
+**Angklung reference (all angklung storyline pictures).** Midjourney and Gemini keep drawing angklung wrong, so every angklung Gemini prompt below ends with a photo of a real angklung, used only for the shape. Keep that photo in the project files as `references/angklung-reference.jpg`, not in the repo; a freely licensed photo from Wikimedia Commons (search “angklung”) works well.
+
 **Storyline D, scene 9, The bamboo card.** Three small children shaking angklung at the bamboo stall; Alin holding the bamboo card; Mang Udjo cycling away.
 
 ```
@@ -629,10 +631,10 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 
 **In for now:** Arnold’s bamboo-stall picture is in the game for Storyline D, scene 9 (`img/d9-bamboo.jpg`; full copy in the project files as `references/d9-bamboo-stall.jpg`). Mang Udjo is seen only from behind, cycling away, which is right, since he is a real person. To fix in Gemini: the children’s instruments aren’t real angklung; Alin holds thin sticks, where the text has the brown-paper parcel of cloves in her arms and the bamboo card; there are bits of plastic litter on the road; and her face should match her portrait (her age is about right).
 
-Gemini pass: upload `references/d9-bamboo-stall.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
+Gemini pass: upload `references/d9-bamboo-stall.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then a photo of a real angklung, and write:
 
 ```
-Edit the first image only. Make the girl on the right look like the girl in the second image, with shoulder-length black hair and a white school blouse, a brown-paper parcel of cloves in the crook of one arm, holding up a thin, smooth slip of bamboo like a card and staring at it. Give each of the three small children a real Sundanese angklung: a small upright frame of two or three bamboo tubes of different lengths, held by the top of the frame in one hand and shaken with the other. Remove the bits of plastic litter on the road and leave dust and bamboo shavings. Keep everything else the same: the stacked bamboo, the stall, the man cycling away seen from behind, the light and the camera angle.
+Edit the first image only. Make the girl on the right look like the girl in the second image, with shoulder-length black hair and a white school blouse, a brown-paper parcel of cloves in the crook of one arm, holding up a thin, smooth slip of bamboo like a card and staring at it. Use the last image only to show what an angklung looks like. Give each of the three small children a real Sundanese angklung of that shape: a small upright frame of two or three bamboo tubes of different lengths, held by the top of the frame in one hand and shaken with the other. Remove the bits of plastic litter on the road and leave dust and bamboo shavings. Keep everything else the same: the stacked bamboo, the stall, the man cycling away seen from behind, the light and the camera angle.
 ```
 
 **Storyline D, scene 10, One note.** The yard in Padasuka: the row of children with angklung, Bun Bun shaking his note with his eyes squeezed shut, Alin waiting for hers.
@@ -645,10 +647,10 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 
 **In for now:** Arnold’s yard picture is in the game for Storyline D, scene 10 (`img/d10-yard.jpg`; full copy in the project files as `references/d10-one-note.jpg`). It fits the text closely: Bun Bun shaking his note with his eyes squeezed shut, Alin waiting for hers, and Mang Udjo seen only from behind, which must stay that way. To fix in Gemini: each angklung has a row of many thin sticks, where each should be a small frame of two or three upright bamboo tubes that plays a single note; Alin looks a little young and should match her portrait; Bun Bun is close, but should be rounder in the face like his portrait.
 
-Gemini pass: upload `references/d10-one-note.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Bun Bun’s (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), and write:
+Gemini pass: upload `references/d10-one-note.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Bun Bun’s (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), then a photo of a real angklung, and write:
 
 ```
-Edit the first image only. Make the girl sitting in front look like the girl in the second image, aged thirteen, with shoulder-length black hair, holding her angklung still and waiting for her turn. Make the boy beside her look like the boy in the third image, a round-faced boy of eight, shaking his angklung with his eyes squeezed shut. Make every angklung in the picture a real Sundanese angklung: a small upright bamboo frame holding two or three hollow bamboo tubes of different lengths, each playing a single note, held by the top of the frame. Keep the man in the foreground exactly as he is, seen only from behind, with no face showing. Keep everything else the same: the woven mats, the yard, the bamboo stacked under the roof, the other children, the light and the camera angle.
+Edit the first image only. Make the girl sitting in front look like the girl in the second image, aged thirteen, with shoulder-length black hair, holding her angklung still and waiting for her turn. Make the boy beside her look like the boy in the third image, a round-faced boy of eight, shaking his angklung with his eyes squeezed shut. Use the last image only to show what an angklung looks like: make every angklung in the picture that shape, a small upright bamboo frame holding two or three hollow bamboo tubes of different lengths, each playing a single note, held by the top of the frame. Keep the man in the foreground exactly as he is, seen only from behind, with no face showing. Keep everything else the same: the woven mats, the yard, the bamboo stacked under the roof, the other children, the light and the camera angle.
 ```
 
 **Storyline D, scene 11, four o’clock.** The broadcast over, the children making up a song for the moon, Bun Bun’s note at the very top.
@@ -658,6 +660,14 @@ a bamboo shelter in a village yard at the edge of Bandung, 1969, late afternoon 
 ```
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png`
+
+**In for now:** Arnold’s shelter picture is in the game for Storyline D, scene 11, from the coda’s first page (“Late that afternoon Alin took Bun Bun to Padasuka”), school or home (`img/d11-shelter.jpg`; full copy in the project files as `references/d11-four-oclock.jpg`). To fix in Gemini: Alin looks like an adult; there are two radios where the text has one on the bench; there are round gourd rattles on sticks that don’t belong; and the angklung are wrong again.
+
+Gemini pass: upload `references/d11-four-oclock.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Bun Bun’s (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), then a photo of a real angklung, and write:
+
+```
+Edit the first image only. Make the girl in front look like the girl in the second image, aged thirteen, with shoulder-length black hair and a simple cotton dress, holding an angklung and smiling at the boy. Make the boy holding his angklung up high look like the boy in the third image, a round-faced boy of eight. Use the last image only to show what an angklung looks like: make every instrument in the picture that shape, a small upright bamboo frame holding two or three hollow bamboo tubes of different lengths, held by the top of the frame and shaken. Remove the round gourd rattles on sticks. Keep only one radio on the bench, the old one on the left, and remove the second one. Keep everything else the same: the bamboo shelter, the woven mats, the children sitting in a circle, the rice fields behind, the light and the camera angle.
+```
 
 **Storyline D, scene 12, Manuk Dadali.** 17 Agustus: Alin marching in the third row, glaring at Bun Bun on the kerb, who is humming and saluting with Cici beside him.
 
