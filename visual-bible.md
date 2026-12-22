@@ -256,6 +256,42 @@ a small plain kitchen at the back of a shophouse in Bandung, 1969, evening, a si
 
 **Scene 4, up to the roof:** the roof picture already in the prototype (`roof.jpg`) works here and is switched on now: Cici's flowers, the washing line and the hills at dusk.
 
+### Act 1 polish with Gemini
+
+Gemini keeps faces much closer to the portraits than Midjourney's `--edit`, so these passes bring the Act One pictures in line with the cast. For each one, save the base picture and the portraits from their links, upload them in the order given, and paste the prompt. If a pass changes too much at once, split it into two rounds on the result. Check the picture comes back tall (6:13) before sending it over.
+
+Portraits: Alin https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png · Cici https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png · Mama https://cdn.midjourney.com/53c1772b-58e1-4251-9599-111eef8e7183/0_0.png · Papa https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png · Koko https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png · Ci Hwa https://cdn.midjourney.com/5e355a96-4cba-4de5-b3f3-1582a92e0073/0_0.png · Bun Bun https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png · Yenny https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png · Bu Imas https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png · Suster Fransiska https://cdn.midjourney.com/38b07d96-bd9c-4663-866f-93ceb49fa148/0_0.png
+
+**1. Scene 4, the announcement (two rounds).** Base: https://cdn.midjourney.com/32cfbe6b-72e8-475c-9590-1c010e70191f/0_3.png
+
+Round 1, upload: base, Alin, Cici, Mama, Papa.
+
+> Edit the first image only. Keep the room, the window with the mountain at sunset, the hanging lamp, the table, the food and the warm evening light exactly as they are. Change the people: the girl in the foreground on the left is image 2 (Alin, 14, shoulder-length black hair worn loose, smiling along but her eyes quiet and far away). The young woman across the table, speaking, is image 3 (Cici, 22, floral cotton blouse). At the far left, replace the two young people in glasses with a mother in her mid-forties, image 4 (Mama), smiling and hugging Cici, and a father in his early fifties, image 5 (Papa), thin metal-rimmed glasses, smiling proudly with shining eyes. Remove the blurred extra diners in the foreground; the table edge and plates can fill that space. Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
+
+Round 2, upload: the round 1 result, Koko, Ci Hwa, Bun Bun.
+
+> Edit the first image only and keep everything exactly as it is except three faces: the lean young man is image 2 (Koko, 18, quiet, listening), the laughing girl is image 3 (Ci Hwa, the middle sister, pale yellow blouse), the small boy is image 4 (Bun Bun, the youngest, cheering). Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
+
+**2. Scene 3, Santa Angela.** Upload: base https://cdn.midjourney.com/22499a50-dcb2-4c5a-af0b-68064387633a/0_0.png, Yenny, Suster Fransiska.
+
+> Edit the first image only. Keep the classroom, the green shutters, the blackboard, the desks, the open exercise book and pen in the foreground, and the light exactly as they are. Change only two people: the girl smiling back over her shoulder from the next desk is image 2 (Yenny, 14, Chinese-Indonesian, two loose plaits tied with white ribbon bows, white short-sleeved school blouse, quick confident smile). The nun sitting by the blackboard is image 3 (Suster Fransiska, white tropical habit, round wire-rimmed glasses). Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
+
+**3. Scene 1, Toko Halim.** Upload: base https://cdn.midjourney.com/a0526959-f1b3-4c79-9839-e9f0d8e24b13/0_1.png, Alin, Bu Imas.
+
+> Edit the first image only. Keep the shop, the brass scale, the mung beans, the sacks, the shelves, the open door and the morning light exactly as they are. Change only two people: the girl behind the counter setting the weight is image 2 (Alin, a slight 14-year-old Chinese-Indonesian girl, shoulder-length black hair tucked behind her ears, white school blouse under a cotton apron, a quiet pleased smile). The woman watching and laughing is image 3 (Bu Imas, Sundanese, in her fifties, batik sarong and faded kebaya). Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
+
+**4. The bemo.** Upload: base https://cdn.midjourney.com/70066545-d2a0-41d1-9272-6c5f889eeef2/0_2.png, Alin.
+
+> Edit the first image only. Keep the bemo, the passengers, the salted fish, the comic, the becak and the white building outside exactly as they are. Change only the girl in the middle to image 2 (Alin, a slight 14-year-old Chinese-Indonesian girl, shoulder-length black hair worn loose, white school blouse, satchel on her knees, looking out of the back). Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
+
+**5. Scene 5, lights out.** Upload: base https://cdn.midjourney.com/03a0ae47-682f-4533-8e32-9e06c40eb456/0_1.png, Alin, Cici, Ci Hwa.
+
+> Edit the first image only. Keep the room, the candle on the biscuit tin, the postcards on the wall and the soft night light exactly as they are. Remove the large bare feet at the bottom of the picture and fill that space with the end of the mattress and the folded blanket. Make the girl closest to the camera, awake and thoughtful, image 2 (Alin); the young woman on the next mattress image 3 (Cici); and the sister asleep on the low bed beyond them image 4 (Ci Hwa). Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
+
+**6. Small touch-ups.**
+- *The kitchen:* upload the current kitchen picture (`references/pick-loud-gemini.jpg`) and Koko. "Edit the first image only and keep everything exactly as it is except the young man drying the bowl: make him image 2 (Koko), a lean, quiet 18-year-old, glancing at his sister kindly."
+- *Walking with Yenny:* upload https://cdn.midjourney.com/af7245b6-1cae-4f2b-b45c-75560fc1673b/0_3.png and Alin. "Edit the first image only and keep everything exactly as it is except the quiet girl walking behind: make her image 2 (Alin), 14, shoulder-length black hair worn loose, a small smile."
+
 ### Act 2 scenes
 
 Drafts for scenes 6 to 12, following the same recipe as Act 1: say where the camera is, put one person close to the reader, and keep a few layers behind. Generate each picture with its prompt, then put the faces in with `--edit`, scene first and then portraits. None of these has been generated yet. Until they are, the Act Two screens in the prototype reuse Act 1 pictures marked "Picture to come".
