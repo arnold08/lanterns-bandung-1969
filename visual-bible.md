@@ -282,7 +282,7 @@ Round 2, upload: the round 1 result, Koko, Ci Hwa, Bun Bun.
 
 **Done:** the shop with Alin and Bu Imas matching their portraits is in the game (saved as `references/scene1-gemini.jpg`).
 
-**Done (touched up):** Arnold fixed Alin pressing a brass weight into the beans; she now trickles mung beans into the scale pan (saved as `references/scene1-gemini.jpg`).
+**Done (touched up):** Arnold fixed Alin pressing a brass weight into the beans; she now trickles mung beans into the scale pan, with the brass weights on the other plate (saved as `references/scene1-gemini.jpg`).
 
 **3. Scene 1, Toko Halim.** Upload: base https://cdn.midjourney.com/a0526959-f1b3-4c79-9839-e9f0d8e24b13/0_1.png, Alin, Bu Imas.
 
