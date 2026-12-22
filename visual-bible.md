@@ -280,6 +280,8 @@ Round 2, upload: the round 1 result, Koko, Ci Hwa, Bun Bun.
 
 > Edit the first image only. Keep the classroom, the green shutters, the blackboard, the desks, the open exercise book and pen in the foreground, and the light exactly as they are. Change only two people: the girl smiling back over her shoulder from the next desk is image 2 (Yenny, 14, Chinese-Indonesian, two loose plaits tied with white ribbon bows, white short-sleeved school blouse, quick confident smile). The nun sitting by the blackboard is image 3 (Suster Fransiska, white tropical habit, round wire-rimmed glasses). Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
 
+**Done:** the shop with Alin and Bu Imas matching their portraits is in the game (saved as `references/scene1-gemini.jpg`).
+
 **3. Scene 1, Toko Halim.** Upload: base https://cdn.midjourney.com/a0526959-f1b3-4c79-9839-e9f0d8e24b13/0_1.png, Alin, Bu Imas.
 
 > Edit the first image only. Keep the shop, the brass scale, the mung beans, the sacks, the shelves, the open door and the morning light exactly as they are. Change only two people: the girl behind the counter setting the weight is image 2 (Alin, a slight 14-year-old Chinese-Indonesian girl, shoulder-length black hair tucked behind her ears, white school blouse under a cotton apron, a quiet pleased smile). The woman watching and laughing is image 3 (Bu Imas, Sundanese, in her fifties, batik sarong and faded kebaya). Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
