@@ -609,6 +609,14 @@ inside a dry-goods shop in Bandung, 1969, a busy Saturday morning, sunlight from
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png`
 
+**In for now:** Arnold’s Bu Bos picture is in the game for Storyline C, scene 12 (`img/c12-bubos.jpg`; full copy in the project files as `references/c12-bu-bos.jpg`), from the start of the scene until Bun Bun comes in with the piggy bank. To fix in Gemini: Alin has a ponytail and looks a little too old; the hanging strips of shiny plastic sachets are too modern for 1969; Koko is close to his portrait but should look like him; Bun Bun looks about ten and thin-faced, where his portrait is a round-faced eight-year-old with a gap-toothed grin. The woman at the left can be Bu Imas, since the text has Koko undercharging her.
+
+Gemini pass: upload `references/c12-bu-bos.jpg` first, then the portraits of Alin (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), Koko (https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png), Bun Bun (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png) and Bu Imas (https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png), and write:
+
+```
+Edit the first image only. Make the girl writing in the book look like the girl in the second image, aged thirteen, with shoulder-length black hair worn loose, not in a ponytail, busy and sure of herself. Make the young man fixing the radio look like the young man in the third image. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight with a gap-toothed grin. Make the woman at the left look like the woman in the fifth image. Replace the hanging strips of shiny plastic sachets with brown paper packets tied with string, tins and glass jars. Keep everything else the same: the brass scale, the open buckets of beans, the shelves, the light and the camera angle.
+```
+
 #### Storyline D: the angklung
 
 **Storyline D, scene 9, The bamboo card.** Three small children shaking angklung at the bamboo stall; Alin holding the bamboo card; Mang Udjo cycling away.
