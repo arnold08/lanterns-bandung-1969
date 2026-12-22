@@ -543,6 +543,14 @@ the kerb of a wide street in Bandung on 17 August 1969, red-and-white flags on e
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png`
 
+**In for now:** Arnold’s kerb picture is in the game for Storyline B, scene 12 (`img/b12-kerb.jpg`; full copy in the project files as `references/b12-kerb.jpg`), from the start of the scene until Bun Bun comes in with the piggy bank. To fix in Gemini: Alin looks like an adult, isn’t in her school uniform (she has just marched) and holds a 35mm camera instead of the Agfa box camera; Cici has a curled, set hairdo where her portrait has straight, shoulder-length hair. Bun Bun is close to his portrait, but he should be a little rounder in the face.
+
+Gemini pass: upload `references/b12-kerb.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), Cici’s (https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png) and Bun Bun’s (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), and write:
+
+```
+Edit the first image only. Make the girl in the right foreground look like the girl in the second image, aged thirteen, in a white school blouse and a dark pleated school skirt, looking down into an old black box camera held at her waist, an Agfa box camera, not a 35mm camera. Make the young woman with the paper flag look like the woman in the third image, with straight, shoulder-length black hair. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight, solemn as a general. Keep everything else the same: the kerb, the flags and bunting, Gedung Sate and the school procession behind, the morning light and the camera angle.
+```
+
 #### Storyline C: the bakery
 
 **Storyline C, scene 9, Rasa.** Bu Wati tips sugared almonds into the brass scale; Alin tells her the price to the sen.
