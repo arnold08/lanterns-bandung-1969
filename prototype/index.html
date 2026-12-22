@@ -147,7 +147,7 @@ const BG={shop:['img/scene1.jpg','lift'],street:['img/street.jpg',''],hill:['img
 const PINS={bemo:[31,52,3.8,''],becak:[8,50,6,'l'],walk:[70,53,3.3,'']};
 const KEY='lanterns-proto-v2';
 // Each scene opens on its picture alone; the pin question's narration gets its own page before the pins.
-for(const L in STORY)for(const sc of STORY[L].scenes){const i=sc.pages.findIndex(p=>p.kind==='pins');if(i>=0)sc.pages.splice(i,0,{kind:'text',paras:[sc.pages[i].text]});sc.pages.unshift({kind:'cover'})}
+for(const L in STORY)for(const sc of STORY[L].scenes){const i=sc.pages.findIndex(p=>p.kind==='pins');if(i>=0)sc.pages.splice(i,0,{kind:'text',paras:[sc.pages[i].text]});sc.pages.unshift({kind:'cover'});for(const k in sc.alt||{})sc.alt[k].unshift({kind:'cover'})}
 function migrate(){try{const o=JSON.parse(localStorage.getItem('lanterns-proto-v1'));if(!o)return null;o.p=(o.p|0)+1+(o.s===1&&o.p>=1?1:0);return o}catch(e){return null}}
 const app=document.getElementById('app');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -163,17 +163,20 @@ function cast(text){const ks=present(text).slice(0,4);
 function marked(t){let h=esc(t);NOTES[S.lang].forEach(([kw],i)=>{const e=esc(kw);if(h.includes(e))h=h.replace(e,`<button class="note${S.notes.includes(i)?' got':''}" data-n="${i}">${e}</button>`)});return h}
 function nav(nextLabel,canBack){return `<div class="row"><button class="back" id="prev" ${canBack?'':'disabled'} aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="btn" id="next">${esc(nextLabel)}</button></div>`}
 function meta(sc){return `<div class="meta"><span>${esc(sc.eyebrow)}</span><span>${S.p+1} / ${P(S.s).length}</span></div>`}
-// A scene's pages as played: an off-path pick with a branch replaces the rest of its scene with the branch.
-function P(s){const sc=D().scenes[s],bp=BP[s],id=bp&&(S.pid||{})[bp],br=id&&BRANCHES[S.lang][bp][id];if(!br)return sc.pages;const c=sc.pages.findIndex(p=>p.opts);return sc.pages.slice(0,c+1).concat(br.pages.map(paras=>({kind:'text',paras,br:id})))}
+// A scene's pages as played. The storyline picked at branch point 3 can give a scene its own pages ("alt"),
+// and an off-path pick with a branch replaces the rest of its scene with the branch (or the branch's version for that storyline).
+function P(s){const sc=D().scenes[s],st=(S.pid||{}).bp3,base=(sc.alt&&sc.alt[st])||sc.pages,bp=BP[s],id=bp&&(S.pid||{})[bp],B=bp&&BRANCHES[S.lang][bp],br=id&&B&&B[id];if(!br)return base;const c=base.findIndex(p=>p.opts);return base.slice(0,c+1).concat(((br.alt&&br.alt[st])||br.pages).map(paras=>({kind:'text',paras,br:id})))}
 // A branch can change one line later on, such as Cici's first whisper in scene 5.
 function swap(t){const B=BRANCHES[S.lang];for(const bp in B){const b=B[bp][(S.pid||{})[bp]];if(b&&b.swap&&b.swap[0]===t)return b.swap[1]}return t}
 
+// A scene as played: a storyline can give it its own name ("altInfo").
+function SC(s){const sc=D().scenes[s],st=(S.pid||{}).bp3;return sc.altInfo&&sc.altInfo[st]?Object.assign({},sc,sc.altInfo[st]):sc}
 function render(){
   document.documentElement.lang=S.lang;
   app.style.setProperty('--fs',S.big?'20px':'17px');
   if(S.view==='title')return renderTitle();
   if(S.view==='end')return renderEnd();
-  const sc=D().scenes[S.s], pg=P(S.s)[S.p];
+  const sc=SC(S.s), pg=P(S.s)[S.p];
   let h='', bgk=sc.bg;
   if(S.echo&&S.echo.bg)bgk=S.echo.bg;else if(pg&&pg.br==='o2')bgk='roof';
   h+=bg(bgk,pg.kind==='cover'&&!S.echo);
@@ -268,10 +271,11 @@ function next(){
 }
 function advance(){if(S.p<P(S.s).length-1)S.p++;else if(S.s<D().scenes.length-1){S.s++;S.p=0}else S.view='end';go()}
 function prev(){if(S.echo)return;if(S.p>0)S.p--;else if(S.s>0){S.s--;S.p=P(S.s).length-1}go()}
-// Act One holds the first two of the story's six choices: bp1 (getting to school) and bp2 (at the table).
-const BP={1:'bp1',3:'bp2'};
+// Acts One and Two hold the first four of the story's six choices: bp1 (getting to school), bp2 (at the table),
+// bp3 (what catches Alin's eye at Pasar Baru, which picks the storyline) and bp4 (where she hears the moon landing).
+const BP={1:'bp1',3:'bp2',7:'bp3',10:'bp4'};
 function choose(id){const pg=P(S.s)[S.p],o=pg.opts.find(x=>x.id===id);if(BP[S.s]){S.pid=S.pid||{};S.pid[BP[S.s]]=id}
-  S.picks['s'+S.s]=o.label+(o.hint&&S.s===1?' · '+o.hint:'');S.echo={text:o.echo,main:o.main||!!(BP[S.s]&&BRANCHES[S.lang][BP[S.s]][id]),bg:(S.s===3&&id==='o2')?'roof':null};go()}
+  S.picks['s'+S.s]=o.label+(o.hint&&S.s===1?' · '+o.hint:'');S.echo={text:o.echo,main:o.main||o.written||!!(BP[S.s]&&BRANCHES[S.lang][BP[S.s]]&&BRANCHES[S.lang][BP[S.s]][id]),bg:(S.s===3&&id==='o2')?'roof':null};go()}
 function weigh(kind){if(S.scaleDone||!S.scaleStep)return;const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
   if(kind==='scoop')S.grams+=r(85,130);else if(kind==='more')S.grams+=r(4,14);else S.grams=Math.max(0,S.grams-r(4,14));go()}
 function pas(){S.tries++;if(Math.abs(S.grams-500)<=5){S.scaleDone=1;go();toast('Pas!')}else{go();document.getElementById('sp').textContent=U().scaleTry+' '+scaleLine()}}
@@ -287,7 +291,7 @@ app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return
     wdone:()=>{if(wsum()===500){S.scaleStep=1;go()}},scoop:()=>weigh('scoop'),more:()=>weigh('more'),less:()=>weigh('less')}[id]||(()=>{}))()});
 addEventListener('keydown',e=>{if(app.querySelector('.sheet')){if(e.key==='Escape')app.querySelector('.sheet').remove();return}
   if(S.view!=='play')return;if(e.key==='ArrowRight'){const n=document.getElementById('next');if(n)n.click()}else if(e.key==='ArrowLeft'){const p=document.getElementById('prev');if(p&&!p.disabled)p.click()}
-  else if(/^[abc]$/i.test(e.key)){const o=app.querySelector(`[data-o] .key`)&&[...app.querySelectorAll('[data-o]')].find(x=>x.querySelector('.key').textContent===e.key.toUpperCase());if(o)o.click()}});
+  else if(/^[a-e]$/i.test(e.key)){const o=app.querySelector(`[data-o] .key`)&&[...app.querySelectorAll('[data-o]')].find(x=>x.querySelector('.key').textContent===e.key.toUpperCase());if(o)o.click()}});
 function start(d){let s=d&&d.view?d:null;if(!s){try{s=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(!s)s=migrate()}S=Object.assign(fresh(),s||{});S.seen=[...new Set([...(S.seen||['alin']),...(S.met||[])])];if(S.view==='play'&&!D().scenes[S.s])S=fresh(S.lang);render()}
 window.claude?.hot?.snapshot?.(()=>S);
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});

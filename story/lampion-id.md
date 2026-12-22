@@ -399,7 +399,7 @@ Akhirnya, uangnya cukup.
 
 ## Cabang Hadiah
 
-Pilihan 4 sekarang ada di awal adegan 11. Pilihan di luar jalur utama menggantikan sisa adegannya. Alur E berpisah dari jalur utama di Pilihan 3 dan punya adegan-adegan Hadiah sendiri.
+Pilihan 4 sekarang ada di awal adegan 11. Pilihan di luar jalur utama menggantikan sisa adegannya. Cerita E berpisah dari jalur utama di Pilihan 3 dan punya adegan-adegan Hadiah sendiri.
 
 ### Pilihan 4: Di rumah waktu pendaratan di bulan
 
@@ -427,7 +427,7 @@ Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu.
 
 Kembali ke *12. Celengan Bun Bun*.
 
-### Alur E: Apotek (Hadiah)
+### Cerita E: Apotek (Hadiah)
 
 *Apotek di sebelah pasar, tempat seorang apoteker dengan sabar menjelaskan resep kepada seorang nenek*
 
