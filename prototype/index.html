@@ -22,7 +22,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @keyframes fadein{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}@keyframes late{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.bg.fadein,.card.late{animation:none}}
 .lift{transform:scale(1.22);transform-origin:50% 100%}
-.lift2{transform:scale(1.15);transform-origin:50% 100%}
+.lift2{transform:scale(1.15);transform-origin:50% 100%}.lift4{transform:scale(1.15);transform-origin:10% 100%}
 .lift3{transform:scale(1.3);transform-origin:50% 100%}
 .night{filter:brightness(.38) saturate(.6) hue-rotate(-15deg)}
 .dusk{filter:brightness(.72) saturate(.9) sepia(.15)}
@@ -145,7 +145,7 @@ h2{font-size:20px;line-height:1.25;margin:0}
 const CAST={cici:/\bCici\b|Maggie/,hwa:/Ah Hwa|Ci Hwa/,koko:/\bKoko\b|Ko Awan/,bun:/Bun Bun/,mama:/\bMama\b/,papa:/\bPapa\b/,yenny:/Yenny/,imas:/Bu Imas/,fransiska:/Fransiska/};
 const ORDER=['alin','cici','hwa','koko','bun','mama','papa','imas','yenny','fransiska'];
 const who=k=>PEOPLE[k][S.lang];
-const BG={shop:['img/scene1.jpg','lift'],street:['img/street.jpg',''],hill:['img/scene3.jpg','lift'],dusk:['img/scene4.jpg','lift2'],night:['img/scene5.jpg','lift3'],roof:['img/roof.jpg','dusk'],bemo:['img/pick-bemo.jpg',''],becak:['img/pick-becak.jpg',''],walk:['img/pick-walk.jpg',''],congrats:['img/pick-congrats.jpg',''],loud:['img/pick-loud.jpg',''],title:['img/title.jpg',''],leiden:['img/leiden.jpg','']};
+const BG={shop:['img/scene1.jpg','lift'],street:['img/street.jpg',''],hill:['img/scene3.jpg','lift'],dusk:['img/scene4.jpg','lift4'],night:['img/scene5.jpg','lift3'],roof:['img/roof.jpg','dusk'],bemo:['img/pick-bemo.jpg',''],becak:['img/pick-becak.jpg',''],walk:['img/pick-walk.jpg',''],congrats:['img/pick-congrats.jpg',''],loud:['img/pick-loud.jpg',''],title:['img/title.jpg',''],leiden:['img/leiden.jpg','']};
 // Act One's choices each get their own picture once picked, which stays until the next scene.
 // PICK maps scene -> option -> picture; HAVE lists the pictures that exist so far (the rest keep the scene's own picture).
 const PICK={1:{bemo:'bemo',becak:'becak',walk:'walk'},3:{o0:'congrats',o1:'loud',o2:'roof'}};

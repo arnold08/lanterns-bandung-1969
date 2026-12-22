@@ -262,6 +262,8 @@ Gemini keeps faces much closer to the portraits than Midjourney's `--edit`, so t
 
 Portraits: Alin https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png · Cici https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png · Mama https://cdn.midjourney.com/53c1772b-58e1-4251-9599-111eef8e7183/0_0.png · Papa https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png · Koko https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png · Ci Hwa https://cdn.midjourney.com/5e355a96-4cba-4de5-b3f3-1582a92e0073/0_0.png · Bun Bun https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png · Yenny https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png · Bu Imas https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png · Suster Fransiska https://cdn.midjourney.com/38b07d96-bd9c-4663-866f-93ceb49fa148/0_0.png
 
+**Done (round 1):** the new dinner picture is in the game (saved as `references/scene4-gemini.jpg`): Mama and Papa at the far left, Alin in front, Cici across the table, no blurred diners. Round 2 (Koko, Ci Hwa, Bun Bun) is still to do.
+
 **1. Scene 4, the announcement (two rounds).** Base: https://cdn.midjourney.com/32cfbe6b-72e8-475c-9590-1c010e70191f/0_3.png
 
 Round 1, upload: base, Alin, Cici, Mama, Papa.
