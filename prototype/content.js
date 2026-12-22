@@ -682,8 +682,8 @@ window.STORY = {
      "B": {
       "eyebrow": "Scene 9 of 17 · Seni Abadi",
       "title": "Scene 9: Seni Abadi",
-      "slot": "Scene 9: Seni Abadi",
-      "bg": "street"
+      "slot": null,
+      "bg": "b9"
      },
      "C": {
       "eyebrow": "Scene 9 of 17 · Rasa",
@@ -2541,8 +2541,8 @@ window.STORY = {
      "B": {
       "eyebrow": "Adegan 9 dari 17 · Seni Abadi",
       "title": "Adegan 9: Seni Abadi",
-      "slot": "Adegan 9: Seni Abadi",
-      "bg": "street"
+      "slot": null,
+      "bg": "b9"
      },
      "C": {
       "eyebrow": "Adegan 9 dari 17 · Rasa",

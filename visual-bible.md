@@ -495,6 +495,14 @@ the display window of an old photo studio on the corner of Jalan Merdeka in Band
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
 
+**In for now:** Arnold’s studio-window picture is in the game for Storyline B, scene 9 (`img/b9-seni-abadi.jpg`; full copy in the project files as `references/b9-seni-abadi.jpg`). Alin looks about seventeen, and three things across the street are too modern for 1969, so this is to be redone in Gemini.
+
+Gemini pass: upload `references/b9-seni-abadi.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
+
+```
+Edit the first image only. Make the girl at the window look like the girl in the second image, aged thirteen, small and slight, with shoulder-length black hair and a white school blouse, gazing at the family photographs in the window. Across the street, remove the air conditioner under the upstairs window and leave plain wall with a wooden shutter; replace the red and yellow banner on the right with a faded hand-painted wooden shop sign; and take the helmet off the man on the motorcycle, giving him short black hair. Keep everything else the same: the framed photographs, the velvet cloth, the cream Mercedes, the building, the light and the camera angle.
+```
+
 **Storyline B, scene 10, The darkroom.** Under the red bulb, a bride’s face coming up in the tray; Alin forgetting to breathe.
 
 ```
