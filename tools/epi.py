@@ -1,0 +1,67 @@
+# Epilogue reflections: one line per option at each choice point, in older Alin's voice.
+EPILOGUE_REFLECTIONS = {
+ "en": {
+  "intro": "That night, Alin sat at the table above the shop and wrote back. She had promised to write back faster.",
+  "open": "Ci, I’m seventeen now. Some days I still feel fourteen, but not as often. I’ve been thinking about 1969.",
+  "close": "The jasmine has reached the end of the wall. Come home and see it. Lin-Lin.",
+  "choices": {
+   "bp1": {"title": "How Alin got to school",
+    "bemo": "I still take the bemo, folded up like paper between strangers. Every time, it takes me back to that year, when all seven of us were still under one roof, squeezed in together and never short of room.",
+    "becak": "I still think about that becak ride down Jalan Jawa, past the big Dutch houses where the rich people used to live. One day, when I’ve made something of myself, I’ll ride a becak anywhere I like and never count the rupiah. Maybe I’ll even have a veranda of my own.",
+    "walk": "Yenny and I still walk together some mornings, and she always turns up when I need company. Whatever happens, I know my best friends will be there for me, just as she was that morning."},
+   "bp2": {"title": "What Alin did at the table",
+    "o0": "I said congratulations that night and kept the quiet to myself. I know now I could have told you I was sad and proud at the same time. You’d have understood. You always did.",
+    "o1": "I still remember asking, far too loudly, who would help Mama run the house. I wasn’t really asking about the house. I was asking who would stay with me. I can say that now.",
+    "o2": "I’m sorry I left the table and went up to the roof. I’m older now, and better at staying in the room when something hurts. But I think the jasmine heard everything I couldn’t say."},
+   "bp3": {"title": "What caught Alin’s eye outside Pasar Baru",
+    "A": "I never stopped drawing after that day at Pasar Baru. Mang Ujang still teases me about his portrait. I didn’t know then that a pencil could turn into a plan, but it did: the folder for ITB is on the table as I write.",
+    "B": "I still think about the family portraits in that studio window. A photograph doesn’t keep people still. It just helps you remember how they stood together.",
+    "C": "Working behind the counter at Rasa taught me sums Papa’s scale never did. It also taught me I’m braver with a tray in my hands than without one.",
+    "D": "When I hear angklung, I still stop walking. One bamboo on its own sounds thin. Only together do they make a song. Our family is like that too.",
+    "E": "I still go into the apotek by the market just to watch. Somebody has to explain things patiently to people who are frightened. I think I’d like that somebody to be me. Yenny is still set on being a doctor, and she keeps saying that when she opens her hospital here in Bandung, I’ll run the apotek. Sometimes I wonder if we really will. I hope so."},
+   "bp4": {"title": "Where Alin heard the moon landing",
+    "hall": "I heard the moon landing in the school hall, squashed between Yenny and the window. A man so far away, and all of us holding our breath together. I still think about it.",
+    "home": "I’m still a little ashamed that I pretended to be sick for the moon landing. Then again, I heard it with half the street around the shop radio, and Mama pretended not to know. Some secrets belong to everyone."},
+   "bp5": {"title": "What Alin did with her money and her idea",
+    "sketchbook": "Every time I see the sketchbook under your arm, I’m glad I made it myself and spent the money on all of us. The best gifts take longer than shopping.",
+    "diary": "In the end I bought you the tulip diary from Braga. I used to wonder if that was the easy way out. Now I hope you write in it every day, because then it was the right gift after all.",
+    "hug": "I gave the money to Mama for the shop and gave you only a hug. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you."},
+   "bp6": {"title": "Alin’s last words to Cici",
+    "write": "You wrote first, just as I asked. And here I am writing back the same night, just as I promised.",
+    "canals": "You never did fall into a canal. I check every letter, just in case. I’m glad I said something silly at the station. A joke is easier to remember than a goodbye.",
+    "run": "I didn’t say anything at the station. I just ran until the platform ran out. I have the words for it now: I didn’t want to be the one who stopped first."}
+  }
+ },
+ "id": {
+  "intro": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah janji akan membalas lebih cepat.",
+  "open": "Ci, sekarang aku sudah tujuh belas tahun. Kadang aku masih merasa empat belas, tapi tidak sesering dulu. Akhir-akhir ini aku sering teringat tahun 1969.",
+  "close": "Melatinya sudah merambat sampai ujung tembok. Pulanglah dan lihat sendiri. Lin-Lin.",
+  "choices": {
+   "bp1": {"title": "Bagaimana aku pergi ke sekolah",
+    "bemo": "Aku masih naik bemo, terlipat seperti kertas lipat di antara orang-orang asing. Setiap kali, aku teringat tahun itu, waktu kami bertujuh masih di bawah satu atap, berdesakan tapi selalu ada tempat.",
+    "becak": "Aku masih teringat naik becak pagi itu menyusuri Jalan Jawa, melewati rumah-rumah Belanda besar tempat orang-orang kaya dulu tinggal. Suatu hari nanti, kalau aku sudah berhasil, aku mau naik becak ke mana saja aku suka, tanpa menghitung rupiah. Siapa tahu aku juga punya beranda sendiri.",
+    "walk": "Kadang aku dan Yenny masih jalan kaki bersama, dan dia selalu datang kalau aku butuh teman. Apa pun yang terjadi, aku tahu sahabat-sahabatku akan selalu ada untukku, seperti Yenny pagi itu."},
+   "bp2": {"title": "Apa yang kulakukan di meja makan",
+    "o0": "Malam itu aku mengucapkan selamat dan menyimpan sunyiku sendiri. Sekarang aku tahu, aku boleh bilang sedih dan bangga sekaligus. Cici pasti mengerti. Cici selalu mengerti.",
+    "o1": "Aku masih ingat bertanya terlalu keras siapa yang akan bantu Mama mengurus rumah. Sebenarnya bukan rumah yang kutanyakan. Aku bertanya siapa yang akan menemaniku. Sekarang aku berani mengakuinya.",
+    "o2": "Maaf, malam itu aku meninggalkan meja dan naik ke atap. Sekarang aku sudah lebih besar, dan lebih bisa tetap duduk walaupun hatiku sakit. Tapi kurasa melati-melati itu mendengar semua yang tidak sanggup kuucapkan."},
+   "bp3": {"title": "Apa yang menarik perhatianku di luar Pasar Baru",
+    "A": "Sejak hari itu di Pasar Baru, aku tidak pernah berhenti menggambar. Mang Ujang masih suka meledekku soal potretnya. Dulu aku tidak tahu sebatang pensil bisa berubah jadi rencana, tapi ternyata bisa: map untuk ITB ada di meja selagi aku menulis surat ini.",
+    "B": "Aku masih teringat potret-potret keluarga di etalase studio foto itu. Foto tidak bisa membuat orang tetap diam di tempatnya. Foto hanya membantu kita ingat bagaimana mereka dulu berdiri bersama.",
+    "C": "Bekerja di balik meja Rasa mengajariku berhitung, lebih dari timbangan Papa. Aku juga jadi tahu, aku lebih berani kalau tanganku memegang nampan.",
+    "D": "Kalau mendengar angklung, aku masih suka berhenti berjalan. Satu bambu saja bunyinya tipis. Baru kalau dimainkan bersama, jadilah lagu. Keluarga kita juga begitu.",
+    "E": "Aku masih suka mampir ke apotek di sebelah pasar, hanya untuk melihat. Harus ada orang yang dengan sabar menjelaskan kepada mereka yang sedang takut. Kurasa aku ingin jadi orang itu. Yenny masih bertekad jadi dokter, dan katanya kalau nanti dia membuka rumah sakit di Bandung sini, akulah yang mengurus apoteknya. Kadang aku bertanya-tanya, apa itu benar-benar akan terjadi. Mudah-mudahan."},
+   "bp4": {"title": "Di mana aku mendengar pendaratan di bulan",
+    "hall": "Aku mendengar pendaratan di bulan di aula sekolah, terjepit di antara Yenny dan jendela. Seorang manusia nun jauh di sana, dan kami semua menahan napas bersama-sama. Sampai sekarang aku masih memikirkannya.",
+    "home": "Aku masih agak malu karena pura-pura sakit waktu pendaratan di bulan. Tapi aku mendengarnya bersama separuh tetangga di depan radio toko, dan Mama pura-pura tidak tahu. Ada rahasia yang jadi milik semua orang."},
+   "bp5": {"title": "Apa yang kulakukan dengan uang dan gagasanku",
+    "sketchbook": "Setiap kali melihat buku sketsa itu di kepitan lengan Cici, aku senang dulu aku membuatnya sendiri dan memakai uangnya untuk kita semua. Hadiah yang paling baik memang butuh waktu lebih lama daripada belanja.",
+    "diary": "Akhirnya aku membelikan Cici buku harian bergambar tulip dari Braga itu. Dulu aku sempat ragu, jangan-jangan itu jalan pintas. Sekarang aku berharap Cici menulis di dalamnya setiap hari, karena kalau begitu, hadiah itu memang tepat.",
+    "hug": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri."},
+   "bp6": {"title": "Kata-kata terakhirku kepada Cici",
+    "write": "Cici menulis duluan, persis seperti yang kuminta. Dan aku membalasnya malam ini juga, persis seperti janjiku.",
+    "canals": "Cici ternyata tidak pernah kecebur kanal. Setiap surat kuperiksa, siapa tahu. Aku senang dulu aku mengucapkan sesuatu yang konyol di stasiun. Lelucon lebih mudah diingat daripada perpisahan.",
+    "run": "Di stasiun aku tidak berkata apa-apa. Aku hanya berlari sampai peronnya habis. Sekarang aku punya kata-katanya: aku tidak mau jadi orang yang berhenti duluan."}
+  }
+ }
+}

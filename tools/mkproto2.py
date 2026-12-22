@@ -1,0 +1,92 @@
+import re,json,runpy
+A=runpy.run_path('act2.py')['ACT2']
+R='../'
+def strip(t): return t.replace('*','').strip()
+def scenes_md(path,start,end):
+    s=open(path,encoding='utf-8').read(); s=s[s.index(start):s.index(end)]
+    parts=re.split(r'\n### ',s)[1:]
+    out=[]
+    for p in parts:
+        lines=p.split('\n'); title=lines[0].strip(); body='\n'.join(lines[1:])
+        paras=[x.strip() for x in body.split('\n\n') if x.strip()]
+        out.append((title,paras))
+    return out
+def chunk(paras,maxc=430):
+    pages=[];cur=[]
+    for p in paras:
+        if cur and (sum(len(x) for x in cur)+len(p)>maxc or len(cur)>=2): pages.append(cur);cur=[]
+        cur.append(p)
+    if cur: pages.append(cur)
+    return pages
+def tp(pages): return [{"kind":"text","paras":[strip(x) for x in pg]} for pg in pages]
+def rc(groups): return [c for g in groups for c in chunk(g)]
+CH={
+'en':{'bp3':{"kind":"list","q":"Walking out of Pasar Baru, what catches Alin’s eye?","opts":[
+  {"id":"A","key":"A","label":"Her own drawing of Mang Ujang","hint":"Main path","main":True,"echo":"On the bemo home Alin looks at the drawing again. It really does look like him."},
+  {"id":"B","key":"B","label":"A photo studio window full of family portraits","hint":"","main":False,"written":True,"echo":"Alin stops at the studio window, where a whole family smiles out of a frame."},
+  {"id":"C","key":"C","label":"A Rasa bakery van loading spices at the market gate","hint":"","main":False,"written":True,"echo":"Alin watches the cream van with RASA on its side being loaded with Mang Ujang’s spices."},
+  {"id":"D","key":"D","label":"Children playing angklung outside a bamboo stall","hint":"","main":False,"written":True,"echo":"Alin follows the sound of bamboo to a stall where children are playing angklung."},
+  {"id":"E","key":"E","label":"The apotek next to the market, where a pharmacist is patiently explaining a prescription to an old woman","hint":"","main":False,"written":True,"echo":"Alin stops at the apotek door and watches the pharmacist explain it slowly, twice over."}]},
+ 'bp4':{"kind":"list","q":"Where does Alin hear the moon landing?","opts":[
+  {"id":"hall","key":"A","label":"In the school hall at Santa Angela","hint":"Main path","main":True,"echo":"Alin goes to school and sits on the hall floor, squashed between Yenny and the window."},
+  {"id":"home","key":"B","label":"At home, pretending to be sick, around the shop radio with half the street","hint":"","main":False,"echo":"Alin clutches her stomach, and Mama looks at the calendar."}]}},
+'id':{'bp3':{"kind":"list","q":"Keluar dari Pasar Baru, apa yang menarik perhatianku?","opts":[
+  {"id":"A","key":"A","label":"Gambarku sendiri, gambar Mang Ujang","hint":"Jalur utama","main":True,"echo":"Di bemo aku memandangi gambar itu lagi. Ternyata memang mirip sekali."},
+  {"id":"B","key":"B","label":"Etalase studio foto yang penuh potret keluarga","hint":"","main":False,"written":True,"echo":"Aku berhenti di depan etalase studio foto, tempat sekeluarga tersenyum dari dalam bingkai."},
+  {"id":"C","key":"C","label":"Mobil antaran toko kue Rasa yang sedang dimuati rempah di gerbang pasar","hint":"","main":False,"written":True,"echo":"Aku memperhatikan mobil krem bertulisan RASA dimuati rempah-rempah Mang Ujang."},
+  {"id":"D","key":"D","label":"Anak-anak bermain angklung di depan sebuah lapak bambu","hint":"","main":False,"written":True,"echo":"Aku mengikuti bunyi bambu sampai ke lapak tempat anak-anak bermain angklung."},
+  {"id":"E","key":"E","label":"Apotek di sebelah pasar, tempat seorang apoteker dengan sabar menjelaskan resep kepada seorang nenek","hint":"","main":False,"written":True,"echo":"Aku berhenti di pintu apotek dan memperhatikan apoteker itu menjelaskan pelan-pelan, dua kali."}]},
+ 'bp4':{"kind":"list","q":"Di mana aku mendengar pendaratan di bulan?","opts":[
+  {"id":"hall","key":"A","label":"Di aula sekolah Santa Angela","hint":"Jalur utama","main":True,"echo":"Aku berangkat ke sekolah dan duduk di lantai aula, terjepit di antara Yenny dan jendela."},
+  {"id":"home","key":"B","label":"Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga","hint":"","main":False,"echo":"Aku memegangi perut, dan Mama melirik kalender."}]}}}
+BGS={6:'street',7:'shop',8:'street',9:'street',10:'title',11:'hill',12:'night'}
+cfg={'en':(R+'story/lanterns-en.md','## Act Two: The Gift','## Act Two branches','Scene {n} of 17 · {t}','Scene {n}: {t}','Nobody was really leaving forever.','She wrote every delivery in the book, as Papa had said.'),
+     'id':(R+'story/lampion-id.md','## Hadiah\n','## Cabang Hadiah','Adegan {n} dari 17 · {t}','Adegan {n}: {t}','Tidak ada yang benar-benar pergi untuk selamanya.','Kucatat setiap antaran di buku, seperti pesan Papa.')}
+NEW={};BR={}
+for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
+    a=A[L]; out=[]
+    for title,paras in scenes_md(path,st,en):
+        n=int(title.split('.')[0]); t=title.split('. ',1)[1]
+        sc={"eyebrow":eb.format(n=n,t=t),"title":ti.format(n=n,t=t),"bg":BGS[n],"slot":ti.format(n=n,t=t),"pages":[]}
+        before=[];after=[];choice=None
+        i=0
+        while i<len(paras):
+            p=paras[i]
+            if p.startswith('**◆'):
+                choice='bp3' if n==8 else 'bp4'; i+=1
+                while i<len(paras) and paras[i].startswith('- '): i+=1
+                continue
+            (after if choice else before).append(p); i+=1
+        pages=tp(chunk(before))
+        if choice: pages.append(CH[L][choice])
+        pages+=tp(chunk(after))
+        sc['pages']=pages
+        if n in (9,10):
+            sc['alt']={}; sc['altInfo']={}
+            for S in 'BCDE':
+                tt,pg=a[f'{S}{n}']; sc['alt'][S]=tp(rc(pg))
+                t2=tt.split('. ',1)[1]; sc['altInfo'][S]={k:v.format(n=n,t=t2) for k,v in (('eyebrow',eb),('title',ti),('slot',ti))}
+        if n==11:
+            # E: shared pages up to the cut sentence, then the apotek coda
+            alt=[];done=False
+            for pgo in pages:
+                if done: break
+                if pgo.get('kind')=='text' and any(cut11 in x for x in pgo['paras']):
+                    idx=[j for j,x in enumerate(pgo['paras']) if cut11 in x][0]
+                    alt.append({"kind":"text","paras":pgo['paras'][:idx+1]}); done=True
+                else: alt.append(pgo)
+            sc['alt']={S:alt+tp(rc(a[S+'11_coda'])) for S in 'BCDE'}
+        if n==12:
+            j=[k for k,x in enumerate(after or before) if x.startswith(rejoin12[:20])]
+            src=before; j=[k for k,x in enumerate(src) if x.startswith(rejoin12[:20])][0]
+            sc['alt']={S:tp(rc(a[S+'12_open'][1]))+tp(chunk(src[j:])) for S in 'BCDE'}
+            sc['altInfo']={S:{k:v.format(n=n,t=a[S+'12_open'][0].split('. ',1)[1]) for k,v in (('eyebrow',eb),('title',ti),('slot',ti))} for S in 'BCDE'}
+        out.append(sc)
+    NEW[L]=out
+    home=[[strip(x) for x in pg] for pg in rc(a['home'])]
+    hp=rc(a['home'][:-1])+[[a['home'][-1][0]]]
+    alts={S:[[strip(x) for x in pg] for pg in hp]+[[strip(x) for x in pg] for pg in rc(a[S+'11_coda'])] for S in 'BCDE'}
+    BR[L]={'bp4':{'home':{'rejoin':'12','pages':home,'alt':alts}}}
+json.dump({'scenes':NEW,'branches':BR},open('act2proto.json','w'),ensure_ascii=False,indent=1)
+for L in NEW:
+    for sc in NEW[L]: print(L,sc['title'],[p['kind'][0]+str(len(p.get('paras',p.get('opts',[])))) for p in sc['pages']],{k:len(v) for k,v in sc.get('alt',{}).items()})

@@ -1,0 +1,17 @@
+const fs=require('fs'),vm=require('vm');
+const f=process.argv[2];const src=fs.readFileSync(f,'utf8');const w={};vm.runInNewContext(src,{window:w});
+const N=JSON.parse(fs.readFileSync('act2proto.json','utf8'));
+for(const L of ['en','id']){const sc=w.STORY[L].scenes;
+ console.log(L,'old s9 page0',sc[8].pages[0].kind,'alt0',sc[8].alt.E[0].kind);
+ N.scenes[L].forEach((ns,i)=>{const o=sc[5+i];const cov=o.pages[0].kind==='cover'?o.pages[0]:null;
+  if(cov){ns.pages.unshift(cov); if(ns.alt) for(const k in ns.alt) ns.alt[k].unshift(cov);}
+  for(const k of Object.keys(o)) if(!(k in ns)) ns[k]=o[k];
+  sc[5+i]=ns;});
+ w.BRANCHES[L].bp4=N.branches[L].bp4;}
+let out=src.slice(0,src.indexOf('window.STORY'));
+out=out.replace('(B, D and E are written so far)','(all five are written)');
+const body=src.slice(src.indexOf('window.STORY'));
+// rebuild each window.X in original order
+const names=[...body.matchAll(/^window\.(\w+) = /gm)].map(m=>m[1]);
+out+=names.map(n=>`window.${n} = ${JSON.stringify(w[n],null,1)};`).join('\n')+'\n';
+fs.writeFileSync(f,out);console.log(names);
