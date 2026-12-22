@@ -331,6 +331,8 @@ a storeroom at the back of a dry-goods shop in Bandung, 1969, stacked jute sacks
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png`
 
+**Done:** Arnold’s storeroom picture is in the game as scene 7 (`img/scene7.jpg`; full copy in the project files as `references/scene7-storeroom.jpg`). Papa’s and Alin’s faces stay above the text card on every page.
+
 **Scene 8, Pasar Baru.** Mang Ujang among his sacks, holding out a clove; Alin close by with the brown-paper parcel.
 
 ```

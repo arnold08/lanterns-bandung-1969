@@ -329,8 +329,8 @@ window.STORY = {
    {
     "eyebrow": "Scene 7 of 17 · A deal with Papa",
     "title": "Scene 7: A deal with Papa",
-    "bg": "shop",
-    "slot": "Scene 7: A deal with Papa",
+    "bg": "store",
+    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -2140,8 +2140,8 @@ window.STORY = {
    {
     "eyebrow": "Adegan 7 dari 17 · Kesepakatan dengan Papa",
     "title": "Adegan 7: Kesepakatan dengan Papa",
-    "bg": "shop",
-    "slot": "Adegan 7: Kesepakatan dengan Papa",
+    "bg": "store",
+    "slot": null,
     "pages": [
      {
       "kind": "text",
