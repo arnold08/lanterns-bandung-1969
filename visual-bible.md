@@ -205,6 +205,42 @@ If Midjourney refuses the bedroom scene, reframe it as a family snapshot: the si
 
 **Chosen:** [lights out](https://cdn.midjourney.com/03a0ae47-682f-4533-8e32-9e06c40eb456/0_1.png): Alin close by on her mattress, awake and thoughtful; Cici on the next mattress, smiling with a hand to her cheek; Ci Hwa asleep on a low bed beyond them with a paper beside her pillow; a candle on a biscuit tin and postcards pinned to the wall. **Still off:** a pair of oversized bare feet fills the bottom of the frame. The text card hides most of them on the screens, but crop or Vary (Region) them out before using the picture full-size. The light is a candle rather than the oil lamp in the story, which is fine. It is on the scene 5 screens in both languages.
 
+### Act 1 choice pictures
+
+Each option at Act One's two choices now gets its own picture in the prototype. When the reader picks one, it fades in behind the text and stays until the next scene. Until a picture exists, the scene's own picture stays. Each picture is saved in the prototype's `img/` folder under the file name given and then switched on. The travel pictures are taken from inside the ride, sitting with Alin, not from the street. Put faces in afterwards with `--edit` as before: Alin is https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png, Yenny is https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png, Cici is https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png, Koko is https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png.
+
+**Scene 2, the bemo** (`pick-bemo.jpg`). Squashed on the bench inside, Gedung Merdeka sliding past the window.
+
+```
+inside a crowded little two-tone orange-and-cream three-wheeled bemo in Bandung, 1969, photographed from the narrow side bench, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, white short-sleeved school blouse, shoulder-length black hair loose, satchel on her knees, squashed between a Sundanese woman in a batik sarong with a basket of salted fish and a schoolboy reading a comic, her face turned to the open back of the bemo, looking out; through the open back and the small side window a long white Art Deco building with tall vertical windows and flagpoles slides past on a wide sunny road, a becak and cyclists behind, morning sun and a little blue exhaust haze, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern cars, motorbikes, seatbelts, borders, frame
+```
+
+**Scene 2, the becak** (`pick-becak.jpg`). Up on the cushioned seat on Jalan Jawa, old Dutch houses going by.
+
+```
+riding in a becak through a quiet street of old Dutch colonial houses in Bandung, 1969, photographed from the cushioned passenger seat under the folded-back hood, a teenage Chinese-Indonesian girl close to the camera, seen from the waist up, white short-sleeved school blouse, shoulder-length black hair loose, satchel on her lap, sitting up tall and gazing sideways at the houses with a small dreamy smile; behind her shoulder, over the hood, an old man in a faded singlet and a straw hat pedalling; along the street white villas with deep verandas, red-tiled roofs and tall windows with half-closed shutters behind low white garden walls, big shade trees, an empty road, soft morning sunlight dappled through leaves, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern cars, motorbikes, borders, frame
+```
+
+**Scene 2, walking with Yenny** (`pick-walk.jpg`). Yenny mid-sentence about her hospital, swinging her satchel.
+
+```
+two schoolgirls walking to school along a busy low-rise street in Bandung, 1969, photographed walking beside them at shoulder height, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, two loose plaits tied with white ribbon bows, white short-sleeved school blouse, swinging a canvas satchel, talking with bright confident excitement and gesturing with her free hand; just beyond her a second girl in the same blouse with shoulder-length black hair, listening, a little quiet; behind them rice stalls and tailors pulling up wooden shutters, single-storey shophouses with red tile roofs, a bemo and a becak in the road, early morning sunlight and long shadows, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern cars, motorbikes, borders, frame
+```
+
+**Scene 4, saying congratulations** (`pick-congrats.jpg`). Alin's arms around Cici at the table, the family laughing round them.
+
+```
+dinner on the upper floor above a shop in Bandung, 1969, warm evening lamplight, photographed from beside a crowded wooden table, a young Chinese-Indonesian woman in a simple floral cotton blouse close to the camera, seen from the shoulders up, laughing with surprise and tears in her eyes as a teenage girl with shoulder-length black hair throws her arms around her neck from behind, the girl's face pressed to her shoulder, smiling bravely; around the table a mother in her forties clapping, a father in thin metal-rimmed glasses beaming, a small boy cheering with his spoon in the air, a lean teenage boy grinning; bowls of rice and fried tempe, a single hanging lamp, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+**Scene 4, asking too loudly** (`pick-loud.jpg`). Afterwards in the kitchen: Alin scrubbing the rice pot, Koko drying beside her.
+
+```
+a small plain kitchen at the back of a shophouse in Bandung, 1969, evening, a single bare bulb, photographed from beside a concrete sink, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, shoulder-length black hair loose, cheeks flushed, scrubbing a blackened aluminium rice pot far too hard, eyes down; beside her a lean quiet teenage boy with a tea towel over his shoulder drying an enamel bowl, glancing at her kindly; a stack of dirty bowls, a clay water jar, a kerosene stove, a window onto the dark, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern appliances, plastic, borders, frame
+```
+
+**Scene 4, up to the roof:** the roof picture already in the prototype (`roof.jpg`) works here and is switched on now: Cici's flowers, the washing line and the hills at dusk.
+
 ### Act 2 scenes
 
 Drafts for scenes 6 to 12, following the same recipe as Act 1: say where the camera is, put one person close to the reader, and keep a few layers behind. Generate each picture with its prompt, then put the faces in with `--edit`, scene first and then portraits. None of these has been generated yet. Until they are, the Act Two screens in the prototype reuse Act 1 pictures marked "Picture to come".

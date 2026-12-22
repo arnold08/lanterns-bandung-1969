@@ -18,6 +18,9 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media(min-width:520px){.phone{border-radius:28px;box-shadow:0 20px 60px rgba(0,0,0,.5);height:min(96dvh,900px)}}
 @media(max-width:519px){.phone{width:100vw;height:100dvh;aspect-ratio:auto}}
 .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom;transition:opacity .6s,filter .6s}
+.bg.fadein{animation:fadein 1s ease-in-out both}.card.late{animation:late .5s ease-out .8s both}
+@keyframes fadein{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}@keyframes late{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.bg.fadein,.card.late{animation:none}}
 .lift{transform:scale(1.22);transform-origin:50% 100%}
 .lift2{transform:scale(1.15);transform-origin:50% 100%}
 .lift3{transform:scale(1.3);transform-origin:50% 100%}
@@ -142,7 +145,13 @@ h2{font-size:20px;line-height:1.25;margin:0}
 const CAST={cici:/\bCici\b|Maggie/,hwa:/Ah Hwa|Ci Hwa/,koko:/\bKoko\b|Ko Awan/,bun:/Bun Bun/,mama:/\bMama\b/,papa:/\bPapa\b/,yenny:/Yenny/,imas:/Bu Imas/,fransiska:/Fransiska/};
 const ORDER=['alin','cici','hwa','koko','bun','mama','papa','imas','yenny','fransiska'];
 const who=k=>PEOPLE[k][S.lang];
-const BG={shop:['img/scene1.jpg','lift'],street:['img/street.jpg',''],hill:['img/scene3.jpg','lift'],dusk:['img/scene4.jpg','lift2'],night:['img/scene5.jpg','lift3'],roof:['img/roof.jpg','dusk'],title:['img/title.jpg',''],leiden:['img/leiden.jpg','']};
+const BG={shop:['img/scene1.jpg','lift'],street:['img/street.jpg',''],hill:['img/scene3.jpg','lift'],dusk:['img/scene4.jpg','lift2'],night:['img/scene5.jpg','lift3'],roof:['img/roof.jpg','dusk'],bemo:['img/pick-bemo.jpg',''],becak:['img/pick-becak.jpg',''],walk:['img/pick-walk.jpg',''],congrats:['img/pick-congrats.jpg',''],loud:['img/pick-loud.jpg',''],title:['img/title.jpg',''],leiden:['img/leiden.jpg','']};
+// Act One's choices each get their own picture once picked, which stays until the next scene.
+// PICK maps scene -> option -> picture; HAVE lists the pictures that exist so far (the rest keep the scene's own picture).
+const PICK={1:{bemo:'bemo',becak:'becak',walk:'walk'},3:{o0:'congrats',o1:'loud',o2:'roof'}};
+const HAVE=new Set(['roof']);
+function pickBg(){const m=PICK[S.s],id=m&&(S.pid||{})[BP[S.s]],k=id&&m[id];if(!k||!HAVE.has(k))return null;const c=P(S.s).findIndex(p=>p.opts);return S.echo||S.p>c?k:null}
+let fadeFrom=null;
 // Where each scene-2 pin points, as a share of the picture's width and height.
 const PINS={bemo:[31,52,3.8,''],becak:[8,50,6,'l'],walk:[70,53,3.3,'']};
 const KEY='lanterns-proto-v2';
@@ -178,14 +187,16 @@ function render(){
   if(S.view==='end')return renderEnd();
   const sc=SC(S.s), pg=P(S.s)[S.p];
   let h='', bgk=sc.bg;
-  if(S.echo&&S.echo.bg)bgk=S.echo.bg;else if(pg&&pg.br==='o2')bgk='roof';
-  h+=bg(bgk,pg.kind==='cover'&&!S.echo);
+  bgk=pickBg()||bgk;
+  const fade=fadeFrom&&fadeFrom!==bgk;
+  if(fade)h+=bg(fadeFrom);
+  h+=fade?bg(bgk).replace('class="bg ','class="bg fadein '):bg(bgk,pg.kind==='cover'&&!S.echo);
   if(sc.slot&&!S.echo)h+=`<div class="tag">${esc(U().picTo)} · ${esc(sc.slot.replace(/^[^:]+:\s*/,''))}</div>`;
   const lastPage=S.p===P(S.s).length-1, lastScene=S.s===D().scenes.length-1;
   const nextLabel=lastPage?(lastScene?D().ui.endnote+' →':D().ui.nextscene):D().ui.next;
   const canBack=S.s>0||S.p>0;
   if(S.echo){
-    h+=top()+`<section class="card">${meta(sc)}<div class="body"><p class="echo">${esc(S.echo.text)}</p>${S.echo.main?'':`<p class="off">${esc(D().ui.offpath)}</p>`}</div>${nav(D().ui.next,false)}</section>`;
+    h+=top()+`<section class="card${fade?' late':''}">${meta(sc)}<div class="body"><p class="echo">${esc(S.echo.text)}</p>${S.echo.main?'':`<p class="off">${esc(D().ui.offpath)}</p>`}</div>${nav(D().ui.next,false)}</section>`;
   }else if(pg.kind==='cover'){
     h+=top()+`<section class="card"><div class="meta"><span>${esc(sc.eyebrow)}</span></div><h1 style="font-size:30px;margin:0">${esc(sc.title.replace(/^[^:]+:\s*/,''))}</h1>${nav(D().ui.next,canBack)}</section>`;
   }else if(pg.kind==='text'){
@@ -274,8 +285,8 @@ function prev(){if(S.echo)return;if(S.p>0)S.p--;else if(S.s>0){S.s--;S.p=P(S.s).
 // Acts One and Two hold the first four of the story's six choices: bp1 (getting to school), bp2 (at the table),
 // bp3 (what catches Alin's eye at Pasar Baru, which picks the storyline) and bp4 (where she hears the moon landing).
 const BP={1:'bp1',3:'bp2',7:'bp3',10:'bp4'};
-function choose(id){const pg=P(S.s)[S.p],o=pg.opts.find(x=>x.id===id);if(BP[S.s]){S.pid=S.pid||{};S.pid[BP[S.s]]=id}
-  S.picks['s'+S.s]=o.label+(o.hint&&S.s===1?' · '+o.hint:'');S.echo={text:o.echo,main:o.main||o.written||!!(BP[S.s]&&BRANCHES[S.lang][BP[S.s]]&&BRANCHES[S.lang][BP[S.s]][id]),bg:(S.s===3&&id==='o2')?'roof':null};go()}
+function choose(id){const pg=P(S.s)[S.p],o=pg.opts.find(x=>x.id===id);fadeFrom=pickBg()||SC(S.s).bg;if(BP[S.s]){S.pid=S.pid||{};S.pid[BP[S.s]]=id}
+  S.picks['s'+S.s]=o.label+(o.hint&&S.s===1?' · '+o.hint:'');S.echo={text:o.echo,main:o.main||o.written||!!(BP[S.s]&&BRANCHES[S.lang][BP[S.s]]&&BRANCHES[S.lang][BP[S.s]][id])};go();fadeFrom=null}
 function weigh(kind){if(S.scaleDone||!S.scaleStep)return;const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
   if(kind==='scoop')S.grams+=r(85,130);else if(kind==='more')S.grams+=r(4,14);else S.grams=Math.max(0,S.grams-r(4,14));go()}
 function pas(){S.tries++;if(Math.abs(S.grams-500)<=5){S.scaleDone=1;go();toast('Pas!')}else{go();document.getElementById('sp').textContent=U().scaleTry+' '+scaleLine()}}
