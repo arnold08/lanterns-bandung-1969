@@ -205,6 +205,76 @@ If Midjourney refuses the bedroom scene, reframe it as a family snapshot: the si
 
 **Chosen:** [lights out](https://cdn.midjourney.com/03a0ae47-682f-4533-8e32-9e06c40eb456/0_1.png): Alin close by on her mattress, awake and thoughtful; Cici on the next mattress, smiling with a hand to her cheek; Ci Hwa asleep on a low bed beyond them with a paper beside her pillow; a candle on a biscuit tin and postcards pinned to the wall. **Still off:** a pair of oversized bare feet fills the bottom of the frame. The text card hides most of them on the screens, but crop or Vary (Region) them out before using the picture full-size. The light is a candle rather than the oil lamp in the story, which is fine. It is on the scene 5 screens in both languages.
 
+### Act 2 scenes
+
+Drafts for scenes 6 to 12, following the same recipe as Act 1: say where the camera is, put one person close to the reader, and keep a few layers behind. Generate each picture with its prompt, then put the faces in with `--edit`, scene first and then portraits. None of these has been generated yet. Until they are, the Act Two screens in the prototype reuse Act 1 pictures marked "Picture to come".
+
+**Scene 6, Braga.** Alin at the stationer’s window, looking at the pen; Cici a few steps on, turning back.
+
+```
+a stationer’s shop window on Jalan Braga in Bandung, 1969, photographed from inside the window display looking out, a black fountain pen with a silver clip on a square of green velvet in the near foreground with a small handwritten price card, a teenage Chinese-Indonesian girl close behind the glass, seen from the shoulders up, shoulder-length black hair worn loose, white school blouse, gazing at the pen; a few steps behind her on the pavement a young Chinese-Indonesian woman in a simple floral cotton blouse half turns back, holding an ice cream; two-storey colonial shopfronts with canvas awnings across the street, a hand-painted record-shop poster, a hooded becak passing, Saturday afternoon light, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, neon, borders, frame
+```
+
+Then: `the girl at the window is the first girl, the young woman behind her is the second --edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png`
+
+**Scene 7, a deal with Papa.** The storeroom at the back of the shop: Alin holding out her hand, Papa with his glasses pushed up on his forehead.
+
+```
+a storeroom at the back of a dry-goods shop in Bandung, 1969, stacked jute sacks of sugar and rice, a bare bulb, dusty late-afternoon light through a high window, photographed from beside the sacks, a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, shoulder-length black hair, earnest, holding out her hand to shake; facing her a Chinese-Indonesian shopkeeper in his early fifties with short greying hair and thin metal-rimmed reading glasses pushed up on his forehead, sleeves rolled, trying not to laugh; a ledger open on a sack, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png`
+
+**Scene 8, Pasar Baru.** Mang Ujang among his sacks, holding out a clove; Alin close by with the brown-paper parcel.
+
+```
+inside the old Pasar Baru market hall in Bandung, 1969, a long low 1930s hall crowded with stalls, shafts of light through the roof, photographed at a spice stall at sitting height, a teenage Chinese-Indonesian girl close to the camera on the left, seen from the shoulders up, shoulder-length black hair, white school blouse, holding a parcel tied in brown paper and string, wrinkling her nose at a clove; a Sundanese spice seller in his sixties with a thin grey moustache and a black peci sits cross-legged like a king among open sacks of cloves, nutmeg and white pepper, a brass pan scale beside him; behind them chickens in baskets, dried fish, shoppers bargaining, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, escalators, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/3dc2a8a1-5ff6-4192-bc8b-772b5bdda477/0_2.png`
+
+**Scene 9, Koko’s bicycle.** Up Jalan Dago on the back of the bicycle, the basket on Alin’s knees.
+
+```
+riding up a tree-lined hill road in Bandung, 1969, late afternoon, photographed from just behind a black bicycle, a teenage Chinese-Indonesian girl close to the camera sitting sideways on the rear carrier, seen from the shoulders up, shoulder-length black hair blowing, holding a basket of pandan leaves and palm sugar on her knees and looking back over her shoulder; ahead of her a lean teenage boy standing on the pedals, a badminton racquet strapped across his back like a sword; at the roadside long-haired students with guitars sitting on a low wall by a campus gate, a half-torn banner on the fence, a white colonial government building with a tiered central tower far behind, light traffic, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, motorbikes, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png`
+
+**Scene 10, Oma Lies.** On the veranda, Oma Lies holding out the marbled sketchbook; Koko at the gate behind.
+
+```
+the shady front veranda of a white colonial villa in Dago, Bandung, 1969, cane chairs, glasses of sweet tea on a small table, blue and pink hydrangeas, photographed from a cane chair, a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, shoulder-length black hair, holding an old half-empty sketchbook with a marbled cover as if it were glass; beside her an Indo-European woman of nearly eighty with silver hair in a soft bun and a lace collar, smiling; in the garden behind, a lean teenage boy kneeling at a wooden gate, taking the latch apart, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/d61a5f4a-1521-4be5-b095-a7fb618200b1/0_0.png https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png`
+
+**Scene 11, the moon (main path).** The school hall, everyone on the floor, the radio on its trolley.
+
+```
+a school hall in Bandung, 1969, wooden floor and tall green-shuttered windows, morning light, photographed from the floor among rows of seated schoolgirls, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, shoulder-length black hair, white school blouse, holding her breath; beside her a girl with two loose plaits tied with white ribbon bows; at the front a large valve radio on a wooden trolley, a Dutch nun in an all-white habit and round wire-rimmed glasses with her hands pressed together, other sisters along the walls, absolute stillness, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, television, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png https://cdn.midjourney.com/38b07d96-bd9c-4663-866f-93ceb49fa148/0_0.png`
+
+**Scene 11, at home (branch).** The shop full of neighbours round the radio; Alin on the stairs in her nightdress. The same prompt works for the shop interior: swap the hall for `the dry-goods shop, a valve radio on the counter between buckets of rice and red beans, neighbours crowded among the sacks, a becak driver holding his straw hat, a Sundanese woman with a baby on her hip`, put Alin `sitting on the stairs in a cotton nightdress`, and `--edit` with Alin, Bu Imas and Papa.
+
+**Scene 12, Bun Bun’s piggy bank.** The bedroom at night, coins on the mattress, the smashed chicken.
+
+```
+a girls’ bedroom above a shop in Bandung, 1969, night, a single oil lamp, photographed from the tiled floor, a small Chinese-Indonesian boy of about eight close to the camera, seen from the shoulders up, solemn and proud, holding out a button on his palm; behind him a teenage Chinese-Indonesian girl with shoulder-length black hair sitting on a thin mattress among piles of coins, laughing with tears in her eyes; on the floor the shards of a red and yellow clay piggy bank shaped like a rooster, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png`
+
+**Storyline E, Sumber Waras.** Pak Hendra explaining the packets to the old woman; Alin at the door. Pak Hendra needs a portrait first:
+
+```
+portrait of a Chinese-Indonesian pharmacist in his late sixties in Bandung, 1969, thin and upright, grey hair combed back, round tortoiseshell spectacles, patient kind eyes, a white short-sleeved shirt with a pen in the pocket, standing behind a worn wooden counter with rows of brown glass bottles with Latin labels on the shelves behind him, a marble mortar and pestle and paper medicine packets on the counter, head and shoulders, soft afternoon light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame
+```
+
+The story doesn’t say whether Pak Hendra is Chinese-Indonesian, Sundanese or Javanese. Change the first line of the prompt if you see him differently.
+
 ## Alin (Theresia Yuliana Halim)
 
 Fourteen, slight, Chinese-Indonesian. Earnest and watchful: she notices things before she says them. She has a quick, shy smile, and goes still and serious when she is thinking.
@@ -505,6 +575,7 @@ Character references keep faces close, not identical, especially for teenagers a
 | Group | Items |
 | --- | --- |
 | Family | Done: all five portraits are chosen (see The rest of the family) |
-| Others | Done: Yenny, Oma Lies, Suster Fransiska, Mang Ujang and Bu Imas |
+| Others | Done: Yenny, Oma Lies, Suster Fransiska, Mang Ujang and Bu Imas. To make: Pak Hendra (Storyline E) |
 | Places | Reference images for each row of the Locations tables above |
+| Act 2 scenes | Scenes 6 to 12 and Sumber Waras: prompts drafted under Act 2 scenes, none generated yet |
 | Props | The pen on green velvet, the marbled sketchbook, Cici’s biscuit tin of postcards, the odd button, the chicken and cat piggy banks, the pale-blue airmail letter, the credit book |
