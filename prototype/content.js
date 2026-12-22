@@ -440,8 +440,8 @@ window.STORY = {
    {
     "eyebrow": "Scene 9 of 17 · Koko’s bicycle",
     "title": "Scene 9: Koko’s bicycle",
-    "bg": "street",
-    "slot": "Scene 9: Koko’s bicycle",
+    "bg": "bike",
+    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -682,22 +682,26 @@ window.STORY = {
      "B": {
       "eyebrow": "Scene 9 of 17 · Seni Abadi",
       "title": "Scene 9: Seni Abadi",
-      "slot": "Scene 9: Seni Abadi"
+      "slot": "Scene 9: Seni Abadi",
+      "bg": "street"
      },
      "C": {
       "eyebrow": "Scene 9 of 17 · Rasa",
       "title": "Scene 9: Rasa",
-      "slot": "Scene 9: Rasa"
+      "slot": "Scene 9: Rasa",
+      "bg": "street"
      },
      "D": {
       "eyebrow": "Scene 9 of 17 · The bamboo card",
       "title": "Scene 9: The bamboo card",
-      "slot": "Scene 9: The bamboo card"
+      "slot": "Scene 9: The bamboo card",
+      "bg": "street"
      },
      "E": {
       "eyebrow": "Scene 9 of 17 · Sumber Waras",
       "title": "Scene 9: Sumber Waras",
-      "slot": "Scene 9: Sumber Waras"
+      "slot": "Scene 9: Sumber Waras",
+      "bg": "street"
      }
     }
    },
@@ -2268,8 +2272,8 @@ window.STORY = {
    {
     "eyebrow": "Adegan 9 dari 17 · Sepeda Koko",
     "title": "Adegan 9: Sepeda Koko",
-    "bg": "street",
-    "slot": "Adegan 9: Sepeda Koko",
+    "bg": "bike",
+    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -2517,22 +2521,26 @@ window.STORY = {
      "B": {
       "eyebrow": "Adegan 9 dari 17 · Seni Abadi",
       "title": "Adegan 9: Seni Abadi",
-      "slot": "Adegan 9: Seni Abadi"
+      "slot": "Adegan 9: Seni Abadi",
+      "bg": "street"
      },
      "C": {
       "eyebrow": "Adegan 9 dari 17 · Rasa",
       "title": "Adegan 9: Rasa",
-      "slot": "Adegan 9: Rasa"
+      "slot": "Adegan 9: Rasa",
+      "bg": "street"
      },
      "D": {
       "eyebrow": "Adegan 9 dari 17 · Kartu Bambu",
       "title": "Adegan 9: Kartu Bambu",
-      "slot": "Adegan 9: Kartu Bambu"
+      "slot": "Adegan 9: Kartu Bambu",
+      "bg": "street"
      },
      "E": {
       "eyebrow": "Adegan 9 dari 17 · Sumber Waras",
       "title": "Adegan 9: Sumber Waras",
-      "slot": "Adegan 9: Sumber Waras"
+      "slot": "Adegan 9: Sumber Waras",
+      "bg": "street"
      }
     }
    },

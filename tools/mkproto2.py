@@ -39,8 +39,9 @@ CH={
  'bp4':{"kind":"list","q":"Di mana aku mendengar pendaratan di bulan?","opts":[
   {"id":"hall","key":"A","label":"Di aula sekolah Santa Angela","hint":"Jalur utama","main":True,"echo":"Aku berangkat ke sekolah dan duduk di lantai aula, terjepit di antara Yenny dan jendela."},
   {"id":"home","key":"B","label":"Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga","hint":"","main":False,"echo":"Aku memegangi perut, dan Mama melirik kalender."}]}}}
-DONE={'braga','store','pasar'}  # Act 2 scenes whose own picture is in
-BGS={6:'braga',7:'store',8:'pasar',9:'street',10:'title',11:'hill',12:'night'}
+DONE={'braga','store','pasar','bike'}
+ALTBG={9:'street'}  # storylines B-E keep the old picture until theirs is made  # Act 2 scenes whose own picture is in
+BGS={6:'braga',7:'store',8:'pasar',9:'bike',10:'title',11:'hill',12:'night'}
 cfg={'en':(R+'story/lanterns-en.md','## Act Two: The Gift','## Act Two branches','Scene {n} of 17 · {t}','Scene {n}: {t}','Nobody was really leaving forever.','She wrote every delivery in the book, as Papa had said.'),
      'id':(R+'story/lampion-id.md','## Hadiah\n','## Cabang Hadiah','Adegan {n} dari 17 · {t}','Adegan {n}: {t}','Tidak ada yang benar-benar pergi untuk selamanya.','Kucatat setiap antaran di buku, seperti pesan Papa.')}
 NEW={};BR={}
@@ -67,6 +68,7 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
             for S in 'BCDE':
                 tt,pg=a[f'{S}{n}']; sc['alt'][S]=tp(rc(pg))
                 t2=tt.split('. ',1)[1]; sc['altInfo'][S]={k:v.format(n=n,t=t2) for k,v in (('eyebrow',eb),('title',ti),('slot',ti))}
+                if n in ALTBG: sc['altInfo'][S]['bg']=ALTBG[n]
         if n==11:
             # E: shared pages up to the cut sentence, then the apotek coda
             alt=[];done=False
