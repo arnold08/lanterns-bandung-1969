@@ -401,7 +401,7 @@ Akhirnya, uangnya cukup.
 
 ## Cabang Hadiah
 
-Pilihan 4 sekarang ada di awal adegan 11. Pilihan di luar jalur utama menggantikan sisa adegannya. Cerita D dan E berpisah dari jalur utama di Pilihan 3 dan punya adegan-adegan Hadiah sendiri.
+Pilihan 4 sekarang ada di awal adegan 11. Pilihan di luar jalur utama menggantikan sisa adegannya. Cerita B, D, dan E berpisah dari jalur utama di Pilihan 3 dan punya adegan-adegan Hadiah sendiri.
 
 ### Pilihan 4: Di rumah waktu pendaratan di bulan
 
@@ -428,6 +428,84 @@ Malamnya, di halaman belakang buku sketsa Oma Lies, aku menggambar toko kami pag
 Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu.
 
 Kembali ke *12. Celengan Bun Bun*.
+
+### Cerita B: Potret (Hadiah)
+
+*Etalase studio foto yang penuh potret keluarga*
+
+Adegan 8 sama. Adegan 9 dan 10 menggantikan Sepeda Koko dan Oma Lies, yang muncul belakangan di alur ini. Toko Potret Seni Abadi di Jalan Merdeka adalah studio sungguhan, yang buka sampai tahun 2024. Pak Harun, juru fotonya di sini, adalah tokoh rekaan.
+
+#### 9. Seni Abadi
+
+Sebelum aku pergi, Mang Ujang menyelipkan bungkusan kedua yang lebih kecil ke tanganku. “Lada putih buat toko roti di Jalan Merdeka, sebelah studio foto. Neng lewat situ kalau ke sekolah, kan? Kasihan kaki orang tua ini.”
+
+Jadi, bukannya langsung pulang, aku naik bemo ke Jalan Merdeka. Toko rotinya gampang dicari. Studionya juga: sebuah gedung putih di sudut jalan, dengan tulisan *TOKO POTRET SENI ABADI* di dinding atasnya, hurufnya setinggi Bun Bun, dan papan nama yang memanjang ke bawah di sudut gedung supaya tak ada orang yang terlewat.
+
+* * *
+
+Tadinya aku mau lewat saja. Ternyata aku berhenti di depan etalasenya. Etalase itu penuh foto: pengantin yang kaku dalam renda putih, tentara bertopi, bayi yang didudukkan di atas bantal, pasangan tua yang duduk begitu diam sampai kelihatan seperti ukiran. Dan satu keluarga, ibu, ayah, dan lima anak, berdesakan di satu bangku, semuanya menahan tawa karena sesuatu di luar bingkai. Anak yang paling kecil sudah kalah. Ia tertawa begitu keras sampai matanya hilang.
+
+Lama aku memandangi mereka. Cici akan membawa kopernya, buku-bukunya, dan mantel musim dinginnya ke Leiden. Tapi belum ada yang memikirkan bagaimana Cici akan membawa kami semua.
+
+* * *
+
+Di dalam, baunya seperti cuka dan debu. Seorang bapak tua berkemeja abu-abu dengan lengan tergulung keluar dari balik tirai sambil mengeringkan tangannya. Waktu aku bertanya berapa harga potret keluarga, ia menyebutkannya, lalu tertawa melihat wajahku, tapi tidak dengan jahat.
+
+“Tujuh orang?” kata Pak Harun. “Dan uangmu berapa?” Kusebutkan. Ia tertawa lagi. Lalu ia memandangku lebih teliti: blus sekolahku, bungkusanku, dan caraku yang tetap bertahan berdiri di situ. “Anak yang biasa menyapu kamar gelapku sudah pindah ke Jakarta,” katanya. “Dua kali seminggu sepulang sekolah, kamu menyapu, mencuci baki, dan tidak menyentuh apa-apa. Nanti kalau kamu sudah siap, kupotret keluargamu dengan harga modal.”
+
+* * *
+
+Malam itu aku bilang kepada Papa bahwa aku dapat pekerjaan kedua. Papa mendengarkan dengan kacamata terangkat ke dahi. “Seni Abadi,” kata Mama dari dapur. “Separuh orang Bandung pernah difoto di sana.” Papa diam sebentar. “Hari Sabtu tetap buat Papa,” katanya akhirnya. “Dan pulang sebelum gelap.”
+
+“Iya, Pa,” kataku. Aku tidak bilang pekerjaan itu untuk apa. Belum.
+
+#### 10. Kamar Gelap
+
+Kamar gelap itu ruang sempit di balik tirai, tidak lebih besar dari lemari kami, diterangi satu bola lampu merah. Sore pertama aku menyapunya, mencuci baki-bakinya, lalu berdiri diam-diam di pojok sementara Pak Harun bekerja, karena aku sudah janji tidak akan menyentuh apa-apa.
+
+Ia menyelipkan selembar kertas kosong ke baki pertama dan menggoyangnya pelan-pelan. Sesaat tidak terjadi apa-apa. Lalu, perlahan, seperti muncul dari dalam air yang dalam, sebuah wajah tampak: seorang pengantin, lalu kerudungnya, lalu bunga di tangannya. Aku lupa bernapas.
+
+* * *
+
+“Sihir,” bisikku.
+
+“Kimia,” kata Pak Harun. “Tapi sudah empat puluh tahun aku mengerjakannya, dan aku masih bilang sihir.” Ia mengangkat pengantin itu dengan jepitan bambu dan menggantungnya supaya kering di samping selusin foto lain.
+
+Ia mengajariku urutan bakinya: pengembang, penghenti, penetap, air. Ia mengajariku untuk tidak pernah membuka pintu selama lampu merah menyala, bahwa bau cuka itu datang dari cairan penghenti, dan bahwa foto belum selesai sebelum kering.
+
+* * *
+
+Di akhir minggu kedua ia menurunkan sebuah kamera kotak yang sudah butut dari rak dan meniup debunya. Kotak hitam dari karton dan logam, dengan jendela kecil di atasnya dan tuas di sampingnya. “Agfa. Lebih tua dari kamu. Satu rol isinya delapan foto, jadi kamu harus memilih.” Ia menaruhnya di tanganku. “Bawa kembali delapan yang bagus.”
+
+Kupotret Mang Ujang di antara karung-karungnya, mengangkat sebutir cengkih seperti permata. Kupotret toko kami jam enam pagi, dengan pintu-pintu lipatnya sudah terbuka. Kupotret Bun Bun, yang tidak mau berhenti memasang muka lucu sampai kubilang kamera ini cuma suka orang yang serius. Lalu ia jadi begitu serius sampai kelihatan seperti hakim kecil.
+
+* * *
+
+Dua dari delapan foto itu kabur, dan satu lagi isinya kebanyakan jempolku sendiri. Pak Harun mengangkat lima sisanya ke cahaya merah, satu per satu, dan lama tidak berkata apa-apa. Lalu ia menyematkan Bun Bun si hakim di dinding di atas baki-baki. “Yang itu,” katanya, “baru namanya foto.”
+
+#### 11. Bulan
+
+Sama dengan jalur utama, termasuk Pilihan 4 (aula sekolah atau di rumah), sampai “Tidak ada yang benar-benar pergi untuk selamanya.” Sisa adegannya menjadi:
+
+Hari itu kamera kotak itu ada di tasku; sudah seminggu aku membawanya ke mana-mana. Waktu siarannya selesai, mula-mula tak ada yang bergerak, seolah-olah bulan bisa mendengar kalau kami berdiri. Kuangkat kamera itu, kulihat ke jendela kecilnya, dan semua ada di sana: radio itu, dan setiap wajah yang menghadap ke arahnya. Kutahan napas dan kutekan tuasnya.
+
+Jam empat sore aku sudah di kamar gelap Seni Abadi. Pak Harun berdiri di sampingku sementara aku menggoyang baki, dan kami melihat wajah-wajah itu muncul dari kertas satu per satu, masih mendengarkan.
+
+“Foto pertamamu yang sungguhan,” kata Pak Harun.
+
+Di baliknya, dengan pensil, kutulis: *21 Juli 1969. Ci, ini semua orang yang sedang mendengarkan bulan.*
+
+#### 12. Delapan Jepretan
+
+Bulan Agustus aku memotret semua yang tidak rela kubiarkan Cici lupakan. Daftar Ci Hwa di dinding. Raket Koko yang tergantung di dekat pintu. Melati di atap. Jari Mama yang menelusuri *buku bon*. Setiap rol berarti delapan pilihan, dan setiap pilihan makin lama kuputuskan. Filmnya kubayar dari uang antaran, dan di buku kuberi baris sendiri. Menjelang pertengahan bulan, Pak Harun sudah membiarkanku mencuci foto sendirian.
+
+* * *
+
+Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih, dan aku di barisan ketiga. Begitu barisan bubar, aku berlari kembali menyusuri pinggir jalan dengan kamera kotakku, dan kudapati Bun Bun masih menghormat setiap barisan, khidmat seperti seorang jenderal, dengan Cici di sebelahnya memegang bendera kertas kecil yang dibelikannya. Di balik foto itu kutulis: *Di mana Cici tujuh belasan tahun depan?*
+
+Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan, dan waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, Cici tertawa begitu keras sampai harus berpegangan pada Koko. Kuangkat kameraku dan kutekan tuasnya. Dua hari kemudian, di kamar gelap, foto itu muncul hampir hitam semua, kecuali sebuah bola lampu dan lengkung putih samar sebuah senyum. Tetap kusimpan. Aku tahu senyum siapa itu.
+
+Lalu sama dengan jalur utama, dari “Kucatat setiap antaran di buku, seperti pesan Papa” sampai akhir adegan 12.
 
 ### Cerita D: Angklung (Hadiah)
 

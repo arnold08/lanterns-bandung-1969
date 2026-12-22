@@ -375,7 +375,7 @@ Now, at last, she had enough.
 
 ## Act Two branches
 
-Branch point 4 now comes at the start of scene 11. Picking an option off the main path replaces the rest of that scene. Storylines D and E leave the main path at branch point 3 and have their own Act Two scenes.
+Branch point 4 now comes at the start of scene 11. Picking an option off the main path replaces the rest of that scene. Storylines B, D and E leave the main path at branch point 3 and have their own Act Two scenes.
 
 ### Branch point 4: At home for the moon landing
 
@@ -402,6 +402,84 @@ Later, in the back of Oma Lies’s sketchbook, she drew the shop as it had been 
 It was the first page of something, though she didn’t know it yet.
 
 Rejoins at *12. Bun Bun’s piggy bank*.
+
+### Storyline B: The portrait (Act Two)
+
+*A photo studio window full of family portraits*
+
+Scene 8 is shared. Scenes 9 and 10 replace Koko’s bicycle and Oma Lies, who appears later in this storyline. Toko Potret Seni Abadi on Jalan Merdeka was a real studio, which ran until 2024. Pak Harun, its photographer here, is invented.
+
+#### 9. Seni Abadi
+
+Before she left, Mang Ujang pressed a second, smaller parcel into her hands. “White pepper for the bakery on Jalan Merdeka, next to the photo studio. You go past it on the way to school, eh? Save an old man his legs.”
+
+So instead of going straight home, Alin took the bemo up to Jalan Merdeka. The bakery was easy to find. So was the studio: a white corner building with *TOKO POTRET SENI ABADI* painted across its upper wall in letters as tall as Bun Bun, and a sign running down the corner so that nobody could miss it.
+
+* * *
+
+She meant to walk straight past. Instead she stopped at the window. It was full of photographs: brides stiff in white lace, soldiers in caps, babies propped up on cushions, old couples sitting so still they looked carved. And one family, a mother, a father and five children, all squeezed onto one bench, all trying not to laugh at something outside the frame. The smallest boy had lost the battle. He was laughing so hard his eyes had disappeared.
+
+Alin looked at them for a long time. Cici would take her suitcase and her books and her winter coat to Leiden. But nobody had thought about how she would take the rest of them.
+
+* * *
+
+Inside, it smelled of vinegar and dust. An old man in a grey shirt, his sleeves rolled up, came out from behind a curtain drying his hands. When she asked how much a family portrait cost, he told her, and then laughed, not unkindly, at her face.
+
+“Seven people?” said Pak Harun. “And you have how much?” She told him. He laughed again. Then he looked at her more carefully: her school blouse, her parcel, the way she was still standing her ground. “The boy who swept my darkroom has gone to Jakarta,” he said. “Twice a week after school, you sweep, you wash the trays, you don’t touch anything. And when you’re ready, I’ll take your portrait at cost.”
+
+* * *
+
+That night she told Papa she had found a second job. He listened with his glasses pushed up on his forehead. “Seni Abadi,” said Mama from the kitchen. “Half of Bandung has been photographed there.” Papa was quiet for a moment. “Saturdays are still mine,” he said at last. “And you come home before dark.”
+
+“I will,” said Alin. She didn’t tell them what the job was for. Not yet.
+
+#### 10. The darkroom
+
+The darkroom was a narrow space behind the curtain, no bigger than the sisters’ wardrobe, lit by one red bulb. On the first afternoon Alin swept it, washed the trays, and then stood very still in a corner while Pak Harun worked, because she had promised not to touch anything.
+
+He slid a blank sheet of paper into the first tray and rocked it gently. For a moment nothing happened. Then slowly, as if it were coming up from deep water, a face appeared: a bride, then her veil, then the flowers in her hands. Alin forgot to breathe.
+
+* * *
+
+“Magic,” she whispered.
+
+“Chemistry,” said Pak Harun. “But I’ve been doing it for forty years, and I still say magic.” He lifted the bride out with bamboo tongs and hung her up to dry beside a dozen others.
+
+He taught her the trays in order: developer, stop bath, fixer, water. He taught her never to open the door while the red light was on, that the smell of vinegar was the stop bath, and that a photograph wasn’t finished until it was dry.
+
+* * *
+
+At the end of the second week he took a battered box camera down from a shelf and blew the dust off it. It was a black box of card and metal, with a little window on top and a lever on the side. “Agfa. Older than you. Eight pictures to a roll, so you must choose.” He put it in her hands. “Bring me back eight good ones.”
+
+She photographed Mang Ujang among his sacks, holding up a clove like a jewel. She photographed the shop at six in the morning with the shutters folded back. She photographed Bun Bun, who wouldn’t stop pulling faces until she told him the camera only liked serious people. Then he was so serious he looked like a little judge.
+
+* * *
+
+Two of the eight came out blurred, and one was mostly her own thumb. Pak Harun held the other five up to the red light one by one and said nothing for a long time. Then he pinned Bun Bun the judge to the wall above the trays. “That one,” he said, “is a photograph.”
+
+#### 11. The moon
+
+As the main path, including branch point 4 (school hall or home), up to “Nobody was really leaving forever.” The rest of the scene becomes:
+
+Alin had the box camera with her that day; she had carried it everywhere for a week. When the broadcast ended, nobody moved at first, as if the moon might hear them get up. She lifted the camera, looked down into the little window, and found them all there: the radio, and every face turned towards it. She held her breath and pressed the lever.
+
+At four o’clock she was in the darkroom at Seni Abadi. Pak Harun stood beside her while she rocked the tray, and they watched the faces come up out of the paper one by one, still listening.
+
+“Your first real one,” said Pak Harun.
+
+On the back, in pencil, Alin wrote: *21 Juli 1969. Ci, this is everyone listening to the moon.*
+
+#### 12. Eight to a roll
+
+In August Alin photographed everything she couldn’t bear Cici to forget. Ci Hwa’s list on the wall. Koko’s racquet hanging by the door. The jasmine on the roof. Mama’s finger running down the *buku bon*. Every roll was eight choices, and every choice took her longer than the last. She paid for the film out of the delivery money and gave it its own line in the book. By the middle of the month Pak Harun was letting her develop on her own.
+
+* * *
+
+In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses, Alin in the third row. As soon as the procession broke up, she ran back along the kerb with the box camera and found Bun Bun still saluting every line, as solemn as a general, with Cici beside him holding the little paper flag she had bought him. On the back of that print Alin wrote: *Where will you be next seventeenth, Ci?*
+
+Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself, and when Cepot came on, the red-faced clown who made fun of everyone, even the gods, Cici laughed so hard she had to hold on to Koko. Alin lifted the camera and pressed the lever. Two days later, in the darkroom, the photograph came up almost completely black, except for one light bulb and the faint white curve of somebody’s smile. She kept it anyway. She knew whose smile it was.
+
+Then as the main path, from “She wrote every delivery in the book, as Papa had said” to the end of scene 12.
 
 ### Storyline D: The angklung (Act Two)
 
@@ -814,6 +892,8 @@ Splits at branch point 3, when a photo studio window catches her eye and she dec
 5. **The sitting.** Cici is told it’s an ID photo for her passport. She walks into the studio and finds the whole family in their best clothes. She cries before the shutter clicks, so the photograph shows a family laughing at her.
 6. **Farewell (bottleneck 16).** Alin gives the framed print. Cici gives the pen: “For labelling your photographs.”
 7. **Ending.** Alin’s essay: *I want to be a photographer, so nobody forgets what Bandung looked like.*
+
+Act Two is written: see Act Two branches.
 
 ### Storyline C: The *kue* business
 
