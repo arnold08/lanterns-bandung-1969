@@ -627,6 +627,14 @@ a bamboo stall just outside a market gate in Bandung, 1969, poles of bamboo stac
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
 
+**In for now:** Arnold’s bamboo-stall picture is in the game for Storyline D, scene 9 (`img/d9-bamboo.jpg`; full copy in the project files as `references/d9-bamboo-stall.jpg`). Mang Udjo is seen only from behind, cycling away, which is right, since he is a real person. To fix in Gemini: the children’s instruments aren’t real angklung; Alin holds thin sticks, where the text has the brown-paper parcel of cloves in her arms and the bamboo card; there are bits of plastic litter on the road; and her face should match her portrait (her age is about right).
+
+Gemini pass: upload `references/d9-bamboo-stall.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
+
+```
+Edit the first image only. Make the girl on the right look like the girl in the second image, with shoulder-length black hair and a white school blouse, a brown-paper parcel of cloves in the crook of one arm, holding up a thin, smooth slip of bamboo like a card and staring at it. Give each of the three small children a real Sundanese angklung: a small upright frame of two or three bamboo tubes of different lengths, held by the top of the frame in one hand and shaken with the other. Remove the bits of plastic litter on the road and leave dust and bamboo shavings. Keep everything else the same: the stacked bamboo, the stall, the man cycling away seen from behind, the light and the camera angle.
+```
+
 **Storyline D, scene 10, One note.** The yard in Padasuka: the row of children with angklung, Bun Bun shaking his note with his eyes squeezed shut, Alin waiting for hers.
 
 ```

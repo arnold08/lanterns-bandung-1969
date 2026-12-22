@@ -694,8 +694,8 @@ window.STORY = {
      "D": {
       "eyebrow": "Scene 9 of 17 · The bamboo card",
       "title": "Scene 9: The bamboo card",
-      "slot": "Scene 9: The bamboo card",
-      "bg": "street"
+      "slot": null,
+      "bg": "d9"
      },
      "E": {
       "eyebrow": "Scene 9 of 17 · Sumber Waras",
@@ -2578,8 +2578,8 @@ window.STORY = {
      "D": {
       "eyebrow": "Adegan 9 dari 17 · Kartu Bambu",
       "title": "Adegan 9: Kartu Bambu",
-      "slot": "Adegan 9: Kartu Bambu",
-      "bg": "street"
+      "slot": null,
+      "bg": "d9"
      },
      "E": {
       "eyebrow": "Adegan 9 dari 17 · Sumber Waras",
