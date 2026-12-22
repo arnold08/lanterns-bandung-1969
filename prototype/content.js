@@ -897,6 +897,18 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "The next week he sent her to Jalan Asia Afrika with a note, to collect a box of those same tablets from the big pharmacy on the corner. It was a long, low white building with a decorated parapet along the top, a red-tiled roof behind it, and tall shop windows under a canopy on curly iron brackets. Inside, the counter was twice as long as Pak Hendra’s, and three pharmacists in white coats moved behind it without hurrying."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Rathkamp,” said Pak Hendra when she came back, as if she had asked. “That’s where I learned, when I wasn’t much older than your Koko. Sweeping, like you. Folding, like you.” Whatever the sign over the door said now, he still called it Rathkamp, and Alin decided she would too."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
         "On the third day he watched her come in from a delivery and go straight to the basin at the back to scrub her hands before she touched the counter. He said nothing. But the next afternoon there was a clean towel on the hook, with a paper label pinned to it in his small, careful capitals: ALIN.",
         "It was the first thing anyone had labelled with her name that wasn’t a school book."
        ]
@@ -2728,6 +2740,18 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Dan jangan pernah,” kata Pak Hendra, mengetuk meja sekali untuk setiap kata, “sekali-kali menebak takaran. Kalau tidak yakin, tanya. Kalau saya tidak ada, tunggu. Obat yang ditebak-tebak bukan obat. Itu untung-untungan.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Minggu berikutnya ia menyuruhku ke Jalan Asia Afrika membawa sepucuk surat, untuk mengambil sekotak tablet yang sama dari apotek besar di sudut jalan. Gedungnya panjang, rendah, dan putih, dengan pagar hias di sepanjang atasnya, genteng merah di belakangnya, dan jendela-jendela toko yang tinggi di bawah kanopi bertopang besi berukir. Di dalam, mejanya dua kali lebih panjang daripada meja Pak Hendra, dan tiga apoteker berjas putih bergerak di baliknya tanpa terburu-buru."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Rathkamp,” kata Pak Hendra waktu aku kembali, seolah-olah aku bertanya. “Di situ saya belajar, waktu umur saya tidak jauh dari kokomu sekarang. Menyapu, seperti kamu. Melipat, seperti kamu.” Apa pun tulisan di atas pintunya sekarang, ia tetap menyebutnya Rathkamp, dan aku memutuskan untuk ikut menyebutnya begitu."
        ]
       },
       {

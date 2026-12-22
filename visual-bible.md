@@ -588,6 +588,7 @@ For scenes 6 and 13: a white streamlined building with horizontal bands of windo
 | Saung Angklung Udjo, Padasuka | D | A family’s yard swept clean, a bamboo shelter (*saung*) at one end, racks of angklung drying in the sun, curls of bamboo shavings, children cross-legged on mats, rice fields along the lane | **Real place, changed:** founded in 1966; today’s amphitheatre and shops came later, so in 1969 keep it a simple family yard |
 | A *wayang golek* night | D, 12 | A stage of planks and banana trunks under a string of bare bulbs, the *dalang* cross-legged behind it, a gamelan behind him, carved wooden rod puppets with painted faces (Cepot: red face, wide grin), neighbours on mats | Keep it a street or kampung show, not a theatre |
 | An apotek near Pasar Baru | E | A wooden counter, rows of brown glass bottles with Latin labels, a mortar and pestle, paper medicine packets | Invented |
+| The big pharmacy on Jalan Asia Afrika (“Rathkamp”) | E | A long, low white corner building with a decorated parapet, a red-tiled roof behind it, tall shopfront windows and a canopy on ornate iron brackets; inside, a long counter and pharmacists in white coats | **Real building, changed:** built 1902, later Rathkamp & Co, today Apotek Kimia Farma (Arnold’s photos below). Leave out the Kimia Farma signs, the hotel tower, modern traffic and probably the ornate street lamps |
 
 **Toko Potret Seni Abadi, Jalan Merdeka** (Arnold’s colour photo, about the story’s time, no source). For Storyline B: a white two-storey corner building, the name painted in big letters across the upper wall above a red banner, a tall vertical sign on the corner, display windows at street level, a cream Mercedes saloon and a maroon 1950s saloon parked outside, a man on a motorbike passing. The photo is saved in the project files as `references/seni-abadi-jalan-merdeka.png`.
 
@@ -596,6 +597,10 @@ For scenes 6 and 13: a white streamlined building with horizontal bands of windo
 **Rasa, Jalan Tamblong** (two recent photos from Arnold, saved in the project files as `references/rasa-exterior-recent.png` and `references/rasa-interior-recent.png`). Use them for the shape of the building and the mood of the room only. The building: two white storeys, banded pilasters, tall windows with small leaded panes, a flat concrete canopy over the door. The room: marble-topped tables, green banquettes, white bentwood chairs, a pale tiled floor. Everything else in them is modern.
 
 *(Reference photos not included in this repo: Rasa, Jalan Tamblong, Bandung, recent)*
+
+**The pharmacy on Jalan Asia Afrika** (Arnold’s recent photo and the heritage plaque, saved in the project files as `references/rathkamp-asia-afrika-recent.png` and `references/rathkamp-plaque.png`). For Storyline E, scene 10. The plaque says the building dates from 1902 and was used by a bank and shops before N.V. Chemicalienhandel Rathkamp & Co; it is now Apotek Kimia Farma. What its sign said in 1969 isn’t known, so the story only has Pak Hendra call it Rathkamp. Take the building’s shape from the photo and leave out everything modern.
+
+*(Reference photos not included in this repo: the Kimia Farma pharmacy, formerly Rathkamp, Jalan Asia Afrika, Bandung)*
 
 ### Possible additions
 

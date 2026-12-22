@@ -687,6 +687,10 @@ One afternoon he took down a squat bottle of white tablets and shook it so that 
 
 “And never,” said Pak Hendra, tapping the counter once for every word, “ever guess a dose. If you are not sure, you ask. If I am not here, you wait. Medicine that is guessed is not medicine. It is luck.”
 
+The next week he sent her to Jalan Asia Afrika with a note, to collect a box of those same tablets from the big pharmacy on the corner. It was a long, low white building with a decorated parapet along the top, a red-tiled roof behind it, and tall shop windows under a canopy on curly iron brackets. Inside, the counter was twice as long as Pak Hendra’s, and three pharmacists in white coats moved behind it without hurrying.
+
+“Rathkamp,” said Pak Hendra when she came back, as if she had asked. “That’s where I learned, when I wasn’t much older than your Koko. Sweeping, like you. Folding, like you.” Whatever the sign over the door said now, he still called it Rathkamp, and Alin decided she would too.
+
 * * *
 
 On the third day he watched her come in from a delivery and go straight to the basin at the back to scrub her hands before she touched the counter. He said nothing. But the next afternoon there was a clean towel on the hook, with a paper label pinned to it in his small, careful capitals: ALIN.
