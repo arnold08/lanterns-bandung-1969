@@ -1245,14 +1245,16 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter. “Ongelooflijk,” he murmured, to no one in particular. Alin didn’t ask."
-       ]
+       ],
+       "bg": "e11"
       },
       {
        "kind": "text",
        "paras": [
         "When it was over he cleared his throat. “Imagine the medicine cabinet on that rocket,” he said. “Every dose counted twice.”",
         "That evening, in the little notebook where she wrote down the names of medicines and what they were for, Alin wrote: 21 Juli 1969. Ci, today a man walked on the moon, and I folded sixty puyer and didn’t spill one."
-       ]
+       ],
+       "bg": "e11"
       }
      ]
     }
@@ -3127,14 +3129,16 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang laki-laki berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja. “Ongelooflijk,” gumamnya, entah kepada siapa. Aku tidak bertanya."
-       ]
+       ],
+       "bg": "e11"
       },
       {
        "kind": "text",
        "paras": [
         "Waktu siarannya selesai, ia berdeham. “Bayangkan lemari obat di roket itu,” katanya. “Setiap takaran dihitung dua kali.”",
         "Malamnya, di buku catatan kecil tempat aku menulis nama-nama obat dan kegunaannya, aku menulis: 21 Juli 1969. Ci, hari ini ada orang berjalan di bulan, dan aku melipat enam puluh puyer tanpa ada yang bocor satu pun."
-       ]
+       ],
+       "bg": "e11"
       }
      ]
     }

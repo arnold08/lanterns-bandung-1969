@@ -157,7 +157,7 @@ const ORDER=['alin','cici','hwa','koko','bun','mama','papa','imas','yenny','fran
 // People who appear in only one storyline join the notebook list once the reader has met them.
 const EXTRA=['ujang','lies','hendra','harun','wati'],PEOPLE_LIST=()=>ORDER.concat(EXTRA.filter(k=>S.seen.includes(k)));
 const who=k=>PEOPLE[k][S.lang];
-const BG={shop:['img/scene1.jpg','lift'],street:['img/street.jpg',''],hill:['img/scene3.jpg','lift'],dusk:['img/scene4.jpg','lift4'],night:['img/scene5.jpg','lift3'],roof:['img/roof.jpg','dusk'],bemo:['img/pick-bemo.jpg',''],becak:['img/pick-becak.jpg',''],walk:['img/pick-walk.jpg',''],congrats:['img/pick-congrats.jpg',''],loud:['img/pick-loud.jpg',''],title:['img/title.jpg',''],leiden:['img/leiden.jpg',''],braga:['img/scene6.jpg','lift'],store:['img/scene7.jpg','liftR'],pasar:['img/scene8.jpg',''],bike:['img/scene9.jpg',''],veranda:['img/scene10.jpg','liftR'],hall:['img/scene11.jpg',''],piggy:['img/scene12.jpg','lift1'],e9:['img/e9-apotek.jpg','liftL'],e10:['img/e10-puyer.jpg','lift'],home:['img/pick-home.jpg','']};
+const BG={shop:['img/scene1.jpg','lift'],street:['img/street.jpg',''],hill:['img/scene3.jpg','lift'],dusk:['img/scene4.jpg','lift4'],night:['img/scene5.jpg','lift3'],roof:['img/roof.jpg','dusk'],bemo:['img/pick-bemo.jpg',''],becak:['img/pick-becak.jpg',''],walk:['img/pick-walk.jpg',''],congrats:['img/pick-congrats.jpg',''],loud:['img/pick-loud.jpg',''],title:['img/title.jpg',''],leiden:['img/leiden.jpg',''],braga:['img/scene6.jpg','lift'],store:['img/scene7.jpg','liftR'],pasar:['img/scene8.jpg',''],bike:['img/scene9.jpg',''],veranda:['img/scene10.jpg','liftR'],hall:['img/scene11.jpg',''],piggy:['img/scene12.jpg','lift1'],e9:['img/e9-apotek.jpg','liftL'],e10:['img/e10-puyer.jpg','lift'],e11:['img/e11-four.jpg','liftR'],home:['img/pick-home.jpg','']};
 // Act One's choices each get their own picture once picked, which stays until the next scene.
 // PICK maps scene -> option -> picture; HAVE lists the pictures that exist so far (the rest keep the scene's own picture).
 const PICK={1:{bemo:'bemo',becak:'becak',walk:'walk'},3:{o0:'congrats',o1:'loud',o2:'roof'},10:{home:'home'}};
@@ -213,7 +213,7 @@ function render(){
   if(S.view==='end')return renderEnd();
   const sc=SC(S.s), pg=P(S.s)[S.p];
   let h='', bgk=sc.bg;
-  bgk=pickBg()||bgk;
+  bgk=(pg&&pg.bg)||pickBg()||bgk;
   const fade=fadeFrom&&fadeFrom!==bgk;
   if(fade)h+=bg(fadeFrom);
   h+=fade?bg(bgk).replace('class="bg ','class="bg fadein '):bg(bgk,pg.kind==='cover'&&!S.echo);

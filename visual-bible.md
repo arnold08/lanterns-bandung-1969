@@ -443,6 +443,14 @@ inside a small old apotek in Bandung, 1969, late afternoon, golden light slantin
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/e87678ac-78f2-4f5f-80c0-55b2d3c9f775/0_1.png`
 
+**In for now:** Arnold’s four o’clock picture is in the game from the “At four o’clock” page of Storyline E, scene 11 (`img/e11-four.jpg`; full copy in the project files as `references/e11-four-oclock.jpg`). Alin looks too old, and Pak Hendra has a moustache and doesn’t match his portrait, so the faces are to be redone in Gemini.
+
+Gemini face pass: upload `references/e11-four-oclock.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Pak Hendra’s (https://cdn.midjourney.com/e87678ac-78f2-4f5f-80c0-55b2d3c9f775/0_1.png), and write:
+
+```
+Edit the first image only. Make the girl on the right look like the girl in the second image, aged thirteen, with shoulder-length black hair and a white school blouse, looking up at the radio on the shelf. Make the man at the counter look like the man in the third image: a thin, upright pharmacist in his mid-sixties, clean-shaven, with neat grey hair, round spectacles and a white short-sleeved shirt, his hands still on the counter, listening. Keep everything else the same: the radio, the shelves of brown bottles, the paper packets on the counter, the open door, the afternoon light and the camera angle.
+```
+
 **Storyline E, scene 12, Dokter Alin.** Bun Bun on the front step in his sarong, charging the neighbours’ children to look at his tongue; Alin in the doorway behind with the thermometer.
 
 ```
