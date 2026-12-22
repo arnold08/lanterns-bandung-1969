@@ -292,6 +292,8 @@ Round 2, upload: the round 1 result, Koko, Ci Hwa, Bun Bun.
 
 > Edit the first image only. Keep the bemo, the passengers, the salted fish, the comic, the becak and the white building outside exactly as they are. Change only the girl in the middle to image 2 (Alin, a slight 14-year-old Chinese-Indonesian girl, shoulder-length black hair worn loose, white school blouse, satchel on her knees, looking out of the back). Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
 
+**Done:** scene 5 with the three sisters, feet gone, is in the game (saved as `references/scene5-gemini.jpg`).
+
 **5. Scene 5, lights out.** Upload: base https://cdn.midjourney.com/03a0ae47-682f-4533-8e32-9e06c40eb456/0_1.png, Alin, Cici, Ci Hwa.
 
 > Edit the first image only. Keep the room, the candle on the biscuit tin, the postcards on the wall and the soft night light exactly as they are. Remove the large bare feet at the bottom of the picture and fill that space with the end of the mattress and the folded blanket. Make the girl closest to the camera, awake and thoughtful, image 2 (Alin); the young woman on the next mattress image 3 (Cici); and the sister asleep on the low bed beyond them image 4 (Ci Hwa). Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
