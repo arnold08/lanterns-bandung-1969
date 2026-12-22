@@ -149,7 +149,7 @@ const BG={shop:['img/scene1.jpg','lift'],street:['img/street.jpg',''],hill:['img
 // Act One's choices each get their own picture once picked, which stays until the next scene.
 // PICK maps scene -> option -> picture; HAVE lists the pictures that exist so far (the rest keep the scene's own picture).
 const PICK={1:{bemo:'bemo',becak:'becak',walk:'walk'},3:{o0:'congrats',o1:'loud',o2:'roof'}};
-const HAVE=new Set(['roof','bemo','becak','walk']);
+const HAVE=new Set(['roof','bemo','becak','walk','congrats']);
 function pickBg(){const m=PICK[S.s],id=m&&(S.pid||{})[BP[S.s]],k=id&&m[id];if(!k||!HAVE.has(k))return null;const c=P(S.s).findIndex(p=>p.opts);return S.echo||S.p>c?k:null}
 let fadeFrom=null;
 // Where each scene-2 pin points, as a share of the picture's width and height.
