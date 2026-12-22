@@ -371,6 +371,8 @@ a school hall in Bandung, 1969, wooden floor and tall green-shuttered windows, m
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png https://cdn.midjourney.com/38b07d96-bd9c-4663-866f-93ceb49fa148/0_0.png`
 
+**In for now:** Arnold’s school hall picture, with Alin replaced, is in the game as scene 11 (`img/scene11.jpg`; full copy in the project files as `references/scene11-hall.jpg`). It stands in until a Gemini polish pass for Yenny and the stray foot at bottom left.
+
 **Scene 11, at home (branch).** The shop full of neighbours round the radio; Alin on the stairs in her nightdress.
 
 ```

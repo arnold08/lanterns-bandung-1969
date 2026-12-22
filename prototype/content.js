@@ -954,8 +954,8 @@ window.STORY = {
    {
     "eyebrow": "Scene 11 of 17 · The moon",
     "title": "Scene 11: The moon",
-    "bg": "hill",
-    "slot": "Scene 11: The moon",
+    "bg": "hall",
+    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -2810,8 +2810,8 @@ window.STORY = {
    {
     "eyebrow": "Adegan 11 dari 17 · Bulan",
     "title": "Adegan 11: Bulan",
-    "bg": "hill",
-    "slot": "Adegan 11: Bulan",
+    "bg": "hall",
+    "slot": null,
     "pages": [
      {
       "kind": "text",
