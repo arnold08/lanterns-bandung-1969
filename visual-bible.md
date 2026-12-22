@@ -169,7 +169,7 @@ The Act 1 screens on the design canvas have picture slots for scenes 1, 3, 4 and
 early morning inside a small dry-goods shop in Bandung, 1969, photographed from the customer side of a worn wooden counter, a teenage Chinese-Indonesian girl close to the camera behind the counter, seen from the waist up, white short-sleeved school blouse under a cotton apron, shoulder-length black hair worn loose and tucked behind her ears, concentrating as she sets a small brass weight on an old brass balance scale heaped with mung beans, a quiet pleased smile; beside the counter, slightly out of focus, a Sundanese woman in her fifties in a batik sarong and faded kebaya leaning in to watch the needle; behind them open burlap sacks and enamel buckets of rice and beans, shelves of tins and bottles, two folding wooden shutter doors open to a bright street, low morning sunlight slanting in, dust in the light, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, plastic, borders, frame
 ```
 
-Then: `the girl behind the counter is the first girl, the woman watching the scale is the second --edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png`
+Then: `the girl behind the counter is the first girl, the woman watching the scale is the second --edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png`
 
 **Chosen:** [Toko Halim in the morning](https://cdn.midjourney.com/a0526959-f1b3-4c79-9839-e9f0d8e24b13/0_1.png): Alin in her blouse and apron setting a weight on the brass scale heaped with mung beans, Bu Imas laughing beside her, the shop door open to the street and low sun across the counter. It is on the scene 1 screens in both languages.
 
@@ -189,7 +189,7 @@ Then: `the girl leaning across is the first girl, the nun at the blackboard is t
 dinner on the upper floor above a shop in Bandung, 1969, warm evening lamplight, photographed from the end of a crowded wooden table, a teenage Chinese-Indonesian girl close to the camera on the left, seen from the shoulders up, shoulder-length black hair worn loose, smiling along with everyone but her eyes quiet and far away; across the table a young Chinese-Indonesian woman in a simple floral cotton blouse has put down her spoon, cheeks flushed, speaking; around the table a mother in her forties smiling and hugging the young woman, a father in thin metal-rimmed glasses smiling proudly with shining eyes, a lean teenage boy listening, a small boy cheering, a teenage girl in a pale yellow blouse; bowls of rice, sayur asem and fried tempe on enamel plates, a single hanging lamp, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
 ```
 
-Then: `the girl in the foreground is the first girl, the young woman speaking across the table is the second --edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png`
+Then: `the girl in the foreground is the first girl, the young woman speaking across the table is the second --edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png`
 
 **Chosen for now:** [dinner above the shop](https://cdn.midjourney.com/32cfbe6b-72e8-475c-9590-1c010e70191f/0_3.png): Alin close by on the left, quietly smiling, and Cici across the table, mid-sentence. Bun Bun, a laughing girl who can be Ci Hwa, and a young man who can be Koko are behind; the racket hangs on the wall and Tangkuban Perahu shows at sunset through the window. **Still off:** there is no clear Mama in her forties or Papa in his fifties. The two people in glasses at the far left both look young, and blurred extra diners fill the foreground. To fix it, use Vary (Region) on the far-left pair with `a Chinese-Indonesian shopkeeper in his early fifties, short greying hair, thin metal-rimmed glasses, smiling proudly with shining eyes, beside his wife in her mid-forties smiling and hugging her daughter`, then `--edit` with [Papa](https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png) and [Mama](https://cdn.midjourney.com/53c1772b-58e1-4251-9599-111eef8e7183/0_0.png). It is on the scene 4 screens in both languages.
 
@@ -199,7 +199,7 @@ Then: `the girl in the foreground is the first girl, the young woman speaking ac
 a small plain bedroom above a shop in Bandung, 1969, at night, soft warm light from a small oil lamp, three thin mattresses on a wooden floor, photographed from low beside the mattresses, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, propped on her pillow under a faded cotton blanket, shoulder-length black hair loose, eyes open and thoughtful; on the next mattress a young woman propped on one elbow, whispering, smiling softly; beyond them a third sister asleep with a folded paper list under her pillow; an old biscuit tin under a low wooden bed with postcards peeking out, a window with a glimpse of night sky, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
 ```
 
-Then: `the girl in the foreground is the first girl, the young woman whispering is the second --edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png`
+Then: `the girl in the foreground is the first girl, the young woman whispering is the second --edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png`
 
 If Midjourney refuses the bedroom scene, reframe it as a family snapshot: the sisters sitting up on their mattresses with the lamp between them, the moment before lights out.
 
@@ -207,7 +207,7 @@ If Midjourney refuses the bedroom scene, reframe it as a family snapshot: the si
 
 ### Act 1 choice pictures
 
-Each option at Act One's two choices now gets its own picture in the prototype. When the reader picks one, it fades in behind the text and stays until the next scene. Until a picture exists, the scene's own picture stays. Each picture is saved in the prototype's `img/` folder under the file name given and then switched on. The travel pictures are taken from inside the ride, sitting with Alin, not from the street. Put faces in afterwards with `--edit` as before: Alin is https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png, Yenny is https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png, Cici is https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png, Koko is https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png.
+Each option at Act One's two choices now gets its own picture in the prototype. When the reader picks one, it fades in behind the text and stays until the next scene. Until a picture exists, the scene's own picture stays. Each picture is saved in the prototype's `img/` folder under the file name given and then switched on. The travel pictures are taken from inside the ride, sitting with Alin, not from the street. Put faces in afterwards with `--edit` as before: Alin is https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png, Yenny is https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png, Cici is https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png, Koko is https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png.
 
 **Scene 2, the bemo** (`pick-bemo.jpg`). Squashed on the bench inside, Gedung Merdeka sliding past the window.
 
@@ -262,7 +262,7 @@ Drafts for scenes 6 to 12, following the same recipe as Act 1: say where the cam
 a stationer’s shop window on Jalan Braga in Bandung, 1969, photographed from inside the window display looking out, a black fountain pen with a silver clip on a square of green velvet in the near foreground with a small handwritten price card, a teenage Chinese-Indonesian girl close behind the glass, seen from the shoulders up, shoulder-length black hair worn loose, white school blouse, gazing at the pen; a few steps behind her on the pavement a young Chinese-Indonesian woman in a simple floral cotton blouse half turns back, holding an ice cream; two-storey colonial shopfronts with canvas awnings across the street, a hand-painted record-shop poster, a hooded becak passing, Saturday afternoon light, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, neon, borders, frame
 ```
 
-Then: `the girl at the window is the first girl, the young woman behind her is the second --edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png`
+Then: `the girl at the window is the first girl, the young woman behind her is the second --edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png`
 
 **Scene 7, a deal with Papa.** The storeroom at the back of the shop: Alin holding out her hand, Papa with his glasses pushed up on his forehead.
 
@@ -270,7 +270,7 @@ Then: `the girl at the window is the first girl, the young woman behind her is t
 a storeroom at the back of a dry-goods shop in Bandung, 1969, stacked jute sacks of sugar and rice, a bare bulb, dusty late-afternoon light through a high window, photographed from beside the sacks, a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, shoulder-length black hair, earnest, holding out her hand to shake; facing her a Chinese-Indonesian shopkeeper in his early fifties with short greying hair and thin metal-rimmed reading glasses pushed up on his forehead, sleeves rolled, trying not to laugh; a ledger open on a sack, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png`
 
 **Scene 8, Pasar Baru.** Mang Ujang among his sacks, holding out a clove; Alin close by with the brown-paper parcel.
 
@@ -278,7 +278,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7
 inside the old Pasar Baru market hall in Bandung, 1969, a long low 1930s hall crowded with stalls, shafts of light through the roof, photographed at a spice stall at sitting height, a teenage Chinese-Indonesian girl close to the camera on the left, seen from the shoulders up, shoulder-length black hair, white school blouse, holding a parcel tied in brown paper and string, wrinkling her nose at a clove; a Sundanese spice seller in his sixties with a thin grey moustache and a black peci sits cross-legged like a king among open sacks of cloves, nutmeg and white pepper, a brass pan scale beside him; behind them chickens in baskets, dried fish, shoppers bargaining, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, escalators, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/3dc2a8a1-5ff6-4192-bc8b-772b5bdda477/0_2.png`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/3dc2a8a1-5ff6-4192-bc8b-772b5bdda477/0_2.png`
 
 **Scene 9, Koko’s bicycle.** Up Jalan Dago on the back of the bicycle, the basket on Alin’s knees.
 
@@ -286,7 +286,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7
 riding up a tree-lined hill road in Bandung, 1969, late afternoon, photographed from just behind a black bicycle, a teenage Chinese-Indonesian girl close to the camera sitting sideways on the rear carrier, seen from the shoulders up, shoulder-length black hair blowing, holding a basket of pandan leaves and palm sugar on her knees and looking back over her shoulder; ahead of her a lean teenage boy standing on the pedals, a badminton racquet strapped across his back like a sword; at the roadside long-haired students with guitars sitting on a low wall by a campus gate, a half-torn banner on the fence, a white colonial government building with a tiered central tower far behind, light traffic, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, motorbikes, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png`
 
 **Scene 10, Oma Lies.** On the veranda, Oma Lies holding out the marbled sketchbook; Koko at the gate behind.
 
@@ -294,7 +294,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7
 the shady front veranda of a white colonial villa in Dago, Bandung, 1969, cane chairs, glasses of sweet tea on a small table, blue and pink hydrangeas, photographed from a cane chair, a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, shoulder-length black hair, holding an old half-empty sketchbook with a marbled cover as if it were glass; beside her an Indo-European woman of nearly eighty with silver hair in a soft bun and a lace collar, smiling; in the garden behind, a lean teenage boy kneeling at a wooden gate, taking the latch apart, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/d61a5f4a-1521-4be5-b095-a7fb618200b1/0_0.png https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/d61a5f4a-1521-4be5-b095-a7fb618200b1/0_0.png https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png`
 
 **Scene 11, the moon (main path).** The school hall, everyone on the floor, the radio on its trolley.
 
@@ -302,7 +302,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7
 a school hall in Bandung, 1969, wooden floor and tall green-shuttered windows, morning light, photographed from the floor among rows of seated schoolgirls, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, shoulder-length black hair, white school blouse, holding her breath; beside her a girl with two loose plaits tied with white ribbon bows; at the front a large valve radio on a wooden trolley, a Dutch nun in an all-white habit and round wire-rimmed glasses with her hands pressed together, other sisters along the walls, absolute stillness, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, television, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png https://cdn.midjourney.com/38b07d96-bd9c-4663-866f-93ceb49fa148/0_0.png`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png https://cdn.midjourney.com/38b07d96-bd9c-4663-866f-93ceb49fa148/0_0.png`
 
 **Scene 11, at home (branch).** The shop full of neighbours round the radio; Alin on the stairs in her nightdress.
 
@@ -310,7 +310,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7
 inside a dry-goods shop in Bandung, 1969, morning, crowded with neighbours who are not buying anything, photographed from the bottom of a narrow wooden staircase, a teenage Chinese-Indonesian girl close to the camera sitting on the stairs in a plain cotton nightdress, seen from the shoulders up, shoulder-length black hair worn loose and a little messy, leaning forward, forgetting to look sick; beyond her a large valve radio on the wooden counter between open buckets of rice and red beans, a Chinese-Indonesian shopkeeper in his early fifties in thin metal-rimmed glasses leaning in to listen, a round-faced Sundanese woman in a kebaya with a baby on her hip, a becak driver in the doorway holding his straw hat to his chest, a few children squeezed among the jute sacks, everyone silent, brass weights on the counter, sunlight from the street door, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, modern packaging, television, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png`
 
 **Scene 12, Bun Bun’s piggy bank.** The bedroom at night, coins on the mattress, the smashed chicken.
 
@@ -318,7 +318,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7
 a girls’ bedroom above a shop in Bandung, 1969, night, a single oil lamp, photographed from the tiled floor, a small Chinese-Indonesian boy of about eight close to the camera, seen from the shoulders up, solemn and proud, holding out a button on his palm; behind him a teenage Chinese-Indonesian girl with shoulder-length black hair sitting on a thin mattress among piles of coins, laughing with tears in her eyes; on the floor the shards of a red and yellow clay piggy bank shaped like a rooster, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png`
+Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
 
 **Storyline E, Sumber Waras.** Pak Hendra explaining the packets to the old woman; Alin at the door. Pak Hendra needs a portrait first:
 
@@ -336,7 +336,7 @@ Once Pak Hendra’s portrait is chosen, put its link where these prompts say `[P
 inside a narrow old apotek next to a market in Bandung, 1969, a wooden counter worn pale in the middle, rows of brown glass bottles with Latin labels on tall shelves, a small fine brass scale, a marble mortar with the pestle standing in it, afternoon light through a green door, photographed from the doorway, a teenage Chinese-Indonesian girl close to the camera on the left, seen from the shoulders up, shoulder-length black hair, white school blouse, watching intently; at the counter a thin grey-haired pharmacist in round spectacles and a white short-sleeved shirt leans towards a frightened old Sundanese woman in a faded kebaya, patiently drawing a little sun on a paper medicine packet with a pencil, she holds a doctor’s paper in both hands, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, modern packaging, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png [Pak Hendra link]`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png [Pak Hendra link]`
 
 **Storyline E, scene 10, Puyer.** Alin folding powder packets at the counter, Pak Hendra watching; the towel labelled ALIN on its hook.
 
@@ -344,7 +344,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7
 behind the counter of a small old apotek in Bandung, 1969, photographed at counter height, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, shoulder-length black hair tucked behind her ears, concentrating hard, folding a tiny square of white paper around a dose of powder, a neat pile of finished paper packets and a marble mortar beside her hands; behind her a thin grey-haired pharmacist in round spectacles watches with his arms folded and the beginning of a smile; at the back a white enamel basin and a clean towel on a hook with a small paper label pinned to it, shelves of brown glass bottles, a few red-labelled bottles on the top shelf, soft afternoon light, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, modern packaging, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png [Pak Hendra link]`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png [Pak Hendra link]`
 
 **Storyline E, scene 11, four o’clock.** The moon landing on the apotek radio; Pak Hendra has stopped folding and is only listening.
 
@@ -352,7 +352,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7
 inside a small old apotek in Bandung, 1969, late afternoon, golden light slanting through the green door, a small valve radio on a shelf among brown glass medicine bottles, photographed across the wooden counter, a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, shoulder-length black hair, a folded paper packet paused in her fingers, looking up at him; beside her a thin grey-haired pharmacist in round spectacles has stopped folding, both hands resting still on the counter, gazing at the radio as if he could see the moon through it, scattered white paper packets between them, quiet and still, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, television, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png [Pak Hendra link]`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png [Pak Hendra link]`
 
 **Storyline E, scene 12, Dokter Alin.** Bun Bun on the front step in his sarong, charging the neighbours’ children to look at his tongue; Alin in the doorway behind with the thermometer.
 
@@ -360,7 +360,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7
 the front step of a dry-goods shop on a low-rise street in Bandung, 1969, red-and-white paper flags strung across the street for August, morning sun, photographed from the pavement at a child’s height, a small Chinese-Indonesian boy of about eight close to the camera, seen from the shoulders up, wrapped in a checked sarong like a cape, grinning and sticking out his tongue, a small tin of coins in his lap; three neighbourhood children crouched in front of him peering at his tongue; in the shop doorway behind him a teenage Chinese-Indonesian girl with shoulder-length black hair holds a glass thermometer and a sheet of paper, hand on hip, trying not to laugh; a becak parked at the kerb, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, motorbikes, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png`
+Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
 
 ## Alin (Theresia Yuliana Halim)
 
@@ -386,7 +386,7 @@ portrait of a 14-year-old Chinese-Indonesian schoolgirl in Bandung, 1969, round 
 **Prompt 2: three angles, and the uniform on its own.** Midjourney’s filter blocks full-length reference sheets of a young teenager however they are worded, so this is split in two. The first prompt shows her head from three angles, using her portrait. The second shows the uniform laid out with nobody wearing it, so every scene can match it.
 
 ```
-three head-and-shoulders photographs side by side of the person in the reference image, front view, three-quarter view and side view, plain whitewashed wall behind, shoulder-length black hair worn loose and tucked behind her ears, white short-sleeved blouse with a soft collar, vibrant colour photograph, clean and sharp, 1969, saturated Kodachrome colours, warm skin tones, very fine grain, candid photograph --ar 3:2 --edit https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png --raw --no text, watermark, borders, frame
+three head-and-shoulders photographs side by side of the person in the reference image, front view, three-quarter view and side view, plain whitewashed wall behind, shoulder-length black hair worn loose and tucked behind her ears, white short-sleeved blouse with a soft collar, vibrant colour photograph, clean and sharp, 1969, saturated Kodachrome colours, warm skin tones, very fine grain, candid photograph --ar 3:2 --edit https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png --raw --no text, watermark, borders, frame
 ```
 
 **Chosen:** [three angles](https://cdn.midjourney.com/efa85594-d540-4356-8d46-78b3d35f6d81/0_1.png). For scenes, put it after `--edit` together with her portrait, so Midjourney sees her from the side as well as the front.
@@ -405,7 +405,7 @@ a 1960s Catholic school uniform laid out flat on a scrubbed wooden table, seen f
 - quietly proud, chin up, a small closed-mouth smile
 
 ```
-head-and-shoulders photograph of the person in the reference image, [EXPRESSION], plain whitewashed wall behind, shoulder-length black hair worn loose and tucked behind her ears, white short-sleeved blouse with a rounded collar, vibrant colour photograph, clean and sharp, 1969, saturated Kodachrome colours, warm skin tones, very fine grain, candid photograph --ar 4:5 --edit https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png --raw --no text, watermark, borders, frame, street
+head-and-shoulders photograph of the person in the reference image, [EXPRESSION], plain whitewashed wall behind, shoulder-length black hair worn loose and tucked behind her ears, white short-sleeved blouse with a rounded collar, vibrant colour photograph, clean and sharp, 1969, saturated Kodachrome colours, warm skin tones, very fine grain, candid photograph --ar 4:5 --edit https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png --raw --no text, watermark, borders, frame, street
 ```
 
 **Chosen expressions:**
@@ -437,7 +437,7 @@ portrait of a 22-year-old Chinese-Indonesian woman in Bandung, 1969, oval face, 
 **Prompt 2: full figure, three views.** The wide 16:9 frame gives each figure a tall slot of its own, so the proportions stay natural. If the heads still come out too big, run the views one at a time instead with `--ar 2:3`.
 
 ```
-character turnaround sheet: three full-length photographs side by side of the same woman from the reference image, front view, three-quarter view, and side profile facing left, each standing relaxed against the same plain whitewashed studio wall, head to toe in frame with space above and below, natural adult proportions, slim, average height, shoulder-length black hair with soft natural movement, the ends turning out just slightly, muted floral cotton shift dress to just below the knee, flat shoes, law books under one arm, small structured handbag, even daylight, vibrant colour photograph, clean and sharp, 1969, saturated Kodachrome colours, warm skin tones, very fine grain, candid photograph --ar 16:9 --edit https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png --raw --no text, watermark, modern clothing, street, other people, oversized head, borders, frame, black bars
+character turnaround sheet: three full-length photographs side by side of the same woman from the reference image, front view, three-quarter view, and side profile facing left, each standing relaxed against the same plain whitewashed studio wall, head to toe in frame with space above and below, natural adult proportions, slim, average height, shoulder-length black hair with soft natural movement, the ends turning out just slightly, muted floral cotton shift dress to just below the knee, flat shoes, law books under one arm, small structured handbag, even daylight, vibrant colour photograph, clean and sharp, 1969, saturated Kodachrome colours, warm skin tones, very fine grain, candid photograph --ar 16:9 --edit https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png --raw --no text, watermark, modern clothing, street, other people, oversized head, borders, frame, black bars
 ```
 
 **Chosen:** [three views](https://cdn.midjourney.com/d6290471-7990-4e9b-b4d0-6095d19478ce/0_3.png). For scenes, put it after `--edit` together with her portrait.
@@ -453,7 +453,7 @@ the Floriade 1972 flower show in the brand-new Amstelpark, Amsterdam, April, lat
 Then put Cici into it. The Floriade picture goes first after `--edit`, so it sets the scene; her portrait goes second, for her face only:
 
 ```
-the woman from the second image, now 25, standing on the path in the first image and laughing at the camera, long winter coat with one button that does not match the others, wool scarf, a worn sketchbook with a marbled cover under her arm, keep the setting of the first image exactly --ar 4:5 --edit https://cdn.midjourney.com/b26b4444-9cc1-4bed-b8a0-8fac33348599/0_0.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png --raw --no text, watermark
+the woman from the second image, now 25, standing on the path in the first image and laughing at the camera, long winter coat with one button that does not match the others, wool scarf, a worn sketchbook with a marbled cover under her arm, keep the setting of the first image exactly --ar 4:5 --edit https://cdn.midjourney.com/b26b4444-9cc1-4bed-b8a0-8fac33348599/0_0.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png --raw --no text, watermark
 ```
 
 **Chosen:** [Cici at the Floriade](https://cdn.midjourney.com/42d3bbd0-c4f1-4a0e-9880-83b040377ac1/0_0.png), in 4:5.
@@ -665,7 +665,7 @@ Sources for the changes: Masjid Agung ([Wikipedia](https://en.wikipedia.org/wiki
 ## Using the references
 
 1. The street photo’s link is already in every prompt as `--sref`, so there is nothing to paste.
-2. Both anchor portraits are done and already in their prompts: [Alin](https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png) and [Cici](https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_2.png).
+2. Both anchor portraits are done and already in their prompts: [Alin](https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png) and [Cici](https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png).
 3. Build each scene from the base style wording plus `--sref`, and put each character’s portrait link after `--edit` (up to four images). There is no weight to set, so describe the clothes in the prompt whenever they differ from the portrait.
 4. Save every chosen image here, under its heading, with the prompt that made it, so the next scene can reuse both.
 
