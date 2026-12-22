@@ -288,7 +288,7 @@ Aneh. Aku tidak ingat kapan terakhir kali aku menggambar sesuatu yang tidak disu
 
 - **Gambarnya sendiri, gambar Mang Ujang. Ia terus menggambar dan terus menabung untuk pena itu (jalur utama, Cerita A)**
 - Etalase studio foto yang penuh potret keluarga (Cerita B)
-- Teman-teman sekelasnya berkerumun di sekitar penjual kue di gerbang pasar (Cerita C)
+- Mobil antaran toko kue Rasa yang sedang dimuati rempah di gerbang pasar (Cerita C)
 - Suara anak-anak bermain angklung di depan sebuah lapak bambu (Cerita D)
 - Apotek di sebelah pasar, tempat seorang apoteker dengan sabar menjelaskan resep kepada seorang nenek (Cerita E)
 
@@ -401,7 +401,7 @@ Akhirnya, uangnya cukup.
 
 ## Cabang Hadiah
 
-Pilihan 4 sekarang ada di awal adegan 11. Pilihan di luar jalur utama menggantikan sisa adegannya. Cerita B, D, dan E berpisah dari jalur utama di Pilihan 3 dan punya adegan-adegan Hadiah sendiri.
+Pilihan 4 sekarang ada di awal adegan 11. Pilihan di luar jalur utama menggantikan sisa adegannya. Cerita B sampai E berpisah dari jalur utama di Pilihan 3 dan punya adegan-adegan Hadiah sendiri.
 
 ### Pilihan 4: Di rumah waktu pendaratan di bulan
 
@@ -504,6 +504,84 @@ Bulan Agustus aku memotret semua yang tidak rela kubiarkan Cici lupakan. Daftar 
 Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih, dan aku di barisan ketiga. Begitu barisan bubar, aku berlari kembali menyusuri pinggir jalan dengan kamera kotakku, dan kudapati Bun Bun masih menghormat setiap barisan, khidmat seperti seorang jenderal, dengan Cici di sebelahnya memegang bendera kertas kecil yang dibelikannya. Di balik foto itu kutulis: *Di mana Cici tujuh belasan tahun depan?*
 
 Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan, dan waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, Cici tertawa begitu keras sampai harus berpegangan pada Koko. Kuangkat kameraku dan kutekan tuasnya. Dua hari kemudian, di kamar gelap, foto itu muncul hampir hitam semua, kecuali sebuah bola lampu dan lengkung putih samar sebuah senyum. Tetap kusimpan. Aku tahu senyum siapa itu.
+
+Lalu sama dengan jalur utama, dari “Kucatat setiap antaran di buku, seperti pesan Papa” sampai akhir adegan 12.
+
+### Cerita C: Toko Kue (Hadiah)
+
+*Mobil antaran toko kue Rasa yang sedang dimuati rempah di gerbang pasar*
+
+Adegan 8 sama. Adegan 9 dan 10 menggantikan Sepeda Koko dan Oma Lies, yang muncul belakangan di alur ini. Rasa di Jalan Tamblong adalah toko kue sungguhan yang masih buka sampai sekarang. Bu Wati dan semua pegawai lain di adegan-adegan ini adalah tokoh rekaan.
+
+#### 9. Rasa
+
+Di gerbang pasar ada mobil antaran yang sedang dimuati, mobil boks persegi berwarna krem dengan tulisan *RASA* berhuruf merah meliuk-liuk di sampingnya. Dua orang lelaki mengangkat karung-karung gula ke bagian belakangnya, dan di atasnya ditaruh sepeti pala dan kayu manis Mang Ujang, terbungkus kertas cokelat dan tali khasnya. Seorang anak perempuan yang tidak jauh lebih tua dariku berdiri di sebelahnya memakai celemek putih, mencentang daftar di papan jepit sambil berdebat dengan sopirnya soal kayu manis.
+
+“Rasa,” kata ibu di lapak sebelah, melihatku menatap. “Toko kue di Jalan Tamblong. Mereka bikin cokelat sendiri. Apalagi es krimnya, Neng! Setahun sekali, kalau kamu anak baik.”
+
+* * *
+
+Aku belum pernah masuk ke sana. Cici pernah, sekali, bersama teman-teman sekolahnya, dan seminggu penuh ia terus membicarakannya. Hari Kamis sepulang sekolah aku naik bemo ke Jalan Tamblong dan berdiri di seberang jalan memandanginya: gedung yang lebar dan sederhana, dengan jendela-jendela tinggi, dan bau dari pintunya yang membuat perutku jungkir balik, cokelat dan mentega dan gula hangus sekaligus.
+
+* * *
+
+Di dalam terasa sejuk, remang-remang, dan tenang, dengan meja-meja bermarmer, kursi-kursi kayu lengkung, dan lemari kaca panjang yang penuh benda-benda yang belum kutahu namanya: cokelat berjajar seperti barisan tentara, kue-kue dengan buah tertanam di atasnya seperti permata, gelas-gelas tinggi berisi es krim yang lewat di atas nampan. Dua nyonya tua di dekat jendela bercakap-cakap dalam bahasa Belanda. Kipas angin berputar pelan di langit-langit.
+
+Di balik meja berdiri seorang ibu bertubuh gempal, rambutnya disanggul ketat dan sebatang pensil terselip di telinganya. Namanya Bu Wati, dan ia mengurus meja itu seperti Mama mengurus toko: tidak ada yang luput dari matanya. Waktu aku bertanya apakah mereka perlu bantuan, Bu Wati memandangiku dari ujung rambut sampai ujung kaki.
+
+* * *
+
+“Kamu bisa apa?”
+
+“Menimbang,” kataku. “Berhitung. Membungkus. Keluarga saya punya toko di Jalan Kiaracondong.”
+
+Bu Wati menuang sekantong kertas kacang almon bergula ke timbangan kuningan di atas meja, lalu bertanya, “Berapa?” Kulihat anak timbangannya dan kartu harganya, lalu kusebutkan harganya sampai ke sen-sennya, sebelum Bu Wati sendiri selesai menghitung.
+
+“Sepulang sekolah,” kata Bu Wati. “Senin sampai Jumat. Kamu melipat kotak kue dan mencuci gelas es krim. Jangan makan dagangan.” Ia berhenti sebentar. “Jangan banyak-banyak.”
+
+* * *
+
+Malam itu Papa mendengarkan dengan kacamata terangkat ke dahi. “Rasa,” katanya, dan ada yang berubah di wajahnya. “Dulu Papa pernah mengajak Mama ke sana, sebelum kami menikah. Kami makan satu es krim berdua, karena Papa tidak sanggup beli dua.” Ia berdeham. “Hari Sabtu tetap buat Papa. Dan bawakan Mama sebutir cokelat.”
+
+#### 10. Di Balik Meja
+
+Kotak-kotak kue datang dalam keadaan rata, bertumpuk lebih tinggi dari Bun Bun. Sore pertama aku melipat seratus dua puluh kotak, dan jari-jariku kaku selama seminggu. Gelas-gelas es krim kembali dalam keadaan lengket, berlusin-lusin, gelas tinggi untuk *sundae* dan gelas pendek untuk *tutti frutti*, dan aku mencucinya di bak batu yang dalam di belakang, tempat aku bisa mendengar para pembuat roti bernyanyi di depan oven.
+
+* * *
+
+Minggu kedua Bu Wati membolehkanku berdiri di balik meja selama satu jam menjelang tutup. Aku menghafal harga-harga, lalu para langganan. Dua nyonya Belanda, yang tetap tinggal waktu semua orang pulang, dan setiap hari jam empat memesan *koffie* dan sepotong kue masing-masing. Mahasiswa-mahasiswa ITB, yang makan satu *sundae* dengan empat sendok sambil berdebat soal The Beatles. Seorang kakek Sunda yang setiap Jumat membeli enam butir cokelat untuk enam cucunya dan tidak pernah sekali pun memakannya sendiri.
+
+* * *
+
+Aku menyimpan buku kecil di bawah meja, persis seperti *buku bon*: apa yang laku dan apa yang tidak, pada hari apa, dan kapan hujan. Suatu sore Bu Wati menemukannya dan membacanya dari awal sampai akhir tanpa berkata apa-apa, pensil masih terselip di telinganya.
+
+“Cokelat lakunya dua kali lebih cepat kalau hujan,” kataku, karena harus ada yang bicara.
+
+Bu Wati menutup buku itu dan mengembalikannya. “Mulai sekarang,” katanya, “setiap Senin kamu bilang ke saya apa yang perlu dibuat lebih banyak.”
+
+#### 11. Bulan
+
+Sama dengan jalur utama, termasuk Pilihan 4 (aula sekolah atau di rumah), sampai “Tidak ada yang benar-benar pergi untuk selamanya.” Sisa adegannya menjadi:
+
+Jam empat sore aku sedang di balik meja Rasa ketika radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Dua nyonya Belanda meletakkan garpu mereka. Para mahasiswa berhenti berdebat. Tak ada yang menyentuh es krimnya. Es krim itu meleleh pelan-pelan di gelas-gelas tinggi, dan tak ada yang keberatan.
+
+Sesudah selesai, Bu Wati mengambil sendok es krim dan mengisi sepiring kecil untuk setiap orang di ruangan itu, para pembuat roti juga. “Untuk bulan,” katanya. “Gratis. Jangan jadi kebiasaan.”
+
+Malam itu, di buku kecil di bawah meja, kutulis: *21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membagikan tiga puluh satu sendok es krim. Aku menghitungnya.*
+
+#### 12. Bu Bos
+
+Awal Agustus Papa harus ke Jakarta dua hari untuk menemui pemasok, dan Mama sedang demam. Hari Sabtu itu Koko yang seharusnya menjaga toko. Menjelang jam sepuluh ia sudah memberi Bu Imas harga terlalu murah, memberi tukang becak harga terlalu mahal, dan memberikan kacang yang salah kepada seorang pembeli, dan aku, yang seharusnya mengantar pesanan, mengambil sekop dari tangannya tanpa berkata apa-apa.
+
+Seharian aku menjaga toko sendirian. Aku menimbang, menghitung harga, membungkus, dan menawar, dan setiap penjualan kucatat di buku. Waktu Papa pulang hari Minggu, ia membaca buku itu dua kali. Lalu ia melihat Koko, dan Koko mengangkat bahu. “Dia lebih jago,” katanya. “Aku lebih suka membetulkan radio.”
+
+Seminggu penuh Bun Bun memanggilku *Bu Bos*. Aku kesal setengah mati, dan justru karena itu ia makin rajin memanggilku begitu.
+
+* * *
+
+Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih, dan aku di barisan ketiga. Bun Bun menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil, dan aku membelikan mereka berdua kue kecil bersalut gula merah putih dari Rasa dengan upahku sendiri, lalu kucatat di buku. Malamnya, di halaman belakang buku penjualanku, kutulis: *Di mana Cici tujuh belasan tahun depan?*
+
+Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, ia menawar harga sebutir telur dengan seorang pedagang pasar, dan kalah. “Dia lebih payah daripada Koko,” bisik Bun Bun, cukup keras sampai Koko mendengar, dan Koko mendorongnya jatuh dari tikar.
 
 Lalu sama dengan jalur utama, dari “Kucatat setiap antaran di buku, seperti pesan Papa” sampai akhir adegan 12.
 
@@ -847,7 +925,7 @@ Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah
 
 - Gambarnya sendiri (Cerita A): *Sejak hari itu di Pasar Baru, aku tidak pernah berhenti menggambar. Mang Ujang masih suka meledekku soal potretnya. Dulu aku tidak tahu sebatang pensil bisa berubah jadi rencana, tapi ternyata bisa: map untuk ITB ada di meja selagi aku menulis surat ini.*
 - Studio foto (Cerita B): *Aku masih teringat potret-potret keluarga di etalase studio foto itu. Foto tidak bisa membuat orang tetap diam di tempatnya. Foto hanya membantu kita ingat bagaimana mereka dulu berdiri bersama.*
-- Penjual kue (Cerita C): *Berjualan kue bersama teman-teman mengajariku berhitung, lebih dari timbangan Papa. Aku juga jadi tahu, aku lebih berani kalau tanganku memegang nampan.*
+- Rasa (Cerita C): *Bekerja di balik meja Rasa mengajariku berhitung, lebih dari timbangan Papa. Aku juga jadi tahu, aku lebih berani kalau tanganku memegang nampan.*
 - Angklung (Cerita D): *Kalau mendengar angklung, aku masih suka berhenti berjalan. Satu bambu saja bunyinya tipis. Baru kalau dimainkan bersama, jadilah lagu. Keluarga kita juga begitu.*
 - Apotek (Cerita E): *Aku masih suka mampir ke apotek di sebelah pasar, hanya untuk melihat. Harus ada orang yang dengan sabar menjelaskan kepada mereka yang sedang takut. Kurasa aku ingin jadi orang itu. Yenny masih bertekad jadi dokter, dan katanya kalau nanti dia membuka rumah sakit di Bandung sini, akulah yang mengurus apoteknya. Kadang aku bertanya-tanya, apa itu benar-benar akan terjadi. Mudah-mudahan.*
 

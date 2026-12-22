@@ -276,7 +276,7 @@ Everyone knew Cici. Alin felt it again: the quiet, closed-shutter feeling. On th
 
 - **Her own drawing of Mang Ujang. She keeps sketching and keeps saving for the pen (main path, Storyline A)**
 - A photo studio window full of family portraits (Storyline B)
-- Her classmates crowding around a *kue* seller at the market gate (Storyline C)
+- A Rasa bakery van loading spices at the market gate (Storyline C)
 - The sound of children playing angklung outside a bamboo stall (Storyline D)
 - The apotek next to the market, where a pharmacist is patiently explaining a prescription to an old woman (Storyline E)
 
@@ -375,7 +375,7 @@ Now, at last, she had enough.
 
 ## Act Two branches
 
-Branch point 4 now comes at the start of scene 11. Picking an option off the main path replaces the rest of that scene. Storylines B, D and E leave the main path at branch point 3 and have their own Act Two scenes.
+Branch point 4 now comes at the start of scene 11. Picking an option off the main path replaces the rest of that scene. Storylines B to E leave the main path at branch point 3 and have their own Act Two scenes.
 
 ### Branch point 4: At home for the moon landing
 
@@ -478,6 +478,84 @@ In August Alin photographed everything she couldn’t bear Cici to forget. Ci Hw
 In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses, Alin in the third row. As soon as the procession broke up, she ran back along the kerb with the box camera and found Bun Bun still saluting every line, as solemn as a general, with Cici beside him holding the little paper flag she had bought him. On the back of that print Alin wrote: *Where will you be next seventeenth, Ci?*
 
 Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself, and when Cepot came on, the red-faced clown who made fun of everyone, even the gods, Cici laughed so hard she had to hold on to Koko. Alin lifted the camera and pressed the lever. Two days later, in the darkroom, the photograph came up almost completely black, except for one light bulb and the faint white curve of somebody’s smile. She kept it anyway. She knew whose smile it was.
+
+Then as the main path, from “She wrote every delivery in the book, as Papa had said” to the end of scene 12.
+
+### Storyline C: The bakery (Act Two)
+
+*A Rasa bakery van loading spices at the market gate*
+
+Scene 8 is shared. Scenes 9 and 10 replace Koko’s bicycle and Oma Lies, who appears later in this storyline. Rasa on Jalan Tamblong is a real bakery, still open today. Bu Wati and everyone else who works there in these scenes are invented.
+
+#### 9. Rasa
+
+At the market gate a delivery van was being loaded, a square cream van with *RASA* painted on the side in curly red letters. Two men were heaving sacks of sugar into the back, and on top of them went a crate of Mang Ujang’s nutmeg and cinnamon, tied up in his brown paper and string. A girl not much older than Alin stood beside it in a white apron, ticking things off on a clipboard and arguing with the driver about the cinnamon.
+
+“Rasa,” said the woman at the next stall, seeing Alin stare. “The cake shop on Jalan Tamblong. They make their own chocolate. And their ice cream, Neng! Once a year, if you’re good.”
+
+* * *
+
+Alin had never been inside. Cici had, once, with her friends from school, and had come home talking about it for a week. On Thursday after school Alin took the bemo to Jalan Tamblong and stood across the road looking at it: a wide, plain building with tall windows, and a smell coming out of the door that made her stomach turn over, cocoa and butter and burnt sugar all at once.
+
+* * *
+
+Inside it was cool and dim and quiet, with marble-topped tables, bentwood chairs, and long glass counters full of things she didn’t have names for: chocolates in rows like soldiers, cakes with fruit set into the top like jewels, tall glasses of ice cream going past on trays. Two old ladies by the window were talking in Dutch. A fan turned slowly in the ceiling.
+
+Behind the counter stood a stout woman with her hair in a tight bun and a pencil behind her ear. Her name was Bu Wati, and she ran the counter the way Mama ran the shop: she saw everything. When Alin asked whether they needed help, Bu Wati looked her up and down.
+
+* * *
+
+“What can you do?”
+
+“Weigh,” said Alin. “Count. Wrap. My family has a shop on Jalan Kiaracondong.”
+
+Bu Wati tipped a paper bag of sugared almonds into the brass scale on the counter and said, “How much?” Alin looked at the weights and the price card and told her, to the sen, before Bu Wati had finished working it out herself.
+
+“After school,” said Bu Wati. “Monday to Friday. You fold the cake boxes and wash the ice cream glasses. You don’t eat the stock.” She paused. “Not much of it.”
+
+* * *
+
+That night Papa listened with his glasses pushed up on his forehead. “Rasa,” he said, and something in his face changed. “I took your Mama there once, before we were married. We shared one ice cream because I couldn’t afford two.” He cleared his throat. “Saturdays are still mine. And you bring your Mama a chocolate.”
+
+#### 10. Behind the counter
+
+The cake boxes came flat, in stacks taller than Bun Bun. On the first afternoon Alin folded a hundred and twenty, and her fingers were stiff for a week. The ice cream glasses came back sticky by the dozen, tall ones for the sundaes and short ones for the *tutti frutti*, and she washed them in a deep stone sink at the back, where she could hear the bakers singing over the ovens.
+
+* * *
+
+By the second week Bu Wati let her stand at the counter for an hour before closing. Alin learned the prices by heart, and then the regulars. The two Dutch ladies, who had stayed when everyone else went home, and ordered *koffie* and one slice of cake each, every day at four. The students from ITB, who shared one sundae with four spoons and argued about the Beatles. A Sundanese grandfather who bought six chocolates every Friday for his six grandchildren and never once ate one himself.
+
+* * *
+
+She kept a little book under the counter, just like the *buku bon*: what sold and what didn’t, on which days, and when it rained. Bu Wati found it one evening and read it from beginning to end without a word, the pencil still behind her ear.
+
+“Chocolate sells twice as fast when it rains,” said Alin, because somebody had to say something.
+
+Bu Wati closed the book and gave it back. “From now on,” she said, “you tell me on Monday what to make more of.”
+
+#### 11. The moon
+
+As the main path, including branch point 4 (school hall or home), up to “Nobody was really leaving forever.” The rest of the scene becomes:
+
+At four o’clock Alin was behind the counter at Rasa when the radio on the shelf played it all again: the crackle, the long silence, the voice. The two Dutch ladies put down their forks. The students stopped arguing. Nobody touched their ice cream. It melted slowly in the tall glasses, and nobody minded.
+
+When it was over, Bu Wati took the scoop and filled a little dish for everyone in the room, the bakers too. “For the moon,” she said. “On the house. Don’t get used to it.”
+
+That evening, in the little book under the counter, Alin wrote: *21 Juli 1969. Ci, today a man walked on the moon, and we gave away thirty-one scoops of ice cream. I counted.*
+
+#### 12. Bu Bos
+
+At the beginning of August Papa had to go to Jakarta for two days to see a supplier, and Mama was in bed with a fever. Koko was supposed to mind the shop on Saturday. By ten o’clock he had undercharged Bu Imas, overcharged the becak driver and given a customer the wrong beans, and Alin, who was supposed to be doing the deliveries, took the scoop out of his hand without a word.
+
+She ran the counter alone all day. She weighed, priced, wrapped and bargained, and she wrote every sale in the book. When Papa came home on Sunday, he read the book twice. Then he looked at Koko, and Koko shrugged. “She’s better at it,” he said. “I’d rather fix the radio.”
+
+Bun Bun called her *Bu Bos* for a week. It drove her mad, which only made him do it more.
+
+* * *
+
+In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses, Alin in the third row. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own wages, and wrote it in the book. That night, at the back of her sales book, she wrote: *Where will you be next seventeenth, Ci?*
+
+Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. When Cepot came on, the red-faced clown who made fun of everyone, even the gods, he haggled with a market seller over the price of one egg, and lost. “He’s worse than Koko,” Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat.
 
 Then as the main path, from “She wrote every delivery in the book, as Papa had said” to the end of scene 12.
 
@@ -809,7 +887,7 @@ That night, Alin sat at the table above the shop and wrote back. She had promise
 
 - Her drawing (Storyline A): *I never stopped drawing after that day at Pasar Baru. Mang Ujang still teases me about his portrait. I didn’t know then that a pencil could turn into a plan, but it did: the folder for ITB is on the table as I write.*
 - Photo studio (Storyline B): *I still think about the family portraits in that studio window. A photograph doesn’t keep people still. It just helps you remember how they stood together.*
-- Kue seller (Storyline C): *Selling kue with my friends taught me sums Papa’s scale never did. It also taught me I’m braver with a tray in my hands than without one.*
+- Rasa (Storyline C): *Working behind the counter at Rasa taught me sums Papa’s scale never did. It also taught me I’m braver with a tray in my hands than without one.*
 - Angklung (Storyline D): *When I hear angklung, I still stop walking. One bamboo on its own sounds thin. Only together do they make a song. Our family is like that too.*
 - Apotek (Storyline E): *I still go into the apotek by the market just to watch. Somebody has to explain things patiently to people who are frightened. I think I’d like that somebody to be me. Yenny is still set on being a doctor, and she keeps saying that when she opens her hospital here in Bandung, I’ll run the apotek. Sometimes I wonder if we really will. I hope so.*
 
@@ -858,7 +936,7 @@ The book is built as branch and bottleneck, not a gauntlet: no choice is a mista
 | --- | --- | --- | --- | --- |
 | A. The sketchbook (main path) | Her own drawing of Mang Ujang | Architect | *Bandung untuk Cici*, her sketchbook | Cici with the sketchbook under her arm |
 | B. The portrait | A photo studio window | Photographer | A secret family portrait | Cici holding the framed portrait up among the tulips |
-| C. The *kue* business | Classmates crowding a *kue* seller | Running her own shop one day | A tin of Mama’s recipes, written out by hand | Cici with Dutch friends and a plate of *kue* she baked |
+| C. The bakery | A Rasa bakery van at the market gate | Running her own shop one day | A tin of Mama’s recipes, written out by hand | Cici with Dutch friends and a plate of *kue* she baked |
 | D. The angklung | Children playing at a bamboo stall | Musician and music teacher | A Sundanese song played at the station | Cici playing a small angklung, Dutch children watching |
 | E. The apotek | A pharmacist explaining a prescription | Pharmacist | A labelled travel tin of remedies | Cici in a scarf, the tin in her hand: “three winters and not one cold” |
 
@@ -895,18 +973,19 @@ Splits at branch point 3, when a photo studio window catches her eye and she dec
 
 Act Two is written: see Act Two branches.
 
-### Storyline C: The *kue* business
+### Storyline C: The bakery
 
-Splits at branch point 3, when she sees her classmates crowding a market seller and decides to sell Mama’s *kue* at school instead of making deliveries.
+Splits at branch point 3, when she sees a Rasa delivery van loading Mang Ujang’s spices at the market gate and asks for an after-school job at the bakery on Jalan Tamblong.
 
-1. **The first tin.** Mama agrees on one condition: Alin makes them herself. Her first batch of *kue lapis* collapses, and the second is edible.
-2. **Contraband.** She sells them at break time from her satchel, with Yenny as lookout. Suster Fransiska catches her.
-3. **The lesson.** Instead of a punishment, Suster Fransiska asks to see her accounts. Alin has kept them in a little book, just like the *buku bon*. Suster Fransiska is impressed and arranges a stall at the school bazaar.
-4. **The moon (bottleneck 11).** She sells out on the morning of the moon landing, because everyone is too excited to bring lunch.
-5. **Papa’s counter.** Papa notices she can price, weigh and bargain better than Koko. He lets her run the shop counter alone for a whole Saturday.
-6. **The gift.** Realising Cici can’t cook, she copies out every one of Mama’s recipes by hand into a tin, Indonesian on one side and Dutch from Oma Lies on the other.
-7. **Farewell (bottleneck 16).** The recipe tin, and the pen: “For your accounts, *Bu Bos*.”
-8. **Ending.** Alin’s essay: *I want to have my own shop one day, with my name on the sign.*
+1. **Rasa.** Bu Wati, who runs the counter, tests her on the brass scale and takes her on after school to fold cake boxes and wash ice cream glasses. Papa says yes: he once took Mama there and could only afford one ice cream for the two of them.
+2. **Behind the counter.** She learns the prices and the regulars, and keeps a little book of what sells, just like the *buku bon*. Soon Bu Wati asks her every Monday what to make more of.
+3. **The moon (bottleneck 11).** At four o’clock the shop radio plays the landing again. Nobody eats, the ice cream melts, and Bu Wati gives everyone a free scoop “for the moon”.
+4. **Papa’s counter.** With Papa in Jakarta and Mama ill, Koko makes a mess of the Saturday counter, and Alin takes over for the day. Papa reads the book twice. Bun Bun calls her *Bu Bos*.
+5. **The gift.** Realising Cici can’t cook, she copies out every one of Mama’s recipes by hand into a tin, Indonesian on one side and Dutch from Oma Lies on the other.
+6. **Farewell (bottleneck 16).** The recipe tin, and the pen: “For your accounts, *Bu Bos*.”
+7. **Ending.** Alin’s essay: *I want to have my own shop one day, with my name on the sign.*
+
+Act Two is written: see Act Two branches.
 
 ### Storyline D: The angklung
 
