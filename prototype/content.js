@@ -940,8 +940,8 @@ window.STORY = {
      "D": {
       "eyebrow": "Scene 10 of 17 · One note",
       "title": "Scene 10: One note",
-      "slot": "Scene 10: One note",
-      "bg": "title"
+      "slot": null,
+      "bg": "d10"
      },
      "E": {
       "eyebrow": "Scene 10 of 17 · Puyer",
@@ -2837,8 +2837,8 @@ window.STORY = {
      "D": {
       "eyebrow": "Adegan 10 dari 17 · Satu Nada",
       "title": "Adegan 10: Satu Nada",
-      "slot": "Adegan 10: Satu Nada",
-      "bg": "title"
+      "slot": null,
+      "bg": "d10"
      },
      "E": {
       "eyebrow": "Adegan 10 dari 17 · Puyer",

@@ -45,7 +45,7 @@ CODAPIC={'E':'e11','B':'b11','C':'c11'}  # scene 11 codas with their own picture
 CODAFROM={'B':{'en':'At four o’clock she was in the darkroom','id':'Jam empat sore aku sudah di kamar gelap'}}  # picture starts at this page, not the coda's first
 OPEN12={'B':'b12','C':'c12','E':'e12'}
 PIGGY={'en':'carrying his clay piggy bank','id':'membawa celengan tanahnya'}
-ALTPIC={(9,'B'):'b9',(9,'C'):'c9',(9,'D'):'d9',(10,'C'):'c10',(10,'B'):'b10',(9,'E'):'e9',(10,'E'):'e10'}  # storyline pictures that are in (no 'Picture to come' tag)  # Act 2 scenes whose own picture is in
+ALTPIC={(9,'B'):'b9',(9,'C'):'c9',(9,'D'):'d9',(10,'D'):'d10',(10,'C'):'c10',(10,'B'):'b10',(9,'E'):'e9',(10,'E'):'e10'}  # storyline pictures that are in (no 'Picture to come' tag)  # Act 2 scenes whose own picture is in
 BGS={6:'braga',7:'store',8:'pasar',9:'bike',10:'veranda',11:'hall',12:'piggy'}
 cfg={'en':(R+'story/lanterns-en.md','## Act Two: The Gift','## Act Two branches','Scene {n} of 17 · {t}','Scene {n}: {t}','Nobody was really leaving forever.','She wrote every delivery in the book, as Papa had said.'),
      'id':(R+'story/lampion-id.md','## Hadiah\n','## Cabang Hadiah','Adegan {n} dari 17 · {t}','Adegan {n}: {t}','Tidak ada yang benar-benar pergi untuk selamanya.','Kucatat setiap antaran di buku, seperti pesan Papa.')}

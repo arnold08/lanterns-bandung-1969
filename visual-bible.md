@@ -643,6 +643,14 @@ a family’s yard in a village at the edge of Bandung, 1969, swept clean, a bamb
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png`
 
+**In for now:** Arnold’s yard picture is in the game for Storyline D, scene 10 (`img/d10-yard.jpg`; full copy in the project files as `references/d10-one-note.jpg`). It fits the text closely: Bun Bun shaking his note with his eyes squeezed shut, Alin waiting for hers, and Mang Udjo seen only from behind, which must stay that way. To fix in Gemini: each angklung has a row of many thin sticks, where each should be a small frame of two or three upright bamboo tubes that plays a single note; Alin looks a little young and should match her portrait; Bun Bun is close, but should be rounder in the face like his portrait.
+
+Gemini pass: upload `references/d10-one-note.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Bun Bun’s (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), and write:
+
+```
+Edit the first image only. Make the girl sitting in front look like the girl in the second image, aged thirteen, with shoulder-length black hair, holding her angklung still and waiting for her turn. Make the boy beside her look like the boy in the third image, a round-faced boy of eight, shaking his angklung with his eyes squeezed shut. Make every angklung in the picture a real Sundanese angklung: a small upright bamboo frame holding two or three hollow bamboo tubes of different lengths, each playing a single note, held by the top of the frame. Keep the man in the foreground exactly as he is, seen only from behind, with no face showing. Keep everything else the same: the woven mats, the yard, the bamboo stacked under the roof, the other children, the light and the camera angle.
+```
+
 **Storyline D, scene 11, four o’clock.** The broadcast over, the children making up a song for the moon, Bun Bun’s note at the very top.
 
 ```
