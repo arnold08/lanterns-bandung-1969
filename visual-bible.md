@@ -419,6 +419,128 @@ the front step of a dry-goods shop on a low-rise street in Bandung, 1969, red-an
 
 Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
 
+### Act 2 storylines B, C and D
+
+Drafts for scenes 9 to 12 of the three storylines that had no picture prompts yet, written to the same recipe as the main path and Storyline E, and to the rule in the style card: faces in the upper half, a calm lower half for the text card. As with Act One, Gemini is the easier way to put the faces in: upload the scene, then the portraits, and ask it to edit the first image only.
+
+Two new people need a portrait first: Pak Harun (Storyline B) and Bu Wati (Storyline C). Both are invented, and the story doesn't say whether they are Chinese-Indonesian, Sundanese or Javanese, so change the first line of their prompts if you see them differently. Once a portrait is chosen, put its link where the prompts say `[Pak Harun link]` or `[Bu Wati link]`.
+
+Mang Udjo and Bu Uum were real people, so Storyline D never shows a recognisable likeness of them: Mang Udjo is seen only from behind, small or out of frame, and Bu Uum is left out of the pictures.
+
+**Pak Harun, portrait.**
+
+```
+portrait of an Indonesian studio photographer in his sixties in Bandung, 1969, lean, short grey hair, a plain grey shirt with the sleeves rolled to the elbow, a dry, amused half-smile, drying his hands on a cloth, standing in front of a dark curtain, a large wooden studio camera on a tripod and a painted backdrop behind him, head and shoulders, soft afternoon light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame
+```
+
+**Bu Wati, portrait.**
+
+```
+portrait of a stout Indonesian woman in her late forties who runs the counter of an old Dutch-style bakery in Bandung, 1969, black hair in a tight bun, a pencil tucked behind her ear, sharp watchful eyes and the beginning of a smile, a white blouse and a white apron, standing behind a long glass counter of chocolates and cakes, bentwood chairs and a slow ceiling fan behind her, head and shoulders, soft afternoon light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame
+```
+
+#### Storyline B: the portrait
+
+**Storyline B, scene 9, Seni Abadi.** Alin at the studio window on Jalan Merdeka, looking at the laughing family of seven.
+
+```
+the display window of an old photo studio on the corner of Jalan Merdeka in Bandung, 1969, a white two-storey corner building, photographed from inside the window display looking out, rows of framed black-and-white portraits standing on the display shelf (a bride in lace, a soldier in a cap, a baby on a cushion, a family of seven squeezed onto one bench, laughing), a teenage Chinese-Indonesian girl just outside the glass, seen from the shoulders up, shoulder-length black hair, white school blouse, a small brown-paper parcel under her arm, gazing at the family photograph as if she has had an idea; behind her on the street a cream Mercedes saloon parked at the kerb and a man on a motorbike passing, afternoon light, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the window shelf, a draped dark velvet cloth and the bottoms of the frames, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
+
+**Storyline B, scene 10, The darkroom.** Under the red bulb, a bride’s face coming up in the tray; Alin forgetting to breathe.
+
+```
+a narrow darkroom behind a curtain in an old photo studio in Bandung, 1969, lit only by one red safelight bulb, photographed at the height of the bench, a teenage Chinese-Indonesian girl close to the camera on the left, seen from the shoulders up, shoulder-length black hair tucked behind her ears, lips parted, holding her breath; beside her a lean grey-haired photographer in his sixties in a grey shirt with rolled sleeves rocks a white enamel tray with bamboo tongs, smiling to himself; a dozen wet prints of brides and babies hang from a line above their heads, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the row of white enamel trays on the dark wooden bench, a bride’s face just appearing in the first tray, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png [Pak Harun link]`
+
+**Storyline B, scene 11, four o’clock.** The moon-landing photograph developing: everyone who listened, coming up out of the paper.
+
+```
+a narrow darkroom in an old photo studio in Bandung, 1969, late afternoon, red safelight, photographed across the trays, a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, shoulder-length black hair, rocking a developing tray with great care, her face lit red and intent; behind her shoulder a grey-haired photographer in his sixties in a grey shirt watches quietly with his arms folded and the beginning of a proud smile; a battered black Agfa box camera on the shelf above them, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the dark bench and the enamel tray, in which a photograph of a crowd of people gathered round a radio is slowly appearing, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png [Pak Harun link]`
+
+**Storyline B, scene 12, Eight to a roll.** 17 Agustus: Bun Bun saluting on the kerb like a general, Cici beside him with the paper flag, Alin looking down into the box camera.
+
+```
+the kerb of a wide street in Bandung on 17 August 1969, red-and-white flags on every gate and paper bunting across the street, a school procession passing in the background, the white colonial government building with a tiered central tower far behind its long lawn, photographed at a child’s height, a small Chinese-Indonesian boy of about eight in white school shirt and shorts saluting with enormous solemnity, beside him a young Chinese-Indonesian woman in a simple floral cotton blouse holding a little paper flag and trying not to laugh; in the near foreground on the right a teenage Chinese-Indonesian girl, seen from the shoulders up, shoulder-length black hair, looking down into a black box camera held at her chest, morning sun, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the sunlit road and the kerbstones, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png`
+
+#### Storyline C: the bakery
+
+**Storyline C, scene 9, Rasa.** Bu Wati tips sugared almonds into the brass scale; Alin tells her the price to the sen.
+
+```
+inside an old Dutch-style bakery on Jalan Tamblong in Bandung, 1969, cool and dim, marble-topped tables, white bentwood chairs, green banquettes, a pale tiled floor, a slow ceiling fan, tall windows with small leaded panes, photographed across the counter, a teenage Chinese-Indonesian girl close to the camera on the left, seen from the shoulders up, shoulder-length black hair, white school blouse, answering quickly and confidently; facing her across the counter a stout woman in a white apron with her hair in a tight bun and a pencil behind her ear tips a paper bag of sugared almonds into a small brass scale, eyebrows raised; two old Dutch ladies at a window table behind, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the long glass counter, with rows of chocolates like soldiers and cakes with fruit set in the top like jewels, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png [Bu Wati link]`
+
+**Storyline C, scene 10, Behind the counter.** Bu Wati reading Alin’s little sales book, the pencil still behind her ear.
+
+```
+behind the counter of an old Dutch-style bakery in Bandung, 1969, late afternoon light from tall leaded windows, photographed at counter height, a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, shoulder-length black hair tucked behind her ears, a white apron over her school blouse, waiting nervously; beside her a stout woman with her hair in a tight bun and a pencil behind her ear reads a small cheap exercise book with total concentration; behind them two old Dutch ladies with coffee and cake at a marble table, and four young students sharing one tall sundae with four spoons, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the glass counter, stacks of flat white cake boxes and a tray of clean ice cream glasses, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png [Bu Wati link]`
+
+**Storyline C, scene 11, four o’clock.** The moon landing on the bakery radio; nobody touches their ice cream.
+
+```
+inside an old Dutch-style bakery in Bandung, 1969, late afternoon, golden light through tall leaded windows, a small valve radio on a shelf behind the counter, everyone in the room frozen and listening: two old Dutch ladies with their forks in the air, four young students who have stopped arguing, a baker in a white cap in the kitchen doorway, photographed from a marble table, a teenage Chinese-Indonesian girl behind the counter, seen from the shoulders up, shoulder-length black hair, white apron, gazing at the radio; beside her a stout woman with a tight bun and a pencil behind her ear, an ice cream scoop forgotten in her hand, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the marble tabletop and tall glasses of ice cream slowly melting, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame, television
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png [Bu Wati link]`
+
+**Storyline C, scene 12, Bu Bos.** Alin running the shop counter alone; Koko, relieved, already back at the radio; Bun Bun saluting her.
+
+```
+inside a dry-goods shop in Bandung, 1969, a busy Saturday morning, sunlight from the open street door, photographed from the customers’ side of the counter, a teenage Chinese-Indonesian girl behind the counter, seen from the shoulders up, shoulder-length black hair tied back, a scoop in one hand, firmly in charge, writing in a ledger; behind her a lean teenage boy sits on a sack happily taking a radio apart, and a small boy of about eight salutes her with a cheeky grin; a round-faced Sundanese woman in a kebaya waits with her basket, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the wooden counter with open buckets of mung beans and red beans, the brass scale and the open ledger, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame, modern packaging
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png`
+
+#### Storyline D: the angklung
+
+**Storyline D, scene 9, The bamboo card.** Three small children shaking angklung at the bamboo stall; Alin holding the bamboo card; Mang Udjo cycling away.
+
+```
+a bamboo stall just outside a market gate in Bandung, 1969, poles of bamboo stacked like firewood, photographed at the height of a child, three small Sundanese children standing in a ragged row shaking angklung, frames of bamboo tubes, concentrating hard; a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, shoulder-length black hair, white school blouse, a parcel of cloves forgotten in her arm, holding a thin slip of bamboo in her fingers; far off down the street a thin man in a black peci, seen only from behind, small and out of focus, pedals away on a bicycle with a basket on the handlebars, morning light, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the stacked bamboo poles and a scatter of bamboo shavings on the ground, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
+
+**Storyline D, scene 10, One note.** The yard in Padasuka: the row of children with angklung, Bun Bun shaking his note with his eyes squeezed shut, Alin waiting for hers.
+
+```
+a family’s yard in a village at the edge of Bandung, 1969, swept clean, a bamboo shelter at one end and racks of angklung drying in the sun at the other, rice fields beyond the fence, wood smoke, afternoon light, photographed from the end of a row of children sitting cross-legged on woven mats, each holding one angklung, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, shoulder-length black hair, holding an angklung very still and listening hard; next to her a small Chinese-Indonesian boy of about eight shakes the smallest angklung with his whole body and his eyes squeezed shut; at the front of the yard a thin man in a black peci, seen only from behind and out of focus, holds up one hand to conduct; a broom leaning against a post, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the swept earth of the yard, woven mats and curls of bamboo shavings, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png`
+
+**Storyline D, scene 11, four o’clock.** The broadcast over, the children making up a song for the moon, Bun Bun’s note at the very top.
+
+```
+a bamboo shelter in a village yard at the edge of Bandung, 1969, late afternoon turning gold, a small valve radio on a bamboo bench, a dozen Sundanese children sitting in a ring holding angklung, one of them shaking a single note softly, photographed from the ring at sitting height, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, shoulder-length black hair, smiling, holding her angklung ready; across the ring a small Chinese-Indonesian boy of about eight lifts the tiniest angklung high; racks of drying angklung and rice fields behind, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with woven mats and angklung frames resting on the ground, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame, television
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png`
+
+**Storyline D, scene 12, Manuk Dadali.** 17 Agustus: Alin marching in the third row, glaring at Bun Bun on the kerb, who is humming and saluting with Cici beside him.
+
+```
+a school procession on a wide street in Bandung on 17 August 1969, red-and-white flags on every gate, paper bunting overhead, the white colonial government building with a tiered central tower far behind its long lawn, photographed from inside the procession, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, shoulder-length black hair, a crisp white school blouse, marching in a row of schoolgirls and glaring sideways; on the kerb a small Chinese-Indonesian boy of about eight grins and salutes, mouth open mid-song, beside him a young Chinese-Indonesian woman in a floral cotton blouse laughing, morning sun, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the sunlit road and the marching feet of the row in front, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png`
+
 ## Alin (Theresia Yuliana Halim)
 
 Fourteen, slight, Chinese-Indonesian. Earnest and watchful: she notices things before she says them. She has a quick, shy smile, and goes still and serious when she is thinking.
