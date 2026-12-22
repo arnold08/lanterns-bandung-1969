@@ -303,6 +303,7 @@ Round 2, upload: the round 1 result, Koko, Ci Hwa, Bun Bun.
 **6. Small touch-ups.**
 - *The kitchen:* upload the current kitchen picture (`references/pick-loud-gemini.jpg`) and Koko. "Edit the first image only and keep everything exactly as it is except the young man drying the bowl: make him image 2 (Koko), a lean, quiet 18-year-old, glancing at his sister kindly."
 - *Walking with Yenny:* upload https://cdn.midjourney.com/af7245b6-1cae-4f2b-b45c-75560fc1673b/0_3.png and Alin. "Edit the first image only and keep everything exactly as it is except the quiet girl walking behind: make her image 2 (Alin), 14, shoulder-length black hair worn loose, a small smile."
+**Done:** the walk with Yenny, Alin matching her portrait, is in the game (saved as `references/pick-walk-gemini.jpg`). All Act 1 polish passes are finished.
 
 ### Act 2 scenes
 
