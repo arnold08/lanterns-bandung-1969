@@ -423,7 +423,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e2
 
 Drafts for scenes 9 to 12 of the three storylines that had no picture prompts yet, written to the same recipe as the main path and Storyline E, and to the rule in the style card: faces in the upper half, a calm lower half for the text card. As with Act One, Gemini is the easier way to put the faces in: upload the scene, then the portraits, and ask it to edit the first image only.
 
-Two new people need a portrait first: Pak Harun (Storyline B) and Bu Wati (Storyline C). Both are invented, and the story doesn't say whether they are Chinese-Indonesian, Sundanese or Javanese, so change the first line of their prompts if you see them differently. Once a portrait is chosen, put its link where the prompts say `[Pak Harun link]` or `[Bu Wati link]`.
+Two new people need a portrait first: Pak Harun (Storyline B) and Bu Wati (Storyline C). Both are invented, and the story doesn't say whether they are Chinese-Indonesian, Sundanese or Javanese, so change the first line of their prompts if you see them differently. Once a portrait is chosen, put its link where the prompts say `[Bu Wati link]`.
 
 Mang Udjo and Bu Uum were real people, so Storyline D never shows a recognisable likeness of them: Mang Udjo is seen only from behind, small or out of frame, and Bu Uum is left out of the pictures.
 
@@ -432,6 +432,8 @@ Mang Udjo and Bu Uum were real people, so Storyline D never shows a recognisable
 ```
 portrait of an Indonesian studio photographer in his sixties in Bandung, 1969, lean, short grey hair, a plain grey shirt with the sleeves rolled to the elbow, a dry, amused half-smile, drying his hands on a cloth, standing in front of a dark curtain, a large wooden studio camera on a tripod and a painted backdrop behind him, head and shoulders, soft afternoon light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame
 ```
+
+**Chosen:** [Pak Harun](https://cdn.midjourney.com/69ef44b1-523a-487d-bf0d-01839305b128/0_2.png) (Arnold): lean, wiry grey hair, a grey moustache, a faded grey shirt with rolled sleeves, drying his hands on a cloth beside a wooden studio camera. Its link is already in the Storyline B prompts. In the game his card is `img/p-harun.jpg`; the full picture is in the project files as `references/pak-harun-portrait.jpg`.
 
 **Bu Wati, portrait.**
 
@@ -455,7 +457,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 a narrow darkroom behind a curtain in an old photo studio in Bandung, 1969, lit only by one red safelight bulb, photographed at the height of the bench, a teenage Chinese-Indonesian girl close to the camera on the left, seen from the shoulders up, shoulder-length black hair tucked behind her ears, lips parted, holding her breath; beside her a lean grey-haired photographer in his sixties in a grey shirt with rolled sleeves rocks a white enamel tray with bamboo tongs, smiling to himself; a dozen wet prints of brides and babies hang from a line above their heads, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the row of white enamel trays on the dark wooden bench, a bride’s face just appearing in the first tray, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png [Pak Harun link]`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/69ef44b1-523a-487d-bf0d-01839305b128/0_2.png`
 
 **Storyline B, scene 11, four o’clock.** The moon-landing photograph developing: everyone who listened, coming up out of the paper.
 
@@ -463,7 +465,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 a narrow darkroom in an old photo studio in Bandung, 1969, late afternoon, red safelight, photographed across the trays, a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, shoulder-length black hair, rocking a developing tray with great care, her face lit red and intent; behind her shoulder a grey-haired photographer in his sixties in a grey shirt watches quietly with his arms folded and the beginning of a proud smile; a battered black Agfa box camera on the shelf above them, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the dark bench and the enamel tray, in which a photograph of a crowd of people gathered round a radio is slowly appearing, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png [Pak Harun link]`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/69ef44b1-523a-487d-bf0d-01839305b128/0_2.png`
 
 **Storyline B, scene 12, Eight to a roll.** 17 Agustus: Bun Bun saluting on the kerb like a general, Cici beside him with the paper flag, Alin looking down into the box camera.
 
@@ -859,7 +861,7 @@ Character references keep faces close, not identical, especially for teenagers a
 | Group | Items |
 | --- | --- |
 | Family | Done: all five portraits are chosen (see The rest of the family) |
-| Others | Done: Yenny, Oma Lies, Suster Fransiska, Mang Ujang, Bu Imas and Pak Hendra. To make: Pak Harun (Storyline B) and Bu Wati (Storyline C) |
+| Others | Done: Yenny, Oma Lies, Suster Fransiska, Mang Ujang, Bu Imas and Pak Hendra. To make: Bu Wati (Storyline C). Done too: Pak Harun |
 | Places | Reference images for each row of the Locations tables above |
 | Act 2 scenes | Scenes 6 to 12, the at-home branch and Storyline E: prompts drafted under Act 2 scenes, none generated yet |
 | Props | The pen on green velvet, the marbled sketchbook, Cici’s biscuit tin of postcards, the odd button, the chicken and cat piggy banks, the pale-blue airmail letter, the credit book |

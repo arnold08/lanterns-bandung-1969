@@ -75,5 +75,10 @@ window.PEOPLE = {
   en: {name: "Oma Lies", who: "A loyal customer in Dago, nearly eighty.", aka: [],
        voice: "Half-Dutch and half-Javanese, she stayed when most of the Dutch went home, because Bandung is home. Only she calls Cici Meitje, and me Lientje."},
   id: {name: "Oma Lies", who: "Langganan setia di Dago, hampir delapan puluh tahun.", aka: [],
-       voice: "Separuh Belanda, separuh Jawa, ia tetap tinggal waktu kebanyakan orang Belanda pulang, karena Bandung adalah rumahnya. Hanya ia yang memanggil Cici Meitje, dan aku Lientje."}}
+       voice: "Separuh Belanda, separuh Jawa, ia tetap tinggal waktu kebanyakan orang Belanda pulang, karena Bandung adalah rumahnya. Hanya ia yang memanggil Cici Meitje, dan aku Lientje."}},
+ harun: {
+  en: {name: "Pak Harun", who: "The photographer at Seni Abadi, Jalan Merdeka.", aka: [],
+       voice: "He laughed at my face when he told me the price, and then he gave me a broom. He has been bringing faces up out of paper for forty years, and he still calls it magic."},
+  id: {name: "Pak Harun", who: "Juru foto di Seni Abadi, Jalan Merdeka.", aka: [],
+       voice: "Ia menertawakan wajahku waktu menyebut harganya, lalu memberiku sapu. Sudah empat puluh tahun ia memunculkan wajah-wajah dari kertas, dan ia masih menyebutnya sihir."}}
 };
