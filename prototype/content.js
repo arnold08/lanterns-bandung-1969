@@ -1560,76 +1560,88 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "By August the yard in Padasuka had become Alin’s second home on Sundays. She swept the bamboo shavings into a heap, and then she played. She learned to read Mang Udjo’s hands, a different shape for every note, and to write songs down as rows of numbers in a little exercise book, the way he showed her: 1 for do, 5 for sol."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "For Independence Day the children practised Manuk Dadali, a Sundanese song about the eagle, Garuda, flying high. It was easy enough that Bun Bun learned the high notes in an afternoon, and beautiful enough that Alin had to stop playing the first time they got all the way through it. Mang Udjo pretended not to notice."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses, Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As they passed, she heard Bun Bun on the kerb humming Manuk Dadali at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and saluted."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "That night, in her exercise book of numbers, Alin wrote: Where will you be next seventeenth, Ci? Wherever it is, I want you to hear this song."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. This time Bun Bun knew Cepot’s jokes before Cepot made them, and said them along with him in the same rude, squeaky voice, until the woman in front turned round to stare. Cici looked at him in astonishment. “Where did you learn that?” “Secret,” said Bun Bun, and Alin pinched him."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer.",
         "Every night she tipped the coins out onto her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "“Your Engkong had a story,” he said. “There was a farmer in his village who couldn’t wait for his rice to grow. So one night he went out to the field and pulled every seedling up a little, to help them along.” He leaned on the door frame. “In the morning they were all dead.”",
         "Alin looked at the coins."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light.",
         "The secret did not stay secret for long. Koko worked it out from the delivery book, the way he worked out everything, and told Bun Bun. Alin was furious. She and Koko had a fight on the stairs, in whispers, so that Cici wouldn’t hear."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "Ah Hwa stopped it. She sat them both on the bottom step and heard each side without interrupting. “Ko Awan, you shouldn’t have told,” she said. “Alin, he only did the sums because he wanted to help. Now we’re all in it, so we do it properly.” By the next morning there was a new list in her neat handwriting: who would keep Cici busy on Saturdays, where the delivery money would be hidden, and who would make sure everyone got to the station on time."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "That night, folding laundry together, Alin asked Ci Hwa what she wanted to be. Ci Hwa’s class had written the same essay for Suster Fransiska two years before."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "Ah Hwa smoothed a pillowcase flat. “I wrote ‘teacher’, because that’s what everyone wrote.” She folded it in half, then in half again. “Ci Maggie is going to Holland. Ko Awan reads about Germany under the blanket with a torch. Papa and Mama can’t send all of us, Alin. And if everyone goes, who looks after the house? The shop, Mama, Bun Bun, Ci Maggie’s flowers?”"
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "She said it simply, the way she read out tomorrow’s list. Alin didn’t know what to say, so she helped her fold the rest."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
@@ -3509,81 +3521,94 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Menjelang Agustus, halaman di Padasuka sudah menjadi rumah keduaku setiap hari Minggu. Kusapu serutan bambu sampai menggunung, lalu aku bermain. Aku belajar membaca tangan Mang Udjo, satu bentuk untuk setiap nada, dan menulis lagu sebagai deretan angka di sebuah buku tulis kecil, seperti yang ia ajarkan: 1 untuk do, 5 untuk sol."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "Untuk Hari Kemerdekaan, anak-anak berlatih Manuk Dadali, lagu Sunda tentang burung garuda yang terbang tinggi. Lagunya cukup mudah sampai Bun Bun bisa menghafal nada-nada tingginya dalam satu sore, dan cukup indah sampai aku harus berhenti bermain waktu pertama kali kami berhasil memainkannya sampai habis. Mang Udjo pura-pura tidak melihat."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih, dan aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Waktu barisan kami lewat, kudengar Bun Bun di pinggir jalan menyenandungkan Manuk Dadali keras-keras, padahal Cici berdiri tepat di sebelahnya. Sepanjang jalan aku melotot ke arahnya. Ia nyengir lalu memberi hormat."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "Malam itu, di buku tulis angkaku, kutulis: Di mana Cici tujuh belasan tahun depan? Di mana pun itu, aku ingin Cici mendengar lagu ini."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Kali ini Bun Bun sudah hafal lelucon Cepot sebelum Cepot mengucapkannya, dan ia ikut mengucapkannya dengan suara yang sama cempreng dan kurang ajarnya, sampai ibu-ibu di depan kami menoleh dan melotot. Cici memandanginya dengan heran. “Kamu belajar dari mana?” “Rahasia,” kata Bun Bun, dan aku mencubitnya."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun.",
         "Setiap malam kutumpahkan uang receh di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "“Engkong-mu dulu punya cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”",
         "Aku memandangi uangku."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "“Yang mau tumbuh tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu ia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "Rahasia itu tidak lama jadi rahasia. Di rumah kami tidak ada rahasia yang berumur panjang: dindingnya terlalu tipis dan penghuninya terlalu banyak. Koko menebaknya dari buku antaran, seperti caranya menebak segala hal, lalu memberi tahu Bun Bun. Aku marah besar. Aku dan Koko bertengkar di tangga sambil berbisik-bisik, supaya Cici tidak dengar. Bertengkar sambil berbisik itu melelahkan sekali. Semua kemarahan harus dijejalkan ke dalam suara yang kecil."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "Ci Hwa yang melerai. Ia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya ia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa ingin jadi apa. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Ia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”"
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",
        "paras": [
         "Ia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat dalam diam, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta."
-       ]
+       ],
+       "bg": "d12"
       },
       {
        "kind": "text",

@@ -677,6 +677,14 @@ a school procession on a wide street in Bandung on 17 August 1969, red-and-white
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png`
 
+**In for now:** Arnold’s procession picture is in the game for Storyline D, scene 12 (`img/d12-parade.jpg`; full copy in the project files as `references/d12-manuk-dadali.jpg`), from the start of the scene until Bun Bun comes in with the piggy bank. Alin’s face sits low, so the game zooms in hard from the right (`liftR3`) to keep her eyes above the text card; her chin still goes under it on longer pages. To fix in Gemini: Alin looks like an adult and should sit higher and a little smaller in the frame; Cici has a set, curled hairdo where her portrait has straight, shoulder-length hair; Bun Bun should be the round-faced eight-year-old of his portrait, humming, not shouting.
+
+Gemini pass: upload `references/d12-manuk-dadali.jpg` first, then the portraits of Alin (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), Cici (https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png) and Bun Bun (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), and write:
+
+```
+Edit the first image only. Make the marching girl in front look like the girl in the second image, aged thirteen, in a white school blouse, glaring back over her shoulder at the little boy; make her a little smaller and higher in the frame, so that her chin sits in the upper half of the picture and the street shows below her. Make the laughing young woman on the right look like the woman in the third image, with straight, shoulder-length black hair. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight, humming happily with his mouth only a little open. Keep everything else the same: the rows of schoolgirls in white, the flags and bunting, Gedung Sate at the end of the street, the late-afternoon light and the camera angle.
+```
+
 ## Alin (Theresia Yuliana Halim)
 
 Fourteen, slight, Chinese-Indonesian. Earnest and watchful: she notices things before she says them. She has a quick, shy smile, and goes still and serious when she is thinking.
