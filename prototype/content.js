@@ -708,8 +708,8 @@ window.STORY = {
    {
     "eyebrow": "Scene 10 of 17 · Oma Lies",
     "title": "Scene 10: Oma Lies",
-    "bg": "title",
-    "slot": "Scene 10: Oma Lies",
+    "bg": "veranda",
+    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -928,22 +928,26 @@ window.STORY = {
      "B": {
       "eyebrow": "Scene 10 of 17 · The darkroom",
       "title": "Scene 10: The darkroom",
-      "slot": "Scene 10: The darkroom"
+      "slot": "Scene 10: The darkroom",
+      "bg": "title"
      },
      "C": {
       "eyebrow": "Scene 10 of 17 · Behind the counter",
       "title": "Scene 10: Behind the counter",
-      "slot": "Scene 10: Behind the counter"
+      "slot": "Scene 10: Behind the counter",
+      "bg": "title"
      },
      "D": {
       "eyebrow": "Scene 10 of 17 · One note",
       "title": "Scene 10: One note",
-      "slot": "Scene 10: One note"
+      "slot": "Scene 10: One note",
+      "bg": "title"
      },
      "E": {
       "eyebrow": "Scene 10 of 17 · Puyer",
       "title": "Scene 10: Puyer",
-      "slot": "Scene 10: Puyer"
+      "slot": "Scene 10: Puyer",
+      "bg": "title"
      }
     }
    },
@@ -2547,8 +2551,8 @@ window.STORY = {
    {
     "eyebrow": "Adegan 10 dari 17 · Oma Lies",
     "title": "Adegan 10: Oma Lies",
-    "bg": "title",
-    "slot": "Adegan 10: Oma Lies",
+    "bg": "veranda",
+    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -2780,22 +2784,26 @@ window.STORY = {
      "B": {
       "eyebrow": "Adegan 10 dari 17 · Kamar Gelap",
       "title": "Adegan 10: Kamar Gelap",
-      "slot": "Adegan 10: Kamar Gelap"
+      "slot": "Adegan 10: Kamar Gelap",
+      "bg": "title"
      },
      "C": {
       "eyebrow": "Adegan 10 dari 17 · Di Balik Meja",
       "title": "Adegan 10: Di Balik Meja",
-      "slot": "Adegan 10: Di Balik Meja"
+      "slot": "Adegan 10: Di Balik Meja",
+      "bg": "title"
      },
      "D": {
       "eyebrow": "Adegan 10 dari 17 · Satu Nada",
       "title": "Adegan 10: Satu Nada",
-      "slot": "Adegan 10: Satu Nada"
+      "slot": "Adegan 10: Satu Nada",
+      "bg": "title"
      },
      "E": {
       "eyebrow": "Adegan 10 dari 17 · Puyer",
       "title": "Adegan 10: Puyer",
-      "slot": "Adegan 10: Puyer"
+      "slot": "Adegan 10: Puyer",
+      "bg": "title"
      }
     }
    },

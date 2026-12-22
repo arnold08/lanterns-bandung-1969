@@ -361,6 +361,8 @@ the shady front veranda of a white colonial villa in Dago, Bandung, 1969, cane c
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/68c3ccb1-aeca-42bb-80d5-99b12e145491/0_1.png https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png`
 
+**Done:** Arnold’s veranda picture, after Editor passes for a younger Alin and an empty gate, is in the game as scene 10 on the main path (`img/scene10.jpg`; full copy in the project files as `references/scene10-veranda.jpg`). Storylines B to E keep a placeholder until theirs are made.
+
 **Scene 11, the moon (main path).** The school hall, everyone on the floor, the radio on its trolley.
 
 ```
