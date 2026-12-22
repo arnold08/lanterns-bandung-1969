@@ -903,7 +903,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Rathkamp,” said Pak Hendra when she came back, as if she had asked. “That’s where I learned, when I wasn’t much older than your Koko. Sweeping, like you. Folding, like you.” Whatever the sign over the door said now, he still called it Rathkamp, and Alin decided she would too."
+        "“Rathkamp,” said Pak Hendra when she came back, as if she had asked. “That’s where I learned, when I wasn’t much older than your Koko. Sweeping, like you. Folding, like you. My father knew people there. That’s how a boy like me got a broom.” Whatever the sign over the door said now, he still called it Rathkamp, and Alin decided she would too."
        ]
       },
       {
@@ -1231,7 +1231,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter."
+        "At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter. “Ongelooflijk,” he murmured, to no one in particular. Alin didn’t ask."
        ]
       },
       {
@@ -2751,7 +2751,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Rathkamp,” kata Pak Hendra waktu aku kembali, seolah-olah aku bertanya. “Di situ saya belajar, waktu umur saya tidak jauh dari kokomu sekarang. Menyapu, seperti kamu. Melipat, seperti kamu.” Apa pun tulisan di atas pintunya sekarang, ia tetap menyebutnya Rathkamp, dan aku memutuskan untuk ikut menyebutnya begitu."
+        "“Rathkamp,” kata Pak Hendra waktu aku kembali, seolah-olah aku bertanya. “Di situ saya belajar, waktu umur saya tidak jauh dari kokomu sekarang. Menyapu, seperti kamu. Melipat, seperti kamu. Ayah saya kenal orang-orang di sana. Karena itulah anak seperti saya bisa dapat sapu di situ.” Apa pun tulisan di atas pintunya sekarang, ia tetap menyebutnya Rathkamp, dan aku memutuskan untuk ikut menyebutnya begitu."
        ]
       },
       {
@@ -3105,7 +3105,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang laki-laki berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja."
+        "Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang laki-laki berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja. “Ongelooflijk,” gumamnya, entah kepada siapa. Aku tidak bertanya."
        ]
       },
       {
@@ -3943,7 +3943,7 @@ window.BRANCHES = {
        "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop. Neither of them said another word about it."
       ],
       [
-       "At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter."
+       "At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter. “Ongelooflijk,” he murmured, to no one in particular. Alin didn’t ask."
       ],
       [
        "When it was over he cleared his throat. “Imagine the medicine cabinet on that rocket,” he said. “Every dose counted twice.”",
@@ -4154,7 +4154,7 @@ window.BRANCHES = {
        "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir. Tidak ada di antara kami yang membahasnya lagi."
       ],
       [
-       "Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang laki-laki berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja."
+       "Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang laki-laki berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja. “Ongelooflijk,” gumamnya, entah kepada siapa. Aku tidak bertanya."
       ],
       [
        "Waktu siarannya selesai, ia berdeham. “Bayangkan lemari obat di roket itu,” katanya. “Setiap takaran dihitung dua kali.”",

@@ -53,14 +53,14 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                   'The next week he sent her to Jalan Asia Afrika with a note, to collect a box of those same tablets from the big pharmacy on the corner. It was a long, low white building with a '
                   'decorated parapet along the top, a red-tiled roof behind it, and tall shop windows under a canopy on curly iron brackets. She climbed the two dark tiled steps and pushed open one of the tall glass doors. Inside, the counter was twice as long as Pak Hendra’s, '
                   'and three pharmacists in white coats moved behind it without hurrying.',
-                  '“Rathkamp,” said Pak Hendra when she came back, as if she had asked. “That’s where I learned, when I wasn’t much older than your Koko. Sweeping, like you. Folding, like you.” '
+                  '“Rathkamp,” said Pak Hendra when she came back, as if she had asked. “That’s where I learned, when I wasn’t much older than your Koko. Sweeping, like you. Folding, like you. My father knew people there. That’s how a boy like me got a broom.” '
                   'Whatever the sign over the door said now, he still called it Rathkamp, and Alin decided she would too.'],
                  ['On the third day he watched her come in from a delivery and go straight to the basin at the back to scrub her hands before she touched the counter. He said nothing. But the next '
                   'afternoon there was a clean towel on the hook, with a paper label pinned to it in his small, careful capitals: ALIN.',
                   'It was the first thing anyone had labelled with her name that wasn’t a school book.']]),
         'E11_coda': [['At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side '
                       'by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands '
-                      'still on the counter.',
+                      'still on the counter. “*Ongelooflijk*,” he murmured, to no one in particular. Alin didn’t ask.',
                       'When it was over he cleared his throat. “Imagine the medicine cabinet on that rocket,” he said. “Every dose counted twice.”',
                       'That evening, in the little notebook where she wrote down the names of medicines and what they were for, Alin wrote: *21 Juli 1969. Ci, today a man walked on the moon, and I '
                       'folded sixty puyer and didn’t spill one.*']],
@@ -314,13 +314,13 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                   'dan putih, dengan pagar hias di sepanjang atasnya, genteng merah di belakangnya, dan jendela-jendela toko yang tinggi di bawah kanopi bertopang besi berukir. Aku menaiki dua anak tangga berubin gelap dan mendorong salah satu pintu kacanya yang tinggi. Di dalam, mejanya dua '
                   'kali lebih panjang daripada meja Pak Hendra, dan tiga apoteker berjas putih bergerak di baliknya tanpa terburu-buru.',
                   '“Rathkamp,” kata Pak Hendra waktu aku kembali, seolah-olah aku bertanya. “Di situ saya belajar, waktu umur saya tidak jauh dari kokomu sekarang. Menyapu, seperti kamu. Melipat, '
-                  'seperti kamu.” Apa pun tulisan di atas pintunya sekarang, ia tetap menyebutnya Rathkamp, dan aku memutuskan untuk ikut menyebutnya begitu.'],
+                  'seperti kamu. Ayah saya kenal orang-orang di sana. Karena itulah anak seperti saya bisa dapat sapu di situ.” Apa pun tulisan di atas pintunya sekarang, ia tetap menyebutnya Rathkamp, dan aku memutuskan untuk ikut menyebutnya begitu.'],
                  ['Hari ketiga ia melihatku pulang dari mengantar obat dan langsung ke bak cuci di belakang untuk menggosok tangan sebelum menyentuh meja. Ia tidak berkata apa-apa. Tapi sore '
                   'berikutnya ada handuk bersih di gantungan, dengan label kertas yang disematkan, ditulis dengan huruf kapitalnya yang kecil dan rapi: ALIN.',
                   'Itu barang pertama yang diberi label namaku, selain buku sekolah.']]),
         'E11_coda': [['Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan '
                       'kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang laki-laki berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak '
-                      'Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja.',
+                      'Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja. “*Ongelooflijk*,” gumamnya, entah kepada siapa. Aku tidak bertanya.',
                       'Waktu siarannya selesai, ia berdeham. “Bayangkan lemari obat di roket itu,” katanya. “Setiap takaran dihitung dua kali.”',
                       'Malamnya, di buku catatan kecil tempat aku menulis nama-nama obat dan kegunaannya, aku menulis: *21 Juli 1969. Ci, hari ini ada orang berjalan di bulan, dan aku melipat enam '
                       'puluh puyer tanpa ada yang bocor satu pun.*']],

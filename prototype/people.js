@@ -60,5 +60,10 @@ window.PEOPLE = {
   en: {name: "Suster Fransiska", who: "A Dutch Ursuline sister. My teacher.", aka: [],
        voice: "She came out from Holland before the war and never went back. She is strict about writing lines, but she really does want to know who we will become."},
   id: {name: "Suster Fransiska", who: "Suster Ursulin dari Negeri Belanda. Guruku.", aka: [],
-       voice: "Ia datang dari Negeri Belanda sebelum perang dan tidak pernah pulang lagi. Ia galak soal hukuman menulis kalimat, tapi ia sungguh ingin tahu kami akan menjadi siapa."}}
+       voice: "Ia datang dari Negeri Belanda sebelum perang dan tidak pernah pulang lagi. Ia galak soal hukuman menulis kalimat, tapi ia sungguh ingin tahu kami akan menjadi siapa."}},
+ hendra: {
+  en: {name: "Pak Hendra", who: "The pharmacist at Sumber Waras, by the market.", aka: [],
+       voice: "He learned at Rathkamp when he was hardly older than Koko, and he has folded medicine at Sumber Waras since before the Japanese came. He never guesses a dose. Not ever."},
+  id: {name: "Pak Hendra", who: "Apoteker di Sumber Waras, dekat pasar.", aka: [],
+       voice: "Ia belajar di Rathkamp waktu umurnya tidak jauh dari Koko, dan sudah melipat obat di Sumber Waras sejak sebelum Jepang datang. Ia tidak pernah menebak takaran. Tidak pernah."}}
 };

@@ -689,7 +689,7 @@ One afternoon he took down a squat bottle of white tablets and shook it so that 
 
 The next week he sent her to Jalan Asia Afrika with a note, to collect a box of those same tablets from the big pharmacy on the corner. It was a long, low white building with a decorated parapet along the top, a red-tiled roof behind it, and tall shop windows under a canopy on curly iron brackets. She climbed the two dark tiled steps and pushed open one of the tall glass doors. Inside, the counter was twice as long as Pak Hendra’s, and three pharmacists in white coats moved behind it without hurrying.
 
-“Rathkamp,” said Pak Hendra when she came back, as if she had asked. “That’s where I learned, when I wasn’t much older than your Koko. Sweeping, like you. Folding, like you.” Whatever the sign over the door said now, he still called it Rathkamp, and Alin decided she would too.
+“Rathkamp,” said Pak Hendra when she came back, as if she had asked. “That’s where I learned, when I wasn’t much older than your Koko. Sweeping, like you. Folding, like you. My father knew people there. That’s how a boy like me got a broom.” Whatever the sign over the door said now, he still called it Rathkamp, and Alin decided she would too.
 
 * * *
 
@@ -701,7 +701,7 @@ It was the first thing anyone had labelled with her name that wasn’t a school 
 
 As the main path, including branch point 4 (school hall or home), up to “Nobody was really leaving forever.” The rest of the scene becomes:
 
-At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter.
+At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter. “*Ongelooflijk*,” he murmured, to no one in particular. Alin didn’t ask.
 
 When it was over he cleared his throat. “Imagine the medicine cabinet on that rocket,” he said. “Every dose counted twice.”
 

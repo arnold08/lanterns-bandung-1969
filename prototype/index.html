@@ -149,8 +149,10 @@ h2{font-size:20px;line-height:1.25;margin:0}
 <script>
 {
 // Who appears on a page, found by any of the names people call them.
-const CAST={cici:/\bCici\b|Maggie/,hwa:/Ah Hwa|Ci Hwa/,koko:/\bKoko\b|Ko Awan/,bun:/Bun Bun/,mama:/\bMama\b/,papa:/\bPapa\b/,yenny:/Yenny/,imas:/Bu Imas/,fransiska:/Fransiska/};
+const CAST={cici:/\bCici\b|Maggie/,hwa:/Ah Hwa|Ci Hwa/,koko:/\bKoko\b|Ko Awan/,bun:/Bun Bun/,mama:/\bMama\b/,papa:/\bPapa\b/,yenny:/Yenny/,imas:/Bu Imas/,fransiska:/Fransiska/,hendra:/Pak Hendra/};
 const ORDER=['alin','cici','hwa','koko','bun','mama','papa','imas','yenny','fransiska'];
+// People who appear in only one storyline join the notebook list once the reader has met them.
+const EXTRA=['hendra'],PEOPLE_LIST=()=>ORDER.concat(EXTRA.filter(k=>S.seen.includes(k)));
 const who=k=>PEOPLE[k][S.lang];
 const BG={shop:['img/scene1.jpg','lift'],street:['img/street.jpg',''],hill:['img/scene3.jpg','lift'],dusk:['img/scene4.jpg','lift4'],night:['img/scene5.jpg','lift3'],roof:['img/roof.jpg','dusk'],bemo:['img/pick-bemo.jpg',''],becak:['img/pick-becak.jpg',''],walk:['img/pick-walk.jpg',''],congrats:['img/pick-congrats.jpg',''],loud:['img/pick-loud.jpg',''],title:['img/title.jpg',''],leiden:['img/leiden.jpg','']};
 // Act One's choices each get their own picture once picked, which stays until the next scene.
@@ -283,7 +285,7 @@ function renderEnd(){
 }
 function notebook(){
   const u=U(),d=document.createElement('div');d.className='sheet';
-  d.innerHTML=`<div role="dialog" aria-label="${esc(u.nbTitle)}"><div class="row" style="align-items:center"><img src="img/p-alin.jpg" alt="" style="width:48px;height:48px;border-radius:50%;object-fit:cover"><h2 style="flex:1">${esc(u.nbTitle)}</h2><button class="chip" id="nbx">${esc(u.close)}</button></div><p style="margin:12px 0 0;font-size:15px;line-height:1.45">${esc(u.nbHelp)}</p><ul class="nl">${NOTES[S.lang].map((n,i)=>`<li class="${S.notes.includes(i)?'':'no'}">${esc(S.notes.includes(i)?n[1]:u.nbEmpty)}</li>`).join('')}</ul><div class="sub">${esc(u.family)} · ${S.seen.length}/${ORDER.length}</div><div class="fam">${ORDER.map(k=>S.seen.includes(k)?`<button data-p="${k}"><img src="img/p-${k}.jpg" alt=""><span>${esc(who(k).name)}</span></button>`:`<div class="unmet"><i>?</i><span>${esc(u.notMet)}</span></div>`).join('')}</div></div>`;
+  d.innerHTML=`<div role="dialog" aria-label="${esc(u.nbTitle)}"><div class="row" style="align-items:center"><img src="img/p-alin.jpg" alt="" style="width:48px;height:48px;border-radius:50%;object-fit:cover"><h2 style="flex:1">${esc(u.nbTitle)}</h2><button class="chip" id="nbx">${esc(u.close)}</button></div><p style="margin:12px 0 0;font-size:15px;line-height:1.45">${esc(u.nbHelp)}</p><ul class="nl">${NOTES[S.lang].map((n,i)=>`<li class="${S.notes.includes(i)?'':'no'}">${esc(S.notes.includes(i)?n[1]:u.nbEmpty)}</li>`).join('')}</ul><div class="sub">${esc(u.family)} · ${S.seen.length}/${PEOPLE_LIST().length}</div><div class="fam">${PEOPLE_LIST().map(k=>S.seen.includes(k)?`<button data-p="${k}"><img src="img/p-${k}.jpg" alt=""><span>${esc(who(k).name)}</span></button>`:`<div class="unmet"><i>?</i><span>${esc(u.notMet)}</span></div>`).join('')}</div></div>`;
   app.appendChild(d);d.querySelector('#nbx').focus();
   d.addEventListener('click',e=>{const p=e.target.closest('[data-p]');if(p){d.remove();meet(p.dataset.p);return}if(e.target===d||e.target.id==='nbx')d.remove()});
 }
