@@ -381,6 +381,8 @@ inside a dry-goods shop in Bandung, 1969, morning, crowded with neighbours who a
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png`
 
+**Done:** Arnold’s shop picture is in the game for readers who stay home (`img/pick-home.jpg`, shown from the moment they pick it; full copy in the project files as `references/scene11-home.jpg`).
+
 **Scene 12, Bun Bun’s piggy bank.** The bedroom at night, coins on the mattress, the smashed chicken.
 
 ```
