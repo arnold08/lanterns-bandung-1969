@@ -511,6 +511,14 @@ a narrow darkroom behind a curtain in an old photo studio in Bandung, 1969, lit 
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/69ef44b1-523a-487d-bf0d-01839305b128/0_2.png`
 
+**In for now:** Arnold’s darkroom picture is in the game for Storyline B, scene 10 (`img/b10-darkroom.jpg`; full copy in the project files as `references/b10-darkroom.jpg`). To fix in Gemini: Alin looks like an adult and isn’t in her school blouse; Pak Harun doesn’t match his portrait (he has a goatee and slicked-back hair, where the portrait has a grey moustache and short, untidy grey hair); the bare white bulb should be the single red safelight from the story; and the hanging prints look like colour instant photos instead of black-and-white studio prints.
+
+Gemini pass: upload `references/b10-darkroom.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Pak Harun’s (https://cdn.midjourney.com/69ef44b1-523a-487d-bf0d-01839305b128/0_2.png), and write:
+
+```
+Edit the first image only. Make the girl in front look like the girl in the second image, aged thirteen, small and slight, with shoulder-length black hair and a white school blouse, leaning in and forgetting to breathe. Make the man look like the man in the third image: a photographer in his sixties with short, untidy grey hair and a grey moustache, in a faded work shirt, lifting a print out of the tray with bamboo tongs. Replace the bare white light bulb with a single small red safelight bulb, and bathe the whole room in its deep red glow. Make every hanging photograph a black-and-white studio print with a white border: brides, babies and family portraits. Keep everything else the same: the row of enamel developing trays, the bride's face coming up in the nearest tray, the narrow room and the camera angle.
+```
+
 **Storyline B, scene 11, four o’clock.** The moon-landing photograph developing: everyone who listened, coming up out of the paper.
 
 ```
