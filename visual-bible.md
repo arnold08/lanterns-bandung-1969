@@ -2,6 +2,176 @@
 
 Every image in the book follows the style card and the references below, so people, places and props look the same in every scene and every storyline.
 
+## Act Two Gemini to-do list
+
+Work down this list once the Gemini limit resets. For each picture: upload the files in the order given (the first is the picture to edit, from the project files’ `references/` folder), paste the prompt, then send me the result and I’ll swap it into the game. Every prompt gives Alin as fourteen, small and slight. The same prompts sit under each scene further down; this list is the one to work from.
+
+**1. Scene 12, the piggy bank (every storyline shows it).**
+
+1. `references/scene12-piggy-bank.jpg` (the picture to edit)
+2. Bun Bun: https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png
+3. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+
+```
+Edit the first image only. Make the boy in front look like the boy in the second image: a small, round-faced boy of eight, solemn and proud, a little smaller in the frame so that his chin sits higher up. He holds out a single shirt button on his palm, not a coin. Make the laughing girl behind him look like the girl in the third image, aged fourteen, laughing with tears in her eyes. Keep everything else the same: the coins, the broken rooster piggy bank, the tiled floor, the warm lamp light and the camera angle.
+```
+
+**2. Scene 11, the school hall (main path, and every storyline before four o’clock).** Alin is already right here; this pass is for Yenny and the stray foot.
+
+1. `references/scene11-hall.jpg` (the picture to edit)
+2. Yenny: https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png
+
+```
+Edit the first image only. Turn the head of the girl with two long plaits and white ribbon bows, seated just left of centre, a little to the left so that her face shows in profile, eyes on the radio at the front, and make her face look like the girl in the second image, aged fourteen. Leave the girl with shoulder-length black hair looking at the camera exactly as she is. Remove the bare foot in the bottom-left corner and fill it with polished dark wooden floor. Keep everything else the same: the nuns, the radio, the green shutters, the seated schoolgirls, the light and the camera angle.
+```
+
+**3. Pak Hendra (apotek) storyline, scene 10, Puyer.**
+
+1. `references/e10-puyer.jpg` (the picture to edit)
+2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+3. Pak Hendra: https://cdn.midjourney.com/e87678ac-78f2-4f5f-80c0-55b2d3c9f775/0_1.png
+
+```
+Edit the first image only. Make the girl in front look like the girl in the second image, aged fourteen, with shoulder-length black hair tucked behind her ears and a white school blouse, concentrating hard on the paper packet in her fingers. Make the man behind her look like the man in the third image: a thin, upright pharmacist in his mid-sixties with neat grey hair, round spectacles and a white short-sleeved shirt, arms folded, with the beginning of a smile. Keep everything else the same: the paper packets, the marble mortar, the shelves of brown bottles, the enamel basin and towel, the light and the camera angle.
+```
+
+**4. Pak Hendra (apotek) storyline, scene 11, four o’clock.**
+
+1. `references/e11-four-oclock.jpg` (the picture to edit)
+2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+3. Pak Hendra: https://cdn.midjourney.com/e87678ac-78f2-4f5f-80c0-55b2d3c9f775/0_1.png
+
+```
+Edit the first image only. Make the girl on the right look like the girl in the second image, aged fourteen, with shoulder-length black hair and a white school blouse, looking up at the radio on the shelf. Make the man at the counter look like the man in the third image: a thin, upright pharmacist in his mid-sixties, clean-shaven, with neat grey hair, round spectacles and a white short-sleeved shirt, his hands still on the counter, listening. Keep everything else the same: the radio, the shelves of brown bottles, the paper packets on the counter, the open door, the afternoon light and the camera angle.
+```
+
+**5. Pak Harun (Seni Abadi) storyline, scene 9, Seni Abadi.**
+
+1. `references/b9-seni-abadi.jpg` (the picture to edit)
+2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+
+```
+Edit the first image only. Make the girl at the window look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair and a white school blouse, gazing at the family photographs in the window. Across the street, remove the air conditioner under the upstairs window and leave plain wall with a wooden shutter; replace the red and yellow banner on the right with a faded hand-painted wooden shop sign; and take the helmet off the man on the motorcycle, giving him short black hair. Keep everything else the same: the framed photographs, the velvet cloth, the cream Mercedes, the building, the light and the camera angle.
+```
+
+**6. Pak Harun (Seni Abadi) storyline, scene 10, The darkroom.**
+
+1. `references/b10-darkroom.jpg` (the picture to edit)
+2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+3. Pak Harun: https://cdn.midjourney.com/69ef44b1-523a-487d-bf0d-01839305b128/0_2.png
+
+```
+Edit the first image only. Make the girl in front look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair and a white school blouse, leaning in and forgetting to breathe. Make the man look like the man in the third image: a photographer in his sixties with short, untidy grey hair and a grey moustache, in a faded work shirt, lifting a print out of the tray with bamboo tongs. Replace the bare white light bulb with a single small red safelight bulb, and bathe the whole room in its deep red glow. Make every hanging photograph a black-and-white studio print with a white border: brides, babies and family portraits. Keep everything else the same: the row of enamel developing trays, the bride's face coming up in the nearest tray, the narrow room and the camera angle.
+```
+
+**7. Pak Harun (Seni Abadi) storyline, scene 11, four o’clock.**
+
+1. `references/b11-moon-print.jpg` (the picture to edit)
+2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+3. Pak Harun: https://cdn.midjourney.com/69ef44b1-523a-487d-bf0d-01839305b128/0_2.png
+
+```
+Edit the first image only. Make the girl look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair and a white school blouse, rocking the developing tray and staring at the print. Make the man look like the man in the third image: a photographer in his sixties with short, untidy grey hair and a grey moustache, no glasses, in a faded work shirt, leaning on the bench beside her. Remove the small face low down behind the girl's arm and leave dark wooden wall there. Make the print in the tray a black-and-white photograph of a school hall full of girls in white blouses and nuns gathered round a radio. Bathe the whole room in the deep red glow of the small red safelight. Keep everything else the same: the box camera on the shelf, the enamel tray, the narrow room and the camera angle.
+```
+
+**8. Pak Harun (Seni Abadi) storyline, scene 12, Eight to a roll.**
+
+1. `references/b12-kerb.jpg` (the picture to edit)
+2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+3. Cici: https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png
+4. Bun Bun: https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png
+
+```
+Edit the first image only. Make the girl in the right foreground look like the girl in the second image, aged fourteen, in a white school blouse and a dark pleated school skirt, looking down into an old black box camera held at her waist, an Agfa box camera, not a 35mm camera. Make the young woman with the paper flag look like the woman in the third image, with straight, shoulder-length black hair. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight, solemn as a general. Keep everything else the same: the kerb, the flags and bunting, Gedung Sate and the school procession behind, the morning light and the camera angle.
+```
+
+**9. Rasa storyline, scene 9, Rasa.**
+
+1. `references/c9-rasa.jpg` (the picture to edit)
+2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+3. Bu Wati: `references/bu-wati-gemini.jpg`
+
+```
+Edit the first image only. Make the girl at the counter look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair and a white school blouse, watching the scale and working out the price. Make the woman behind the counter look like the woman in the third image: stout and full-faced, hair in a tight bun with a pencil behind her ear, white blouse and apron, turned a little more towards the girl so that her face shows in three-quarter view with a calm, testing half-smile. Instead of the paper slip, she is tipping a small paper bag of sugared almonds into the brass scale, with a few pale almonds already in the pan. Keep everything else the same: the glass counter full of cakes and chocolates, the ceiling fan, the old ladies at the marble tables, the light and the camera angle.
+```
+
+**10. Rasa storyline, scene 10, Behind the counter.**
+
+1. `references/c10-counter.jpg` (the picture to edit)
+2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+3. Bu Wati: `references/bu-wati-gemini.jpg`
+
+```
+Edit the first image only. Make the girl in the apron look like the girl in the second image, aged fourteen, with shoulder-length black hair, her hands still on the counter, glancing sideways at the woman with a nervous, hopeful look, as if waiting to hear what she thinks. Make the woman reading the little notebook look like the woman in the third image: stout and full-faced, hair in a tight bun with a pencil behind her ear, reading calmly with no expression at all. Keep everything else the same: the stacks of cake boxes, the ice cream glasses, the students sharing a sundae, the Dutch ladies at the back, the light and the camera angle.
+```
+
+**11. Rasa storyline, scene 11, four o’clock.**
+
+1. `references/c11-four-oclock.jpg` (the picture to edit)
+2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+3. Bu Wati: `references/bu-wati-gemini.jpg`
+
+```
+Edit the first image only. Make the girl in the apron look like the girl in the second image, aged fourteen, with shoulder-length black hair, holding the ice cream scoop still and turned to look at the old radio on the shelf at the left. Make the woman beside her look like the woman in the third image: stout and full-faced, hair in a tight bun with a pencil behind her ear, also turned towards the radio, listening. Everyone in the room has stopped what they are doing to listen to the radio. Give the whole picture warm, rich 1969 Kodachrome colour, with clean, sharp detail and only very fine grain, golden afternoon light through the tall windows. Keep everything else the same: the marble counter, the tall glasses of melting ice cream, the customers and the baker, the layout and the camera angle.
+```
+
+**12. Rasa storyline, scene 12, Bu Bos.**
+
+1. `references/c12-bu-bos.jpg` (the picture to edit)
+2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+3. Koko: https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png
+4. Bun Bun: https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png
+5. Bu Imas: https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png
+
+```
+Edit the first image only. Make the girl writing in the book look like the girl in the second image, aged fourteen, with shoulder-length black hair worn loose, not in a ponytail, busy and sure of herself. Make the young man fixing the radio look like the young man in the third image. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight with a gap-toothed grin. Make the woman at the left look like the woman in the fifth image. Replace the hanging strips of shiny plastic sachets with brown paper packets tied with string, tins and glass jars. Keep everything else the same: the brass scale, the open buckets of beans, the shelves, the light and the camera angle.
+```
+
+**13. Angklung storyline, scene 12, Manuk Dadali.**
+
+1. `references/d12-manuk-dadali.jpg` (the picture to edit)
+2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+3. Cici: https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png
+4. Bun Bun: https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png
+
+```
+Edit the first image only. Make the marching girl in front look like the girl in the second image, aged fourteen, in a white school blouse, glaring back over her shoulder at the little boy; make her a little smaller and higher in the frame, so that her chin sits in the upper half of the picture and the street shows below her. Make the laughing young woman on the right look like the woman in the third image, with straight, shoulder-length black hair. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight, humming happily with his mouth only a little open. Keep everything else the same: the rows of schoolgirls in white, the flags and bunting, Gedung Sate at the end of the street, the late-afternoon light and the camera angle.
+```
+
+**14. Angklung storyline, scene 9, The bamboo card (needs the angklung photo).**
+
+1. `references/d9-bamboo-stall.jpg` (the picture to edit)
+2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+3. a photo of a real angklung (`references/angklung-reference.jpg`), for the shape only
+
+```
+Edit the first image only. Make the girl on the right look like the girl in the second image, aged fourteen, with shoulder-length black hair and a white school blouse, a brown-paper parcel of cloves in the crook of one arm, holding up a thin, smooth slip of bamboo like a card and staring at it. Use the last image only to show what an angklung looks like. Give each of the three small children a real Sundanese angklung of that shape: a small upright frame of two or three bamboo tubes of different lengths, held by the top of the frame in one hand and shaken with the other. Remove the bits of plastic litter on the road and leave dust and bamboo shavings. Keep everything else the same: the stacked bamboo, the stall, the man cycling away seen from behind, the light and the camera angle.
+```
+
+**15. Angklung storyline, scene 10, One note (needs the angklung photo).**
+
+1. `references/d10-one-note.jpg` (the picture to edit)
+2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+3. Bun Bun: https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png
+4. a photo of a real angklung (`references/angklung-reference.jpg`), for the shape only
+
+```
+Edit the first image only. Make the girl sitting in front look like the girl in the second image, aged fourteen, with shoulder-length black hair, holding her angklung still and waiting for her turn. Make the boy beside her look like the boy in the third image, a round-faced boy of eight, shaking his angklung with his eyes squeezed shut. Use the last image only to show what an angklung looks like: make every angklung in the picture that shape, a small upright bamboo frame holding two or three hollow bamboo tubes of different lengths, each playing a single note, held by the top of the frame. Keep the man in the foreground exactly as he is, seen only from behind, with no face showing. Keep everything else the same: the woven mats, the yard, the bamboo stacked under the roof, the other children, the light and the camera angle.
+```
+
+**16. Angklung storyline, scene 11, four o’clock (needs the angklung photo).**
+
+1. `references/d11-four-oclock.jpg` (the picture to edit)
+2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
+3. Bun Bun: https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png
+4. a photo of a real angklung (`references/angklung-reference.jpg`), for the shape only
+
+```
+Edit the first image only. Make the girl in front look like the girl in the second image, aged fourteen, with shoulder-length black hair and a simple cotton dress, holding an angklung and smiling at the boy. Make the boy holding his angklung up high look like the boy in the third image, a round-faced boy of eight. Use the last image only to show what an angklung looks like: make every instrument in the picture that shape, a small upright bamboo frame holding two or three hollow bamboo tubes of different lengths, held by the top of the frame and shaken. Remove the round gourd rattles on sticks. Keep only one radio on the bench, the old one on the left, and remove the second one. Keep everything else the same: the bamboo shelter, the woven mats, the children sitting in a circle, the rice fields behind, the light and the camera angle.
+```
+
+**No Gemini edit needed** (already in the game as they are): scenes 6 Braga, 7 storeroom, 8 Pasar Baru, 9 bicycle and 10 veranda on the main path; scene 11 at home (the shop full of neighbours); Pak Hendra storyline scene 9 (Sumber Waras) and scene 12 (Dokter Alin).
+
 ## Style card
 
 The look is a bright, vibrant colour photograph of 1969: sunlit, clean and sharp, with saturated Kodachrome colour, warm skin tones and rich reds and greens. The period comes from what is in the picture (the clothes, the bemo, the buildings), not from an aged-photo effect: no heavy grain, scratches, fading or vignette. Every prompt uses --sw 50 so the style reference sets the palette without bringing in its old-print texture.
@@ -373,6 +543,12 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 
 **In for now:** Arnold’s school hall picture, with Alin replaced, is in the game as scene 11 (`img/scene11.jpg`; full copy in the project files as `references/scene11-hall.jpg`). It stands in until a Gemini polish pass for Yenny and the stray foot at bottom left.
 
+Gemini pass: upload `references/scene11-hall.jpg` first, then Yenny’s portrait (https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png), and write:
+
+```
+Edit the first image only. Turn the head of the girl with two long plaits and white ribbon bows, seated just left of centre, a little to the left so that her face shows in profile, eyes on the radio at the front, and make her face look like the girl in the second image, aged fourteen. Leave the girl with shoulder-length black hair looking at the camera exactly as she is. Remove the bare foot in the bottom-left corner and fill it with polished dark wooden floor. Keep everything else the same: the nuns, the radio, the green shutters, the seated schoolgirls, the light and the camera angle.
+```
+
 **Scene 11, at home (branch).** The shop full of neighbours round the radio; Alin on the stairs in her nightdress.
 
 ```
@@ -634,7 +810,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 Gemini pass: upload `references/d9-bamboo-stall.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then a photo of a real angklung, and write:
 
 ```
-Edit the first image only. Make the girl on the right look like the girl in the second image, with shoulder-length black hair and a white school blouse, a brown-paper parcel of cloves in the crook of one arm, holding up a thin, smooth slip of bamboo like a card and staring at it. Use the last image only to show what an angklung looks like. Give each of the three small children a real Sundanese angklung of that shape: a small upright frame of two or three bamboo tubes of different lengths, held by the top of the frame in one hand and shaken with the other. Remove the bits of plastic litter on the road and leave dust and bamboo shavings. Keep everything else the same: the stacked bamboo, the stall, the man cycling away seen from behind, the light and the camera angle.
+Edit the first image only. Make the girl on the right look like the girl in the second image, aged fourteen, with shoulder-length black hair and a white school blouse, a brown-paper parcel of cloves in the crook of one arm, holding up a thin, smooth slip of bamboo like a card and staring at it. Use the last image only to show what an angklung looks like. Give each of the three small children a real Sundanese angklung of that shape: a small upright frame of two or three bamboo tubes of different lengths, held by the top of the frame in one hand and shaken with the other. Remove the bits of plastic litter on the road and leave dust and bamboo shavings. Keep everything else the same: the stacked bamboo, the stall, the man cycling away seen from behind, the light and the camera angle.
 ```
 
 **Storyline D, scene 10, One note.** The yard in Padasuka: the row of children with angklung, Bun Bun shaking his note with his eyes squeezed shut, Alin waiting for hers.
