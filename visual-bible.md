@@ -286,7 +286,7 @@ Round 2, upload: the round 1 result, Koko, Ci Hwa, Bun Bun.
 
 > Edit the first image only. Keep the shop, the brass scale, the mung beans, the sacks, the shelves, the open door and the morning light exactly as they are. Change only two people: the girl behind the counter setting the weight is image 2 (Alin, a slight 14-year-old Chinese-Indonesian girl, shoulder-length black hair tucked behind her ears, white school blouse under a cotton apron, a quiet pleased smile). The woman watching and laughing is image 3 (Bu Imas, Sundanese, in her fifties, batik sarong and faded kebaya). Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
 
-**Done:** the bemo with Alin matching her portrait is in the game (saved as `references/pick-bemo-gemini.jpg`).
+**Done:** the bemo with Alin matching her portrait is in the game (saved as `references/pick-bemo-gemini.jpg`). Arnold's easter egg: the boy beside her is reading a Kho Ping Hoo silat book.
 
 **4. The bemo.** Upload: base https://cdn.midjourney.com/70066545-d2a0-41d1-9272-6c5f889eeef2/0_2.png, Alin.
 
