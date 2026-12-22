@@ -80,5 +80,10 @@ window.PEOPLE = {
   en: {name: "Pak Harun", who: "The photographer at Seni Abadi, Jalan Merdeka.", aka: [],
        voice: "He laughed at my face when he told me the price, and then he gave me a broom. He has been bringing faces up out of paper for forty years, and he still calls it magic."},
   id: {name: "Pak Harun", who: "Juru foto di Seni Abadi, Jalan Merdeka.", aka: [],
-       voice: "Ia menertawakan wajahku waktu menyebut harganya, lalu memberiku sapu. Sudah empat puluh tahun ia memunculkan wajah-wajah dari kertas, dan ia masih menyebutnya sihir."}}
+       voice: "Ia menertawakan wajahku waktu menyebut harganya, lalu memberiku sapu. Sudah empat puluh tahun ia memunculkan wajah-wajah dari kertas, dan ia masih menyebutnya sihir."}},
+ wati: {
+  en: {name: "Bu Wati", who: "She runs the counter at Rasa, Jalan Tamblong.", aka: [],
+       voice: "She sees everything, like Mama, and there is always a pencil behind her ear. She tested me with a bag of sugared almonds. Now she asks me every Monday what to make more of."},
+  id: {name: "Bu Wati", who: "Ia yang mengurus meja di Rasa, Jalan Tamblong.", aka: [],
+       voice: "Ia melihat segalanya, seperti Mama, dan selalu ada pensil terselip di telinganya. Ia mengujiku dengan sekantong kacang almon bergula. Sekarang setiap Senin ia bertanya padaku apa yang perlu dibuat lebih banyak."}}
 };

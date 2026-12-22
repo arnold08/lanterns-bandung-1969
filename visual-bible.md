@@ -423,7 +423,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e2
 
 Drafts for scenes 9 to 12 of the three storylines that had no picture prompts yet, written to the same recipe as the main path and Storyline E, and to the rule in the style card: faces in the upper half, a calm lower half for the text card. As with Act One, Gemini is the easier way to put the faces in: upload the scene, then the portraits, and ask it to edit the first image only.
 
-Two new people need a portrait first: Pak Harun (Storyline B) and Bu Wati (Storyline C). Both are invented, and the story doesn't say whether they are Chinese-Indonesian, Sundanese or Javanese, so change the first line of their prompts if you see them differently. Once a portrait is chosen, put its link where the prompts say `[Bu Wati link]`.
+Two new people need a portrait first: Pak Harun (Storyline B) and Bu Wati (Storyline C). Both are invented, and the story doesn't say whether they are Chinese-Indonesian, Sundanese or Javanese, so change the first line of their prompts if you see them differently. Both portraits are now chosen and their links are in the prompts.
 
 Mang Udjo and Bu Uum were real people, so Storyline D never shows a recognisable likeness of them: Mang Udjo is seen only from behind, small or out of frame, and Bu Uum is left out of the pictures.
 
@@ -440,6 +440,8 @@ portrait of an Indonesian studio photographer in his sixties in Bandung, 1969, l
 ```
 portrait of a stout Indonesian woman in her late forties who runs the counter of an old Dutch-style bakery in Bandung, 1969, black hair in a tight bun, a pencil tucked behind her ear, sharp watchful eyes and the beginning of a smile, a white blouse and a white apron, standing behind a long glass counter of chocolates and cakes, bentwood chairs and a slow ceiling fan behind her, head and shoulders, soft afternoon light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame
 ```
+
+**Chosen:** [Bu Wati](https://cdn.midjourney.com/1878f683-8871-4f27-9ab2-a792410c1062/0_1.png) (Arnold): hair in a tight bun with a pencil tucked behind her ear, a white blouse and apron, leaning on the glass counter with a calm, knowing half-smile. Its link is already in the Storyline C prompts. In the game her card is `img/p-wati.jpg`; the full picture is in the project files as `references/bu-wati-portrait.jpg`. Leave out the framed posters behind her in the scene pictures, as with the other Rasa references.
 
 #### Storyline B: the portrait
 
@@ -483,7 +485,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 inside an old Dutch-style bakery on Jalan Tamblong in Bandung, 1969, cool and dim, marble-topped tables, white bentwood chairs, green banquettes, a pale tiled floor, a slow ceiling fan, tall windows with small leaded panes, photographed across the counter, a teenage Chinese-Indonesian girl close to the camera on the left, seen from the shoulders up, shoulder-length black hair, white school blouse, answering quickly and confidently; facing her across the counter a stout woman in a white apron with her hair in a tight bun and a pencil behind her ear tips a paper bag of sugared almonds into a small brass scale, eyebrows raised; two old Dutch ladies at a window table behind, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the long glass counter, with rows of chocolates like soldiers and cakes with fruit set in the top like jewels, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png [Bu Wati link]`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/1878f683-8871-4f27-9ab2-a792410c1062/0_1.png`
 
 **Storyline C, scene 10, Behind the counter.** Bu Wati reading Alin’s little sales book, the pencil still behind her ear.
 
@@ -491,7 +493,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 behind the counter of an old Dutch-style bakery in Bandung, 1969, late afternoon light from tall leaded windows, photographed at counter height, a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, shoulder-length black hair tucked behind her ears, a white apron over her school blouse, waiting nervously; beside her a stout woman with her hair in a tight bun and a pencil behind her ear reads a small cheap exercise book with total concentration; behind them two old Dutch ladies with coffee and cake at a marble table, and four young students sharing one tall sundae with four spoons, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the glass counter, stacks of flat white cake boxes and a tray of clean ice cream glasses, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png [Bu Wati link]`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/1878f683-8871-4f27-9ab2-a792410c1062/0_1.png`
 
 **Storyline C, scene 11, four o’clock.** The moon landing on the bakery radio; nobody touches their ice cream.
 
@@ -499,7 +501,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 inside an old Dutch-style bakery in Bandung, 1969, late afternoon, golden light through tall leaded windows, a small valve radio on a shelf behind the counter, everyone in the room frozen and listening: two old Dutch ladies with their forks in the air, four young students who have stopped arguing, a baker in a white cap in the kitchen doorway, photographed from a marble table, a teenage Chinese-Indonesian girl behind the counter, seen from the shoulders up, shoulder-length black hair, white apron, gazing at the radio; beside her a stout woman with a tight bun and a pencil behind her ear, an ice cream scoop forgotten in her hand, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the marble tabletop and tall glasses of ice cream slowly melting, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame, television
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png [Bu Wati link]`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/1878f683-8871-4f27-9ab2-a792410c1062/0_1.png`
 
 **Storyline C, scene 12, Bu Bos.** Alin running the shop counter alone; Koko, relieved, already back at the radio; Bun Bun saluting her.
 
@@ -861,7 +863,7 @@ Character references keep faces close, not identical, especially for teenagers a
 | Group | Items |
 | --- | --- |
 | Family | Done: all five portraits are chosen (see The rest of the family) |
-| Others | Done: Yenny, Oma Lies, Suster Fransiska, Mang Ujang, Bu Imas and Pak Hendra. To make: Bu Wati (Storyline C). Done too: Pak Harun |
+| Others | Done: Yenny, Oma Lies, Suster Fransiska, Mang Ujang, Bu Imas and Pak Hendra. Done too: Pak Harun and Bu Wati. All portraits are made |
 | Places | Reference images for each row of the Locations tables above |
 | Act 2 scenes | Scenes 6 to 12, the at-home branch and Storyline E: prompts drafted under Act 2 scenes, none generated yet |
 | Props | The pen on green velvet, the marbled sketchbook, Cici’s biscuit tin of postcards, the odd button, the chicken and cat piggy banks, the pale-blue airmail letter, the credit book |
