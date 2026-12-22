@@ -200,7 +200,7 @@ function splitPara(t){const cuts=[];const re=/[.!?…][”’"')]*\s+(?=[“"‘
   for(let i=1;i<k;i++){const goal=t.length*i/k;let best=null;for(const c of cuts)if(c>from+120&&t.length-c>120&&(best===null||Math.abs(c-goal)<Math.abs(best-goal)))best=c;if(best===null)break;out.push(t.slice(from,best).trim());from=best}
   out.push(t.slice(from).trim());return out}
 function P(s){const base=P0(s),key=S.lang+'|'+s+'|'+JSON.stringify(S.pid||{});const hit=_split.get(key);if(hit&&hit.base===base)return hit.pages;const pages=base.flatMap(splitPage);_split.set(key,{base,pages});return pages}
-function P0(s){const sc=D().scenes[s],st=(S.pid||{}).bp3,base=(sc.alt&&sc.alt[st])||sc.pages,bp=BP[s],id=bp&&(S.pid||{})[bp],B=bp&&BRANCHES[S.lang][bp],br=id&&B&&B[id];if(!br)return base;const c=base.findIndex(p=>p.opts);return base.slice(0,c+1).concat(((br.alt&&br.alt[st])||br.pages).map(paras=>({kind:'text',paras,br:id})))}
+function P0(s){const sc=D().scenes[s],st=(S.pid||{}).bp3,base=(sc.alt&&sc.alt[st])||sc.pages,bp=BP[s],id=bp&&(S.pid||{})[bp],B=bp&&BRANCHES[S.lang][bp],br=id&&B&&B[id];if(!br)return base;const c=base.findIndex(p=>p.opts);return base.slice(0,c+1).concat(((br.alt&&br.alt[st])||br.pages).map((paras,i)=>{const b=br.bg&&br.bg[st];return Object.assign({kind:'text',paras,br:id},b&&i>=b[0]?{bg:b[1]}:{})}))}
 // A branch can change one line later on, such as Cici's first whisper in scene 5.
 function swap(t){const B=BRANCHES[S.lang];for(const bp in B){const b=B[bp][(S.pid||{})[bp]];if(b&&b.swap&&b.swap[0]===t)return b.swap[1]}return t}
 

@@ -443,7 +443,7 @@ inside a small old apotek in Bandung, 1969, late afternoon, golden light slantin
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/e87678ac-78f2-4f5f-80c0-55b2d3c9f775/0_1.png`
 
-**In for now:** Arnold’s four o’clock picture is in the game from the “At four o’clock” page of Storyline E, scene 11 (`img/e11-four.jpg`; full copy in the project files as `references/e11-four-oclock.jpg`). Alin looks too old, and Pak Hendra has a moustache and doesn’t match his portrait, so the faces are to be redone in Gemini.
+**In for now:** Arnold’s four o’clock picture is in the game from the “At four o’clock” page of Storyline E, scene 11, whether Alin heard the landing at school or at home (`img/e11-four.jpg`; full copy in the project files as `references/e11-four-oclock.jpg`). Alin looks too old, and Pak Hendra has a moustache and doesn’t match his portrait, so the faces are to be redone in Gemini.
 
 Gemini face pass: upload `references/e11-four-oclock.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Pak Hendra’s (https://cdn.midjourney.com/e87678ac-78f2-4f5f-80c0-55b2d3c9f775/0_1.png), and write:
 

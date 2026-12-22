@@ -96,7 +96,9 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
     home=[[strip(x) for x in pg] for pg in rc(a['home'])]
     hp=rc(a['home'][:-1])+[[a['home'][-1][0]]]
     alts={S:[[strip(x) for x in pg] for pg in hp]+[[strip(x) for x in pg] for pg in rc(a[S+'11_coda'])] for S in 'BCDE'}
-    BR[L]={'bp4':{'home':{'rejoin':'12','pages':home,'alt':alts}}}
+    # a storyline's coda keeps its own picture on the stay-home branch too: [first coda page, picture]
+    cbg={S:[len(hp),k] for S,k in CODAPIC.items()}
+    BR[L]={'bp4':{'home':{'rejoin':'12','pages':home,'alt':alts,'bg':cbg}}}
 json.dump({'scenes':NEW,'branches':BR},open('act2proto.json','w'),ensure_ascii=False,indent=1)
 for L in NEW:
     for sc in NEW[L]: print(L,sc['title'],[p['kind'][0]+str(len(p.get('paras',p.get('opts',[])))) for p in sc['pages']],{k:len(v) for k,v in sc.get('alt',{}).items()})

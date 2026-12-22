@@ -3975,6 +3975,12 @@ window.BRANCHES = {
        "That evening, in the little notebook where she wrote down the names of medicines and what they were for, Alin wrote: 21 Juli 1969. Ci, today a man walked on the moon, and I folded sixty puyer and didn’t spill one."
       ]
      ]
+    },
+    "bg": {
+     "E": [
+      5,
+      "e11"
+     ]
     }
    }
   }
@@ -4185,6 +4191,12 @@ window.BRANCHES = {
        "Waktu siarannya selesai, ia berdeham. “Bayangkan lemari obat di roket itu,” katanya. “Setiap takaran dihitung dua kali.”",
        "Malamnya, di buku catatan kecil tempat aku menulis nama-nama obat dan kegunaannya, aku menulis: 21 Juli 1969. Ci, hari ini ada orang berjalan di bulan, dan aku melipat enam puluh puyer tanpa ada yang bocor satu pun."
       ]
+     ]
+    },
+    "bg": {
+     "E": [
+      5,
+      "e11"
      ]
     }
    }
