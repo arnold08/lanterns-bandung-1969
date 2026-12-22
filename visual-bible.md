@@ -351,7 +351,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 the shady front veranda of a white colonial villa in Dago, Bandung, 1969, cane chairs, glasses of sweet tea on a small table, blue and pink hydrangeas, photographed from a cane chair, a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, shoulder-length black hair, holding an old half-empty sketchbook with a marbled cover as if it were glass; beside her an Indo-European woman of nearly eighty with silver hair in a soft bun and a lace collar, smiling; in the garden behind, a lean teenage boy kneeling at a wooden gate, taking the latch apart, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the veranda tiles and the tea table, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
 ```
 
-Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/d61a5f4a-1521-4be5-b095-a7fb618200b1/0_0.png https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png`
+Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/68c3ccb1-aeca-42bb-80d5-99b12e145491/0_1.png https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png`
 
 **Scene 11, the moon (main path).** The school hall, everyone on the floor, the radio on its trolley.
 
@@ -733,7 +733,7 @@ Nearly eighty, half-Dutch and half-Javanese, a widow who stayed in Bandung when 
 portrait of an Indo-European woman of nearly eighty in Bandung, 1969, of mixed Dutch and Javanese descent, light olive skin, fine soft wrinkles, kind shrewd dark eyes, a warm amused smile, silver-white hair pinned up in a soft bun, small pearl earrings, a pale cotton day dress with a small floral print and a lace collar, a cardigan over her shoulders, holding a cup of sweet tea on a shady front veranda with cane chairs, blue and pink hydrangeas around her, head and shoulders, soft late-morning light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
 ```
 
-**Chosen:** [Oma Lies](https://cdn.midjourney.com/d61a5f4a-1521-4be5-b095-a7fb618200b1/0_0.png). Her notebook card in the game (`img/p-lies.jpg`) is cropped from the matching portrait in the project uploads (white hair, pearl earrings, floral blouse, cardigan).
+**Chosen:** [Oma Lies](https://cdn.midjourney.com/68c3ccb1-aeca-42bb-80d5-99b12e145491/0_1.png). (Arnold's final pick, replacing an earlier one): silver hair, pearl earrings, floral blouse with a lace collar and a knitted cardigan, a teacup on a sunlit verandah. Her notebook card is `img/p-lies.jpg`; the full portrait is in the project files as `references/oma-lies-portrait.jpg`.
 
 ## Other recurring faces
 
