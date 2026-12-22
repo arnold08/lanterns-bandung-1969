@@ -1260,8 +1260,8 @@ window.STORY = {
    {
     "eyebrow": "Scene 12 of 17 · Bun Bun’s piggy bank",
     "title": "Scene 12: Bun Bun’s piggy bank",
-    "bg": "night",
-    "slot": "Scene 12: Bun Bun’s piggy bank",
+    "bg": "piggy",
+    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -1737,22 +1737,22 @@ window.STORY = {
      "B": {
       "eyebrow": "Scene 12 of 17 · Eight to a roll",
       "title": "Scene 12: Eight to a roll",
-      "slot": "Scene 12: Eight to a roll"
+      "slot": null
      },
      "C": {
       "eyebrow": "Scene 12 of 17 · Bu Bos",
       "title": "Scene 12: Bu Bos",
-      "slot": "Scene 12: Bu Bos"
+      "slot": null
      },
      "D": {
       "eyebrow": "Scene 12 of 17 · Manuk Dadali",
       "title": "Scene 12: Manuk Dadali",
-      "slot": "Scene 12: Manuk Dadali"
+      "slot": null
      },
      "E": {
       "eyebrow": "Scene 12 of 17 · Dokter Alin",
       "title": "Scene 12: Dokter Alin",
-      "slot": "Scene 12: Dokter Alin"
+      "slot": null
      }
     }
    }
@@ -3142,8 +3142,8 @@ window.STORY = {
    {
     "eyebrow": "Adegan 12 dari 17 · Celengan Bun Bun",
     "title": "Adegan 12: Celengan Bun Bun",
-    "bg": "night",
-    "slot": "Adegan 12: Celengan Bun Bun",
+    "bg": "piggy",
+    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -3650,22 +3650,22 @@ window.STORY = {
      "B": {
       "eyebrow": "Adegan 12 dari 17 · Delapan Jepretan",
       "title": "Adegan 12: Delapan Jepretan",
-      "slot": "Adegan 12: Delapan Jepretan"
+      "slot": null
      },
      "C": {
       "eyebrow": "Adegan 12 dari 17 · Bu Bos",
       "title": "Adegan 12: Bu Bos",
-      "slot": "Adegan 12: Bu Bos"
+      "slot": null
      },
      "D": {
       "eyebrow": "Adegan 12 dari 17 · Manuk Dadali",
       "title": "Adegan 12: Manuk Dadali",
-      "slot": "Adegan 12: Manuk Dadali"
+      "slot": null
      },
      "E": {
       "eyebrow": "Adegan 12 dari 17 · Dokter Alin",
       "title": "Adegan 12: Dokter Alin",
-      "slot": "Adegan 12: Dokter Alin"
+      "slot": null
      }
     }
    }

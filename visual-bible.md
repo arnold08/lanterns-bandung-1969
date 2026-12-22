@@ -391,6 +391,14 @@ a girls’ bedroom above a shop in Bandung, 1969, night, a single oil lamp, phot
 
 Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
 
+**In for now:** Arnold’s piggy-bank picture is in the game as scene 12 for every storyline (`img/scene12.jpg`; full copy in the project files as `references/scene12-piggy-bank.jpg`), with a light zoom (`lift1`). Bun Bun looks about twelve, and on the smallest phones the text card reaches his chin on a few pages, so the faces are to be redone in Gemini.
+
+Gemini face pass: upload `references/scene12-piggy-bank.jpg` first, then Bun Bun’s portrait (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), then Alin’s (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
+
+```
+Edit the first image only. Make the boy in front look like the boy in the second image: a small, round-faced boy of eight, solemn and proud, a little smaller in the frame so that his chin sits higher up. He holds out a single shirt button on his palm, not a coin. Make the laughing girl behind him look like the girl in the third image, aged thirteen, laughing with tears in her eyes. Keep everything else the same: the coins, the broken rooster piggy bank, the tiled floor, the warm lamp light and the camera angle.
+```
+
 **Storyline E, Sumber Waras.** Pak Hendra explaining the packets to the old woman; Alin at the door. Pak Hendra needs a portrait first:
 
 ```

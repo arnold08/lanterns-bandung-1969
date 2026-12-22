@@ -39,9 +39,9 @@ CH={
  'bp4':{"kind":"list","q":"Di mana aku mendengar pendaratan di bulan?","opts":[
   {"id":"hall","key":"A","label":"Di aula sekolah Santa Angela","hint":"Jalur utama","main":True,"echo":"Aku berangkat ke sekolah dan duduk di lantai aula, terjepit di antara Yenny dan jendela."},
   {"id":"home","key":"B","label":"Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga","hint":"","main":False,"echo":"Aku memegangi perut, dan Mama melirik kalender."}]}}}
-DONE={'braga','store','pasar','bike','veranda','hall'}
+DONE={'braga','store','pasar','bike','veranda','hall','piggy'}
 ALTBG={9:'street',10:'title'}  # storylines B-E keep the old picture until theirs is made  # Act 2 scenes whose own picture is in
-BGS={6:'braga',7:'store',8:'pasar',9:'bike',10:'veranda',11:'hall',12:'night'}
+BGS={6:'braga',7:'store',8:'pasar',9:'bike',10:'veranda',11:'hall',12:'piggy'}
 cfg={'en':(R+'story/lanterns-en.md','## Act Two: The Gift','## Act Two branches','Scene {n} of 17 · {t}','Scene {n}: {t}','Nobody was really leaving forever.','She wrote every delivery in the book, as Papa had said.'),
      'id':(R+'story/lampion-id.md','## Hadiah\n','## Cabang Hadiah','Adegan {n} dari 17 · {t}','Adegan {n}: {t}','Tidak ada yang benar-benar pergi untuk selamanya.','Kucatat setiap antaran di buku, seperti pesan Papa.')}
 NEW={};BR={}
@@ -84,6 +84,8 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
             src=before; j=[k for k,x in enumerate(src) if x.startswith(rejoin12[:20])][0]
             sc['alt']={S:tp(rc(a[S+'12_open'][1]))+tp(chunk(src[j:])) for S in 'BCDE'}
             sc['altInfo']={S:{k:v.format(n=n,t=a[S+'12_open'][0].split('. ',1)[1]) for k,v in (('eyebrow',eb),('title',ti),('slot',ti))} for S in 'BCDE'}
+            if BGS[n] in DONE:
+                for S in 'BCDE': sc['altInfo'][S]['slot']=None  # every storyline reaches the piggy bank
         out.append(sc)
     NEW[L]=out
     home=[[strip(x) for x in pg] for pg in rc(a['home'])]
