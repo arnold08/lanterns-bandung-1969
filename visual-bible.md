@@ -236,6 +236,8 @@ Midjourney tends to draw a sidecar-style becak with the driver beside or in fron
 two schoolgirls walking to school along a busy low-rise street in Bandung, 1969, photographed walking beside them at shoulder height, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, two loose plaits tied with white ribbon bows, white short-sleeved school blouse, swinging a canvas satchel, talking with bright confident excitement and gesturing with her free hand; just beyond her a second girl in the same blouse with shoulder-length black hair, listening, a little quiet; behind them rice stalls and tailors pulling up wooden shutters, single-storey shophouses with red tile roofs, a bemo and a becak in the road, early morning sunlight and long shadows, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern cars, motorbikes, borders, frame
 ```
 
+**Chosen:** [walking with Yenny](https://cdn.midjourney.com/af7245b6-1cae-4f2b-b45c-75560fc1673b/0_3.png), with Alin put in by `--edit`: Yenny laughing in front with her plaits and white bows, Alin just behind with her hair loose and a small smile, shophouses, a bemo and wires behind. In the prototype. The shop signs are garbled but small.
+
 **Scene 4, saying congratulations** (`pick-congrats.jpg`). Alin's arms around Cici at the table, the family laughing round them.
 
 ```
