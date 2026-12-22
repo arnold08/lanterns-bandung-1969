@@ -225,6 +225,8 @@ a front-loading Indonesian becak, a three-wheeled cycle rickshaw, on a quiet str
 
 Midjourney tends to draw a sidecar-style becak with the driver beside or in front. The Bandung becak has the passenger seat at the front under a canopy, and the driver seated high on a saddle behind it. If it still goes wrong, upload Arnold's becak photo (`references/becak-bandung-recent.png`, a recent photo, so only for the shape) and put its link at the very start of the prompt with `--iw 0.5`.
 
+**Chosen:** [the becak ride](https://cdn.midjourney.com/7c3853df-f517-49bc-85f8-e634cd90f515/0_0.png): the right Bandung becak at last, with Alin under the canopy hugging her satchel and the old driver in his straw hat seated high behind her, past white two-storey villas behind fences. In the prototype. **Still off:** the white lane markings on the road are modern, and the domed towers at the end of the street don't belong on Jalan Jawa. Both sit behind the text card or far off, so it's fine for now; Vary (Region) them out if the picture is ever used full-size.
+
 **Scene 2, walking with Yenny** (`pick-walk.jpg`). Yenny mid-sentence about her hospital, swinging her satchel.
 
 ```
