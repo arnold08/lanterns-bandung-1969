@@ -683,6 +683,8 @@ It was not simple. On the first afternoon Alin folded forty packets and spilled 
 
 He taught her to read the labels. *Aqua destillata* was only water. *Acidum acetylsalicylicum* was the aspirin Mama took for headaches. Some bottles had red labels and lived on the top shelf, and those she was never to touch.
 
+One afternoon he took down a squat bottle of white tablets and shook it so that they rattled. “*Kina*,” he said. “Quinine, for fever. Made right here in Bandung, at the factory on Jalan Pajajaran, since before I was born.” He turned the bottle round so she could read the label, then frowned at a letter on the counter. “And every few years the factory’s letters come with a new name at the top. The government is always tidying something. The tablets stay the same. That’s the important thing.”
+
 “And never,” said Pak Hendra, tapping the counter once for every word, “ever guess a dose. If you are not sure, you ask. If I am not here, you wait. Medicine that is guessed is not medicine. It is luck.”
 
 * * *

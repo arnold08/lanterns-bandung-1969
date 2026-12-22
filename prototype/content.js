@@ -879,7 +879,18 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "He taught her to read the labels. Aqua destillata was only water. Acidum acetylsalicylicum was the aspirin Mama took for headaches. Some bottles had red labels and lived on the top shelf, and those she was never to touch.",
+        "He taught her to read the labels. Aqua destillata was only water. Acidum acetylsalicylicum was the aspirin Mama took for headaches. Some bottles had red labels and lived on the top shelf, and those she was never to touch."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "One afternoon he took down a squat bottle of white tablets and shook it so that they rattled. “Kina,” he said. “Quinine, for fever. Made right here in Bandung, at the factory on Jalan Pajajaran, since before I was born.” He turned the bottle round so she could read the label, then frowned at a letter on the counter. “And every few years the factory’s letters come with a new name at the top. The government is always tidying something. The tablets stay the same. That’s the important thing.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
         "“And never,” said Pak Hendra, tapping the counter once for every word, “ever guess a dose. If you are not sure, you ask. If I am not here, you wait. Medicine that is guessed is not medicine. It is luck.”"
        ]
       },
@@ -2705,6 +2716,12 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Ia mengajariku membaca label. Aqua destillata ternyata cuma air. Acidum acetylsalicylicum adalah aspirin yang diminum Mama kalau sakit kepala. Ada botol-botol berlabel merah yang tinggal di rak paling atas, dan botol-botol itu tidak boleh kusentuh sama sekali."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Suatu sore ia menurunkan sebuah botol pendek berisi tablet putih dan mengguncangnya sampai berderak. “Kina,” katanya. “Untuk demam. Dibuat di sini, di Bandung, di pabrik di Jalan Pajajaran, sejak sebelum saya lahir.” Ia memutar botol itu supaya aku bisa membaca labelnya, lalu mengerutkan dahi melihat sepucuk surat di atas meja. “Dan setiap beberapa tahun, surat dari pabrik itu datang dengan nama baru di kepalanya. Pemerintah selalu saja membereskan sesuatu. Tabletnya tetap sama. Itu yang penting.”"
        ]
       },
       {

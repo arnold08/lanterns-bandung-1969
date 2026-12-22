@@ -709,6 +709,8 @@ Ternyata tidak gampang. Sore pertama aku melipat empat puluh bungkus, dan semuan
 
 Ia mengajariku membaca label. *Aqua destillata* ternyata cuma air. *Acidum acetylsalicylicum* adalah aspirin yang diminum Mama kalau sakit kepala. Ada botol-botol berlabel merah yang tinggal di rak paling atas, dan botol-botol itu tidak boleh kusentuh sama sekali.
 
+Suatu sore ia menurunkan sebuah botol pendek berisi tablet putih dan mengguncangnya sampai berderak. “*Kina*,” katanya. “Untuk demam. Dibuat di sini, di Bandung, di pabrik di Jalan Pajajaran, sejak sebelum saya lahir.” Ia memutar botol itu supaya aku bisa membaca labelnya, lalu mengerutkan dahi melihat sepucuk surat di atas meja. “Dan setiap beberapa tahun, surat dari pabrik itu datang dengan nama baru di kepalanya. Pemerintah selalu saja membereskan sesuatu. Tabletnya tetap sama. Itu yang penting.”
+
 “Dan jangan pernah,” kata Pak Hendra, mengetuk meja sekali untuk setiap kata, “sekali-kali menebak takaran. Kalau tidak yakin, tanya. Kalau saya tidak ada, tunggu. Obat yang ditebak-tebak bukan obat. Itu untung-untungan.”
 
 * * *
