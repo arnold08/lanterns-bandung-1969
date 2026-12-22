@@ -527,6 +527,14 @@ a narrow darkroom in an old photo studio in Bandung, 1969, late afternoon, red s
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/69ef44b1-523a-487d-bf0d-01839305b128/0_2.png`
 
+**In for now:** Arnold’s darkroom print picture is in the game from the “At four o’clock” page of Storyline B, scene 11, whether Alin heard the landing at school or at home (`img/b11-print.jpg`; full copy in the project files as `references/b11-moon-print.jpg`). To fix in Gemini: Alin looks too old and isn’t in her school blouse; Pak Harun has glasses and no moustache, where his portrait has a grey moustache and no glasses; there’s a stray face low down behind Alin’s arm; the print in the tray is in colour and should be black and white; and the room could be redder.
+
+Gemini pass: upload `references/b11-moon-print.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Pak Harun’s (https://cdn.midjourney.com/69ef44b1-523a-487d-bf0d-01839305b128/0_2.png), and write:
+
+```
+Edit the first image only. Make the girl look like the girl in the second image, aged thirteen, small and slight, with shoulder-length black hair and a white school blouse, rocking the developing tray and staring at the print. Make the man look like the man in the third image: a photographer in his sixties with short, untidy grey hair and a grey moustache, no glasses, in a faded work shirt, leaning on the bench beside her. Remove the small face low down behind the girl's arm and leave dark wooden wall there. Make the print in the tray a black-and-white photograph of a school hall full of girls in white blouses and nuns gathered round a radio. Bathe the whole room in the deep red glow of the small red safelight. Keep everything else the same: the box camera on the shelf, the enamel tray, the narrow room and the camera angle.
+```
+
 **Storyline B, scene 12, Eight to a roll.** 17 Agustus: Bun Bun saluting on the kerb like a general, Cici beside him with the paper flag, Alin looking down into the box camera.
 
 ```

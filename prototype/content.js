@@ -1073,13 +1073,15 @@ window.STORY = {
        "paras": [
         "At four o’clock she was in the darkroom at Seni Abadi. Pak Harun stood beside her while she rocked the tray, and they watched the faces come up out of the paper one by one, still listening.",
         "“Your first real one,” said Pak Harun."
-       ]
+       ],
+       "bg": "b11"
       },
       {
        "kind": "text",
        "paras": [
         "On the back, in pencil, Alin wrote: 21 Juli 1969. Ci, this is everyone listening to the moon."
-       ]
+       ],
+       "bg": "b11"
       }
      ],
      "C": [
@@ -2956,13 +2958,15 @@ window.STORY = {
        "paras": [
         "Jam empat sore aku sudah di kamar gelap Seni Abadi. Pak Harun berdiri di sampingku sementara aku menggoyang baki, dan kami melihat wajah-wajah itu muncul dari kertas satu per satu, masih mendengarkan.",
         "“Foto pertamamu yang sungguhan,” kata Pak Harun."
-       ]
+       ],
+       "bg": "b11"
       },
       {
        "kind": "text",
        "paras": [
         "Di baliknya, dengan pensil, kutulis: 21 Juli 1969. Ci, ini semua orang yang sedang mendengarkan bulan."
-       ]
+       ],
+       "bg": "b11"
       }
      ],
      "C": [
@@ -4009,6 +4013,10 @@ window.BRANCHES = {
      "E": [
       5,
       "e11"
+     ],
+     "B": [
+      6,
+      "b11"
      ]
     }
    }
@@ -4226,6 +4234,10 @@ window.BRANCHES = {
      "E": [
       5,
       "e11"
+     ],
+     "B": [
+      6,
+      "b11"
      ]
     }
    }

@@ -41,7 +41,8 @@ CH={
   {"id":"home","key":"B","label":"Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga","hint":"","main":False,"echo":"Aku memegangi perut, dan Mama melirik kalender."}]}}}
 DONE={'braga','store','pasar','bike','veranda','hall','piggy'}
 ALTBG={9:'street',10:'title'}  # storylines B-E keep the old picture until theirs is made
-CODAPIC={'E':'e11'}  # scene 11 codas with their own picture
+CODAPIC={'E':'e11','B':'b11'}  # scene 11 codas with their own picture
+CODAFROM={'B':{'en':'At four o’clock she was in the darkroom','id':'Jam empat sore aku sudah di kamar gelap'}}  # picture starts at this page, not the coda's first
 OPEN12={'E':'e12'}
 PIGGY={'en':'carrying his clay piggy bank','id':'membawa celengan tanahnya'}
 ALTPIC={(9,'B'):'b9',(10,'B'):'b10',(9,'E'):'e9',(10,'E'):'e10'}  # storyline pictures that are in (no 'Picture to come' tag)  # Act 2 scenes whose own picture is in
@@ -84,8 +85,11 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
                     alt.append({"kind":"text","paras":pgo['paras'][:idx+1]}); done=True
                 else: alt.append(pgo)
             sc['alt']={S:alt+tp(rc(a[S+'11_coda'])) for S in 'BCDE'}
-            for S,k in CODAPIC.items():  # the coda gets its own picture from its first page on
-                for pgo in sc['alt'][S][len(alt):]: pgo['bg']=k
+            for S,k in CODAPIC.items():  # the coda gets its own picture from its first page on (or from CODAFROM)
+                on=S not in CODAFROM
+                for pgo in sc['alt'][S][len(alt):]:
+                    on=on or any(CODAFROM[S][L] in x for x in pgo.get('paras',[]))
+                    if on: pgo['bg']=k
         if n==12:
             j=[k for k,x in enumerate(after or before) if x.startswith(rejoin12[:20])]
             src=before; j=[k for k,x in enumerate(src) if x.startswith(rejoin12[:20])][0]
@@ -104,7 +108,8 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
     hp=rc(a['home'][:-1])+[[a['home'][-1][0]]]
     alts={S:[[strip(x) for x in pg] for pg in hp]+[[strip(x) for x in pg] for pg in rc(a[S+'11_coda'])] for S in 'BCDE'}
     # a storyline's coda keeps its own picture on the stay-home branch too: [first coda page, picture]
-    cbg={S:[len(hp),k] for S,k in CODAPIC.items()}
+    coda={S:rc(a[S+'11_coda']) for S in CODAPIC}
+    cbg={S:[len(hp)+next((j for j,pg in enumerate(coda[S]) if S not in CODAFROM or any(CODAFROM[S][L] in x for x in pg)),0),k] for S,k in CODAPIC.items()}
     BR[L]={'bp4':{'home':{'rejoin':'12','pages':home,'alt':alts,'bg':cbg}}}
 json.dump({'scenes':NEW,'branches':BR},open('act2proto.json','w'),ensure_ascii=False,indent=1)
 for L in NEW:
