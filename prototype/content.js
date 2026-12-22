@@ -1,5 +1,5 @@
 // Acts One and Two: text, branches and the epilogue letter, from content.py in the project files.
-// Act Two storylines: a scene's "alt" holds its pages for a storyline picked at branch point 3 (only E is written so far).
+// Act Two storylines: a scene's "alt" holds its pages for a storyline picked at branch point 3 (D and E are written so far).
 window.STORY = {
  "en": {
   "ui": {
@@ -419,6 +419,7 @@ window.STORY = {
         "label": "Children playing angklung outside a bamboo stall",
         "hint": "",
         "main": false,
+        "written": true,
         "echo": "Alin follows the sound of bamboo to a stall where children are playing angklung."
        },
        {
@@ -527,6 +528,50 @@ window.STORY = {
         "“I know,” said Papa. “That’s why I’m saying yes.”"
        ]
       }
+     ],
+     "D": [
+      {
+       "kind": "text",
+       "paras": [
+        "The sound came from a stall just outside the market gate, where bamboo was stacked up like firewood. Three children, none of them bigger than Bun Bun, stood in a ragged row shaking angklung. Each held a frame of bamboo tubes, and each frame, when it was shaken, gave out a single hollow, rattling note, like rain on a roof that had learned to sing. Together they were playing Burung Kakatua, more or less."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "A thin man in a black peci had leaned his bicycle against the stall to listen. When the song fell apart he laughed, crouched down and put a hand on the smallest boy’s shoulder. “You’re in too much of a hurry. Wait for your friend. Your note comes after hers. Listen first, then shake.” They tried again. This time it was a song."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin hadn’t moved. She had forgotten the parcel of cloves in her arms. The man noticed her standing there and reached into the basket on his handlebars, which was full of thin slips of bamboo, smooth as paper. He handed her one. Burnt into it in neat letters were the words Angklung · Padasuka."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Every Sunday afternoon,” he said. “The children play and the guests listen. Come and listen, Neng.” Then he swung onto his bicycle and pedalled off towards Asia Afrika, the basket of cards rattling, to give out more at the hotels."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "The stall-keeper told her who he was. Mang Udjo, a schoolteacher from Padasuka, who made angklung in his own yard and taught them to every child who came, starting with his own. In 1955 he had played for the guests of the Asia-Africa Conference at Gedung Merdeka. “Now he rides around giving away bamboo,” the stall-keeper said, “so that people will come and hear it.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "That night Alin turned the bamboo card over and over in her hands. Cici was going somewhere cold and grey, where nobody would know what Bandung sounded like. You couldn’t pack a sound in a suitcase. But maybe there was another way to take it with you."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Padasuka wasn’t far: a bemo to Cicaheum, then a walk up a lane between the rice fields. On Sunday after Mass she asked Mama if she could go. Mama looked at the card, then at Bun Bun, who was trying to climb the wardrobe. “Take him with you,” she said. “Please.”"
+       ]
+      }
      ]
     },
     "altInfo": {
@@ -534,6 +579,11 @@ window.STORY = {
       "eyebrow": "Scene 9 of 17 · Sumber Waras",
       "title": "Scene 9: Sumber Waras",
       "slot": "Scene 9: Sumber Waras"
+     },
+     "D": {
+      "eyebrow": "Scene 9 of 17 · The bamboo card",
+      "title": "Scene 9: The bamboo card",
+      "slot": "Scene 9: The bamboo card"
      }
     }
    },
@@ -597,6 +647,68 @@ window.STORY = {
         "It was the first thing anyone had labelled with her name that wasn’t a school book."
        ]
       }
+     ],
+     "D": [
+      {
+       "kind": "text",
+       "paras": [
+        "Saung Angklung wasn’t a hall or a school. It was a family’s yard, swept clean, with a bamboo shelter at one end and racks of angklung drying in the sun at the other. The air smelled of cut bamboo and wood smoke. Children sat cross-legged on mats, and Bu Uum, Mang Udjo’s wife, went round with a kettle of tea and a plate of fried cassava, as if everyone who came through the gate were a guest she had been expecting."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Mang Udjo remembered the bamboo card. “Ah, the girl with the cloves.” Alin had brought every coin she could spare, but when she asked the price of an angklung, it was more than a month of deliveries. She looked at the curls of bamboo shavings drifting across the yard from the workshop. “Pak, I can sweep,” she said. “Every Sunday. If I could join in.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "He considered her as seriously as Papa considered a sack of rice. Then he handed her a broom and, after it, an angklung. “Sweep first. Then play.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "It was harder than it looked. Every angklung played one note, so nobody could play a song alone. Mang Udjo stood at the front with his hands up, and every shape his hands made meant a note. When he pointed to your note you shook, and when he didn’t you waited. Alin’s note was sol. She shook it too early and too long and too loud, so that the whole song leaned towards her, like a boat when someone stands up in it."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Neng,” said Mang Udjo kindly, “you’re trying to play the whole song by yourself. You can’t. Nobody can. That’s the whole point.” He tapped his ear. “Listen to the note before yours. Wait for it. Then you’ll know exactly when you’re needed.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "All the way home on the bemo, Alin thought about it. For weeks she had been trying to be like Cici, to find something as big and clear as Leiden and the law. Maybe it didn’t work like that. Maybe you only had to find your own note, and know when to play it."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Bun Bun, meanwhile, amazed everyone. He was given the smallest angklung in the yard, which played the highest note, and he held it as seriously as a soldier holds a rifle. He never came in early. He never came in late. When his note came he shook it with his whole body and his eyes squeezed shut, and the other children started cheering every time he played."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "One Sunday in July they stayed after dark, because a family in the kampung below the yard was holding a wayang golek for their son’s circumcision, and everyone was invited. Koko came on his bicycle to fetch them and stayed too. The dalang sat cross-legged behind a stage of banana trunks, with the gamelan behind him, and made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun sat at the very front. He didn’t care about the princes or the giants. He cared about Cepot, the red-faced clown with the big grin, who made fun of everybody, even the gods, in Sundanese so quick and rude that the grown-ups hid their laughter behind their hands."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "At the next rehearsal Bun Bun did Cepot’s voice between every song, and Mang Udjo laughed so hard he had to sit down. Then, still in Cepot’s voice, Bun Bun told everyone that his sister was going to Holland and that he was going to play for her at the station. This was news to Alin."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Is that true?” asked Mang Udjo. Alin opened her mouth to say no. Then she looked at the row of children with their bamboo, and the idea arrived all at once, whole, like a note that had been waiting for her. “It might be,” she said."
+       ]
+      }
      ]
     },
     "altInfo": {
@@ -604,6 +716,11 @@ window.STORY = {
       "eyebrow": "Scene 10 of 17 · Puyer",
       "title": "Scene 10: Puyer",
       "slot": "Scene 10: Puyer"
+     },
+     "D": {
+      "eyebrow": "Scene 10 of 17 · One note",
+      "title": "Scene 10: One note",
+      "slot": "Scene 10: One note"
      }
     }
    },
@@ -731,6 +848,67 @@ window.STORY = {
         "That evening, in the little notebook where she wrote down the names of medicines and what they were for, Alin wrote: 21 Juli 1969. Ci, today a man walked on the moon, and I folded sixty puyer and didn’t spill one."
        ]
       }
+     ],
+     "D": [
+      {
+       "kind": "text",
+       "paras": [
+        "On Monday morning, the twenty-first of July, the whole world was waiting for a man to step onto the moon. In Bandung it would happen just before ten o’clock, when Alin should be sitting in class."
+       ]
+      },
+      {
+       "kind": "list",
+       "q": "Where does Alin hear the moon landing?",
+       "opts": [
+        {
+         "id": "hall",
+         "key": "A",
+         "label": "In the school hall at Santa Angela",
+         "hint": "Main path",
+         "main": true,
+         "echo": "Alin goes to school and sits on the hall floor, squashed between Yenny and the window."
+        },
+        {
+         "id": "home",
+         "key": "B",
+         "label": "At home, pretending to be sick, around the shop radio with half the street",
+         "hint": "",
+         "main": false,
+         "echo": "Alin clutches her stomach, and Mama looks at the calendar."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Just before ten, Suster Fransiska wheeled a radio into the school hall on a trolley. The whole school sat on the floor in rows, girls in white blouses, sisters along the walls.",
+        "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Late that afternoon Alin took Bun Bun to Padasuka. She had a feeling everyone would be there, and they were. Mang Udjo had put a radio on the bench in the shelter, and at four o’clock it played the whole broadcast again: the crackle, the long silence, the voice."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "When it was over, nobody wanted to go home. One of the children shook a single note, softly, the way you might say something in church. Another answered it. Mang Udjo laughed and stood up with his hands raised, and before long the whole yard was making up a song for the moon, slow and high, with Bun Bun’s tiny angklung at the very top of it like a star. It had no words. It didn’t need any."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "That evening, on the back of the bamboo card, Alin wrote in pencil: 21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time."
+       ]
+      }
      ]
     }
    },
@@ -750,6 +928,12 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses, Alin in the third row. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and that night Alin drew the two of them side by side. Underneath she wrote: Where will you be next seventeenth, Ci? She didn’t know the answer. She only knew it wouldn’t be here."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The dalang made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun fell asleep on Koko’s lap before the first battle, but he woke up every time Cepot came on, the red-faced clown who made fun of everyone, even the gods. Cici laughed at all the Sundanese jokes, and Alin watched her laughing and tried to remember exactly how it looked."
       ]
      },
      {
@@ -860,6 +1044,109 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The dalang made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun announced that patients who had recovered were allowed to stay up, and he lasted until Cepot came on, the red-faced clown who made fun of everyone, even the gods. Then he laughed so hard that Alin took his temperature again, just in case."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer.",
+        "Every night she tipped the coins out onto her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Your Engkong had a story,” he said. “There was a farmer in his village who couldn’t wait for his rice to grow. So one night he went out to the field and pulled every seedling up a little, to help them along.” He leaned on the door frame. “In the morning they were all dead.”",
+        "Alin looked at the coins."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light.",
+        "The secret did not stay secret for long. Koko worked it out from the delivery book, the way he worked out everything, and told Bun Bun. Alin was furious. She and Koko had a fight on the stairs, in whispers, so that Cici wouldn’t hear."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Ah Hwa stopped it. She sat them both on the bottom step and heard each side without interrupting. “Ko Awan, you shouldn’t have told,” she said. “Alin, he only did the sums because he wanted to help. Now we’re all in it, so we do it properly.” By the next morning there was a new list in her neat handwriting: who would keep Cici busy on Saturdays, where the delivery money would be hidden, and who would make sure everyone got to the station on time."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "That night, folding laundry together, Alin asked Ci Hwa what she wanted to be. Ci Hwa’s class had written the same essay for Suster Fransiska two years before."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Ah Hwa smoothed a pillowcase flat. “I wrote ‘teacher’, because that’s what everyone wrote.” She folded it in half, then in half again. “Ci Maggie is going to Holland. Ko Awan reads about Germany under the blanket with a torch. Papa and Mama can’t send all of us, Alin. And if everyone goes, who looks after the house? The shop, Mama, Bun Bun, Ci Maggie’s flowers?”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "She said it simply, the way she read out tomorrow’s list. Alin didn’t know what to say, so she helped her fold the rest."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "One evening Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. Lately he called her Teh Alin, like the Sundanese kids down the street, because he knew it drove her mad. Tonight it was Ci Alin, which meant he was serious. “I want to be in it.” And before she could stop him he smashed it on the floor."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Rp 37 and a button.",
+        "“The button is for Holland,” Bun Bun explained. “In case her coat falls off.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin laughed until she cried, and hugged him so hard he squeaked.",
+        "Now, at last, she had enough."
+       ]
+      }
+     ],
+     "D": [
+      {
+       "kind": "text",
+       "paras": [
+        "By August the yard in Padasuka had become Alin’s second home on Sundays. She swept the bamboo shavings into a heap, and then she played. She learned to read Mang Udjo’s hands, a different shape for every note, and to write songs down as rows of numbers in a little exercise book, the way he showed her: 1 for do, 5 for sol."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "For Independence Day the children practised Manuk Dadali, a Sundanese song about the eagle, Garuda, flying high. It was easy enough that Bun Bun learned the high notes in an afternoon, and beautiful enough that Alin had to stop playing the first time they got all the way through it. Mang Udjo pretended not to notice."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses, Alin in the third row. As they passed, she heard Bun Bun on the kerb humming Manuk Dadali at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and saluted."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "That night, in her exercise book of numbers, Alin wrote: Where will you be next seventeenth, Ci? Wherever it is, I want you to hear this song."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. This time Bun Bun knew Cepot’s jokes before Cepot made them, and said them along with him in the same rude, squeaky voice, until the woman in front turned round to stare. Cici looked at him in astonishment. “Where did you learn that?” “Secret,” said Bun Bun, and Alin pinched him."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
         "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer.",
         "Every night she tipped the coins out onto her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
        ]
@@ -929,6 +1216,11 @@ window.STORY = {
       "eyebrow": "Scene 12 of 17 · Dokter Alin",
       "title": "Scene 12: Dokter Alin",
       "slot": "Scene 12: Dokter Alin"
+     },
+     "D": {
+      "eyebrow": "Scene 12 of 17 · Manuk Dadali",
+      "title": "Scene 12: Manuk Dadali",
+      "slot": "Scene 12: Manuk Dadali"
      }
     }
    }
@@ -1431,6 +1723,7 @@ window.STORY = {
         "label": "Anak-anak bermain angklung di depan sebuah lapak bambu",
         "hint": "",
         "main": false,
+        "written": true,
         "echo": "Aku mengikuti bunyi bambu sampai ke lapak tempat anak-anak bermain angklung."
        },
        {
@@ -1551,6 +1844,50 @@ window.STORY = {
         "“Papa tahu,” kata Papa. “Makanya Papa bilang boleh.”"
        ]
       }
+     ],
+     "D": [
+      {
+       "kind": "text",
+       "paras": [
+        "Bunyi itu datang dari sebuah lapak di luar gerbang pasar, tempat bambu ditumpuk seperti kayu bakar. Tiga anak, tak satu pun lebih besar dari Bun Bun, berdiri berjajar tak rapi sambil menggoyang angklung. Masing-masing memegang sebingkai tabung bambu, dan setiap bingkai, kalau digoyang, hanya mengeluarkan satu nada yang bergetar dan bergema, seperti hujan di atas genteng yang belajar bernyanyi. Bersama-sama mereka memainkan Burung Kakatua, kira-kira begitulah."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Seorang bapak kurus berpeci hitam menyandarkan sepedanya ke lapak itu untuk mendengarkan. Waktu lagunya berantakan, ia tertawa, lalu berjongkok dan menepuk bahu anak yang paling kecil. “Kamu terlalu terburu-buru. Tunggu temanmu. Nadamu sesudah nadanya. Dengarkan dulu, baru goyang.” Mereka mencoba lagi. Kali ini jadi lagu."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Aku tidak beranjak. Aku sampai lupa pada bungkusan cengkih di pelukanku. Bapak itu melihatku berdiri di situ, lalu merogoh keranjang di setang sepedanya, yang penuh lembaran bambu tipis, halus seperti kertas. Ia memberiku selembar. Di atasnya ada tulisan yang dibakar dengan huruf-huruf rapi: Angklung · Padasuka."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Setiap Minggu sore,” katanya. “Anak-anak main, tamu-tamu mendengarkan. Datang saja, Neng, dengarkan.” Lalu ia naik ke sepedanya dan mengayuh ke arah Asia Afrika, keranjang kartunya berderak-derak, untuk dibagikan lagi di hotel-hotel."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Penjaga lapak memberitahuku siapa dia. Mang Udjo, guru sekolah dari Padasuka, yang membuat angklung di halaman rumahnya sendiri dan mengajarkannya kepada setiap anak yang datang, mulai dari anak-anaknya sendiri. Tahun 1955 ia ikut bermain angklung untuk tamu-tamu Konferensi Asia Afrika di Gedung Merdeka. “Sekarang dia keliling bagi-bagi bambu,” kata penjaga lapak itu, “supaya orang mau datang mendengarkan.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Malam itu kubolak-balik kartu bambu itu di tanganku. Cici akan pergi ke tempat yang dingin dan kelabu, tempat tak seorang pun tahu seperti apa bunyi Bandung. Bunyi tidak bisa dimasukkan ke dalam koper. Tapi mungkin ada cara lain untuk membawanya."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Padasuka tidak jauh: naik bemo sampai Cicaheum, lalu jalan kaki menyusuri gang di antara sawah. Hari Minggu, sepulang misa, aku minta izin kepada Mama. Mama melihat kartu itu, lalu melihat Bun Bun, yang sedang mencoba memanjat lemari. “Bawa dia sekalian,” katanya. “Tolong.”"
+       ]
+      }
      ]
     },
     "altInfo": {
@@ -1558,6 +1895,11 @@ window.STORY = {
       "eyebrow": "Adegan 9 dari 17 · Sumber Waras",
       "title": "Adegan 9: Sumber Waras",
       "slot": "Adegan 9: Sumber Waras"
+     },
+     "D": {
+      "eyebrow": "Adegan 9 dari 17 · Kartu Bambu",
+      "title": "Adegan 9: Kartu Bambu",
+      "slot": "Adegan 9: Kartu Bambu"
      }
     }
    },
@@ -1639,6 +1981,68 @@ window.STORY = {
         "Itu barang pertama yang diberi label namaku, selain buku sekolah."
        ]
       }
+     ],
+     "D": [
+      {
+       "kind": "text",
+       "paras": [
+        "Saung Angklung bukan aula, bukan juga sekolah. Tempat itu halaman rumah sebuah keluarga, disapu bersih, dengan saung bambu di satu ujung dan rak-rak angklung yang dijemur di ujung lainnya. Udaranya berbau bambu yang baru dipotong dan asap kayu. Anak-anak duduk bersila di atas tikar, dan Bu Uum, istri Mang Udjo, berkeliling membawa teko teh dan sepiring singkong goreng, seolah-olah setiap orang yang masuk lewat pagar adalah tamu yang memang sudah ditunggunya."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Mang Udjo masih ingat kartu bambu itu. “Eh, Neng yang bawa cengkih.” Aku sudah membawa semua uang yang bisa kusisihkan, tapi waktu aku bertanya harga sebuah angklung, ternyata lebih mahal daripada hasil antaran sebulan. Kulihat serutan bambu yang melingkar-lingkar berhamburan dari bengkel ke seberang halaman. “Pak, saya bisa menyapu,” kataku. “Setiap Minggu. Asal saya boleh ikut main.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Ia menimbang-nimbangku seserius Papa menimbang sekarung beras. Lalu ia menyerahkan sebuah sapu, dan sesudah itu, sebuah angklung. “Sapu dulu. Baru main.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Ternyata lebih susah daripada kelihatannya. Setiap angklung hanya punya satu nada, jadi tidak ada yang bisa memainkan lagu sendirian. Mang Udjo berdiri di depan dengan tangan terangkat, dan setiap bentuk tangannya berarti satu nada. Kalau ia menunjuk nadamu, kamu goyang. Kalau tidak, kamu menunggu. Nadaku sol. Kugoyang terlalu cepat, terlalu lama, dan terlalu keras, sampai seluruh lagu miring ke arahku, seperti perahu kalau ada yang berdiri di dalamnya."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Neng,” kata Mang Udjo dengan ramah, “Neng mau memainkan seluruh lagu sendirian. Tidak bisa. Tidak ada yang bisa. Justru di situ intinya.” Ia mengetuk telinganya. “Dengarkan nada sebelum nada Neng. Tunggu dia. Nanti Neng tahu persis kapan Neng dibutuhkan.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sepanjang jalan pulang di bemo, aku terus memikirkannya. Berminggu-minggu aku berusaha menjadi seperti Cici, mencari sesuatu yang sebesar dan sejelas Leiden dan ilmu hukum. Mungkin bukan begitu caranya. Mungkin aku cuma perlu menemukan nadaku sendiri, dan tahu kapan memainkannya."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sementara itu, Bun Bun membuat semua orang tercengang. Ia diberi angklung paling kecil di halaman itu, yang nadanya paling tinggi, dan ia memegangnya seserius tentara memegang senapan. Ia tidak pernah masuk terlalu cepat. Tidak pernah juga terlambat. Kalau gilirannya tiba, ia menggoyangnya dengan seluruh badan sambil memejamkan mata rapat-rapat, sampai anak-anak lain bersorak setiap kali ia bermain."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Suatu Minggu di bulan Juli kami tinggal sampai malam, karena sebuah keluarga di kampung di bawah halaman itu sedang mengadakan wayang golek untuk sunatan anaknya, dan semua orang diundang. Koko datang bersepeda untuk menjemput kami dan akhirnya ikut menonton. Dalangnya duduk bersila di balik panggung dari batang pisang, dengan gamelan di belakangnya, dan membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Bun Bun duduk paling depan. Ia tidak peduli pada para pangeran atau para raksasa. Yang ia pedulikan cuma Cepot, si badut bermuka merah yang senyumnya lebar, yang mengolok-olok semua orang, bahkan para dewa, dalam bahasa Sunda yang begitu cepat dan kurang ajar sampai orang-orang dewasa menutupi tawa mereka dengan tangan."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Di latihan berikutnya Bun Bun menirukan suara Cepot di sela setiap lagu, dan Mang Udjo tertawa sampai harus duduk. Lalu, masih dengan suara Cepot, Bun Bun bercerita kepada semua orang bahwa kakaknya akan pergi ke Belanda dan bahwa ia akan bermain untuknya di stasiun. Aku sendiri baru dengar."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Betul begitu?” tanya Mang Udjo. Aku sudah membuka mulut untuk bilang tidak. Lalu kulihat deretan anak dengan bambu mereka, dan gagasan itu datang sekaligus, utuh, seperti nada yang sudah lama menungguku. “Mungkin,” kataku."
+       ]
+      }
      ]
     },
     "altInfo": {
@@ -1646,6 +2050,11 @@ window.STORY = {
       "eyebrow": "Adegan 10 dari 17 · Puyer",
       "title": "Adegan 10: Puyer",
       "slot": "Adegan 10: Puyer"
+     },
+     "D": {
+      "eyebrow": "Adegan 10 dari 17 · Satu Nada",
+      "title": "Adegan 10: Satu Nada",
+      "slot": "Adegan 10: Satu Nada"
      }
     }
    },
@@ -1784,6 +2193,72 @@ window.STORY = {
         "Malamnya, di buku catatan kecil tempat aku menulis nama-nama obat dan kegunaannya, aku menulis: 21 Juli 1969. Ci, hari ini ada orang berjalan di bulan, dan aku melipat enam puluh puyer tanpa ada yang bocor satu pun."
        ]
       }
+     ],
+     "D": [
+      {
+       "kind": "text",
+       "paras": [
+        "Senin pagi, tanggal dua puluh satu Juli, seluruh dunia menunggu seorang manusia menginjakkan kakinya di bulan. Di Bandung, kejadiannya sebentar sebelum jam sepuluh pagi, waktu aku seharusnya duduk di kelas."
+       ]
+      },
+      {
+       "kind": "list",
+       "q": "Di mana aku mendengar pendaratan di bulan?",
+       "opts": [
+        {
+         "id": "hall",
+         "key": "A",
+         "label": "Di aula sekolah Santa Angela",
+         "hint": "Jalur utama",
+         "main": true,
+         "echo": "Aku berangkat ke sekolah dan duduk di lantai aula, terjepit di antara Yenny dan jendela."
+        },
+        {
+         "id": "home",
+         "key": "B",
+         "label": "Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga",
+         "hint": "",
+         "main": false,
+         "echo": "Aku memegangi perut, dan Mama melirik kalender."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sebentar sebelum jam sepuluh, Suster Fransiska mendorong sebuah radio di atas troli ke aula sekolah. Seluruh murid duduk di lantai, berbaris rapi dalam blus putih, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Seseorang menerjemahkan. Lalu suara dari bulan itu terdengar, dan aula mendadak sunyi senyap. Bahkan Yenny, yang tidak pernah bisa diam lebih dari satu menit, menahan napas."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sore itu aku membawa Bun Bun ke Padasuka. Rasanya semua orang pasti ada di sana, dan memang benar. Mang Udjo menaruh radio di bangku di dalam saung, dan jam empat radio itu memutar seluruh siaran sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sesudah selesai, tak ada yang mau pulang. Salah seorang anak menggoyang satu nada, pelan, seperti orang berbisik di gereja. Anak lain menjawabnya. Mang Udjo tertawa dan berdiri dengan tangan terangkat, dan tak lama kemudian seisi halaman sudah mengarang lagu untuk bulan, pelan dan tinggi, dengan angklung mungil Bun Bun di puncaknya seperti bintang. Lagu itu tidak ada kata-katanya. Memang tidak perlu."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Malam itu, di balik kartu bambu, kutulis dengan pensil: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu."
+       ]
+      }
      ]
     }
    },
@@ -1803,6 +2278,12 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Pertengahan Agustus, seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintang di atas jalan, dan pada tanggal tujuh belas barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus mereka yang paling putih, dan aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: Tujuh belasan tahun depan, Cici di mana?"
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun sudah tertidur di pangkuan Koko sebelum perang pertama, tapi ia terbangun setiap kali Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Cici tertawa mendengar semua lelucon dalam bahasa Sunda, dan aku memperhatikannya tertawa, berusaha mengingat persis seperti apa rupanya."
       ]
      },
      {
@@ -1924,6 +2405,114 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun mengumumkan bahwa pasien yang sudah sembuh boleh begadang, dan ia bertahan sampai Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Lalu ia tertawa begitu keras sampai aku mengukur suhunya sekali lagi, untuk berjaga-jaga."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun.",
+        "Setiap malam kutumpahkan uang receh di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Engkong-mu dulu punya cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”",
+        "Aku memandangi uangku."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Yang mau tumbuh tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu ia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Rahasia itu tidak lama jadi rahasia. Di rumah kami tidak ada rahasia yang berumur panjang: dindingnya terlalu tipis dan penghuninya terlalu banyak. Koko menebaknya dari buku antaran, seperti caranya menebak segala hal, lalu memberi tahu Bun Bun. Aku marah besar. Aku dan Koko bertengkar di tangga sambil berbisik-bisik, supaya Cici tidak dengar. Bertengkar sambil berbisik itu melelahkan sekali. Semua kemarahan harus dijejalkan ke dalam suara yang kecil."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Ci Hwa yang melerai. Ia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya ia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa ingin jadi apa. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Ia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Ia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat dalam diam, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Suatu malam Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. Akhir-akhir ini ia suka memanggilku “Teh Alin”, seperti anak-anak Sunda di ujung jalan, karena ia tahu itu membuatku jengkel. Malam ini ia memanggilku “Ci Alin”. Berarti ia sungguh-sungguh. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Tiga puluh tujuh rupiah dan sebutir kancing.",
+        "“Kancingnya buat di Belanda,” jelas Bun Bun. “Kalau-kalau kancing mantelnya copot.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai ia mencicit seperti anak ayam.",
+        "Akhirnya, uangnya cukup."
+       ]
+      }
+     ],
+     "D": [
+      {
+       "kind": "text",
+       "paras": [
+        "Menjelang Agustus, halaman di Padasuka sudah menjadi rumah keduaku setiap hari Minggu. Kusapu serutan bambu sampai menggunung, lalu aku bermain. Aku belajar membaca tangan Mang Udjo, satu bentuk untuk setiap nada, dan menulis lagu sebagai deretan angka di sebuah buku tulis kecil, seperti yang ia ajarkan: 1 untuk do, 5 untuk sol."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Untuk Hari Kemerdekaan, anak-anak berlatih Manuk Dadali, lagu Sunda tentang burung garuda yang terbang tinggi. Lagunya cukup mudah sampai Bun Bun bisa menghafal nada-nada tingginya dalam satu sore, dan cukup indah sampai aku harus berhenti bermain waktu pertama kali kami berhasil memainkannya sampai habis. Mang Udjo pura-pura tidak melihat."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih, dan aku di barisan ketiga. Waktu barisan kami lewat, kudengar Bun Bun di pinggir jalan menyenandungkan Manuk Dadali keras-keras, padahal Cici berdiri tepat di sebelahnya. Sepanjang jalan aku melotot ke arahnya. Ia nyengir lalu memberi hormat."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Malam itu, di buku tulis angkaku, kutulis: Di mana Cici tujuh belasan tahun depan? Di mana pun itu, aku ingin Cici mendengar lagu ini."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Kali ini Bun Bun sudah hafal lelucon Cepot sebelum Cepot mengucapkannya, dan ia ikut mengucapkannya dengan suara yang sama cempreng dan kurang ajarnya, sampai ibu-ibu di depan kami menoleh dan melotot. Cici memandanginya dengan heran. “Kamu belajar dari mana?” “Rahasia,” kata Bun Bun, dan aku mencubitnya."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun.",
         "Setiap malam kutumpahkan uang receh di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
        ]
@@ -1998,6 +2587,11 @@ window.STORY = {
       "eyebrow": "Adegan 12 dari 17 · Dokter Alin",
       "title": "Adegan 12: Dokter Alin",
       "slot": "Adegan 12: Dokter Alin"
+     },
+     "D": {
+      "eyebrow": "Adegan 12 dari 17 · Manuk Dadali",
+      "title": "Adegan 12: Manuk Dadali",
+      "slot": "Adegan 12: Manuk Dadali"
      }
     }
    }
@@ -2225,6 +2819,32 @@ window.BRANCHES = {
        "When it was over he cleared his throat. “Imagine the medicine cabinet on that rocket,” he said. “Every dose counted twice.”",
        "That evening, in the little notebook where she wrote down the names of medicines and what they were for, Alin wrote: 21 Juli 1969. Ci, today a man walked on the moon, and I folded sixty puyer and didn’t spill one."
       ]
+     ],
+     "D": [
+      [
+       "Alin woke up with a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else."
+      ],
+      [
+       "By half past nine the shop was full, and nobody was buying anything. Papa had set the radio on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs in her nightdress and forgot to look sick."
+      ],
+      [
+       "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
+      ],
+      [
+       "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever."
+      ],
+      [
+       "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop. Neither of them said another word about it."
+      ],
+      [
+       "Late that afternoon Alin took Bun Bun to Padasuka. She had a feeling everyone would be there, and they were. Mang Udjo had put a radio on the bench in the shelter, and at four o’clock it played the whole broadcast again: the crackle, the long silence, the voice."
+      ],
+      [
+       "When it was over, nobody wanted to go home. One of the children shook a single note, softly, the way you might say something in church. Another answered it. Mang Udjo laughed and stood up with his hands raised, and before long the whole yard was making up a song for the moon, slow and high, with Bun Bun’s tiny angklung at the very top of it like a star. It had no words. It didn’t need any."
+      ],
+      [
+       "That evening, on the back of the bamboo card, Alin wrote in pencil: 21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time."
+      ]
      ]
     }
    }
@@ -2358,6 +2978,32 @@ window.BRANCHES = {
       [
        "Waktu siarannya selesai, ia berdeham. “Bayangkan lemari obat di roket itu,” katanya. “Setiap takaran dihitung dua kali.”",
        "Malamnya, di buku catatan kecil tempat aku menulis nama-nama obat dan kegunaannya, aku menulis: 21 Juli 1969. Ci, hari ini ada orang berjalan di bulan, dan aku melipat enam puluh puyer tanpa ada yang bocor satu pun."
+      ]
+     ],
+     "D": [
+      [
+       "Pagi itu aku bangun dengan sakit perut. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
+      ],
+      [
+       "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa menaruh radio di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga dengan baju tidur, sampai lupa pura-pura sakit."
+      ],
+      [
+       "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
+      ],
+      [
+       "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya."
+      ],
+      [
+       "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir. Tidak ada di antara kami yang membahasnya lagi."
+      ],
+      [
+       "Sore itu aku membawa Bun Bun ke Padasuka. Rasanya semua orang pasti ada di sana, dan memang benar. Mang Udjo menaruh radio di bangku di dalam saung, dan jam empat radio itu memutar seluruh siaran sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu."
+      ],
+      [
+       "Sesudah selesai, tak ada yang mau pulang. Salah seorang anak menggoyang satu nada, pelan, seperti orang berbisik di gereja. Anak lain menjawabnya. Mang Udjo tertawa dan berdiri dengan tangan terangkat, dan tak lama kemudian seisi halaman sudah mengarang lagu untuk bulan, pelan dan tinggi, dengan angklung mungil Bun Bun di puncaknya seperti bintang. Lagu itu tidak ada kata-katanya. Memang tidak perlu."
+      ],
+      [
+       "Malam itu, di balik kartu bambu, kutulis dengan pensil: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu."
       ]
      ]
     }

@@ -341,6 +341,8 @@ All through late July and into August, Alin made deliveries. She went to a tailo
 
 In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses, Alin in the third row. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and that night Alin drew the two of them side by side. Underneath she wrote: *Where will you be next seventeenth, Ci?* She didn’t know the answer. She only knew it wouldn’t be here.
 
+Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun fell asleep on Koko’s lap before the first battle, but he woke up every time Cepot came on, the red-faced clown who made fun of everyone, even the gods. Cici laughed at all the Sundanese jokes, and Alin watched her laughing and tried to remember exactly how it looked.
+
 She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer.
 
 Every night she tipped the coins out onto her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times.
@@ -373,7 +375,7 @@ Now, at last, she had enough.
 
 ## Act Two branches
 
-Branch point 4 now comes at the start of scene 11. Picking an option off the main path replaces the rest of that scene. Storyline E leaves the main path at branch point 3 and has its own Act Two scenes.
+Branch point 4 now comes at the start of scene 11. Picking an option off the main path replaces the rest of that scene. Storylines D and E leave the main path at branch point 3 and have their own Act Two scenes.
 
 ### Branch point 4: At home for the moon landing
 
@@ -400,6 +402,86 @@ Later, in the back of Oma Lies’s sketchbook, she drew the shop as it had been 
 It was the first page of something, though she didn’t know it yet.
 
 Rejoins at *12. Bun Bun’s piggy bank*.
+
+### Storyline D: The angklung (Act Two)
+
+*The sound of children playing angklung outside a bamboo stall*
+
+Scene 8 is shared. Scenes 9 and 10 replace Koko’s bicycle and Oma Lies, who appears later in this storyline. Mang Udjo (Udjo Ngalagena) is real: he and his wife, Uum Sumiati, founded Saung Angklung Udjo in Padasuka in 1966, and he really did cycle round Braga and Asia Afrika handing out bamboo cards. The children in these scenes are invented.
+
+#### 9. The bamboo card
+
+The sound came from a stall just outside the market gate, where bamboo was stacked up like firewood. Three children, none of them bigger than Bun Bun, stood in a ragged row shaking angklung. Each held a frame of bamboo tubes, and each frame, when it was shaken, gave out a single hollow, rattling note, like rain on a roof that had learned to sing. Together they were playing *Burung Kakatua*, more or less.
+
+A thin man in a black *peci* had leaned his bicycle against the stall to listen. When the song fell apart he laughed, crouched down and put a hand on the smallest boy’s shoulder. “You’re in too much of a hurry. Wait for your friend. Your note comes after hers. Listen first, then shake.” They tried again. This time it was a song.
+
+* * *
+
+Alin hadn’t moved. She had forgotten the parcel of cloves in her arms. The man noticed her standing there and reached into the basket on his handlebars, which was full of thin slips of bamboo, smooth as paper. He handed her one. Burnt into it in neat letters were the words *Angklung · Padasuka*.
+
+“Every Sunday afternoon,” he said. “The children play and the guests listen. Come and listen, Neng.” Then he swung onto his bicycle and pedalled off towards Asia Afrika, the basket of cards rattling, to give out more at the hotels.
+
+The stall-keeper told her who he was. Mang Udjo, a schoolteacher from Padasuka, who made angklung in his own yard and taught them to every child who came, starting with his own. In 1955 he had played for the guests of the Asia-Africa Conference at Gedung Merdeka. “Now he rides around giving away bamboo,” the stall-keeper said, “so that people will come and hear it.”
+
+* * *
+
+That night Alin turned the bamboo card over and over in her hands. Cici was going somewhere cold and grey, where nobody would know what Bandung sounded like. You couldn’t pack a sound in a suitcase. But maybe there was another way to take it with you.
+
+Padasuka wasn’t far: a bemo to Cicaheum, then a walk up a lane between the rice fields. On Sunday after Mass she asked Mama if she could go. Mama looked at the card, then at Bun Bun, who was trying to climb the wardrobe. “Take him with you,” she said. “Please.”
+
+#### 10. One note
+
+Saung Angklung wasn’t a hall or a school. It was a family’s yard, swept clean, with a bamboo shelter at one end and racks of angklung drying in the sun at the other. The air smelled of cut bamboo and wood smoke. Children sat cross-legged on mats, and Bu Uum, Mang Udjo’s wife, went round with a kettle of tea and a plate of fried cassava, as if everyone who came through the gate were a guest she had been expecting.
+
+Mang Udjo remembered the bamboo card. “Ah, the girl with the cloves.” Alin had brought every coin she could spare, but when she asked the price of an angklung, it was more than a month of deliveries. She looked at the curls of bamboo shavings drifting across the yard from the workshop. “Pak, I can sweep,” she said. “Every Sunday. If I could join in.”
+
+He considered her as seriously as Papa considered a sack of rice. Then he handed her a broom and, after it, an angklung. “Sweep first. Then play.”
+
+* * *
+
+It was harder than it looked. Every angklung played one note, so nobody could play a song alone. Mang Udjo stood at the front with his hands up, and every shape his hands made meant a note. When he pointed to your note you shook, and when he didn’t you waited. Alin’s note was *sol*. She shook it too early and too long and too loud, so that the whole song leaned towards her, like a boat when someone stands up in it.
+
+“Neng,” said Mang Udjo kindly, “you’re trying to play the whole song by yourself. You can’t. Nobody can. That’s the whole point.” He tapped his ear. “Listen to the note before yours. Wait for it. Then you’ll know exactly when you’re needed.”
+
+All the way home on the bemo, Alin thought about it. For weeks she had been trying to be like Cici, to find something as big and clear as Leiden and the law. Maybe it didn’t work like that. Maybe you only had to find your own note, and know when to play it.
+
+* * *
+
+Bun Bun, meanwhile, amazed everyone. He was given the smallest angklung in the yard, which played the highest note, and he held it as seriously as a soldier holds a rifle. He never came in early. He never came in late. When his note came he shook it with his whole body and his eyes squeezed shut, and the other children started cheering every time he played.
+
+One Sunday in July they stayed after dark, because a family in the kampung below the yard was holding a *wayang golek* for their son’s circumcision, and everyone was invited. Koko came on his bicycle to fetch them and stayed too. The *dalang* sat cross-legged behind a stage of banana trunks, with the gamelan behind him, and made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun sat at the very front. He didn’t care about the princes or the giants. He cared about Cepot, the red-faced clown with the big grin, who made fun of everybody, even the gods, in Sundanese so quick and rude that the grown-ups hid their laughter behind their hands.
+
+* * *
+
+At the next rehearsal Bun Bun did Cepot’s voice between every song, and Mang Udjo laughed so hard he had to sit down. Then, still in Cepot’s voice, Bun Bun told everyone that his sister was going to Holland and that he was going to play for her at the station. This was news to Alin.
+
+“Is that true?” asked Mang Udjo. Alin opened her mouth to say no. Then she looked at the row of children with their bamboo, and the idea arrived all at once, whole, like a note that had been waiting for her. “It might be,” she said.
+
+#### 11. The moon
+
+As the main path, including branch point 4 (school hall or home), up to “Nobody was really leaving forever.” The rest of the scene becomes:
+
+Late that afternoon Alin took Bun Bun to Padasuka. She had a feeling everyone would be there, and they were. Mang Udjo had put a radio on the bench in the shelter, and at four o’clock it played the whole broadcast again: the crackle, the long silence, the voice.
+
+When it was over, nobody wanted to go home. One of the children shook a single note, softly, the way you might say something in church. Another answered it. Mang Udjo laughed and stood up with his hands raised, and before long the whole yard was making up a song for the moon, slow and high, with Bun Bun’s tiny angklung at the very top of it like a star. It had no words. It didn’t need any.
+
+That evening, on the back of the bamboo card, Alin wrote in pencil: *21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time.*
+
+#### 12. Manuk Dadali
+
+By August the yard in Padasuka had become Alin’s second home on Sundays. She swept the bamboo shavings into a heap, and then she played. She learned to read Mang Udjo’s hands, a different shape for every note, and to write songs down as rows of numbers in a little exercise book, the way he showed her: 1 for *do*, 5 for *sol*.
+
+For Independence Day the children practised *Manuk Dadali*, a Sundanese song about the eagle, Garuda, flying high. It was easy enough that Bun Bun learned the high notes in an afternoon, and beautiful enough that Alin had to stop playing the first time they got all the way through it. Mang Udjo pretended not to notice.
+
+* * *
+
+In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses, Alin in the third row. As they passed, she heard Bun Bun on the kerb humming *Manuk Dadali* at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and saluted.
+
+That night, in her exercise book of numbers, Alin wrote: *Where will you be next seventeenth, Ci? Wherever it is, I want you to hear this song.*
+
+Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. This time Bun Bun knew Cepot’s jokes before Cepot made them, and said them along with him in the same rude, squeaky voice, until the woman in front turned round to stare. Cici looked at him in astonishment. “Where did you learn that?” “Secret,” said Bun Bun, and Alin pinched him.
+
+Then as the main path, from “She wrote every delivery in the book, as Papa had said” to the end of scene 12.
 
 ### Storyline E: The apotek (Act Two)
 
@@ -482,6 +564,8 @@ By the third day the fever was gone and Bun Bun was enjoying himself enormously.
 * * *
 
 In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses, Alin in the third row. Bun Bun, fully recovered, saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: *Where will you be next seventeenth, Ci? Wherever it is, wrap up warm.*
+
+Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun announced that patients who had recovered were allowed to stay up, and he lasted until Cepot came on, the red-faced clown who made fun of everyone, even the gods. Then he laughed so hard that Alin took his temperature again, just in case.
 
 Then as the main path, from “She wrote every delivery in the book, as Papa had said” to the end of scene 12.
 
@@ -748,13 +832,15 @@ Splits at branch point 3, when she sees her classmates crowding a market seller 
 
 Splits at branch point 3, when she hears children playing angklung and decides on something Sundanese to remind Cici of home.
 
-1. **The bamboo workshop.** A delivery takes her to a bamboo workshop in Padasuka, east of Kiaracondong, where an angklung teacher runs classes for neighbourhood children. She can’t afford to buy one, so she offers to sweep up the bamboo shavings in exchange for lessons.
+1. **The bamboo workshop.** A bamboo card from Mang Udjo takes her to Saung Angklung Udjo in Padasuka, east of Kiaracondong, where he teaches neighbourhood children in his family’s yard. She can’t afford to buy one, so she offers to sweep up the bamboo shavings in exchange for lessons.
 2. **The wrong note.** Every angklung plays one note, so nobody can play a song alone. She has to learn to listen to the others. This is the opposite of trying to be like Cici.
 3. **Bun Bun joins.** He’s surprisingly good, and he’s the comic relief at every rehearsal.
 4. **The moon (bottleneck 11).** The children improvise a “moon song” in the workshop as the radio plays.
 5. **The plan.** Ci Hwa organises a secret performance at the station, with the teacher’s permission and borrowed instruments.
 6. **Farewell (bottleneck 16).** As the whistle blows, the neighbourhood children play *Manuk Dadali* on the platform, a Sundanese song about the eagle (Garuda), which is easy for children to learn. Cici leans out of the window and sings along. She takes one small angklung with her. Cici gives the pen: “Write the notes down for me.”
 7. **Ending.** Alin’s essay: *I want to be a music teacher, so that everyone learns that one note alone is not a song.*
+
+Act Two is written: see Act Two branches.
 
 ### Storyline E: The apotek
 

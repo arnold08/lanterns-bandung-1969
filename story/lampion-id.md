@@ -365,6 +365,8 @@ Sepanjang akhir Juli sampai Agustus, aku mengantar pesanan. Ke tukang jahit di J
 
 Pertengahan Agustus, seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintang di atas jalan, dan pada tanggal tujuh belas barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus mereka yang paling putih, dan aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: *Tujuh belasan tahun depan, Cici di mana?*
 
+Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun sudah tertidur di pangkuan Koko sebelum perang pertama, tapi ia terbangun setiap kali Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Cici tertawa mendengar semua lelucon dalam bahasa Sunda, dan aku memperhatikannya tertawa, berusaha mengingat persis seperti apa rupanya.
+
 Aku tidak tahu jawabannya. Aku hanya tahu, bukan di sini.
 
 Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun.
@@ -399,7 +401,7 @@ Akhirnya, uangnya cukup.
 
 ## Cabang Hadiah
 
-Pilihan 4 sekarang ada di awal adegan 11. Pilihan di luar jalur utama menggantikan sisa adegannya. Cerita E berpisah dari jalur utama di Pilihan 3 dan punya adegan-adegan Hadiah sendiri.
+Pilihan 4 sekarang ada di awal adegan 11. Pilihan di luar jalur utama menggantikan sisa adegannya. Cerita D dan E berpisah dari jalur utama di Pilihan 3 dan punya adegan-adegan Hadiah sendiri.
 
 ### Pilihan 4: Di rumah waktu pendaratan di bulan
 
@@ -426,6 +428,86 @@ Malamnya, di halaman belakang buku sketsa Oma Lies, aku menggambar toko kami pag
 Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu.
 
 Kembali ke *12. Celengan Bun Bun*.
+
+### Cerita D: Angklung (Hadiah)
+
+*Suara anak-anak bermain angklung di depan sebuah lapak bambu*
+
+Adegan 8 sama. Adegan 9 dan 10 menggantikan Sepeda Koko dan Oma Lies, yang muncul belakangan di alur ini. Mang Udjo (Udjo Ngalagena) adalah tokoh nyata: ia dan istrinya, Uum Sumiati, mendirikan Saung Angklung Udjo di Padasuka pada tahun 1966, dan ia memang suka bersepeda keliling Braga dan Asia Afrika sambil membagikan kartu bambu. Anak-anak dalam adegan ini rekaan.
+
+#### 9. Kartu Bambu
+
+Bunyi itu datang dari sebuah lapak di luar gerbang pasar, tempat bambu ditumpuk seperti kayu bakar. Tiga anak, tak satu pun lebih besar dari Bun Bun, berdiri berjajar tak rapi sambil menggoyang angklung. Masing-masing memegang sebingkai tabung bambu, dan setiap bingkai, kalau digoyang, hanya mengeluarkan satu nada yang bergetar dan bergema, seperti hujan di atas genteng yang belajar bernyanyi. Bersama-sama mereka memainkan *Burung Kakatua*, kira-kira begitulah.
+
+Seorang bapak kurus berpeci hitam menyandarkan sepedanya ke lapak itu untuk mendengarkan. Waktu lagunya berantakan, ia tertawa, lalu berjongkok dan menepuk bahu anak yang paling kecil. “Kamu terlalu terburu-buru. Tunggu temanmu. Nadamu sesudah nadanya. Dengarkan dulu, baru goyang.” Mereka mencoba lagi. Kali ini jadi lagu.
+
+* * *
+
+Aku tidak beranjak. Aku sampai lupa pada bungkusan cengkih di pelukanku. Bapak itu melihatku berdiri di situ, lalu merogoh keranjang di setang sepedanya, yang penuh lembaran bambu tipis, halus seperti kertas. Ia memberiku selembar. Di atasnya ada tulisan yang dibakar dengan huruf-huruf rapi: *Angklung · Padasuka*.
+
+“Setiap Minggu sore,” katanya. “Anak-anak main, tamu-tamu mendengarkan. Datang saja, Neng, dengarkan.” Lalu ia naik ke sepedanya dan mengayuh ke arah Asia Afrika, keranjang kartunya berderak-derak, untuk dibagikan lagi di hotel-hotel.
+
+Penjaga lapak memberitahuku siapa dia. Mang Udjo, guru sekolah dari Padasuka, yang membuat angklung di halaman rumahnya sendiri dan mengajarkannya kepada setiap anak yang datang, mulai dari anak-anaknya sendiri. Tahun 1955 ia ikut bermain angklung untuk tamu-tamu Konferensi Asia Afrika di Gedung Merdeka. “Sekarang dia keliling bagi-bagi bambu,” kata penjaga lapak itu, “supaya orang mau datang mendengarkan.”
+
+* * *
+
+Malam itu kubolak-balik kartu bambu itu di tanganku. Cici akan pergi ke tempat yang dingin dan kelabu, tempat tak seorang pun tahu seperti apa bunyi Bandung. Bunyi tidak bisa dimasukkan ke dalam koper. Tapi mungkin ada cara lain untuk membawanya.
+
+Padasuka tidak jauh: naik bemo sampai Cicaheum, lalu jalan kaki menyusuri gang di antara sawah. Hari Minggu, sepulang misa, aku minta izin kepada Mama. Mama melihat kartu itu, lalu melihat Bun Bun, yang sedang mencoba memanjat lemari. “Bawa dia sekalian,” katanya. “Tolong.”
+
+#### 10. Satu Nada
+
+Saung Angklung bukan aula, bukan juga sekolah. Tempat itu halaman rumah sebuah keluarga, disapu bersih, dengan saung bambu di satu ujung dan rak-rak angklung yang dijemur di ujung lainnya. Udaranya berbau bambu yang baru dipotong dan asap kayu. Anak-anak duduk bersila di atas tikar, dan Bu Uum, istri Mang Udjo, berkeliling membawa teko teh dan sepiring singkong goreng, seolah-olah setiap orang yang masuk lewat pagar adalah tamu yang memang sudah ditunggunya.
+
+Mang Udjo masih ingat kartu bambu itu. “Eh, Neng yang bawa cengkih.” Aku sudah membawa semua uang yang bisa kusisihkan, tapi waktu aku bertanya harga sebuah angklung, ternyata lebih mahal daripada hasil antaran sebulan. Kulihat serutan bambu yang melingkar-lingkar berhamburan dari bengkel ke seberang halaman. “Pak, saya bisa menyapu,” kataku. “Setiap Minggu. Asal saya boleh ikut main.”
+
+Ia menimbang-nimbangku seserius Papa menimbang sekarung beras. Lalu ia menyerahkan sebuah sapu, dan sesudah itu, sebuah angklung. “Sapu dulu. Baru main.”
+
+* * *
+
+Ternyata lebih susah daripada kelihatannya. Setiap angklung hanya punya satu nada, jadi tidak ada yang bisa memainkan lagu sendirian. Mang Udjo berdiri di depan dengan tangan terangkat, dan setiap bentuk tangannya berarti satu nada. Kalau ia menunjuk nadamu, kamu goyang. Kalau tidak, kamu menunggu. Nadaku *sol*. Kugoyang terlalu cepat, terlalu lama, dan terlalu keras, sampai seluruh lagu miring ke arahku, seperti perahu kalau ada yang berdiri di dalamnya.
+
+“Neng,” kata Mang Udjo dengan ramah, “Neng mau memainkan seluruh lagu sendirian. Tidak bisa. Tidak ada yang bisa. Justru di situ intinya.” Ia mengetuk telinganya. “Dengarkan nada sebelum nada Neng. Tunggu dia. Nanti Neng tahu persis kapan Neng dibutuhkan.”
+
+Sepanjang jalan pulang di bemo, aku terus memikirkannya. Berminggu-minggu aku berusaha menjadi seperti Cici, mencari sesuatu yang sebesar dan sejelas Leiden dan ilmu hukum. Mungkin bukan begitu caranya. Mungkin aku cuma perlu menemukan nadaku sendiri, dan tahu kapan memainkannya.
+
+* * *
+
+Sementara itu, Bun Bun membuat semua orang tercengang. Ia diberi angklung paling kecil di halaman itu, yang nadanya paling tinggi, dan ia memegangnya seserius tentara memegang senapan. Ia tidak pernah masuk terlalu cepat. Tidak pernah juga terlambat. Kalau gilirannya tiba, ia menggoyangnya dengan seluruh badan sambil memejamkan mata rapat-rapat, sampai anak-anak lain bersorak setiap kali ia bermain.
+
+Suatu Minggu di bulan Juli kami tinggal sampai malam, karena sebuah keluarga di kampung di bawah halaman itu sedang mengadakan *wayang golek* untuk sunatan anaknya, dan semua orang diundang. Koko datang bersepeda untuk menjemput kami dan akhirnya ikut menonton. Dalangnya duduk bersila di balik panggung dari batang pisang, dengan gamelan di belakangnya, dan membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Bun Bun duduk paling depan. Ia tidak peduli pada para pangeran atau para raksasa. Yang ia pedulikan cuma Cepot, si badut bermuka merah yang senyumnya lebar, yang mengolok-olok semua orang, bahkan para dewa, dalam bahasa Sunda yang begitu cepat dan kurang ajar sampai orang-orang dewasa menutupi tawa mereka dengan tangan.
+
+* * *
+
+Di latihan berikutnya Bun Bun menirukan suara Cepot di sela setiap lagu, dan Mang Udjo tertawa sampai harus duduk. Lalu, masih dengan suara Cepot, Bun Bun bercerita kepada semua orang bahwa kakaknya akan pergi ke Belanda dan bahwa ia akan bermain untuknya di stasiun. Aku sendiri baru dengar.
+
+“Betul begitu?” tanya Mang Udjo. Aku sudah membuka mulut untuk bilang tidak. Lalu kulihat deretan anak dengan bambu mereka, dan gagasan itu datang sekaligus, utuh, seperti nada yang sudah lama menungguku. “Mungkin,” kataku.
+
+#### 11. Bulan
+
+Sama dengan jalur utama, termasuk Pilihan 4 (aula sekolah atau di rumah), sampai “Tidak ada yang benar-benar pergi untuk selamanya.” Sisa adegannya menjadi:
+
+Sore itu aku membawa Bun Bun ke Padasuka. Rasanya semua orang pasti ada di sana, dan memang benar. Mang Udjo menaruh radio di bangku di dalam saung, dan jam empat radio itu memutar seluruh siaran sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu.
+
+Sesudah selesai, tak ada yang mau pulang. Salah seorang anak menggoyang satu nada, pelan, seperti orang berbisik di gereja. Anak lain menjawabnya. Mang Udjo tertawa dan berdiri dengan tangan terangkat, dan tak lama kemudian seisi halaman sudah mengarang lagu untuk bulan, pelan dan tinggi, dengan angklung mungil Bun Bun di puncaknya seperti bintang. Lagu itu tidak ada kata-katanya. Memang tidak perlu.
+
+Malam itu, di balik kartu bambu, kutulis dengan pensil: *21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu.*
+
+#### 12. Manuk Dadali
+
+Menjelang Agustus, halaman di Padasuka sudah menjadi rumah keduaku setiap hari Minggu. Kusapu serutan bambu sampai menggunung, lalu aku bermain. Aku belajar membaca tangan Mang Udjo, satu bentuk untuk setiap nada, dan menulis lagu sebagai deretan angka di sebuah buku tulis kecil, seperti yang ia ajarkan: 1 untuk *do*, 5 untuk *sol*.
+
+Untuk Hari Kemerdekaan, anak-anak berlatih *Manuk Dadali*, lagu Sunda tentang burung garuda yang terbang tinggi. Lagunya cukup mudah sampai Bun Bun bisa menghafal nada-nada tingginya dalam satu sore, dan cukup indah sampai aku harus berhenti bermain waktu pertama kali kami berhasil memainkannya sampai habis. Mang Udjo pura-pura tidak melihat.
+
+* * *
+
+Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih, dan aku di barisan ketiga. Waktu barisan kami lewat, kudengar Bun Bun di pinggir jalan menyenandungkan *Manuk Dadali* keras-keras, padahal Cici berdiri tepat di sebelahnya. Sepanjang jalan aku melotot ke arahnya. Ia nyengir lalu memberi hormat.
+
+Malam itu, di buku tulis angkaku, kutulis: *Di mana Cici tujuh belasan tahun depan? Di mana pun itu, aku ingin Cici mendengar lagu ini.*
+
+Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Kali ini Bun Bun sudah hafal lelucon Cepot sebelum Cepot mengucapkannya, dan ia ikut mengucapkannya dengan suara yang sama cempreng dan kurang ajarnya, sampai ibu-ibu di depan kami menoleh dan melotot. Cici memandanginya dengan heran. “Kamu belajar dari mana?” “Rahasia,” kata Bun Bun, dan aku mencubitnya.
+
+Lalu sama dengan jalur utama, dari “Kucatat setiap antaran di buku, seperti pesan Papa” sampai akhir adegan 12.
 
 ### Cerita E: Apotek (Hadiah)
 
@@ -508,6 +590,8 @@ Hari ketiga demamnya hilang, dan Bun Bun menikmati semuanya bukan main. Ia duduk
 * * *
 
 Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih, dan aku di barisan ketiga. Bun Bun, yang sudah sembuh benar, menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil. Malamnya, di buku catatan obatku, aku menulis: *Di mana Cici tujuh belasan tahun depan? Di mana pun itu, jangan lupa pakai baju hangat.*
+
+Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun mengumumkan bahwa pasien yang sudah sembuh boleh begadang, dan ia bertahan sampai Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Lalu ia tertawa begitu keras sampai aku mengukur suhunya sekali lagi, untuk berjaga-jaga.
 
 Lalu sama dengan jalur utama, dari “Kucatat setiap antaran di buku, seperti pesan Papa” sampai akhir adegan 12.
 

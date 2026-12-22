@@ -585,7 +585,8 @@ For scenes 6 and 13: a white streamlined building with horizontal bands of windo
 | --- | --- | --- | --- |
 | A photo studio on Braga | B | A window of wedding and family portraits, a painted backdrop inside, a darkroom with a red lamp | Invented studio |
 | The school bazaar | C | Trestle tables in the Santa Angela courtyard, tins of kue, paper bunting | Invented event |
-| A bamboo workshop in Padasuka | D | An open-sided shed, stacks of bamboo, angklung hanging in rows, children sitting cross-legged | Saung Angklung Udjo opened nearby in 1966; keep this one invented |
+| Saung Angklung Udjo, Padasuka | D | A family’s yard swept clean, a bamboo shelter (*saung*) at one end, racks of angklung drying in the sun, curls of bamboo shavings, children cross-legged on mats, rice fields along the lane | **Real place, changed:** founded in 1966; today’s amphitheatre and shops came later, so in 1969 keep it a simple family yard |
+| A *wayang golek* night | D, 12 | A stage of planks and banana trunks under a string of bare bulbs, the *dalang* cross-legged behind it, a gamelan behind him, carved wooden rod puppets with painted faces (Cepot: red face, wide grin), neighbours on mats | Keep it a street or kampung show, not a theatre |
 | An apotek near Pasar Baru | E | A wooden counter, rows of brown glass bottles with Latin labels, a mortar and pestle, paper medicine packets | Invented |
 
 ### Possible additions
