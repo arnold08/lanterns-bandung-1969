@@ -42,6 +42,8 @@ CH={
 DONE={'braga','store','pasar','bike','veranda','hall','piggy'}
 ALTBG={9:'street',10:'title'}  # storylines B-E keep the old picture until theirs is made
 CODAPIC={'E':'e11'}  # scene 11 codas with their own picture
+OPEN12={'E':'e12'}
+PIGGY={'en':'carrying his clay piggy bank','id':'membawa celengan tanahnya'}
 ALTPIC={(9,'E'):'e9',(10,'E'):'e10'}  # storyline pictures that are in (no 'Picture to come' tag)  # Act 2 scenes whose own picture is in
 BGS={6:'braga',7:'store',8:'pasar',9:'bike',10:'veranda',11:'hall',12:'piggy'}
 cfg={'en':(R+'story/lanterns-en.md','## Act Two: The Gift','## Act Two branches','Scene {n} of 17 · {t}','Scene {n}: {t}','Nobody was really leaving forever.','She wrote every delivery in the book, as Papa had said.'),
@@ -91,6 +93,11 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
             sc['altInfo']={S:{k:v.format(n=n,t=a[S+'12_open'][0].split('. ',1)[1]) for k,v in (('eyebrow',eb),('title',ti),('slot',ti))} for S in 'BCDE'}
             if BGS[n] in DONE:
                 for S in 'BCDE': sc['altInfo'][S]['slot']=None  # every storyline reaches the piggy bank
+            # a storyline's own scene 12 picture, until Bun Bun comes in with the piggy bank
+            for S,k in OPEN12.items():
+                for pgo in sc['alt'][S]:
+                    if pgo.get('kind')=='text' and any(PIGGY[L] in x for x in pgo['paras']): break
+                    if pgo.get('kind')=='text': pgo['bg']=k
         out.append(sc)
     NEW[L]=out
     home=[[strip(x) for x in pg] for pg in rc(a['home'])]

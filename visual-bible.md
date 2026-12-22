@@ -459,6 +459,8 @@ the front step of a dry-goods shop on a low-rise street in Bandung, 1969, red-an
 
 Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
 
+**Done:** Arnold’s front-step picture is in the game for Storyline E, scene 12 (`img/e12-dokter.jpg`; full copy in the project files as `references/e12-dokter-alin.jpg`). It shows from the start of the scene until Bun Bun comes in with the piggy bank, where the piggy-bank picture takes over.
+
 ### Act 2 storylines B, C and D
 
 Drafts for scenes 9 to 12 of the three storylines that had no picture prompts yet, written to the same recipe as the main path and Storyline E, and to the rule in the style card: faces in the upper half, a calm lower half for the text card. As with Act One, Gemini is the easier way to put the faces in: upload the scene, then the portraits, and ask it to edit the first image only.

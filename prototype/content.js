@@ -1629,89 +1629,103 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "At the beginning of August Bun Bun caught a cold. It started with a sneeze at breakfast, and by evening he was hot and miserable and furious about it, wrapped in a sarong on Mama’s bed."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Alin took charge. She made ginger tea the way Pak Hendra had told her, with palm sugar so he would drink it. She rubbed minyak kayu putih on his chest and the soles of his feet until the room smelled like a forest. She borrowed the thermometer from the apotek, shook it down carefully, and took his temperature morning and evening, writing each one on a sheet of paper with the time beside it, the way she had seen on the prescriptions."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Then she pinned a hand-washing chart on the wall next to Ci Hwa’s list: a bar of soap with a smiling face, and a row of boxes for everyone in the house to tick. Koko ticked his without being asked. Papa ticked his with a flourish. Ci Hwa read the chart, nodded once, and moved her list two inches to the left to make room."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "By the third day the fever was gone and Bun Bun was enjoying himself enormously. He sat on the front step in his sarong and announced to the street that he was Dokter Alin’s first patient, and he charged the neighbours’ children five sen each to look at his tongue.",
         "“You can’t charge them,” said Alin. “You’re the patient.”"
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "“That’s why I can charge,” said Bun Bun. “Patients are rare.”"
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses, Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun, fully recovered, saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: Where will you be next seventeenth, Ci? Wherever it is, wrap up warm."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The dalang made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun announced that patients who had recovered were allowed to stay up, and he lasted until Cepot came on, the red-faced clown who made fun of everyone, even the gods. Then he laughed so hard that Alin took his temperature again, just in case."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer.",
         "Every night she tipped the coins out onto her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "“Your Engkong had a story,” he said. “There was a farmer in his village who couldn’t wait for his rice to grow. So one night he went out to the field and pulled every seedling up a little, to help them along.” He leaned on the door frame. “In the morning they were all dead.”",
         "Alin looked at the coins."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light.",
         "The secret did not stay secret for long. Koko worked it out from the delivery book, the way he worked out everything, and told Bun Bun. Alin was furious. She and Koko had a fight on the stairs, in whispers, so that Cici wouldn’t hear."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Ah Hwa stopped it. She sat them both on the bottom step and heard each side without interrupting. “Ko Awan, you shouldn’t have told,” she said. “Alin, he only did the sums because he wanted to help. Now we’re all in it, so we do it properly.” By the next morning there was a new list in her neat handwriting: who would keep Cici busy on Saturdays, where the delivery money would be hidden, and who would make sure everyone got to the station on time."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "That night, folding laundry together, Alin asked Ci Hwa what she wanted to be. Ci Hwa’s class had written the same essay for Suster Fransiska two years before."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Ah Hwa smoothed a pillowcase flat. “I wrote ‘teacher’, because that’s what everyone wrote.” She folded it in half, then in half again. “Ci Maggie is going to Holland. Ko Awan reads about Germany under the blanket with a torch. Papa and Mama can’t send all of us, Alin. And if everyone goes, who looks after the house? The shop, Mama, Bun Bun, Ci Maggie’s flowers?”"
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "She said it simply, the way she read out tomorrow’s list. Alin didn’t know what to say, so she helped her fold the rest."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
@@ -3539,94 +3553,109 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Awal Agustus Bun Bun masuk angin. Mula-mula bersin sekali waktu sarapan, dan menjelang malam badannya sudah panas, ia merana dan marah-marah, terbungkus sarung di ranjang Mama."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Aku yang mengambil alih. Kubuatkan teh jahe seperti yang diajarkan Pak Hendra, pakai gula aren supaya mau diminum. Kuolesi dada dan telapak kakinya dengan minyak kayu putih sampai kamar itu wangi seperti hutan. Aku meminjam termometer dari apotek, mengibaskannya hati-hati, dan mengukur suhunya pagi dan malam, lalu menuliskan setiap angka di selembar kertas dengan jamnya di sebelahnya, seperti yang kulihat di resep-resep."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Lalu aku menempelkan tabel cuci tangan di dinding, di sebelah daftar Ci Hwa: gambar sabun batangan yang tersenyum, dan sederet kotak untuk dicentang oleh semua orang di rumah. Koko mencentang kotaknya tanpa disuruh. Papa mencentang kotaknya dengan gaya. Ci Hwa membaca tabel itu, mengangguk sekali, lalu menggeser daftarnya lima senti ke kiri supaya ada tempat."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Hari ketiga demamnya hilang, dan Bun Bun menikmati semuanya bukan main. Ia duduk di tangga depan dengan sarungnya dan mengumumkan ke seluruh jalan bahwa ia pasien pertama Dokter Alin, lalu menarik bayaran lima sen dari anak-anak tetangga yang mau melihat lidahnya.",
         "“Kamu nggak boleh minta bayaran,” kataku. “Kamu kan pasiennya.”"
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "“Justru karena itu,” kata Bun Bun. “Pasien itu langka.”"
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih, dan aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Bun Bun, yang sudah sembuh benar, menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil. Malamnya, di buku catatan obatku, aku menulis: Di mana Cici tujuh belasan tahun depan? Di mana pun itu, jangan lupa pakai baju hangat."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun mengumumkan bahwa pasien yang sudah sembuh boleh begadang, dan ia bertahan sampai Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Lalu ia tertawa begitu keras sampai aku mengukur suhunya sekali lagi, untuk berjaga-jaga."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun.",
         "Setiap malam kutumpahkan uang receh di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "“Engkong-mu dulu punya cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”",
         "Aku memandangi uangku."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "“Yang mau tumbuh tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu ia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Rahasia itu tidak lama jadi rahasia. Di rumah kami tidak ada rahasia yang berumur panjang: dindingnya terlalu tipis dan penghuninya terlalu banyak. Koko menebaknya dari buku antaran, seperti caranya menebak segala hal, lalu memberi tahu Bun Bun. Aku marah besar. Aku dan Koko bertengkar di tangga sambil berbisik-bisik, supaya Cici tidak dengar. Bertengkar sambil berbisik itu melelahkan sekali. Semua kemarahan harus dijejalkan ke dalam suara yang kecil."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Ci Hwa yang melerai. Ia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya ia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa ingin jadi apa. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Ia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”"
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
         "Ia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat dalam diam, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta."
-       ]
+       ],
+       "bg": "e12"
       },
       {
        "kind": "text",
