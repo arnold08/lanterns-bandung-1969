@@ -39,7 +39,8 @@ CH={
  'bp4':{"kind":"list","q":"Di mana aku mendengar pendaratan di bulan?","opts":[
   {"id":"hall","key":"A","label":"Di aula sekolah Santa Angela","hint":"Jalur utama","main":True,"echo":"Aku berangkat ke sekolah dan duduk di lantai aula, terjepit di antara Yenny dan jendela."},
   {"id":"home","key":"B","label":"Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga","hint":"","main":False,"echo":"Aku memegangi perut, dan Mama melirik kalender."}]}}}
-BGS={6:'street',7:'shop',8:'street',9:'street',10:'title',11:'hill',12:'night'}
+DONE={'braga'}  # Act 2 scenes whose own picture is in
+BGS={6:'braga',7:'shop',8:'street',9:'street',10:'title',11:'hill',12:'night'}
 cfg={'en':(R+'story/lanterns-en.md','## Act Two: The Gift','## Act Two branches','Scene {n} of 17 · {t}','Scene {n}: {t}','Nobody was really leaving forever.','She wrote every delivery in the book, as Papa had said.'),
      'id':(R+'story/lampion-id.md','## Hadiah\n','## Cabang Hadiah','Adegan {n} dari 17 · {t}','Adegan {n}: {t}','Tidak ada yang benar-benar pergi untuk selamanya.','Kucatat setiap antaran di buku, seperti pesan Papa.')}
 NEW={};BR={}
@@ -47,7 +48,7 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
     a=A[L]; out=[]
     for title,paras in scenes_md(path,st,en):
         n=int(title.split('.')[0]); t=title.split('. ',1)[1]
-        sc={"eyebrow":eb.format(n=n,t=t),"title":ti.format(n=n,t=t),"bg":BGS[n],"slot":ti.format(n=n,t=t),"pages":[]}
+        sc={"eyebrow":eb.format(n=n,t=t),"title":ti.format(n=n,t=t),"bg":BGS[n],"slot":None if BGS[n] in DONE else ti.format(n=n,t=t),"pages":[]}
         before=[];after=[];choice=None
         i=0
         while i<len(paras):

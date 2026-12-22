@@ -321,6 +321,8 @@ a stationer’s shop window on Jalan Braga in Bandung, 1969, photographed from i
 
 Then: `the girl at the window is the first girl, the young woman behind her is the second --edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png`
 
+**Done:** Arnold’s Braga picture is in the game as scene 6 (`img/scene6.jpg`; full copy in the project files as `references/scene6-braga.jpg`). Both faces stay above the text card on every page.
+
 **Scene 7, a deal with Papa.** The storeroom at the back of the shop: Alin holding out her hand, Papa with his glasses pushed up on his forehead.
 
 ```

@@ -296,8 +296,8 @@ window.STORY = {
    {
     "eyebrow": "Scene 6 of 17 · Braga",
     "title": "Scene 6: Braga",
-    "bg": "street",
-    "slot": "Scene 6: Braga",
+    "bg": "braga",
+    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -2089,8 +2089,8 @@ window.STORY = {
    {
     "eyebrow": "Adegan 6 dari 17 · Braga",
     "title": "Adegan 6: Braga",
-    "bg": "street",
-    "slot": "Adegan 6: Braga",
+    "bg": "braga",
+    "slot": null,
     "pages": [
      {
       "kind": "text",
