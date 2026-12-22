@@ -561,6 +561,14 @@ inside an old Dutch-style bakery on Jalan Tamblong in Bandung, 1969, cool and di
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/1878f683-8871-4f27-9ab2-a792410c1062/0_1.png`
 
+**In for now:** Arnold’s Rasa counter picture is in the game for Storyline C, scene 9 (`img/c9-rasa.jpg`; full copy in the project files as `references/c9-rasa.jpg`). To fix in Gemini: Alin looks several years too old; Bu Wati is slimmer than her chosen Gemini portrait and has her back half turned, so her face hardly shows; and she is putting a white paper slip on the scale, where the story has her tipping a paper bag of sugared almonds into it.
+
+Gemini pass: upload `references/c9-rasa.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Bu Wati’s Gemini portrait (the project files’ `references/bu-wati-gemini.jpg`), and write:
+
+```
+Edit the first image only. Make the girl at the counter look like the girl in the second image, aged thirteen, small and slight, with shoulder-length black hair and a white school blouse, watching the scale and working out the price. Make the woman behind the counter look like the woman in the third image: stout and full-faced, hair in a tight bun with a pencil behind her ear, white blouse and apron, turned a little more towards the girl so that her face shows in three-quarter view with a calm, testing half-smile. Instead of the paper slip, she is tipping a small paper bag of sugared almonds into the brass scale, with a few pale almonds already in the pan. Keep everything else the same: the glass counter full of cakes and chocolates, the ceiling fan, the old ladies at the marble tables, the light and the camera angle.
+```
+
 **Storyline C, scene 10, Behind the counter.** Bu Wati reading Alin’s little sales book, the pencil still behind her ear.
 
 ```

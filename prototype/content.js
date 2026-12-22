@@ -688,8 +688,8 @@ window.STORY = {
      "C": {
       "eyebrow": "Scene 9 of 17 · Rasa",
       "title": "Scene 9: Rasa",
-      "slot": "Scene 9: Rasa",
-      "bg": "street"
+      "slot": null,
+      "bg": "c9"
      },
      "D": {
       "eyebrow": "Scene 9 of 17 · The bamboo card",
@@ -2559,8 +2559,8 @@ window.STORY = {
      "C": {
       "eyebrow": "Adegan 9 dari 17 · Rasa",
       "title": "Adegan 9: Rasa",
-      "slot": "Adegan 9: Rasa",
-      "bg": "street"
+      "slot": null,
+      "bg": "c9"
      },
      "D": {
       "eyebrow": "Adegan 9 dari 17 · Kartu Bambu",
