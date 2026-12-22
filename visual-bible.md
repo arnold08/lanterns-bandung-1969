@@ -215,6 +215,8 @@ Each option at Act One's two choices now gets its own picture in the prototype. 
 inside a crowded little two-tone orange-and-cream three-wheeled bemo in Bandung, 1969, photographed from the narrow side bench, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, white short-sleeved school blouse, shoulder-length black hair loose, satchel on her knees, squashed between a Sundanese woman in a batik sarong with a basket of salted fish and a schoolboy reading a comic, her face turned to the open back of the bemo, looking out; through the open back and the small side window a long white Art Deco building with tall vertical windows and flagpoles slides past on a wide sunny road, a becak and cyclists behind, morning sun and a little blue exhaust haze, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern cars, motorbikes, seatbelts, borders, frame
 ```
 
+**Chosen:** [the bemo ride](https://cdn.midjourney.com/70066545-d2a0-41d1-9272-6c5f889eeef2/0_2.png): Alin squashed in the middle with her satchel, the boy with his comic on the left, the woman with the basket of salted fish on the right, and a white building with flags and a becak outside the open back. In the prototype.
+
 **Scene 2, the becak** (`pick-becak.jpg`). Up on the cushioned seat on Jalan Jawa, old Dutch houses going by.
 
 ```
