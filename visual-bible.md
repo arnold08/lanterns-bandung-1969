@@ -252,6 +252,8 @@ dinner on the upper floor above a shop in Bandung, 1969, warm evening lamplight,
 a small plain kitchen at the back of a shophouse in Bandung, 1969, evening, a single bare bulb, photographed from beside a concrete sink, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, shoulder-length black hair loose, cheeks flushed, scrubbing a blackened aluminium rice pot far too hard, eyes down; beside her a lean quiet teenage boy with a tea towel over his shoulder drying an enamel bowl, glancing at her kindly; a stack of dirty bowls, a clay water jar, a kerosene stove, a window onto the dark, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern appliances, plastic, borders, frame
 ```
 
+**Chosen:** the kitchen, Arnold's Gemini edit (saved as `references/pick-loud-gemini.jpg`): Alin in a plain white blouse scrubbing the rice pot, eyes down, close to tears; Koko behind her with a tea towel over his shoulder and a bowl in his hands, glancing at her. In the prototype.
+
 **Scene 4, up to the roof:** the roof picture already in the prototype (`roof.jpg`) works here and is switched on now: Cici's flowers, the washing line and the hills at dusk.
 
 ### Act 2 scenes
