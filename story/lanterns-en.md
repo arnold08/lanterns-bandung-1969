@@ -312,11 +312,20 @@ Alin held the sketchbook as if it were made of glass. The first pages were full 
 
 ### 11. The moon
 
-On Monday morning, the twenty-first of July, Suster Fransiska wheeled a radio into the school hall on a trolley. The whole school sat on the floor in rows, girls in white blouses, sisters along the walls.
+On Monday morning, the twenty-first of July, the whole world was waiting for a man to step onto the moon. In Bandung it would happen just before ten o’clock, when Alin should be sitting in class.
+
+**◆ Branch point 4: Where does Alin hear the moon landing?**
+
+- **In the school hall at Santa Angela**
+- At home, pretending to be sick, around the shop radio with half the street
+
+Just before ten, Suster Fransiska wheeled a radio into the school hall on a trolley. The whole school sat on the floor in rows, girls in white blouses, sisters along the walls.
 
 The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent.
 
 Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever.
+
+After school, in the back of Oma Lies’s sketchbook, she drew the hall: rows of girls, the radio on its trolley, Suster Fransiska with her hands pressed together. Under it she wrote: *21 Juli 1969. Cici, this is where I was when they walked on the moon.*
 
 At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space.
 
@@ -324,14 +333,7 @@ At dinner that night, Bun Bun wanted to know whether Indonesia would ever have i
 
 “No. A star. Our own star, so we can telephone Ci Maggie from anywhere.” Everyone laughed, and Papa said maybe, one day. Bun Bun looked very satisfied, as if it were already settled.
 
-That afternoon, in the back of Oma Lies’s sketchbook, she drew the hall: rows of girls, the radio on its trolley, Suster Fransiska with her hands pressed together. Under it she wrote: *21 Juli 1969. Cici, this is where I was when they walked on the moon.*
-
-It was the first page of something, though she didn’t know it yet.
-
-**◆ Branch point 4: Where does Alin hear the moon landing?**
-
-- **In the school hall at Santa Angela (main path)**
-- At home, pretending to be sick, around the shop radio with half the street
+The drawing of the hall was the first page of something, though she didn’t know it yet.
 
 ### 12. Bun Bun’s piggy bank
 
@@ -368,6 +370,120 @@ Rp 37 and a button.
 Alin laughed until she cried, and hugged him so hard he squeaked.
 
 Now, at last, she had enough.
+
+## Act Two branches
+
+Branch point 4 now comes at the start of scene 11. Picking an option off the main path replaces the rest of that scene. Storyline E leaves the main path at branch point 3 and has its own Act Two scenes.
+
+### Branch point 4: At home for the moon landing
+
+*At home, pretending to be sick, around the shop radio with half the street*
+
+Alin woke up with a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else.
+
+By half past nine the shop was full, and nobody was buying anything. Papa had set the radio on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold *bajigur* in the evenings squeezed in among the sacks. Alin sat on the stairs in her nightdress and forgot to look sick.
+
+* * *
+
+The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat.
+
+Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever.
+
+* * *
+
+Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop. Neither of them said another word about it.
+
+At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space. “A rocket?” said Koko. “No. A star. Our own star, so we can telephone Ci Maggie from anywhere.” Everyone laughed, and Papa said maybe, one day.
+
+Later, in the back of Oma Lies’s sketchbook, she drew the shop as it had been that morning: the radio on the counter, Bu Imas and the baby, the becak driver’s hat in his hands, Papa leaning in to listen. Under it she wrote: *21 Juli 1969. Cici, this is where I was when they walked on the moon. Everyone was there except you.*
+
+It was the first page of something, though she didn’t know it yet.
+
+Rejoins at *12. Bun Bun’s piggy bank*.
+
+### Storyline E: The apotek (Act Two)
+
+*The apotek next to the market, where a pharmacist is patiently explaining a prescription to an old woman*
+
+Scene 8 is shared. Scenes 9 and 10 replace Koko’s bicycle and Oma Lies, who appears later in this storyline.
+
+#### 9. Sumber Waras
+
+Next to the market gate stood Apotek Sumber Waras, a narrow shop with a green door and a wooden counter worn pale in the middle, where a thousand elbows had leaned. Alin had walked past it a hundred times. Today she stopped.
+
+Inside, an old woman in a faded *kebaya* stood at the counter with a paper from the doctor. She was frightened. Alin could see it in the way she held the paper with both hands. Behind the counter a thin man with grey hair and round spectacles was explaining it to her slowly, in Sundanese, twice over, without once looking impatient. “One packet in the morning and one at night, after you eat. Not before. If you forget one, don’t take two. Just carry on.” He drew a little sun and a little moon on the packets so she would remember.
+
+* * *
+
+The old woman’s shoulders came down. She thanked him three times and went out holding the packets as if they were eggs.
+
+Alin looked past him at the shelves: rows and rows of brown glass bottles with Latin labels, a brass scale far smaller and finer than Papa’s, a marble mortar with the pestle standing in it like a spoon in a bowl. Something in her went still and attentive, the way it did when she held the fish-oil spoon.
+
+“Neng?” the man said. “A prescription?”
+
+“No, Pak. I… do you need a helper?”
+
+* * *
+
+Pak Hendra had been the pharmacist at Sumber Waras since before the Japanese came, and he had never, he said, had a helper who asked. They usually had to be dragged in by an uncle. He needed someone after school to fold packets and take medicines to people who couldn’t come in themselves. The pay was two rupiah a run, less than Papa’s deliveries.
+
+“It’s a start,” said Alin, and he laughed.
+
+That night she went to find Papa in the storeroom again. He heard her out with his glasses pushed up on his forehead. “Saturdays are still mine,” he said at last. “Every coin goes in the book. And you wash your hands before you come back into the shop. I don’t want the rice smelling of medicine.”
+
+“I always wash my hands,” said Alin.
+
+“I know,” said Papa. “That’s why I’m saying yes.”
+
+#### 10. Puyer
+
+*Puyer*, Pak Hendra explained, were powders: tablets ground fine in the mortar, weighed, divided and folded into little paper packets, one dose in each. Children couldn’t swallow tablets, and old people forgot which was which. One packet, one time. Simple.
+
+It was not simple. On the first afternoon Alin folded forty packets and spilled something out of every one. Pak Hendra tipped them all back into the mortar without a word and showed her again: corner to corner, fold the top down twice, tuck the ends under, press with your thumbnail. “The paper must keep the powder the way a good friend keeps a secret,” he said. By Friday she could fold them with her eyes half shut, and not a grain escaped.
+
+* * *
+
+He taught her to read the labels. *Aqua destillata* was only water. *Acidum acetylsalicylicum* was the aspirin Mama took for headaches. Some bottles had red labels and lived on the top shelf, and those she was never to touch.
+
+“And never,” said Pak Hendra, tapping the counter once for every word, “ever guess a dose. If you are not sure, you ask. If I am not here, you wait. Medicine that is guessed is not medicine. It is luck.”
+
+* * *
+
+On the third day he watched her come in from a delivery and go straight to the basin at the back to scrub her hands before she touched the counter. He said nothing. But the next afternoon there was a clean towel on the hook, with a paper label pinned to it in his small, careful capitals: ALIN.
+
+It was the first thing anyone had labelled with her name that wasn’t a school book.
+
+#### 11. The moon
+
+As the main path, including branch point 4 (school hall or home), up to “Nobody was really leaving forever.” The rest of the scene becomes:
+
+At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter.
+
+When it was over he cleared his throat. “Imagine the medicine cabinet on that rocket,” he said. “Every dose counted twice.”
+
+That evening, in the little notebook where she wrote down the names of medicines and what they were for, Alin wrote: *21 Juli 1969. Ci, today a man walked on the moon, and I folded sixty puyer and didn’t spill one.*
+
+#### 12. Dokter Alin
+
+At the beginning of August Bun Bun caught a cold. It started with a sneeze at breakfast, and by evening he was hot and miserable and furious about it, wrapped in a sarong on Mama’s bed.
+
+Alin took charge. She made ginger tea the way Pak Hendra had told her, with palm sugar so he would drink it. She rubbed *minyak kayu putih* on his chest and the soles of his feet until the room smelled like a forest. She borrowed the thermometer from the apotek, shook it down carefully, and took his temperature morning and evening, writing each one on a sheet of paper with the time beside it, the way she had seen on the prescriptions.
+
+* * *
+
+Then she pinned a hand-washing chart on the wall next to Ci Hwa’s list: a bar of soap with a smiling face, and a row of boxes for everyone in the house to tick. Koko ticked his without being asked. Papa ticked his with a flourish. Ci Hwa read the chart, nodded once, and moved her list two inches to the left to make room.
+
+By the third day the fever was gone and Bun Bun was enjoying himself enormously. He sat on the front step in his sarong and announced to the street that he was Dokter Alin’s first patient, and he charged the neighbours’ children five sen each to look at his tongue.
+
+“You can’t charge them,” said Alin. “You’re the patient.”
+
+“That’s why I can charge,” said Bun Bun. “Patients are rare.”
+
+* * *
+
+In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses, Alin in the third row. Bun Bun, fully recovered, saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: *Where will you be next seventeenth, Ci? Wherever it is, wrap up warm.*
+
+Then as the main path, from “She wrote every delivery in the book, as Papa had said” to the end of scene 12.
 
 ## Act Three: The Departure
 
@@ -599,7 +715,7 @@ The book is built as branch and bottleneck, not a gauntlet: no choice is a mista
 | 1 | 2. The way to school | Bemo (main); becak via Jalan Jawa; walk with Yenny (written, see Act One branches) | 3. Santa Angela |
 | 2 | 4. The announcement | Stay quiet (main); blurt out a worry; slip up to the roof, where Cici follows her (written, see Act One branches) | 5. Lights out |
 | 3 | End of 8. Pasar Baru | The big split into Storylines A to E | Each storyline rejoins at 11, 16 and the epilogue |
-| 4 | 11. The moon | School hall (main); at home around the shop radio | 12 |
+| 4 | Start of 11. The moon | School hall (main); at home around the shop radio (written, see Act Two branches) | 12 |
 | 5 | 14. The Alun-alun | How she spends the money: airmail sheets, Bun Bun’s piggy bank or Mama (main does all three); only one of them | 15 |
 | 6 | 16. Stasiun Bandung | “Write first” (main); a joke about the canals; running beside the train | 17 |
 
@@ -641,6 +757,8 @@ Splits at branch point 3, when she hears children playing angklung and decides o
 7. **Ending.** Alin’s essay: *I want to be a music teacher, so that everyone learns that one note alone is not a song.*
 
 ### Storyline E: The apotek
+
+Act Two is written: see Act Two branches.
 
 Splits at branch point 3, when Alin stops outside the apotek next to Pasar Baru.
 

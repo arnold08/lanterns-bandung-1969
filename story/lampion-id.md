@@ -334,7 +334,14 @@ Belum pernah ada yang menyebutku seniman. Sepanjang jalan pulang, di boncengan s
 
 ### 11. Bulan
 
-Senin pagi, tanggal dua puluh satu Juli, Suster Fransiska mendorong sebuah radio di atas troli ke aula sekolah. Seluruh murid duduk di lantai, berbaris rapi dalam blus putih, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga.
+Senin pagi, tanggal dua puluh satu Juli, seluruh dunia menunggu seorang manusia menginjakkan kakinya di bulan. Di Bandung, kejadiannya sebentar sebelum jam sepuluh pagi, waktu aku seharusnya duduk di kelas.
+
+**◆ Pilihan 4: Di mana Alin mendengar pendaratan di bulan?**
+
+- **Di aula sekolah Santa Angela**
+- Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga
+
+Sebentar sebelum jam sepuluh, Suster Fransiska mendorong sebuah radio di atas troli ke aula sekolah. Seluruh murid duduk di lantai, berbaris rapi dalam blus putih, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga.
 
 Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Seseorang menerjemahkan. Lalu suara dari bulan itu terdengar, dan aula mendadak sunyi senyap. Bahkan Yenny, yang tidak pernah bisa diam lebih dari satu menit, menahan napas.
 
@@ -351,11 +358,6 @@ Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu 
 “Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti. Bun Bun kelihatan puas sekali, seakan urusan itu sudah beres dan tinggal menunggu pemerintah.
 
 Gambar aula itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu. Halaman pertama memang jarang tahu dirinya halaman pertama.
-
-**◆ Pilihan 4: Di mana Alin mendengar pendaratan di bulan?**
-
-- **Di aula sekolah Santa Angela (jalur utama)**
-- Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga
 
 ### 12. Celengan Bun Bun
 
@@ -394,6 +396,120 @@ Tiga puluh tujuh rupiah dan sebutir kancing.
 Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai ia mencicit seperti anak ayam.
 
 Akhirnya, uangnya cukup.
+
+## Cabang Hadiah
+
+Pilihan 4 sekarang ada di awal adegan 11. Pilihan di luar jalur utama menggantikan sisa adegannya. Alur E berpisah dari jalur utama di Pilihan 3 dan punya adegan-adegan Hadiah sendiri.
+
+### Pilihan 4: Di rumah waktu pendaratan di bulan
+
+*Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga*
+
+Pagi itu aku bangun dengan sakit perut. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi.
+
+Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa menaruh radio di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual *bajigur* yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga dengan baju tidur, sampai lupa pura-pura sakit.
+
+* * *
+
+Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya.
+
+Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya.
+
+* * *
+
+Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir. Tidak ada di antara kami yang membahasnya lagi.
+
+Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa. “Roket?” tanya Koko. “Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti.
+
+Malamnya, di halaman belakang buku sketsa Oma Lies, aku menggambar toko kami pagi itu: radio di atas meja, Bu Imas dan bayinya, caping tukang becak di tangannya, Papa yang mencondongkan badan untuk mendengar. Di bawahnya kutulis: *21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan. Semua orang ada, kecuali Cici.*
+
+Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu.
+
+Kembali ke *12. Celengan Bun Bun*.
+
+### Alur E: Apotek (Hadiah)
+
+*Apotek di sebelah pasar, tempat seorang apoteker dengan sabar menjelaskan resep kepada seorang nenek*
+
+Adegan 8 sama. Adegan 9 dan 10 menggantikan Sepeda Koko dan Oma Lies, yang muncul belakangan di alur ini.
+
+#### 9. Sumber Waras
+
+Di sebelah gerbang pasar ada Apotek Sumber Waras, toko sempit berpintu hijau dengan meja kayu yang bagian tengahnya sudah pudar, bekas ribuan siku yang bersandar di situ. Sudah seratus kali aku lewat di depannya. Hari ini aku berhenti.
+
+Di dalam, seorang nenek berkebaya pudar berdiri di depan meja, memegang kertas dari dokter. Ia ketakutan. Aku bisa melihatnya dari caranya memegang kertas itu dengan dua tangan. Di balik meja, seorang bapak kurus berambut kelabu dan berkacamata bundar menjelaskan resep itu pelan-pelan dalam bahasa Sunda, dua kali, tanpa sekali pun kelihatan tidak sabar. “Sebungkus pagi, sebungkus malam, sesudah makan. Jangan sebelumnya. Kalau lupa satu, jangan minum dua. Teruskan saja.” Ia menggambar matahari kecil dan bulan kecil di bungkusnya supaya nenek itu ingat.
+
+* * *
+
+Bahu nenek itu turun. Ia berterima kasih tiga kali, lalu keluar sambil memegangi bungkus-bungkus obatnya seperti memegang telur.
+
+Aku memandang rak-rak di belakang bapak itu: berderet-deret botol kaca cokelat berlabel bahasa Latin, timbangan kuningan yang jauh lebih kecil dan halus daripada timbangan Papa, lumpang marmer dengan alu yang berdiri di dalamnya seperti sendok di dalam mangkuk. Ada sesuatu dalam diriku yang menjadi tenang dan waspada, seperti waktu aku memegang sendok minyak ikan.
+
+“Neng?” tanya bapak itu. “Mau tebus resep?”
+
+“Bukan, Pak. Saya… Bapak perlu pembantu?”
+
+* * *
+
+Pak Hendra sudah menjadi apoteker di Sumber Waras sejak sebelum Jepang datang, dan katanya belum pernah ada pembantu yang datang sendiri untuk bertanya. Biasanya mereka harus diseret masuk oleh pamannya. Ia memang perlu orang sepulang sekolah untuk melipat bungkus obat dan mengantarkan obat ke orang-orang yang tidak bisa datang sendiri. Upahnya dua rupiah sekali antar, lebih kecil daripada upah dari Papa.
+
+“Buat permulaan,” kataku, dan ia tertawa.
+
+Malam itu aku mencari Papa lagi di gudang. Papa mendengarkan dengan kacamata baca terangkat ke dahi. “Hari Sabtu tetap buat Papa,” katanya akhirnya. “Setiap keping uang dicatat di buku. Dan cuci tangan dulu sebelum masuk toko lagi. Papa tidak mau berasnya bau obat.”
+
+“Aku selalu cuci tangan,” kataku.
+
+“Papa tahu,” kata Papa. “Makanya Papa bilang boleh.”
+
+#### 10. Puyer
+
+*Puyer*, kata Pak Hendra, adalah obat bubuk: tablet yang digerus halus di lumpang, ditimbang, dibagi-bagi, lalu dilipat ke dalam bungkus-bungkus kertas kecil, satu takaran di setiap bungkus. Anak kecil tidak bisa menelan tablet, dan orang tua sering lupa mana yang mana. Satu bungkus, satu kali minum. Gampang.
+
+Ternyata tidak gampang. Sore pertama aku melipat empat puluh bungkus, dan semuanya bocor. Tanpa berkata apa-apa, Pak Hendra menuang semuanya kembali ke lumpang dan menunjukkan caranya sekali lagi: sudut ke sudut, lipat bagian atas dua kali, selipkan ujung-ujungnya, tekan dengan kuku jempol. “Kertasnya harus menyimpan bubuk itu seperti sahabat yang baik menyimpan rahasia,” katanya. Hari Jumat aku sudah bisa melipat sambil setengah memejamkan mata, dan tidak ada sebutir pun yang lolos.
+
+* * *
+
+Ia mengajariku membaca label. *Aqua destillata* ternyata cuma air. *Acidum acetylsalicylicum* adalah aspirin yang diminum Mama kalau sakit kepala. Ada botol-botol berlabel merah yang tinggal di rak paling atas, dan botol-botol itu tidak boleh kusentuh sama sekali.
+
+“Dan jangan pernah,” kata Pak Hendra, mengetuk meja sekali untuk setiap kata, “sekali-kali menebak takaran. Kalau tidak yakin, tanya. Kalau saya tidak ada, tunggu. Obat yang ditebak-tebak bukan obat. Itu untung-untungan.”
+
+* * *
+
+Hari ketiga ia melihatku pulang dari mengantar obat dan langsung ke bak cuci di belakang untuk menggosok tangan sebelum menyentuh meja. Ia tidak berkata apa-apa. Tapi sore berikutnya ada handuk bersih di gantungan, dengan label kertas yang disematkan, ditulis dengan huruf kapitalnya yang kecil dan rapi: ALIN.
+
+Itu barang pertama yang diberi label namaku, selain buku sekolah.
+
+#### 11. Bulan
+
+Sama dengan jalur utama, termasuk Pilihan 4 (aula sekolah atau di rumah), sampai “Tidak ada yang benar-benar pergi untuk selamanya.” Sisa adegannya menjadi:
+
+Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang laki-laki berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja.
+
+Waktu siarannya selesai, ia berdeham. “Bayangkan lemari obat di roket itu,” katanya. “Setiap takaran dihitung dua kali.”
+
+Malamnya, di buku catatan kecil tempat aku menulis nama-nama obat dan kegunaannya, aku menulis: *21 Juli 1969. Ci, hari ini ada orang berjalan di bulan, dan aku melipat enam puluh puyer tanpa ada yang bocor satu pun.*
+
+#### 12. Dokter Alin
+
+Awal Agustus Bun Bun masuk angin. Mula-mula bersin sekali waktu sarapan, dan menjelang malam badannya sudah panas, ia merana dan marah-marah, terbungkus sarung di ranjang Mama.
+
+Aku yang mengambil alih. Kubuatkan teh jahe seperti yang diajarkan Pak Hendra, pakai gula aren supaya mau diminum. Kuolesi dada dan telapak kakinya dengan *minyak kayu putih* sampai kamar itu wangi seperti hutan. Aku meminjam termometer dari apotek, mengibaskannya hati-hati, dan mengukur suhunya pagi dan malam, lalu menuliskan setiap angka di selembar kertas dengan jamnya di sebelahnya, seperti yang kulihat di resep-resep.
+
+* * *
+
+Lalu aku menempelkan tabel cuci tangan di dinding, di sebelah daftar Ci Hwa: gambar sabun batangan yang tersenyum, dan sederet kotak untuk dicentang oleh semua orang di rumah. Koko mencentang kotaknya tanpa disuruh. Papa mencentang kotaknya dengan gaya. Ci Hwa membaca tabel itu, mengangguk sekali, lalu menggeser daftarnya lima senti ke kiri supaya ada tempat.
+
+Hari ketiga demamnya hilang, dan Bun Bun menikmati semuanya bukan main. Ia duduk di tangga depan dengan sarungnya dan mengumumkan ke seluruh jalan bahwa ia pasien pertama Dokter Alin, lalu menarik bayaran lima sen dari anak-anak tetangga yang mau melihat lidahnya.
+
+“Kamu nggak boleh minta bayaran,” kataku. “Kamu kan pasiennya.”
+
+“Justru karena itu,” kata Bun Bun. “Pasien itu langka.”
+
+* * *
+
+Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih, dan aku di barisan ketiga. Bun Bun, yang sudah sembuh benar, menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil. Malamnya, di buku catatan obatku, aku menulis: *Di mana Cici tujuh belasan tahun depan? Di mana pun itu, jangan lupa pakai baju hangat.*
+
+Lalu sama dengan jalur utama, dari “Kucatat setiap antaran di buku, seperti pesan Papa” sampai akhir adegan 12.
 
 ## Panah
 
