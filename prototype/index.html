@@ -77,6 +77,7 @@ h2{font-size:20px;line-height:1.25;margin:0}
 .pin i{width:2px;height:var(--h,40px);background:var(--cream);box-shadow:0 0 4px rgba(0,0,0,.5)}
 .pin i::after{content:"";display:block;width:10px;height:10px;border-radius:50%;background:var(--gold);border:2px solid var(--cream);margin:calc(var(--h,40px) - 4px) 0 0 -4px}
 .pin.l{transform:translate(-16px,-100%);align-items:flex-start}.pin.l i{margin-left:15px}
+.pin{pointer-events:none}.pin span{pointer-events:auto}
 .pin:hover span{background:#fff}
 .pin.pulse span{animation:pulse 1.8s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 6px rgba(242,193,78,.6)}}
@@ -158,7 +159,7 @@ const HAVE=new Set(['roof','bemo','becak','walk','congrats','loud']);
 function pickBg(){const m=PICK[S.s],id=m&&(S.pid||{})[BP[S.s]],k=id&&m[id];if(!k||!HAVE.has(k))return null;const c=P(S.s).findIndex(p=>p.opts);return S.echo||S.p>c?k:null}
 let fadeFrom=null;
 // Where each scene-2 pin points, as a share of the picture's width and height.
-const PINS={bemo:[31,52,3.8,''],becak:[8,50,6,'l'],walk:[70,53,3.3,'']};
+const PINS={bemo:[31,52,3.8,''],becak:[8,50,9.5,'l'],walk:[70,53,3.3,'']};
 const KEY='lanterns-proto-v2';
 // Each scene opens on its picture alone; the pin question's narration gets its own page before the pins.
 for(const L in STORY)for(const sc of STORY[L].scenes){const i=sc.pages.findIndex(p=>p.kind==='pins');if(i>=0)sc.pages.splice(i,0,{kind:'text',paras:[sc.pages[i].text]});sc.pages.unshift({kind:'cover'});for(const k in sc.alt||{})sc.alt[k].unshift({kind:'cover'})}
@@ -179,7 +180,21 @@ function nav(nextLabel,canBack){return `<div class="row"><button class="back" id
 function meta(sc){return `<div class="meta"><span>${esc(sc.eyebrow)}</span><span>${S.p+1} / ${P(S.s).length}</span></div>`}
 // A scene's pages as played. The storyline picked at branch point 3 can give a scene its own pages ("alt"),
 // and an off-path pick with a branch replaces the rest of its scene with the branch (or the branch's version for that storyline).
-function P(s){const sc=D().scenes[s],st=(S.pid||{}).bp3,base=(sc.alt&&sc.alt[st])||sc.pages,bp=BP[s],id=bp&&(S.pid||{})[bp],B=bp&&BRANCHES[S.lang][bp],br=id&&B&&B[id];if(!br)return base;const c=base.findIndex(p=>p.opts);return base.slice(0,c+1).concat(((br.alt&&br.alt[st])||br.pages).map(paras=>({kind:'text',paras,br:id})))}
+// Long pages are split here, at paragraph breaks, so the text card stays at about the lower 45% of a phone screen and the faces in the picture stay visible. The story files keep their paragraphs as written.
+const PAGE_BUDGET=360,PARA_COST=40,_split=new Map();
+function cost(p){return p.length+PARA_COST}
+function splitPage(pg){if(pg.kind!=='text'||!pg.paras)return [pg];const c=pg.paras.map(cost),tot=c.reduce((a,b)=>a+b,0);if(tot<=PAGE_BUDGET*1.1&&!(pg.paras.length===1&&pg.paras[0].length>LONG_PARA))return [pg];
+  const k=Math.min(pg.paras.length,Math.ceil(tot/PAGE_BUDGET)),target=tot/k,out=[];let cur=[],acc=0,done=0;
+  pg.paras.forEach((p,i)=>{const left=pg.paras.length-i;if(cur.length&&out.length<k-1&&(acc+c[i]/2>target||left<=k-1-out.length)){out.push(cur);done+=acc;cur=[];acc=0}cur.push(p);acc+=c[i]});out.push(cur);
+  return out.flatMap(paras=>paras.length===1&&paras[0].length>LONG_PARA?splitPara(paras[0]).map(p=>[p]):[paras]).map(paras=>Object.assign({},pg,{paras}))}
+// A single paragraph that is still too long is split between sentences, never inside a quotation.
+const LONG_PARA=420;
+function splitPara(t){const cuts=[];const re=/[.!?…][”’"')]*\s+(?=[“"‘'(A-Z0-9À-Ý])/g;let m;while((m=re.exec(t))){const at=m.index+m[0].length,pre=t.slice(0,at);const open=(pre.match(/“/g)||[]).length-(pre.match(/”/g)||[]).length,straight=(pre.match(/"/g)||[]).length%2;if(!open&&!straight)cuts.push(at)}
+  const k=Math.ceil(t.length/PAGE_BUDGET);if(k<2||!cuts.length)return [t];const out=[];let from=0;
+  for(let i=1;i<k;i++){const goal=t.length*i/k;let best=null;for(const c of cuts)if(c>from+120&&t.length-c>120&&(best===null||Math.abs(c-goal)<Math.abs(best-goal)))best=c;if(best===null)break;out.push(t.slice(from,best).trim());from=best}
+  out.push(t.slice(from).trim());return out}
+function P(s){const base=P0(s),key=S.lang+'|'+s+'|'+JSON.stringify(S.pid||{});const hit=_split.get(key);if(hit&&hit.base===base)return hit.pages;const pages=base.flatMap(splitPage);_split.set(key,{base,pages});return pages}
+function P0(s){const sc=D().scenes[s],st=(S.pid||{}).bp3,base=(sc.alt&&sc.alt[st])||sc.pages,bp=BP[s],id=bp&&(S.pid||{})[bp],B=bp&&BRANCHES[S.lang][bp],br=id&&B&&B[id];if(!br)return base;const c=base.findIndex(p=>p.opts);return base.slice(0,c+1).concat(((br.alt&&br.alt[st])||br.pages).map(paras=>({kind:'text',paras,br:id})))}
 // A branch can change one line later on, such as Cici's first whisper in scene 5.
 function swap(t){const B=BRANCHES[S.lang];for(const bp in B){const b=B[bp][(S.pid||{})[bp]];if(b&&b.swap&&b.swap[0]===t)return b.swap[1]}return t}
 
