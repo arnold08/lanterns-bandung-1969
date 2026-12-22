@@ -417,6 +417,8 @@ inside a narrow old apotek next to a market in Bandung, 1969, a wooden counter w
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/e87678ac-78f2-4f5f-80c0-55b2d3c9f775/0_1.png`
 
+**Done:** Arnold’s apotek picture is in the game for Storyline E, scene 9 (`img/e9-apotek.jpg`; full copy in the project files as `references/e9-apotek.jpg`), zoomed from the left (`liftL`) so the three faces clear the text card.
+
 **Storyline E, scene 10, Puyer.** Alin folding powder packets at the counter, Pak Hendra watching; the towel labelled ALIN on its hook.
 
 ```

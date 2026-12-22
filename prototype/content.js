@@ -700,8 +700,8 @@ window.STORY = {
      "E": {
       "eyebrow": "Scene 9 of 17 · Sumber Waras",
       "title": "Scene 9: Sumber Waras",
-      "slot": "Scene 9: Sumber Waras",
-      "bg": "street"
+      "slot": null,
+      "bg": "e9"
      }
     }
    },
@@ -2543,8 +2543,8 @@ window.STORY = {
      "E": {
       "eyebrow": "Adegan 9 dari 17 · Sumber Waras",
       "title": "Adegan 9: Sumber Waras",
-      "slot": "Adegan 9: Sumber Waras",
-      "bg": "street"
+      "slot": null,
+      "bg": "e9"
      }
     }
    },
