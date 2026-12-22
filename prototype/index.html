@@ -77,6 +77,7 @@ h2{font-size:20px;line-height:1.25;margin:0}
 .pin i{width:2px;height:var(--h,40px);background:var(--cream);box-shadow:0 0 4px rgba(0,0,0,.5)}
 .pin i::after{content:"";display:block;width:10px;height:10px;border-radius:50%;background:var(--gold);border:2px solid var(--cream);margin:calc(var(--h,40px) - 4px) 0 0 -4px}
 .pin.l{transform:translate(-16px,-100%);align-items:flex-start}.pin.l i{margin-left:15px}
+.pin.r{transform:translate(calc(-100% + 16px),-100%);align-items:flex-end}.pin.r i{margin-right:15px}
 .pin{pointer-events:none}.pin span{pointer-events:auto}
 .pin:hover span{background:#fff}
 .pin.pulse span{animation:pulse 1.8s infinite}
@@ -159,7 +160,7 @@ const HAVE=new Set(['roof','bemo','becak','walk','congrats','loud']);
 function pickBg(){const m=PICK[S.s],id=m&&(S.pid||{})[BP[S.s]],k=id&&m[id];if(!k||!HAVE.has(k))return null;const c=P(S.s).findIndex(p=>p.opts);return S.echo||S.p>c?k:null}
 let fadeFrom=null;
 // Where each scene-2 pin points, as a share of the picture's width and height.
-const PINS={bemo:[31,52,3.8,''],becak:[8,50,9.5,'l'],walk:[70,53,3.3,'']};
+const PINS={bemo:[31,52,3.8,''],becak:[8,50,9.5,'l'],walk:[82,58,13,'r']};
 const KEY='lanterns-proto-v2';
 // Each scene opens on its picture alone; the pin question's narration gets its own page before the pins.
 for(const L in STORY)for(const sc of STORY[L].scenes){const i=sc.pages.findIndex(p=>p.kind==='pins');if(i>=0)sc.pages.splice(i,0,{kind:'text',paras:[sc.pages[i].text]});sc.pages.unshift({kind:'cover'});for(const k in sc.alt||{})sc.alt[k].unshift({kind:'cover'})}

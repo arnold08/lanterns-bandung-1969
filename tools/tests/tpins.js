@@ -7,5 +7,5 @@ for(let i=0;i<12;i++){if(await pg.$('[data-o="bemo"]'))break;await pg.click('#ne
 const rs=await pg.$$eval('.pin span',a=>a.map(e=>{const r=e.getBoundingClientRect();return [r.left,r.top,r.right,r.bottom]}));
 let ov=false;for(let i=0;i<rs.length;i++)for(let j=i+1;j<rs.length;j++){const a=rs[i],c=rs[j];if(a[0]<c[2]&&c[0]<a[2]&&a[1]<c[3]&&c[1]<a[3])ov=true}
 let clickable=true;for(const o of ['becak','bemo','walk']){try{await pg.click(`[data-o="${o}"] span`,{trial:true,timeout:1500})}catch(e){clickable=false;console.log(o,e.message.split("\n").filter(l=>/intercept/.test(l))[0])}}
-console.log(w,lang,'overlap',ov,'all clickable',clickable);if(w===390&&lang==='en')await pg.screenshot({path:'/tmp/pins.png'});await pg.close()}
+console.log(w,lang,'overlap',ov,'all clickable',clickable);await pg.screenshot({path:`/tmp/pins-${w}-${lang}.png`});await pg.close()}
 await b.close()})();
