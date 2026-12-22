@@ -359,7 +359,7 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                  'Behind the counter a thin man with grey hair and round spectacles was explaining it to her slowly, in Sundanese, twice over, without once looking impatient. “One packet in the '
                  'morning and one at night, after you eat. Not before. If you forget one, don’t take two. Just carry on.” He drew a little sun and a little moon on the packets so she would '
                  'remember.'],
-                ['The old woman’s shoulders came down. She thanked him three times and went out holding the packets as if they were eggs.',
+                ['The old woman’s shoulders came down. “*Hatur nuhun*, Meneer,” she said, and then twice more. “Pak,” he said gently, as if he had said it a hundred times before. “Just Pak.” She went out holding the packets as if they were eggs. Alin kept the word.',
                  'Alin looked past him at the shelves: rows and rows of brown glass bottles with Latin labels, a brass scale far smaller and finer than Papa’s, a marble mortar with the pestle '
                  'standing in it like a spoon in a bowl. Something in her went still and attentive, the way it did when she held the fish-oil spoon.',
                  '“Neng?” the man said. “A prescription?”',
@@ -617,7 +617,7 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                  'balik meja, seorang bapak kurus berambut kelabu dan berkacamata bundar menjelaskan resep itu pelan-pelan dalam bahasa Sunda, dua kali, tanpa sekali pun kelihatan tidak sabar. '
                  '“Sebungkus pagi, sebungkus malam, sesudah makan. Jangan sebelumnya. Kalau lupa satu, jangan minum dua. Teruskan saja.” Ia menggambar matahari kecil dan bulan kecil di bungkusnya '
                  'supaya nenek itu ingat.'],
-                ['Bahu nenek itu turun. Ia berterima kasih tiga kali, lalu keluar sambil memegangi bungkus-bungkus obatnya seperti memegang telur.',
+                ['Bahu nenek itu turun. “*Hatur nuhun*, Meneer,” katanya, lalu sekali lagi, dan sekali lagi. “Pak,” kata bapak itu pelan, seperti sudah seratus kali mengatakannya. “Pak saja.” Nenek itu keluar sambil memegangi bungkus-bungkus obatnya seperti memegang telur. Kata itu kusimpan.',
                  'Aku memandang rak-rak di belakang bapak itu: berderet-deret botol kaca cokelat berlabel bahasa Latin, timbangan kuningan yang jauh lebih kecil dan halus daripada timbangan Papa, '
                  'lumpang marmer dengan alu yang berdiri di dalamnya seperti sendok di dalam mangkuk. Ada sesuatu dalam diriku yang menjadi tenang dan waspada, seperti waktu aku memegang sendok '
                  'minyak ikan.',

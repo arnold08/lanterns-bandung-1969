@@ -65,5 +65,15 @@ window.PEOPLE = {
   en: {name: "Pak Hendra", who: "The pharmacist at Sumber Waras, by the market.", aka: [],
        voice: "He learned at Rathkamp when he was hardly older than Koko, and he has folded medicine at Sumber Waras since before the Japanese came. He never guesses a dose. Not ever."},
   id: {name: "Pak Hendra", who: "Apoteker di Sumber Waras, dekat pasar.", aka: [],
-       voice: "Ia belajar di Rathkamp waktu umurnya tidak jauh dari Koko, dan sudah melipat obat di Sumber Waras sejak sebelum Jepang datang. Ia tidak pernah menebak takaran. Tidak pernah."}}
+       voice: "Ia belajar di Rathkamp waktu umurnya tidak jauh dari Koko, dan sudah melipat obat di Sumber Waras sejak sebelum Jepang datang. Ia tidak pernah menebak takaran. Tidak pernah."}},
+ ujang: {
+  en: {name: "Mang Ujang", who: "The spice seller at Pasar Baru.", aka: [],
+       voice: "He has sold Papa cloves and pepper since before I was born. He sits among his sacks like a king and holds up a clove as if it were a jewel."},
+  id: {name: "Mang Ujang", who: "Penjual rempah di Pasar Baru.", aka: [],
+       voice: "Ia sudah menjual cengkih dan lada kepada Papa sejak sebelum aku lahir. Ia duduk di antara karung-karungnya seperti raja, dan mengangkat sebutir cengkih seperti permata."}},
+ lies: {
+  en: {name: "Oma Lies", who: "A loyal customer in Dago, nearly eighty.", aka: [],
+       voice: "Half-Dutch and half-Javanese, she stayed when most of the Dutch went home, because Bandung is home. Only she calls Cici Meitje, and me Lientje."},
+  id: {name: "Oma Lies", who: "Langganan setia di Dago, hampir delapan puluh tahun.", aka: [],
+       voice: "Separuh Belanda, separuh Jawa, ia tetap tinggal waktu kebanyakan orang Belanda pulang, karena Bandung adalah rumahnya. Hanya ia yang memanggil Cici Meitje, dan aku Lientje."}}
 };

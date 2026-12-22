@@ -729,7 +729,7 @@ Nearly eighty, half-Dutch and half-Javanese, a widow who stayed in Bandung when 
 portrait of an Indo-European woman of nearly eighty in Bandung, 1969, of mixed Dutch and Javanese descent, light olive skin, fine soft wrinkles, kind shrewd dark eyes, a warm amused smile, silver-white hair pinned up in a soft bun, small pearl earrings, a pale cotton day dress with a small floral print and a lace collar, a cardigan over her shoulders, holding a cup of sweet tea on a shady front veranda with cane chairs, blue and pink hydrangeas around her, head and shoulders, soft late-morning light, vibrant colour photograph, clean and sharp, 1969, sunlit, saturated Kodachrome colours, warm skin tones, rich reds and greens, very fine grain, warm nostalgic mood, candid photograph --ar 4:5 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, watermark, modern clothing, borders, frame, black bars
 ```
 
-**Chosen:** [Oma Lies](https://cdn.midjourney.com/d61a5f4a-1521-4be5-b095-a7fb618200b1/0_0.png).
+**Chosen:** [Oma Lies](https://cdn.midjourney.com/d61a5f4a-1521-4be5-b095-a7fb618200b1/0_0.png). Her notebook card in the game (`img/p-lies.jpg`) is cropped from the matching portrait in the project uploads (white hair, pearl earrings, floral blouse, cardigan).
 
 ## Other recurring faces
 

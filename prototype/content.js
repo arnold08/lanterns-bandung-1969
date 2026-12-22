@@ -640,14 +640,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "The old woman’s shoulders came down. She thanked him three times and went out holding the packets as if they were eggs.",
-        "Alin looked past him at the shelves: rows and rows of brown glass bottles with Latin labels, a brass scale far smaller and finer than Papa’s, a marble mortar with the pestle standing in it like a spoon in a bowl. Something in her went still and attentive, the way it did when she held the fish-oil spoon."
+        "The old woman’s shoulders came down. “Hatur nuhun, Meneer,” she said, and then twice more. “Pak,” he said gently, as if he had said it a hundred times before. “Just Pak.” She went out holding the packets as if they were eggs. Alin kept the word."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "“Neng?” the man said. “A prescription?”",
+        "Alin looked past him at the shelves: rows and rows of brown glass bottles with Latin labels, a brass scale far smaller and finer than Papa’s, a marble mortar with the pestle standing in it like a spoon in a bowl. Something in her went still and attentive, the way it did when she held the fish-oil spoon.",
+        "“Neng?” the man said. “A prescription?”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
         "“No, Pak. I… do you need a helper?”"
        ]
       },
@@ -2470,7 +2475,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Bahu nenek itu turun. Ia berterima kasih tiga kali, lalu keluar sambil memegangi bungkus-bungkus obatnya seperti memegang telur."
+        "Bahu nenek itu turun. “Hatur nuhun, Meneer,” katanya, lalu sekali lagi, dan sekali lagi. “Pak,” kata bapak itu pelan, seperti sudah seratus kali mengatakannya. “Pak saja.” Nenek itu keluar sambil memegangi bungkus-bungkus obatnya seperti memegang telur. Kata itu kusimpan."
        ]
       },
       {

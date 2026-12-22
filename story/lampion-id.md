@@ -679,7 +679,7 @@ Di dalam, seorang nenek berkebaya pudar berdiri di depan meja, memegang kertas d
 
 * * *
 
-Bahu nenek itu turun. Ia berterima kasih tiga kali, lalu keluar sambil memegangi bungkus-bungkus obatnya seperti memegang telur.
+Bahu nenek itu turun. “*Hatur nuhun*, Meneer,” katanya, lalu sekali lagi, dan sekali lagi. “Pak,” kata bapak itu pelan, seperti sudah seratus kali mengatakannya. “Pak saja.” Nenek itu keluar sambil memegangi bungkus-bungkus obatnya seperti memegang telur. Kata itu kusimpan.
 
 Aku memandang rak-rak di belakang bapak itu: berderet-deret botol kaca cokelat berlabel bahasa Latin, timbangan kuningan yang jauh lebih kecil dan halus daripada timbangan Papa, lumpang marmer dengan alu yang berdiri di dalamnya seperti sendok di dalam mangkuk. Ada sesuatu dalam diriku yang menjadi tenang dan waspada, seperti waktu aku memegang sendok minyak ikan.
 
