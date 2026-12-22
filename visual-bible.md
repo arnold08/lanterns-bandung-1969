@@ -274,6 +274,8 @@ Round 2, upload: the round 1 result, Koko, Ci Hwa, Bun Bun.
 
 > Edit the first image only and keep everything exactly as it is except three faces: the lean young man is image 2 (Koko, 18, quiet, listening), the laughing girl is image 3 (Ci Hwa, the middle sister, pale yellow blouse), the small boy is image 4 (Bun Bun, the youngest, cheering). Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
 
+**Done:** the classroom with Yenny and Suster Fransiska matching their portraits is in the game (saved as `references/scene3-gemini.jpg`).
+
 **2. Scene 3, Santa Angela.** Upload: base https://cdn.midjourney.com/22499a50-dcb2-4c5a-af0b-68064387633a/0_0.png, Yenny, Suster Fransiska.
 
 > Edit the first image only. Keep the classroom, the green shutters, the blackboard, the desks, the open exercise book and pen in the foreground, and the light exactly as they are. Change only two people: the girl smiling back over her shoulder from the next desk is image 2 (Yenny, 14, Chinese-Indonesian, two loose plaits tied with white ribbon bows, white short-sleeved school blouse, quick confident smile). The nun sitting by the blackboard is image 3 (Suster Fransiska, white tropical habit, round wire-rimmed glasses). Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
