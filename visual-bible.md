@@ -577,6 +577,14 @@ behind the counter of an old Dutch-style bakery in Bandung, 1969, late afternoon
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/1878f683-8871-4f27-9ab2-a792410c1062/0_1.png`
 
+**In for now:** Arnold’s behind-the-counter picture is in the game for Storyline C, scene 10 (`img/c10-counter.jpg`; full copy in the project files as `references/c10-counter.jpg`). Bu Wati’s build is close to her portrait; Alin looks a couple of years too old and stern, where the text has her nervous while Bu Wati reads her little book in silence.
+
+Gemini pass: upload `references/c10-counter.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Bu Wati’s Gemini portrait (the project files’ `references/bu-wati-gemini.jpg`), and write:
+
+```
+Edit the first image only. Make the girl in the apron look like the girl in the second image, aged thirteen, with shoulder-length black hair, her hands still on the counter, glancing sideways at the woman with a nervous, hopeful look, as if waiting to hear what she thinks. Make the woman reading the little notebook look like the woman in the third image: stout and full-faced, hair in a tight bun with a pencil behind her ear, reading calmly with no expression at all. Keep everything else the same: the stacks of cake boxes, the ice cream glasses, the students sharing a sundae, the Dutch ladies at the back, the light and the camera angle.
+```
+
 **Storyline C, scene 11, four o’clock.** The moon landing on the bakery radio; nobody touches their ice cream.
 
 ```

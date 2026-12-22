@@ -934,8 +934,8 @@ window.STORY = {
      "C": {
       "eyebrow": "Scene 10 of 17 · Behind the counter",
       "title": "Scene 10: Behind the counter",
-      "slot": "Scene 10: Behind the counter",
-      "bg": "title"
+      "slot": null,
+      "bg": "c10"
      },
      "D": {
       "eyebrow": "Scene 10 of 17 · One note",
@@ -2818,8 +2818,8 @@ window.STORY = {
      "C": {
       "eyebrow": "Adegan 10 dari 17 · Di Balik Meja",
       "title": "Adegan 10: Di Balik Meja",
-      "slot": "Adegan 10: Di Balik Meja",
-      "bg": "title"
+      "slot": null,
+      "bg": "c10"
      },
      "D": {
       "eyebrow": "Adegan 10 dari 17 · Satu Nada",
