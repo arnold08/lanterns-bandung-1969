@@ -2028,7 +2028,7 @@ window.EPILOGUE = {
     "B": "I still think about the family portraits in that studio window. A photograph doesn’t keep people still. It just helps you remember how they stood together.",
     "C": "Selling kue with my friends taught me sums Papa’s scale never did. It also taught me I’m braver with a tray in my hands than without one.",
     "D": "When I hear angklung, I still stop walking. One bamboo on its own sounds thin. Only together do they make a song. Our family is like that too.",
-    "E": "I still go into the apotek by the market just to watch. Somebody has to explain things patiently to people who are frightened. I think I’d like that somebody to be me."
+    "E": "I still go into the apotek by the market just to watch. Somebody has to explain things patiently to people who are frightened. I think I’d like that somebody to be me. Yenny is still set on being a doctor, and she keeps saying that when she opens her hospital here in Bandung, I’ll run the apotek. Sometimes I wonder if we really will. I hope so."
    },
    "bp4": {
     "title": "Where Alin heard the moon landing",
@@ -2072,7 +2072,7 @@ window.EPILOGUE = {
     "B": "Aku masih teringat potret-potret keluarga di etalase studio foto itu. Foto tidak bisa membuat orang tetap diam di tempatnya. Foto hanya membantu kita ingat bagaimana mereka dulu berdiri bersama.",
     "C": "Berjualan kue bersama teman-teman mengajariku berhitung, lebih dari timbangan Papa. Aku juga jadi tahu, aku lebih berani kalau tanganku memegang nampan.",
     "D": "Kalau mendengar angklung, aku masih suka berhenti berjalan. Satu bambu saja bunyinya tipis. Baru kalau dimainkan bersama, jadilah lagu. Keluarga kita juga begitu.",
-    "E": "Aku masih suka mampir ke apotek di sebelah pasar, hanya untuk melihat. Harus ada orang yang dengan sabar menjelaskan kepada mereka yang sedang takut. Kurasa aku ingin jadi orang itu."
+    "E": "Aku masih suka mampir ke apotek di sebelah pasar, hanya untuk melihat. Harus ada orang yang dengan sabar menjelaskan kepada mereka yang sedang takut. Kurasa aku ingin jadi orang itu. Yenny masih bertekad jadi dokter, dan katanya kalau nanti dia membuka rumah sakit di Bandung sini, akulah yang mengurus apoteknya. Kadang aku bertanya-tanya, apa itu benar-benar akan terjadi. Mudah-mudahan."
    },
    "bp4": {
     "title": "Di mana aku mendengar pendaratan di bulan",

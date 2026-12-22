@@ -649,7 +649,7 @@ That night, Alin sat at the table above the shop and wrote back. She had promise
 - Photo studio (Storyline B): *I still think about the family portraits in that studio window. A photograph doesn’t keep people still. It just helps you remember how they stood together.*
 - Kue seller (Storyline C): *Selling kue with my friends taught me sums Papa’s scale never did. It also taught me I’m braver with a tray in my hands than without one.*
 - Angklung (Storyline D): *When I hear angklung, I still stop walking. One bamboo on its own sounds thin. Only together do they make a song. Our family is like that too.*
-- Apotek (Storyline E): *I still go into the apotek by the market just to watch. Somebody has to explain things patiently to people who are frightened. I think I’d like that somebody to be me.*
+- Apotek (Storyline E): *I still go into the apotek by the market just to watch. Somebody has to explain things patiently to people who are frightened. I think I’d like that somebody to be me. Yenny is still set on being a doctor, and she keeps saying that when she opens her hospital here in Bandung, I’ll run the apotek. Sometimes I wonder if we really will. I hope so.*
 
 *Choice 4: Where Alin heard the moon landing*
 
