@@ -1130,14 +1130,16 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "At four o’clock Alin was behind the counter at Rasa when the radio on the shelf played it all again: the crackle, the long silence, the voice. The two Dutch ladies put down their forks. The students stopped arguing. Nobody touched their ice cream. It melted slowly in the tall glasses, and nobody minded."
-       ]
+       ],
+       "bg": "c11"
       },
       {
        "kind": "text",
        "paras": [
         "When it was over, Bu Wati took the scoop and filled a little dish for everyone in the room, the bakers too. “For the moon,” she said. “On the house. Don’t get used to it.”",
         "That evening, in the little book under the counter, Alin wrote: 21 Juli 1969. Ci, today a man walked on the moon, and we gave away thirty-one scoops of ice cream. I counted."
-       ]
+       ],
+       "bg": "c11"
       }
      ],
      "D": [
@@ -3030,14 +3032,16 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Jam empat sore aku sedang di balik meja Rasa ketika radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Dua nyonya Belanda meletakkan garpu mereka. Para mahasiswa berhenti berdebat. Tak ada yang menyentuh es krimnya. Es krim itu meleleh pelan-pelan di gelas-gelas tinggi, dan tak ada yang keberatan."
-       ]
+       ],
+       "bg": "c11"
       },
       {
        "kind": "text",
        "paras": [
         "Sesudah selesai, Bu Wati mengambil sendok es krim dan mengisi sepiring kecil untuk setiap orang di ruangan itu, para pembuat roti juga. “Untuk bulan,” katanya. “Gratis. Jangan jadi kebiasaan.”",
         "Malam itu, di buku kecil di bawah meja, kutulis: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membagikan tiga puluh satu sendok es krim. Aku menghitungnya."
-       ]
+       ],
+       "bg": "c11"
       }
      ],
      "D": [
@@ -4038,6 +4042,10 @@ window.BRANCHES = {
      "B": [
       6,
       "b11"
+     ],
+     "C": [
+      5,
+      "c11"
      ]
     }
    }
@@ -4259,6 +4267,10 @@ window.BRANCHES = {
      "B": [
       6,
       "b11"
+     ],
+     "C": [
+      5,
+      "c11"
      ]
     }
    }

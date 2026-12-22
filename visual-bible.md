@@ -593,6 +593,14 @@ inside an old Dutch-style bakery in Bandung, 1969, late afternoon, golden light 
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/1878f683-8871-4f27-9ab2-a792410c1062/0_1.png`
 
+**In for now:** Arnold’s Rasa four o’clock picture is in the game from the “At four o’clock” page of Storyline C, scene 11, school or home (`img/c11-four.jpg`; full copy in the project files as `references/c11-four-oclock.jpg`). To fix in Gemini: the colours are grey and grainy next to the other pictures; Alin and Bu Wati look off to the right instead of at the radio on the shelf at the left; Alin looks a little too old; and Bu Wati should match her Gemini portrait.
+
+Gemini pass: upload `references/c11-four-oclock.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Bu Wati’s Gemini portrait (the project files’ `references/bu-wati-gemini.jpg`), and write:
+
+```
+Edit the first image only. Make the girl in the apron look like the girl in the second image, aged thirteen, with shoulder-length black hair, holding the ice cream scoop still and turned to look at the old radio on the shelf at the left. Make the woman beside her look like the woman in the third image: stout and full-faced, hair in a tight bun with a pencil behind her ear, also turned towards the radio, listening. Everyone in the room has stopped what they are doing to listen to the radio. Give the whole picture warm, rich 1969 Kodachrome colour, with clean, sharp detail and only very fine grain, golden afternoon light through the tall windows. Keep everything else the same: the marble counter, the tall glasses of melting ice cream, the customers and the baker, the layout and the camera angle.
+```
+
 **Storyline C, scene 12, Bu Bos.** Alin running the shop counter alone; Koko, relieved, already back at the radio; Bun Bun saluting her.
 
 ```
