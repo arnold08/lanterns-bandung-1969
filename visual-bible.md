@@ -583,11 +583,15 @@ For scenes 6 and 13: a white streamlined building with horizontal bands of windo
 
 | Location | Storyline | How it looked in 1969 | Watch out |
 | --- | --- | --- | --- |
-| A photo studio on Braga | B | A window of wedding and family portraits, a painted backdrop inside, a darkroom with a red lamp | Invented studio |
+| Toko Potret Seni Abadi, Jalan Merdeka | B | A white two-storey corner building with rows of shuttered upper windows, “TOKO POTRET SENI ABADI” painted large across the upper wall, a tall vertical “SENI ABADI” sign at the corner, display windows of wedding and family portraits at street level; inside, a painted backdrop and a darkroom with a red lamp | Real studio (Arnold’s photo below); it ran until 1 April 2024. The photographer in the story is invented |
 | The school bazaar | C | Trestle tables in the Santa Angela courtyard, tins of kue, paper bunting | Invented event |
 | Saung Angklung Udjo, Padasuka | D | A family’s yard swept clean, a bamboo shelter (*saung*) at one end, racks of angklung drying in the sun, curls of bamboo shavings, children cross-legged on mats, rice fields along the lane | **Real place, changed:** founded in 1966; today’s amphitheatre and shops came later, so in 1969 keep it a simple family yard |
 | A *wayang golek* night | D, 12 | A stage of planks and banana trunks under a string of bare bulbs, the *dalang* cross-legged behind it, a gamelan behind him, carved wooden rod puppets with painted faces (Cepot: red face, wide grin), neighbours on mats | Keep it a street or kampung show, not a theatre |
 | An apotek near Pasar Baru | E | A wooden counter, rows of brown glass bottles with Latin labels, a mortar and pestle, paper medicine packets | Invented |
+
+**Toko Potret Seni Abadi, Jalan Merdeka** (Arnold’s colour photo, about the story’s time, no source). For Storyline B: a white two-storey corner building, the name painted in big letters across the upper wall above a red banner, a tall vertical sign on the corner, display windows at street level, a cream Mercedes saloon and a maroon 1950s saloon parked outside, a man on a motorbike passing. The photo is saved in the project files as `references/seni-abadi-jalan-merdeka.png`.
+
+*(Reference photo not included in this repo: Toko Potret Seni Abadi, Jalan Merdeka, Bandung)*
 
 ### Possible additions
 

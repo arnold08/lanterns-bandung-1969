@@ -807,7 +807,7 @@ The book is built as branch and bottleneck, not a gauntlet: no choice is a mista
 
 Splits at branch point 3, when a photo studio window catches her eye and she decides on a family photograph instead of the pen.
 
-1. **The studio on Braga.** Alin finds a photo studio with portraits of brides and soldiers in the window. The old photographer laughs at her budget, then offers a deal: sweep the darkroom on Saturdays, and he’ll take the portrait at cost.
+1. **Seni Abadi.** Mang Ujang asks Alin to drop a packet of pepper at a customer on Jalan Merdeka, near her school, on her way home. Next door is Toko Potret Seni Abadi, the photo studio on the corner, with portraits of brides and soldiers in the window. The old photographer laughs at her budget, then offers a deal: sweep the darkroom on Saturdays, and he’ll take the portrait at cost.
 2. **The darkroom.** Under the red lamp she watches faces rise out of blank paper in the developer tray. It feels like magic. He lends her an old box camera, and she starts photographing the shop, Mang Ujang and Bun Bun.
 3. **The plot.** Getting seven Halims to one place in secret is impossible, so Ci Hwa takes charge, with a list. Koko invents an excuse about badminton. Bun Bun nearly gives it away at dinner, then covers it with a joke.
 4. **The moon (bottleneck 11).** She takes her first proper photograph: the school hall listening to the radio.
