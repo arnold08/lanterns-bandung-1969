@@ -298,6 +298,8 @@ Round 2, upload: the round 1 result, Koko, Ci Hwa, Bun Bun.
 
 > Edit the first image only. Keep the room, the candle on the biscuit tin, the postcards on the wall and the soft night light exactly as they are. Remove the large bare feet at the bottom of the picture and fill that space with the end of the mattress and the folded blanket. Make the girl closest to the camera, awake and thoughtful, image 2 (Alin); the young woman on the next mattress image 3 (Cici); and the sister asleep on the low bed beyond them image 4 (Ci Hwa). Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
 
+**Done:** the kitchen with Koko is in the game (saved as `references/pick-loud-gemini.jpg`, replacing the earlier version). Arnold: as good as Gemini can get it.
+
 **6. Small touch-ups.**
 - *The kitchen:* upload the current kitchen picture (`references/pick-loud-gemini.jpg`) and Koko. "Edit the first image only and keep everything exactly as it is except the young man drying the bowl: make him image 2 (Koko), a lean, quiet 18-year-old, glancing at his sister kindly."
 - *Walking with Yenny:* upload https://cdn.midjourney.com/af7245b6-1cae-4f2b-b45c-75560fc1673b/0_3.png and Alin. "Edit the first image only and keep everything exactly as it is except the quiet girl walking behind: make her image 2 (Alin), 14, shoulder-length black hair worn loose, a small smile."
