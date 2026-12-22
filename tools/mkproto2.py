@@ -41,7 +41,7 @@ CH={
   {"id":"home","key":"B","label":"Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga","hint":"","main":False,"echo":"Aku memegangi perut, dan Mama melirik kalender."}]}}}
 DONE={'braga','store','pasar','bike','veranda','hall','piggy'}
 ALTBG={9:'street',10:'title'}  # storylines B-E keep the old picture until theirs is made
-ALTPIC={(9,'E'):'e9'}  # storyline pictures that are in (no 'Picture to come' tag)  # Act 2 scenes whose own picture is in
+ALTPIC={(9,'E'):'e9',(10,'E'):'e10'}  # storyline pictures that are in (no 'Picture to come' tag)  # Act 2 scenes whose own picture is in
 BGS={6:'braga',7:'store',8:'pasar',9:'bike',10:'veranda',11:'hall',12:'piggy'}
 cfg={'en':(R+'story/lanterns-en.md','## Act Two: The Gift','## Act Two branches','Scene {n} of 17 · {t}','Scene {n}: {t}','Nobody was really leaving forever.','She wrote every delivery in the book, as Papa had said.'),
      'id':(R+'story/lampion-id.md','## Hadiah\n','## Cabang Hadiah','Adegan {n} dari 17 · {t}','Adegan {n}: {t}','Tidak ada yang benar-benar pergi untuk selamanya.','Kucatat setiap antaran di buku, seperti pesan Papa.')}

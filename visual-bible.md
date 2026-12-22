@@ -427,6 +427,14 @@ behind the counter of a small old apotek in Bandung, 1969, photographed at count
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/e87678ac-78f2-4f5f-80c0-55b2d3c9f775/0_1.png`
 
+**In for now:** Arnold’s folding picture is in the game for Storyline E, scene 10 (`img/e10-puyer.jpg`; full copy in the project files as `references/e10-puyer.jpg`). Alin looks about seventeen and Pak Hendra doesn’t match his portrait yet, so the faces are to be redone in Gemini.
+
+Gemini face pass: upload `references/e10-puyer.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Pak Hendra’s (https://cdn.midjourney.com/e87678ac-78f2-4f5f-80c0-55b2d3c9f775/0_1.png), and write:
+
+```
+Edit the first image only. Make the girl in front look like the girl in the second image, aged thirteen, with shoulder-length black hair tucked behind her ears and a white school blouse, concentrating hard on the paper packet in her fingers. Make the man behind her look like the man in the third image: a thin, upright pharmacist in his mid-sixties with neat grey hair, round spectacles and a white short-sleeved shirt, arms folded, with the beginning of a smile. Keep everything else the same: the paper packets, the marble mortar, the shelves of brown bottles, the enamel basin and towel, the light and the camera angle.
+```
+
 **Storyline E, scene 11, four o’clock.** The moon landing on the apotek radio; Pak Hendra has stopped folding and is only listening.
 
 ```

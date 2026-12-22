@@ -946,8 +946,8 @@ window.STORY = {
      "E": {
       "eyebrow": "Scene 10 of 17 · Puyer",
       "title": "Scene 10: Puyer",
-      "slot": "Scene 10: Puyer",
-      "bg": "title"
+      "slot": null,
+      "bg": "e10"
      }
     }
    },
@@ -2802,8 +2802,8 @@ window.STORY = {
      "E": {
       "eyebrow": "Adegan 10 dari 17 · Puyer",
       "title": "Adegan 10: Puyer",
-      "slot": "Adegan 10: Puyer",
-      "bg": "title"
+      "slot": null,
+      "bg": "e10"
      }
     }
    },
