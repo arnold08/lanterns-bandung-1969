@@ -341,6 +341,8 @@ inside the old Pasar Baru market hall in Bandung, 1969, a long low 1930s hall cr
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/174274af-bf77-4299-b035-e08bddba6d23/0_1.png`
 
+**Done:** Arnold’s Pasar Baru picture is in the game as scene 8 (`img/scene8.jpg`; full copy in the project files as `references/scene8-pasar-baru.jpg`). Alin’s and Mang Ujang’s faces stay above the text card on every page.
+
 **Scene 9, Koko’s bicycle.** Up Jalan Dago on the back of the bicycle, the basket on Alin’s knees.
 
 ```

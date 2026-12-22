@@ -358,8 +358,8 @@ window.STORY = {
    {
     "eyebrow": "Scene 8 of 17 · Pasar Baru",
     "title": "Scene 8: Pasar Baru",
-    "bg": "street",
-    "slot": "Scene 8: Pasar Baru",
+    "bg": "pasar",
+    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -2179,8 +2179,8 @@ window.STORY = {
    {
     "eyebrow": "Adegan 8 dari 17 · Pasar Baru",
     "title": "Adegan 8: Pasar Baru",
-    "bg": "street",
-    "slot": "Adegan 8: Pasar Baru",
+    "bg": "pasar",
+    "slot": null,
     "pages": [
      {
       "kind": "text",
