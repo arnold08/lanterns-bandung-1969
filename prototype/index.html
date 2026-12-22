@@ -41,7 +41,12 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @keyframes pulse2{50%{box-shadow:0 0 0 6px rgba(242,193,78,.55)}}
 .fig span{background:rgba(255,248,236,.9);font:600 12px Inter,sans-serif;padding:3px 8px;border-radius:10px}
 @keyframes pop{from{transform:scale(.6);opacity:0}}
-.card{position:absolute;left:14px;right:14px;bottom:14px;max-height:62%;display:flex;flex-direction:column;gap:10px;background:rgba(255,248,236,.5);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:16px;padding:16px 18px 14px;box-shadow:0 6px 18px rgba(0,0,0,.3);z-index:3}
+.card{position:absolute;left:14px;right:14px;bottom:14px;max-height:62%;display:flex;flex-direction:column;gap:10px;background:rgba(255,248,236,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:16px;padding:16px 18px 14px;box-shadow:0 6px 18px rgba(0,0,0,.3);z-index:3}
+.card{transition:transform .35s ease,opacity .35s ease}
+.peek .card{transform:translateY(calc(100% + 40px));opacity:0;pointer-events:none}.peek .cast,.peek .tag{opacity:0;pointer-events:none}.cast,.tag{transition:opacity .35s}
+#peekShow{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:6;display:none}.peek #peekShow{display:flex}
+#peek svg{display:block}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
 .card.up{bottom:auto;top:66px}.card.up .body{font-size:15px}.card.up h2{font-size:18px}
 .meta{display:flex;justify-content:space-between;gap:12px;font:600 12px Inter,sans-serif}
 .meta span:first-child{color:var(--green);letter-spacing:.06em;text-transform:uppercase}
@@ -165,7 +170,7 @@ const fresh=lang=>({lang:lang||'en',view:'title',s:0,p:0,echo:null,notes:[],met:
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const D=()=>STORY[S.lang], U=()=>T[S.lang];
 function bg(k,full){const [src,cls]=BG[k];return `<img class="bg ${full&&/^lift/.test(cls)?'':cls}" src="${src}" alt="">`}
-function top(extra){return `<div class="top"><button class="chip" id="home" aria-label="Title screen">⌂</button><span class="sp"></span>${extra||''}<button class="chip" id="nb">${esc(U().notebook)} <b>${S.notes.length}/6</b></button><button class="chip" id="size" aria-label="${esc(D().ui.size)}">${S.big?'A−':'A+'}</button></div>`}
+function top(extra){return `<div class="top"><button class="chip" id="home" aria-label="Title screen">⌂</button><span class="sp"></span>${extra||''}<button class="chip" id="peek" aria-label="${esc(U().hideText)}" title="${esc(U().hideText)}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15l5-5 4 4 3-3 6 6"/></svg></button><button class="chip" id="nb">${esc(U().notebook)} <b>${S.notes.length}/6</b></button><button class="chip" id="size" aria-label="${esc(D().ui.size)}">${S.big?'A−':'A+'}</button></div>`}
 const present=text=>Object.keys(CAST).filter(k=>CAST[k].test(text));
 function cast(text){const ks=present(text).slice(0,4);
   return ks.length?`<div class="cast" style="top:66px">${ks.map(k=>`<button class="fig${S.met.includes(k)?'':' new'}" data-p="${k}" aria-label="${esc(who(k).name)}"><img src="img/p-${k}.jpg" alt=""><span>${esc(who(k).name)}</span></button>`).join('')}</div>`:''}
@@ -214,7 +219,8 @@ function render(){
       :`<div class="grid3"><button class="btn alt" id="less">${esc(u.less)}</button><button class="btn alt" id="scoop">${esc(u.scoop)}</button><button class="btn alt" id="more">${esc(u.more)}</button></div><div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="btn" id="pas">${esc(u.done)}</button></div>`;
     h+=top()+cast('Bu Imas')+`<section class="card scale">${meta(sc)}<h2>${esc(S.scaleStep||S.scaleDone?u.w2:u.w1)}</h2>${balance()}<div class="row" style="align-items:center;justify-content:center"><img src="img/p-imas.jpg" alt="Bu Imas" style="width:44px;height:44px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)"><div class="speech" id="sp" style="text-align:left">${esc(scaleLine())}</div></div>${ctl}</section>`;
   }
-  app.innerHTML=h;
+  h+=`<button class="chip" id="peekShow">${esc(U().showText)}</button>`;
+  app.classList.remove('peek');app.innerHTML=h;
   // Everyone who has appeared goes on the notebook's Family page; their card opens from their head.
   if(!S.echo){const t=pg.kind==='text'?pg.paras.join(' '):pg.kind==='scale'?'Bu Imas':'';const n=present(t).filter(k=>!S.seen.includes(k));if(n.length){S.seen.push(...n);save()}}
 }
@@ -296,6 +302,7 @@ app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return
   if(b.dataset.p){b.classList.remove('new');meet(b.dataset.p);return}
   if(b.dataset.n!==undefined){const n=+b.dataset.n;if(!S.notes.includes(n)){S.notes.push(n);go();toast(U().saved)}return}
   if(b.dataset.o)return choose(b.dataset.o);
+  if(id==='peek'||id==='peekShow'){const on=app.classList.toggle('peek');(on?document.getElementById('peekShow'):b===document.getElementById('peek')?b:document.getElementById('peek'))?.focus();return}
   ({next,prev,pas,go:()=>{S.view='play';go()},cont:()=>{S.view='play';go()},restart:()=>{S=fresh(S.lang);S.view='play';go()},again:()=>{S=fresh(S.lang);go()},
     lang:()=>{S.lang=S.lang==='en'?'id':'en';const n=P(S.s).length;if(S.p>=n)S.p=n-1;S.echo=null;go()},
     home:()=>{S.view='title';S.echo=null;go()},nb:notebook,size:()=>{S.big=!S.big;go()},
