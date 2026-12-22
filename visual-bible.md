@@ -257,7 +257,13 @@ a school hall in Bandung, 1969, wooden floor and tall green-shuttered windows, m
 
 Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png https://cdn.midjourney.com/38b07d96-bd9c-4663-866f-93ceb49fa148/0_0.png`
 
-**Scene 11, at home (branch).** The shop full of neighbours round the radio; Alin on the stairs in her nightdress. The same prompt works for the shop interior: swap the hall for `the dry-goods shop, a valve radio on the counter between buckets of rice and red beans, neighbours crowded among the sacks, a becak driver holding his straw hat, a Sundanese woman with a baby on her hip`, put Alin `sitting on the stairs in a cotton nightdress`, and `--edit` with Alin, Bu Imas and Papa.
+**Scene 11, at home (branch).** The shop full of neighbours round the radio; Alin on the stairs in her nightdress.
+
+```
+inside a dry-goods shop in Bandung, 1969, morning, crowded with neighbours who are not buying anything, photographed from the bottom of a narrow wooden staircase, a teenage Chinese-Indonesian girl close to the camera sitting on the stairs in a plain cotton nightdress, seen from the shoulders up, shoulder-length black hair worn loose and a little messy, leaning forward, forgetting to look sick; beyond her a large valve radio on the wooden counter between open buckets of rice and red beans, a Chinese-Indonesian shopkeeper in his early fifties in thin metal-rimmed glasses leaning in to listen, a round-faced Sundanese woman in a kebaya with a baby on her hip, a becak driver in the doorway holding his straw hat to his chest, a few children squeezed among the jute sacks, everyone silent, brass weights on the counter, sunlight from the street door, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, modern packaging, television, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png`
 
 **Scene 12, Bun Bun’s piggy bank.** The bedroom at night, coins on the mattress, the smashed chicken.
 
@@ -274,6 +280,40 @@ portrait of a Chinese-Indonesian pharmacist in his late sixties in Bandung, 1969
 ```
 
 The story doesn’t say whether Pak Hendra is Chinese-Indonesian, Sundanese or Javanese. Change the first line of the prompt if you see him differently.
+
+Once Pak Hendra’s portrait is chosen, put its link where these prompts say `[Pak Hendra link]`.
+
+**Storyline E, scene 9, Sumber Waras.** Pak Hendra drawing a sun and moon on the old woman’s packets; Alin watching from the doorway.
+
+```
+inside a narrow old apotek next to a market in Bandung, 1969, a wooden counter worn pale in the middle, rows of brown glass bottles with Latin labels on tall shelves, a small fine brass scale, a marble mortar with the pestle standing in it, afternoon light through a green door, photographed from the doorway, a teenage Chinese-Indonesian girl close to the camera on the left, seen from the shoulders up, shoulder-length black hair, white school blouse, watching intently; at the counter a thin grey-haired pharmacist in round spectacles and a white short-sleeved shirt leans towards a frightened old Sundanese woman in a faded kebaya, patiently drawing a little sun on a paper medicine packet with a pencil, she holds a doctor’s paper in both hands, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, modern packaging, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png [Pak Hendra link]`
+
+**Storyline E, scene 10, Puyer.** Alin folding powder packets at the counter, Pak Hendra watching; the towel labelled ALIN on its hook.
+
+```
+behind the counter of a small old apotek in Bandung, 1969, photographed at counter height, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, shoulder-length black hair tucked behind her ears, concentrating hard, folding a tiny square of white paper around a dose of powder, a neat pile of finished paper packets and a marble mortar beside her hands; behind her a thin grey-haired pharmacist in round spectacles watches with his arms folded and the beginning of a smile; at the back a white enamel basin and a clean towel on a hook with a small paper label pinned to it, shelves of brown glass bottles, a few red-labelled bottles on the top shelf, soft afternoon light, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, modern packaging, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png [Pak Hendra link]`
+
+**Storyline E, scene 11, four o’clock.** The moon landing on the apotek radio; Pak Hendra has stopped folding and is only listening.
+
+```
+inside a small old apotek in Bandung, 1969, late afternoon, golden light slanting through the green door, a small valve radio on a shelf among brown glass medicine bottles, photographed across the wooden counter, a teenage Chinese-Indonesian girl close to the camera on the right, seen from the shoulders up, shoulder-length black hair, a folded paper packet paused in her fingers, looking up at him; beside her a thin grey-haired pharmacist in round spectacles has stopped folding, both hands resting still on the counter, gazing at the radio as if he could see the moon through it, scattered white paper packets between them, quiet and still, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, television, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png [Pak Hendra link]`
+
+**Storyline E, scene 12, Dokter Alin.** Bun Bun on the front step in his sarong, charging the neighbours’ children to look at his tongue; Alin in the doorway behind with the thermometer.
+
+```
+the front step of a dry-goods shop on a low-rise street in Bandung, 1969, red-and-white paper flags strung across the street for August, morning sun, photographed from the pavement at a child’s height, a small Chinese-Indonesian boy of about eight close to the camera, seen from the shoulders up, wrapped in a checked sarong like a cape, grinning and sticking out his tongue, a small tin of coins in his lap; three neighbourhood children crouched in front of him peering at his tongue; in the shop doorway behind him a teenage Chinese-Indonesian girl with shoulder-length black hair holds a glass thermometer and a sheet of paper, hand on hip, trying not to laugh; a becak parked at the kerb, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, motorbikes, borders, frame
+```
+
+Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/53d21d03-b1da-4533-919f-b7ea0c3fbe16/0_3.png`
 
 ## Alin (Theresia Yuliana Halim)
 
@@ -577,5 +617,5 @@ Character references keep faces close, not identical, especially for teenagers a
 | Family | Done: all five portraits are chosen (see The rest of the family) |
 | Others | Done: Yenny, Oma Lies, Suster Fransiska, Mang Ujang and Bu Imas. To make: Pak Hendra (Storyline E) |
 | Places | Reference images for each row of the Locations tables above |
-| Act 2 scenes | Scenes 6 to 12 and Sumber Waras: prompts drafted under Act 2 scenes, none generated yet |
+| Act 2 scenes | Scenes 6 to 12, the at-home branch and Storyline E: prompts drafted under Act 2 scenes, none generated yet |
 | Props | The pen on green velvet, the marbled sketchbook, Cici’s biscuit tin of postcards, the odd button, the chicken and cat piggy banks, the pale-blue airmail letter, the credit book |
