@@ -2873,8 +2873,17 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "That week Suster Fransiska returned the essays. At the top of Alin’s two pages, under the title Cita-citaku, she had written: Saya ingin menjadi apoteker. I want to be a pharmacist. I want people to get better and stay well. I want to explain things twice, slowly, to anyone who is frightened, and draw a sun and a moon for anyone who might forget. In the margin, in Suster Fransiska’s spidery red ink: Zeer goed. Very good. And underneath, in Indonesian: Then begin."
+       "That week Suster Fransiska returned the essays. Under the title Cita-citaku, Alin’s two pages were full. I want to be a pharmacist. I want people to live healthy lives, and to get well quickly when they are ill. I want to explain things twice, slowly, to anyone who is frightened, and draw a sun and a moon for anyone who might forget."
       ],
+      "essay": 1,
+      "bg": "hill"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "In the margin, in Suster Fransiska’s spidery red ink: Zeer goed. Very good. And underneath, in Indonesian: Then begin."
+      ],
+      "essay": 2,
       "bg": "hill"
      },
      {
@@ -6182,8 +6191,17 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Minggu itu Suster Fransiska mengembalikan karangan. Di bagian atas dua halaman milikku, di bawah judul Cita-citaku, tertulis: Saya ingin menjadi apoteker. Saya ingin orang sembuh dan tetap sehat. Saya ingin menjelaskan dua kali, pelan-pelan, kepada siapa saja yang sedang takut, dan menggambar matahari dan bulan untuk siapa saja yang mungkin lupa. Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: Zeer goed. Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: Kalau begitu, mulailah."
+       "Minggu itu Suster Fransiska mengembalikan karangan. Di bawah judul Cita-citaku, dua halaman milikku sudah penuh. Di bagian bawah kutulis juga: Saya ingin menjelaskan dua kali, pelan-pelan, kepada siapa saja yang sedang takut, dan menggambar matahari dan bulan untuk siapa saja yang mungkin lupa."
       ],
+      "essay": 1,
+      "bg": "hill"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: Zeer goed. Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: Kalau begitu, mulailah."
+      ],
+      "essay": 2,
       "bg": "hill"
      },
      {

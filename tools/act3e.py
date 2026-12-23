@@ -2,11 +2,12 @@
 # mkact3.py joins it to the main path's paragraphs (read from ../story/) for the game, and writes it into the story files.
 # A scene is a list of parts:
 #   M(first, last)          main-path paragraphs, from the one starting with `first` to the one starting with `last`
-#   T(paras, when, bg)      this storyline's own paragraphs; `when` limits them to a choice, `bg` names a picture
+#   T(paras, when, bg)      this storyline's own paragraphs; `when` limits them to a choice, `bg` names a picture;
+#                           `essay` is the shorter card text for the game pages that show Alin’s essay sheet
 #   SUB(first, old, new, when)  one main-path paragraph with a change in it
 #   Q(...)                  a choice; H(text) a heading that only the story files show
 def M(first, last=None, bg=None, when=None): return dict(k='main', first=first, last=last or first, bg=bg, when=when)
-def T(paras, when=None, bg=None): return dict(k='text', paras=paras, when=when, bg=bg)
+def T(paras, when=None, bg=None, essay=None): return dict(k='text', paras=paras, when=when, bg=bg, essay=essay)
 def SUB(first, old, new, when=None, bg=None): return dict(k='sub', first=first, old=old, new=new, when=when, bg=bg)
 def Q(bp, md, q, opts): return dict(k='choice', bp=bp, md=md, q=q, opts=opts)
 def H(t): return dict(k='head', t=t)
@@ -113,7 +114,9 @@ ACT3E['en'] = [
      "“She isn’t here,” she told Bun Bun.",
      "“She still has to wash her hands,” said Bun Bun. “I’m only looking after her place.”",
      "Alin drew a new chart for October, and she put in seven rows."], bg='dusk'),
-  T(["That week Suster Fransiska returned the essays. At the top of Alin’s two pages, under the title *Cita-citaku*, she had written: *Saya ingin menjadi apoteker*. I want to be a pharmacist. I want people to get better and stay well. I want to explain things twice, slowly, to anyone who is frightened, and draw a sun and a moon for anyone who might forget. In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*"], bg='hill'),
+  T(["That week Suster Fransiska returned the essays. At the top of Alin’s two pages, under the title *Cita-citaku*, she had written: *Saya ingin menjadi apoteker*. I want to be a pharmacist. I want people to live healthy lives, and to get well quickly when they are ill. I want to explain things twice, slowly, to anyone who is frightened, and draw a sun and a moon for anyone who might forget. In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*"], bg='hill', essay=[
+     "That week Suster Fransiska returned the essays. Under the title *Cita-citaku*, Alin’s two pages were full. *I want to be a pharmacist. I want people to live healthy lives, and to get well quickly when they are ill. I want to explain things twice, slowly, to anyone who is frightened, and draw a sun and a moon for anyone who might forget.*",
+     "In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*"]),
   T(["She took it to Sumber Waras in her satchel. Pak Hendra read both pages standing up. Then he took off his spectacles and polished them, although they weren’t dirty, and moved the little brass scale from his side of the counter to hers.",
      "“Milk sugar only,” he said. “Until I say so. One gram.”",
      "Alin washed her hands. She tapped the powder from the spoon a few grains at a time, holding her breath so as not to blow it away. The needle trembled, and thought about it, and settled.",
@@ -243,7 +246,9 @@ ACT3E['id'] = [
      "“Ci Maggie kan tidak ada di sini,” kataku kepada Bun Bun.",
      "“Dia tetap harus cuci tangan,” kata Bun Bun. “Aku cuma menjagakan tempatnya.”",
      "Untuk bulan Oktober kubuat tabel yang baru, dan barisnya tetap tujuh."], bg='dusk'),
-  T(["Minggu itu Suster Fransiska mengembalikan karangan. Di bagian atas dua halaman milikku, di bawah judul *Cita-citaku*, tertulis: *Saya ingin menjadi apoteker. Saya ingin orang sembuh dan tetap sehat. Saya ingin menjelaskan dua kali, pelan-pelan, kepada siapa saja yang sedang takut, dan menggambar matahari dan bulan untuk siapa saja yang mungkin lupa.* Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*"], bg='hill'),
+  T(["Minggu itu Suster Fransiska mengembalikan karangan. Di bagian atas dua halaman milikku, di bawah judul *Cita-citaku*, tertulis: *Saya ingin menjadi apoteker. Saya ingin orang hidup sehat dan cepat sembuh dari sakit. Saya ingin menjelaskan dua kali, pelan-pelan, kepada siapa saja yang sedang takut, dan menggambar matahari dan bulan untuk siapa saja yang mungkin lupa.* Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*"], bg='hill', essay=[
+     "Minggu itu Suster Fransiska mengembalikan karangan. Di bawah judul *Cita-citaku*, dua halaman milikku sudah penuh. Di bagian bawah kutulis juga: *Saya ingin menjelaskan dua kali, pelan-pelan, kepada siapa saja yang sedang takut, dan menggambar matahari dan bulan untuk siapa saja yang mungkin lupa.*",
+     "Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*"]),
   T(["Karangan itu kubawa ke Sumber Waras di dalam tas. Pak Hendra membaca kedua halamannya sambil berdiri. Lalu ia melepas kacamatanya dan mengelapnya, padahal tidak kotor, dan menggeser timbangan kuningan kecil itu dari sisi mejanya ke sisiku.",
      "“Gula susu dulu,” katanya. “Sampai saya bilang boleh. Satu gram.”",
      "Aku mencuci tangan. Kuketuk-ketuk sendoknya supaya bubuknya jatuh beberapa butir saja setiap kali, sambil menahan napas supaya tidak tertiup. Jarumnya gemetar, berpikir sebentar, lalu diam.",

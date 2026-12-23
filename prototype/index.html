@@ -6,7 +6,7 @@
 <title>Lanterns · Lampion prototype</title>
 <meta name="claude:search" content="A playable prototype of a picture-book adventure game set in Bandung in 1969, in English and Indonesian. The player reads Act One page by page over period photographs, sets brass weights on a red Roberval counter scale and pours beans until it levels, picks how to get to school by tapping pins in a street scene, makes choices at the dinner table, reads a letter from an older Alin that reflects those choices, taps the faces of the characters to meet them on portrait cards and collects keepsakes into a notebook. Similar to a visual novel or choose-your-own-adventure story.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=La+Belle+Aurore&family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--green:#2F5D50;--green2:#1F4038;--gold:#F2C14E;--cream:#FFF8EC;--ink:#2B2620;--muted:#5E5346;--ground:#3A3631;--fs:17px}
 *{box-sizing:border-box;min-width:0}
@@ -32,6 +32,14 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .night{filter:brightness(.38) saturate(.6) hue-rotate(-15deg)}
 .dusk{filter:brightness(.72) saturate(.9) sepia(.15)}
 .soft{filter:blur(3px) brightness(.8)}
+/* Alin's essay: a sheet of lined paper over the picture. --l is one ruled line; the writing sits on the rules. */
+.essay{--l:8.1cqw;position:absolute;left:4cqw;right:4cqw;top:68px;bottom:-24px;z-index:2;transform:rotate(-1.2deg);border-radius:3px;box-shadow:0 10px 30px rgba(0,0,0,.45);color:#22305a;font:400 5.5cqw/var(--l) 'Cedarville Cursive','Segoe Script',cursive;padding:calc(var(--l)*.45) 4cqw 0 19cqw;overflow:hidden;
+ background:linear-gradient(90deg,transparent 16.4cqw,#d98a86 16.4cqw,#d98a86 16.8cqw,transparent 16.8cqw),repeating-linear-gradient(transparent 0 calc(var(--l) - 1px),#a9bfd6 calc(var(--l) - 1px) var(--l)) 0 calc(var(--l)*.2),#fbf4e1}
+.essay p{margin:0}.essay .nm{text-align:right}.essay .tt{text-align:center}
+.essay .hi{-webkit-text-stroke:.35px currentColor}
+.essay .rest{opacity:.42;filter:blur(.9px);-webkit-mask-image:linear-gradient(#000,rgba(0,0,0,.35) 70%);mask-image:linear-gradient(#000,rgba(0,0,0,.35) 70%);user-select:none}
+.essay .red{position:absolute;left:1.4cqw;width:14.4cqw;top:calc(var(--l)*2.4);color:#b3221e;font:400 4.3cqw/1.2 'La Belle Aurore','Segoe Script',cursive;transform:rotate(-5deg);-webkit-text-stroke:.3px currentColor}
+.essay .red p+p{margin-top:3cqw}.essay .red{animation:late .8s ease-out .5s both}
 .tag{position:absolute;top:64px;left:16px;right:84px;background:rgba(43,38,32,.72);color:var(--cream);font:500 13px/1.4 Inter,sans-serif;padding:8px 12px;border-radius:10px;text-align:center}
 .top{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:8px;align-items:center;z-index:5}
 .chip{min-width:44px;height:44px;padding:0 12px;border-radius:22px;border:0;background:var(--cream);font:600 15px Inter,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.3);display:flex;align-items:center;gap:6px}
@@ -52,7 +60,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .peek .card{transform:translateY(calc(100% + 40px));opacity:0;pointer-events:none}.peek .cast,.peek .tag{opacity:0;pointer-events:none}.cast,.tag{transition:opacity .35s}
 #peekShow{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:6;display:none}.peek #peekShow{display:flex}
 #peek svg{display:block}
-@media (prefers-reduced-motion:reduce){.card{transition:none}}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.essay .red{animation:none}}
 .card.up{bottom:auto;top:66px}.card.up .body{font-size:15px}.card.up h2{font-size:18px}
 .meta{display:flex;justify-content:space-between;gap:12px;font:600 12px Inter,sans-serif}
 .meta span:first-child{color:var(--green);letter-spacing:.06em;text-transform:uppercase}
@@ -233,7 +241,7 @@ function meta(sc){return `<div class="meta"><span>${esc(sc.eyebrow)}</span><span
 // Long pages are split here, at paragraph breaks, so the text card stays at about the lower 45% of a phone screen and the faces in the picture stay visible. The story files keep their paragraphs as written.
 const PAGE_BUDGET=360,PARA_COST=40,_split=new Map();
 function cost(p){return p.length+PARA_COST}
-function splitPage(pg){if(pg.kind!=='text'||!pg.paras||pg.one)return [pg];const c=pg.paras.map(cost),tot=c.reduce((a,b)=>a+b,0);if(tot<=PAGE_BUDGET*1.1&&!(pg.paras.length===1&&pg.paras[0].length>LONG_PARA))return [pg];
+function splitPage(pg){if(pg.kind!=='text'||!pg.paras||pg.one||pg.essay)return [pg];const c=pg.paras.map(cost),tot=c.reduce((a,b)=>a+b,0);if(tot<=PAGE_BUDGET*1.1&&!(pg.paras.length===1&&pg.paras[0].length>LONG_PARA))return [pg];
   const k=Math.min(pg.paras.length,Math.ceil(tot/PAGE_BUDGET)),target=tot/k,out=[];let cur=[],acc=0,done=0;
   pg.paras.forEach((p,i)=>{const left=pg.paras.length-i;if(cur.length&&out.length<k-1&&(acc+c[i]/2>target||left<=k-1-out.length)){out.push(cur);done+=acc;cur=[];acc=0}cur.push(p);acc+=c[i]});out.push(cur);
   return out.flatMap(paras=>paras.length===1&&paras[0].length>LONG_PARA?splitPara(paras[0]).map(p=>[p]):[paras]).map(paras=>Object.assign({},pg,{paras}))}
@@ -253,6 +261,12 @@ function P0(s){const sc=D().scenes[s],st=(S.pid||{}).bp3,base=(sc.alt&&sc.alt[st
 // A branch can change one line later on, such as Cici's first whisper in scene 5.
 function swap(t){const B=BRANCHES[S.lang];for(const bp in B){const b=B[bp][(S.pid||{})[bp]];if(b&&b.swap&&b.swap[0]===t)return b.swap[1]}return t}
 
+// Alin's school essay on lined paper, in Indonesian in both languages (the English card translates it). Suster Fransiska's red ink appears on the second page.
+// "read" is meant to be read; "rest" is the write-up going on, faded and blurred.
+const ESSAY={name:'Theresia Yuliana',title:'Cita-citaku',read:'Saya ingin menjadi apoteker. Saya ingin orang hidup sehat dan cepat sembuh dari sakit.',
+  rest:'Saya ingin menjelaskan dua kali, pelan-pelan, kepada siapa saja yang sedang takut, dan menggambar matahari dan bulan untuk siapa saja yang mungkin lupa. Di apotek saya belajar melipat bungkus obat, ujung bertemu ujung, supaya tidak ada sebutir pun yang tumpah. Saya belajar mencatat panas adik saya dua kali sehari. Saya belajar mencuci tangan sebelum mulai, dan bertanya kalau belum yakin.',
+  red:['Zeer goed.','Kalau begitu, mulailah.']};
+function essaySheet(n){const E=ESSAY;return `<div class="essay" lang="id"><p class="nm">${esc(E.name)}</p><p class="tt">${esc(E.title)}</p><p><span class="hi">${esc(E.read)}</span></p><p class="rest" aria-hidden="true">${esc(E.rest)}</p>${n>1?`<div class="red">${E.red.map((t,i)=>`<p${i?'':' lang="nl"'}>${esc(t)}</p>`).join('')}</div>`:''}</div>`}
 // A scene as played: a storyline can give it its own name ("altInfo").
 function SC(s){const sc=D().scenes[s],st=(S.pid||{}).bp3;return sc.altInfo&&sc.altInfo[st]?Object.assign({},sc,sc.altInfo[st]):sc}
 function render(){
@@ -276,7 +290,7 @@ function render(){
     h+=top()+`<section class="card"><div class="meta"><span>${esc(sc.eyebrow)}</span></div><h1 style="font-size:30px;margin:0">${esc(sc.title.replace(/^[^:]+:\s*/,''))}</h1>${nav(D().ui.next,canBack)}</section>`;
   }else if(pg.kind==='text'){
     const txt=pg.paras.map(swap).join(' ');
-    h+=top()+cast(txt)+`<section class="card${pg.one?' one':''}">${meta(sc)}<div class="body">${pg.paras.map(p=>`<p>${marked(swap(p))}</p>`).join('')}</div>${nav(nextLabel,canBack)}</section>`;
+    h+=top()+(pg.essay?essaySheet(pg.essay):cast(txt))+`<section class="card${pg.one?' one':''}">${meta(sc)}<div class="body">${pg.paras.map(p=>`<p>${marked(swap(p))}</p>`).join('')}</div>${nav(nextLabel,canBack)}</section>`;
   }else if(pg.kind==='letter'){
     h+=top()+`<section class="card">${meta(sc)}<div class="body" id="reply">${letter(true)}</div>${nav(nextLabel,canBack)}</section>`;
   }else if(pg.kind==='pins'){

@@ -1196,7 +1196,7 @@ The hand-washing chart was still on the wall beside the week’s list. One eveni
 
 Alin drew a new chart for October, and she put in seven rows.
 
-That week Suster Fransiska returned the essays. At the top of Alin’s two pages, under the title *Cita-citaku*, she had written: *Saya ingin menjadi apoteker*. I want to be a pharmacist. I want people to get better and stay well. I want to explain things twice, slowly, to anyone who is frightened, and draw a sun and a moon for anyone who might forget. In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
+That week Suster Fransiska returned the essays. At the top of Alin’s two pages, under the title *Cita-citaku*, she had written: *Saya ingin menjadi apoteker*. I want to be a pharmacist. I want people to live healthy lives, and to get well quickly when they are ill. I want to explain things twice, slowly, to anyone who is frightened, and draw a sun and a moon for anyone who might forget. In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
 
 She took it to Sumber Waras in her satchel. Pak Hendra read both pages standing up. Then he took off his spectacles and polished them, although they weren’t dirty, and moved the little brass scale from his side of the counter to hers.
 
@@ -1343,7 +1343,7 @@ Splits at branch point 3, when Alin stops outside the apotek next to Pasar Baru.
 5. **Oma Lies (cameo).** A medicine delivery to Dago. Oma Lies is delighted, and she helps with the Dutch for the gift.
 6. **The gift.** Alin realises Cici will be alone in a cold country with nobody to make ginger tea. She fills a tin with vitamins, *minyak kayu putih*, plasters and ginger sweets. Each one has a label in her careful handwriting, in Indonesian and in Oma Lies’s Dutch.
 7. **Farewell (bottleneck 16).** The tin, and the pen: “For writing prescriptions, one day.”
-8. **Ending.** Alin’s essay: *I want to be a pharmacist, so people get better and stay well.*
+8. **Ending.** Alin’s essay: *I want to be a pharmacist, so people live healthy lives and get well quickly.*
 
 ### Structure decisions
 
