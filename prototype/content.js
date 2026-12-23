@@ -1037,13 +1037,13 @@ window.STORY = {
        "Alin turned to Koko. “You could build a rocket like that,” she said.",
        "“An aeroplane, maybe. They teach that at ITB.”"
       ],
-      "bg": "dusk",
+      "bg": "dinner",
       "one": 1
      },
      {
       "kind": "list",
       "bp": "koko",
-      "bg": "dusk",
+      "bg": "dinner",
       "q": "What does Alin say to Koko?",
       "opts": [
        {
@@ -1081,12 +1081,12 @@ window.STORY = {
        "“I think I’d be happy as a housewife,” said Ci Hwa.",
        "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
       ],
-      "bg": "dusk"
+      "bg": "dinner"
      },
      {
       "kind": "list",
       "bp": "hwa",
-      "bg": "dusk",
+      "bg": "dinner",
       "q": "What does Alin say to Ci Hwa?",
       "opts": [
        {
@@ -1195,13 +1195,13 @@ window.STORY = {
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Koko?",
        "opts": [
         {
@@ -1239,12 +1239,12 @@ window.STORY = {
         "“I think I’d be happy as a housewife,” said Ci Hwa.",
         "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Ci Hwa?",
        "opts": [
         {
@@ -1340,13 +1340,13 @@ window.STORY = {
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Koko?",
        "opts": [
         {
@@ -1384,12 +1384,12 @@ window.STORY = {
         "“I think I’d be happy as a housewife,” said Ci Hwa.",
         "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Ci Hwa?",
        "opts": [
         {
@@ -1491,13 +1491,13 @@ window.STORY = {
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Koko?",
        "opts": [
         {
@@ -1535,12 +1535,12 @@ window.STORY = {
         "“I think I’d be happy as a housewife,” said Ci Hwa.",
         "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Ci Hwa?",
        "opts": [
         {
@@ -1636,13 +1636,13 @@ window.STORY = {
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Koko?",
        "opts": [
         {
@@ -1680,12 +1680,12 @@ window.STORY = {
         "“I think I’d be happy as a housewife,” said Ci Hwa.",
         "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Ci Hwa?",
        "opts": [
         {
@@ -4223,13 +4223,13 @@ window.STORY = {
        "Aku menoleh ke Koko. “Koko bisa bikin roket seperti itu,” kataku.",
        "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
       ],
-      "bg": "dusk",
+      "bg": "dinner",
       "one": 1
      },
      {
       "kind": "list",
       "bp": "koko",
-      "bg": "dusk",
+      "bg": "dinner",
       "q": "Apa kataku kepada Koko?",
       "opts": [
        {
@@ -4267,12 +4267,12 @@ window.STORY = {
        "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
       ],
-      "bg": "dusk"
+      "bg": "dinner"
      },
      {
       "kind": "list",
       "bp": "hwa",
-      "bg": "dusk",
+      "bg": "dinner",
       "q": "Apa kataku kepada Ci Hwa?",
       "opts": [
        {
@@ -4386,13 +4386,13 @@ window.STORY = {
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Koko?",
        "opts": [
         {
@@ -4430,12 +4430,12 @@ window.STORY = {
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
         "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Ci Hwa?",
        "opts": [
         {
@@ -4536,13 +4536,13 @@ window.STORY = {
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Koko?",
        "opts": [
         {
@@ -4580,12 +4580,12 @@ window.STORY = {
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
         "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Ci Hwa?",
        "opts": [
         {
@@ -4692,13 +4692,13 @@ window.STORY = {
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Koko?",
        "opts": [
         {
@@ -4736,12 +4736,12 @@ window.STORY = {
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
         "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Ci Hwa?",
        "opts": [
         {
@@ -4842,13 +4842,13 @@ window.STORY = {
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Koko?",
        "opts": [
         {
@@ -4886,12 +4886,12 @@ window.STORY = {
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
         "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Ci Hwa?",
        "opts": [
         {
@@ -6644,13 +6644,13 @@ window.BRANCHES = {
        "Alin turned to Koko. “You could build a rocket like that,” she said.",
        "“An aeroplane, maybe. They teach that at ITB.”"
       ],
-      "bg": "dusk",
+      "bg": "dinner",
       "one": 1
      },
      {
       "kind": "list",
       "bp": "koko",
-      "bg": "dusk",
+      "bg": "dinner",
       "q": "What does Alin say to Koko?",
       "opts": [
        {
@@ -6688,12 +6688,12 @@ window.BRANCHES = {
        "“I think I’d be happy as a housewife,” said Ci Hwa.",
        "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
       ],
-      "bg": "dusk"
+      "bg": "dinner"
      },
      {
       "kind": "list",
       "bp": "hwa",
-      "bg": "dusk",
+      "bg": "dinner",
       "q": "What does Alin say to Ci Hwa?",
       "opts": [
        {
@@ -6768,13 +6768,13 @@ window.BRANCHES = {
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Koko?",
        "opts": [
         {
@@ -6812,12 +6812,12 @@ window.BRANCHES = {
         "“I think I’d be happy as a housewife,” said Ci Hwa.",
         "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Ci Hwa?",
        "opts": [
         {
@@ -6880,13 +6880,13 @@ window.BRANCHES = {
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Koko?",
        "opts": [
         {
@@ -6924,12 +6924,12 @@ window.BRANCHES = {
         "“I think I’d be happy as a housewife,” said Ci Hwa.",
         "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Ci Hwa?",
        "opts": [
         {
@@ -6994,13 +6994,13 @@ window.BRANCHES = {
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Koko?",
        "opts": [
         {
@@ -7038,12 +7038,12 @@ window.BRANCHES = {
         "“I think I’d be happy as a housewife,” said Ci Hwa.",
         "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Ci Hwa?",
        "opts": [
         {
@@ -7106,13 +7106,13 @@ window.BRANCHES = {
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Koko?",
        "opts": [
         {
@@ -7150,12 +7150,12 @@ window.BRANCHES = {
         "“I think I’d be happy as a housewife,” said Ci Hwa.",
         "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "What does Alin say to Ci Hwa?",
        "opts": [
         {
@@ -7327,13 +7327,13 @@ window.BRANCHES = {
        "Aku menoleh ke Koko. “Koko bisa bikin roket seperti itu,” kataku.",
        "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
       ],
-      "bg": "dusk",
+      "bg": "dinner",
       "one": 1
      },
      {
       "kind": "list",
       "bp": "koko",
-      "bg": "dusk",
+      "bg": "dinner",
       "q": "Apa kataku kepada Koko?",
       "opts": [
        {
@@ -7371,12 +7371,12 @@ window.BRANCHES = {
        "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
       ],
-      "bg": "dusk"
+      "bg": "dinner"
      },
      {
       "kind": "list",
       "bp": "hwa",
-      "bg": "dusk",
+      "bg": "dinner",
       "q": "Apa kataku kepada Ci Hwa?",
       "opts": [
        {
@@ -7451,13 +7451,13 @@ window.BRANCHES = {
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Koko?",
        "opts": [
         {
@@ -7495,12 +7495,12 @@ window.BRANCHES = {
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
         "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Ci Hwa?",
        "opts": [
         {
@@ -7563,13 +7563,13 @@ window.BRANCHES = {
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Koko?",
        "opts": [
         {
@@ -7607,12 +7607,12 @@ window.BRANCHES = {
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
         "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Ci Hwa?",
        "opts": [
         {
@@ -7677,13 +7677,13 @@ window.BRANCHES = {
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Koko?",
        "opts": [
         {
@@ -7721,12 +7721,12 @@ window.BRANCHES = {
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
         "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Ci Hwa?",
        "opts": [
         {
@@ -7789,13 +7789,13 @@ window.BRANCHES = {
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
-       "bg": "dusk",
+       "bg": "dinner",
        "one": 1
       },
       {
        "kind": "list",
        "bp": "koko",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Koko?",
        "opts": [
         {
@@ -7833,12 +7833,12 @@ window.BRANCHES = {
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
         "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
-       "bg": "dusk"
+       "bg": "dinner"
       },
       {
        "kind": "list",
        "bp": "hwa",
-       "bg": "dusk",
+       "bg": "dinner",
        "q": "Apa kataku kepada Ci Hwa?",
        "opts": [
         {

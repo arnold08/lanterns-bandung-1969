@@ -565,7 +565,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 
 **Done:** Arnold’s shop picture is in the game for readers who stay home (`img/pick-home.jpg`, shown from the moment they pick it; full copy in the project files as `references/scene11-home.jpg`).
 
-**Being replaced (24 December):** the coins should be banknotes; the new prompt is under “Scenes 11 and 12: three new pictures”.
+**Replaced (24 December):** the coins are now banknotes; see “Scenes 11 and 12: three new pictures”.
 
 **Scene 12, Bun Bun’s piggy bank.** The bedroom at night, coins on the mattress, the smashed chicken.
 
@@ -655,7 +655,7 @@ Edit the first image only. Make the boy in the checked sarong look like the boy 
 
 Asked for on 24 December. Until each one arrives, the game keeps the picture it has now.
 
-**1. Scene 11, the dinner on moon night (every storyline).** Alin, Koko and Ci Hwa at the end of the meal, for the talk about rockets and the talk about being a housewife. Today these pages reuse the Act One dinner. Save as `references/scene11-dinner.jpg`.
+**1. Scene 11, the dinner on moon night (every storyline).** Alin, Koko and Ci Hwa at the end of the meal, for the talk about rockets and the talk about being a housewife. **Done:** Arnold’s picture is in the game (`img/scene11-dinner.jpg`; full copy in the project files as `references/scene11-dinner.jpg`), from the talk with Koko to Alin’s answer to Ci Hwa. On the main path, Bun Bun’s star just before it keeps the Act One dinner.
 
 ```
 late dinner on the upper floor above a shop in Bandung, 1969, night outside the open window with a pale half moon, one hanging lamp over a wooden table, photographed from the near end of the table, three Chinese-Indonesian siblings close together: on the left a girl of fourteen, small and slight, shoulder-length black hair, a simple cotton dress, leaning forward on her elbows and talking; in the middle a lean quiet young man of eighteen in a white short-sleeved shirt, a rice bowl in one hand and the rice spoon in the other, thinking; on the right a teenage girl in a pale yellow blouse stacking empty enamel bowls, looking up with a small private smile, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the worn wooden table, a few bowls and glasses of tea, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
@@ -667,7 +667,7 @@ Gemini pass: upload the Midjourney picture first, then Alin (https://cdn.midjour
 Edit the first image only. Make the girl on the left look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair. Make the young man in the middle look like the young man in the third image, aged eighteen, lean and quiet. Make the girl on the right look like the girl in the fourth image, in a pale yellow blouse, stacking the empty bowls with the biggest at the bottom. Keep everything else the same: the table, the bowls, the lamp light, the window and the camera angle.
 ```
 
-**2. Scene 12, the piggy bank, with banknotes instead of coins (every storyline).** In August 1969 people paid with paper. The old sen coins stopped being made in 1961 and were worthless, and the new rupiah coins only came out on 1 January 1971 ([Wikipedia](https://en.wikipedia.org/wiki/Coins_of_the_rupiah)). None of them were copper: the old ones were silver-grey, nearly all aluminium. The small notes were the 1968 Sudirman series: 1 rupiah orange, 2½ blue, 5 violet, 10 brown ([Wikipedia](https://en.wikipedia.org/wiki/Banknotes_of_the_Rupiah)). Thirty-seven rupiah could be two tens, two fives, two two-and-a-halfs and two ones, folded small enough for the slot. Save as `references/scene12-piggy-bank-notes.jpg`.
+**2. Scene 12, the piggy bank, with banknotes instead of coins (every storyline).** In August 1969 people paid with paper. The old sen coins stopped being made in 1961 and were worthless, and the new rupiah coins only came out on 1 January 1971 ([Wikipedia](https://en.wikipedia.org/wiki/Coins_of_the_rupiah)). None of them were copper: the old ones were silver-grey, nearly all aluminium. The small notes were the 1968 Sudirman series: 1 rupiah orange, 2½ blue, 5 violet, 10 brown ([Wikipedia](https://en.wikipedia.org/wiki/Banknotes_of_the_Rupiah)). Thirty-seven rupiah could be two tens, two fives, two two-and-a-halfs and two ones, folded small enough for the slot. **Done:** Arnold’s picture is in the game (`img/scene12.jpg`; full copy in the project files as `references/scene12-piggy-bank-notes.jpg`).
 
 Gemini, no new Midjourney picture needed. Upload `references/scene12-piggy-bank-gemini.jpg` first, then photos of a 1968 Sudirman 1 rupiah and 10 rupiah note ([1 rupiah](https://en.numista.com/225362)), and write:
 
