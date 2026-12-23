@@ -969,7 +969,7 @@ That night, Alin sat at the table above the shop and wrote back. She had promise
 - Photo studio (Storyline B): *I still think about the family portraits in that studio window. A photograph doesn’t keep people still. It just helps you remember how they stood together.*
 - Rasa (Storyline C): *Working behind the counter at Rasa taught me sums Papa’s scale never did. It also taught me I’m braver with a tray in my hands than without one.*
 - Angklung (Storyline D): *When I hear angklung, I still stop walking. One bamboo on its own sounds thin. Only together do they make a song. Our family is like that too.*
-- Apotek (Storyline E): *I still go into the apotek by the market just to watch. Somebody has to explain things patiently to people who are frightened. I think I’d like that somebody to be me. Yenny is still set on being a doctor, and she keeps saying that when she opens her hospital here in Bandung, I’ll run the apotek. Sometimes I wonder if we really will. I hope so.*
+- Apotek (Storyline E): *I’m still at the apotek by the market most afternoons. Somebody has to explain things patiently to people who are frightened. More and more often, Pak Hendra lets that somebody be me. Yenny is still set on being a doctor, and she keeps saying that when she opens her hospital here in Bandung, I’ll run the apotek. Sometimes I wonder if we really will. I hope so.*
 
 *Choice 4: Where Alin heard the moon landing*
 
@@ -1011,6 +1011,254 @@ Some of the wishes in this story took a very long time to come true, much longer
 And one day, when you’ve almost stopped watching, it opens all at once, and the whole roof smells of it.
 
 *Tamat.* The end.
+
+## Act Three branches
+
+Storylines B to D still need their Act Three. Any option not shown here is as on the main path.
+
+### Storyline E: The apotek (Act Three)
+
+#### 13. The empty window
+
+*As the main path, from “On the last Saturday before Cici” to the paragraph beginning “She cried quietly all the way”.*
+
+#### 14. The Alun-alun at night
+
+*As the main path, from “Koko found her on the back” to the paragraph beginning “She told him everything: the pen”.*
+
+Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her medicine notebook stuck out of it. “But who’s going to make her ginger tea?”
+
+Alin opened her mouth and shut it again.
+
+“When Bun Bun was ill you wrote down his temperature twice a day,” said Koko. “With the time.” He finished his *bandrek*. “Nobody else in the world can give her *that*.”
+
+Alin looked at the notebook for a long time.
+
+**◆ Branch point 5: What does Alin do with her money and her idea?**
+
+- Fill a tin with everything Cici will need, and spend the rest on something for the family
+- Rush back to Braga and buy the tulip diary after all
+- Hand the money to Mama for the shop, and give Cici nothing but a hug
+
+#### 15. Sixty packets
+
+**If she fills the tin**
+
+On Monday after school Alin laid a page of her notebook on the counter at Sumber Waras. At the top she had written: *What a person needs in a cold country.*
+
+Pak Hendra read it with his pencil in his hand. He crossed out two things from the top shelf. He added vitamins. “Plasters,” he said. “New shoes, long streets.” Then he worked out the price to the last sen and let her pay it, and Alin stood up a little straighter, because he hadn’t offered it for nothing.
+
+There was a delivery for Dago that afternoon, cough drops for Oma Lies. Oma Lies wanted to know everything: who was ill, who was leaving, and what went in the tin.
+
+“I haven’t got a tin yet,” said Alin.
+
+Oma Lies went to a cupboard and came back with one that had a windmill on the lid. “My sister sent me biscuits in this, before the war. It came from there. It may as well go back.” She put on her glasses, and they sat on the veranda and did the labels together, Alin’s Indonesian on top and Oma Lies’s Dutch underneath. At *minyak kayu putih* the old lady began to laugh. “*Kajapoetolie*. This one they have already, Lientje. They liked it so much they took the word home with them.”
+
+When the last label was dry, she held Alin’s hand for a moment and looked at the ink on it. “My husband drew houses, and people said, what an artist. But he only wanted everyone to be dry when it rained. Do what you love. It’s nearly always for somebody.”
+
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+
+In the tin there was something for coughs, for blisters and for colds. There was nothing for that.
+
+“Pak,” she asked the next afternoon, “what do you give people who miss home?”
+
+Pak Hendra stopped grinding. “*Heimwee*,” he said, as if he were reading it off a very old label. He looked along the shelves, all the way to the end and back. “I have nothing for it here. Nobody has.” He picked up the pestle again. “Something sweet helps. And a letter.”
+
+So Alin bought a bag of ginger sweets and cut a stack of papers. Corner to corner, fold the top down twice, tuck the ends under, press with your thumbnail. On half the packets she drew a little sun, and on the other half a little moon. By Wednesday night there were sixty of them, and not one had come undone. On the label she wrote: *For missing home. One in the morning, one at night. Enough for one month. When they run out, write.*
+
+Keeping a secret in that house had never been easy. When she opened the tin to count everything one last time, there were two things in it that she hadn’t put there.
+
+One was a button, wrapped in a page from an arithmetic book. *FOR EMERGENCIES*, said the label, in Bun Bun’s enormous capitals. *DO NOT EAT.*
+
+The other was a twist of brown paper from the shop, tied with string. *Cloves. For toothache*, it said, in the square hand that wrote all the price cards at Toko Halim. *50 grams exactly. Papa.*
+
+With the rest of the money she bought a stack of pale-blue airmail letter sheets from the post office, so Cici would have no excuse not to write. She bought a new clay piggy bank, a cat this time, for Bun Bun, and put his thirty-seven rupiah back inside, plus a little more. What was left she gave to Mama, who looked at her with an expression Alin had never seen before, and said nothing, and squeezed her hand.
+
+**If she buys the tulip diary**
+
+On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
+
+There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
+
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+
+In the morning she cut one square of paper and folded it around a ginger sweet, corner to corner, not a grain of sugar out of place. She drew a little sun on it and slipped it between the first two pages of the diary. It wasn’t much. But it was the only part of the present that nobody else could have bought.
+
+**If she gives Mama the money**
+
+First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handkerchief on the shop counter, in front of Mama, and pushed all the rest across.
+
+“It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
+
+Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+
+In the morning she cut one square of paper, folded it around a ginger sweet and drew a little sun on the front. She didn’t give it to anyone. She put it in her pocket and kept it for the station.
+
+#### 16. Stasiun Bandung
+
+*As the main path: the paragraph beginning “The whole family went to the”.*
+
+The platform smelled of coal smoke and *kue* and rain. Yenny came running down it with one sock lower than the other. “I’m here as your doctor,” she told Cici, when she could speak.
+
+“You’re fourteen,” said Koko.
+
+“Your *future* doctor. Scarf on. Breakfast every day. No skating until you’ve watched somebody else do it first.” She put her arm through Alin’s. “And when I’ve got my hospital, here in Bandung, Alin’s going to run the apotek. It’s all decided.”
+
+“Nobody asked me,” said Alin. But she didn’t say no.
+
+**The present: the tin**
+
+When the guard blew the first whistle, Alin pushed the tin into Cici’s hands.
+
+Cici looked at the windmill, and then she lifted the lid. She read the labels one by one, in Alin’s careful handwriting: for colds, for blisters, for coughs. She read Bun Bun’s and laughed. She picked up the twist of brown paper, saw whose writing it was, and put her hand over her mouth and looked at Papa, and Papa looked very hard at the roof of the station.
+
+Then she found the packets, thirty suns and thirty moons.
+
+“One in the morning, one at night,” she read. Her voice wobbled. “And what if I need two?”
+
+“Never guess a dose,” said Alin. “If you’re not sure, you ask. You’ll have to write.”
+
+“Lin-Lin,” said Cici. “Lin-Lin.”
+
+**The present: the tulip diary**
+
+When the guard blew the first whistle, Alin pushed the diary into Cici’s hands. Bun Bun held out his button. “For emergencies,” he said.
+
+Cici stroked the tulip on the cover. “It’s lovely,” she said, and opened it, and the little packet slid out into her palm. She looked at the sun on it. She knew those folds. Half of Kiaracondong knew those folds by now.
+
+“It’s for missing home,” said Alin. “One in the morning.”
+
+“There’s only one.”
+
+“Then you’ll have to write for more.”
+
+“Lin-Lin,” said Cici. “Lin-Lin.”
+
+**The present: a hug**
+
+When the guard blew the first whistle, Bun Bun held out his button. “For emergencies,” he said. Then everyone looked at Alin, and Alin had nothing in her hands.
+
+So she put them round Cici instead. She held on until she could feel Cici’s heart going, and while she held on she slipped the little packet into the pocket of the winter coat over Cici’s arm. Cici felt it. She took it out and looked at the sun.
+
+“It’s for missing home,” said Alin. “One in the morning. If you need more, you’ll have to write.”
+
+“Lin-Lin,” said Cici. “Lin-Lin.”
+
+**The pen**
+
+*As the main path, from “Then she reached into her handbag” to the paragraph beginning “Inside, on a square of cotton”.*
+
+“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, *Dik*. You need one for your letters. And for writing prescriptions, one day.”
+
+“Pharmacists don’t write prescriptions,” said Alin, crying. “Doctors do.”
+
+“That’s me,” said Yenny.
+
+“Then for the labels,” said Cici.
+
+After that Alin couldn’t say anything at all. So she hugged her sister, hard, the box squashed between them, until the guard blew the second whistle.
+
+*As the main path: the paragraph beginning “And water my flowers, Cici whispered”.*
+
+**◆ Branch point 6: What are Alin’s last words to Cici?**
+
+- “Write first. I’ll write back faster.”
+- “Don’t forget the canals freeze. Don’t fall in.”
+- She says nothing and runs alongside the train as far as the platform goes
+
+**“Write first. I’ll write back faster.”**
+
+“Write first,” Alin said into her shoulder. “I’ll write back faster.”
+
+The train pulled out. Cici leaned from the window, waving, until she was only a hand, and then only the train, and then only the sound of it.
+
+**“Don’t forget the canals freeze. Don’t fall in.”**
+
+“Don’t forget the canals freeze,” Alin said into her shoulder. “Don’t fall in.”
+
+Cici laughed so suddenly that she hiccupped. She was still laughing when the train pulled out, leaning from the window and pretending to skate with two fingers along the sill, until she was only a hand, and then only the train, and then only the sound of it.
+
+**She says nothing and runs**
+
+The train began to move, and Alin found that she had no words left at all. So she ran. She ran beside the window with Cici’s hand stretched out above her, past the porters and the baskets and the last lamp, until the platform stopped and she had to. She stood there with her chest burning until the train was only a sound. Then she walked back to the others, and nobody asked her anything.
+
+**In every version**
+
+*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Bun Bun asked if he could”.*
+
+#### 17. Cita-citaku
+
+*As the main path, from “In September the rains came early” to the paragraph beginning “No, said Mama from the corner”.*
+
+*As the main path, from “Every morning now, before school, Alin” to the paragraph beginning “See, said Ci Hwa, with a”.*
+
+The hand-washing chart was still on the wall beside the week’s list. One evening Alin noticed that the row marked *Ci Maggie* was full. Every box had a tick in it, large and slightly crooked, right up to that day.
+
+“She isn’t here,” she told Bun Bun.
+
+“She still has to wash her hands,” said Bun Bun. “I’m only looking after her place.”
+
+Alin drew a new chart for October, and she put in seven rows.
+
+That week Suster Fransiska returned the essays. At the top of Alin’s two pages, under the title *Cita-citaku*, she had written: *Saya ingin menjadi apoteker*. I want to be a pharmacist. I want people to get better and stay well. I want to explain things twice, slowly, to anyone who is frightened, and draw a sun and a moon for anyone who might forget. In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
+
+She took it to Sumber Waras in her satchel. Pak Hendra read both pages standing up. Then he took off his spectacles and polished them, although they weren’t dirty, and moved the little brass scale from his side of the counter to hers.
+
+“Milk sugar only,” he said. “Until I say so. One gram.”
+
+Alin washed her hands. She tapped the powder from the spoon a few grains at a time, holding her breath so as not to blow it away. The needle trembled, and thought about it, and settled.
+
+Pak Hendra bent down and looked at it for a long moment.
+
+“*Pas*,” he said.
+
+*As the main path, from “At the end of the month” to the paragraph beginning “They stayed up there until the”.*
+
+*As the main path: the paragraph beginning “Later that night, back at the”.*
+
+*As the main path, the paragraph beginning “Dear Cici, she wrote. Tonight we”, but if she filled the tin, “I have decided what I want to be.” becomes:*
+
+*By my count you have only a few suns and moons left. Write and tell me how many you need, and I will fold them. I have decided what I want to be.*
+
+*As the main path: the paragraph beginning “At the bottom of the page”.*
+
+#### Epilogue: April 1972
+
+*As the main path: the paragraph beginning “The envelope arrived nearly three years”.*
+
+Alin was nearly seventeen now, in her last year at Santa Angela. Her third medicine notebook lay on the table, on top of the forms for the pharmacy entrance exam at ITB. Koko was already there, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
+
+*As the main path: the paragraph beginning “They read the letter together, all”.*
+
+*As the main path: the paragraph beginning “Lin-Lin, it began. Today I went”.*
+
+**The photograph, if she filled the tin**
+
+Inside was a photograph. There was Cici, in a long winter coat, standing in front of a sea of tulips, laughing at whoever held the camera. She had a scarf up to her chin, and in her hand, held out to the camera like a prize, was a tin with a windmill on the lid. And on the front of her coat, if you looked closely, one button didn’t match the others.
+
+*Three winters,* the letter said, *and not one cold.*
+
+**The photograph, if she bought the tulip diary**
+
+Inside was a photograph. There was Cici, in a long winter coat, standing in front of a sea of tulips, laughing at whoever held the camera. She had a scarf up to her chin, and under her arm was a diary with a tulip on the cover, so full that it no longer shut. And on the front of her coat, if you looked closely, one button didn’t match the others.
+
+**The photograph, if she gave Mama the money**
+
+Inside was a photograph. There was Cici, in a long winter coat, standing in front of a sea of tulips, laughing at whoever held the camera. She had a scarf up to her chin, and both arms wrapped round herself, as if somebody were hugging her. And on the front of her coat, if you looked closely, one button didn’t match the others.
+
+**In every version**
+
+*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Bun Bun was unbearable for a”.*
+
+*Then her reply, with one passage for each choice, and the closing words, as the main path. On this path the lines for choice 5 are:*
+
+- The tin: *Three winters and not one cold! I’d like to say it was the tin. But Pak Hendra says never guess, so I’ll only say I’m glad you kept asking for more suns and moons.*
+- Money to Mama: *I gave the money to Mama for the shop and gave you only a hug and one ginger sweet. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you.*
+- The tulip diary: *as the main path*
+
+*As the main path, from “And now, before you close this” to the paragraph beginning “And one day, when you’ve almost”.*
 
 ## Branch points to develop later
 
@@ -1090,7 +1338,7 @@ Act Two is written: see Act Two branches.
 
 ### Storyline E: The apotek
 
-Act Two is written: see Act Two branches.
+Acts Two and Three are written: see Act Two branches and Act Three branches.
 
 Splits at branch point 3, when Alin stops outside the apotek next to Pasar Baru.
 

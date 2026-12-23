@@ -160,7 +160,7 @@ const ORDER=['alin','cici','hwa','koko','bun','mama','papa','imas','yenny','fran
 // People who appear in only one storyline join the notebook list once the reader has met them.
 const EXTRA=['ujang','lies','hendra','harun','wati'],PEOPLE_LIST=()=>ORDER.concat(EXTRA.filter(k=>S.seen.includes(k)));
 const who=k=>PEOPLE[k][S.lang];
-const BG={shop:['img/scene1.jpg','lift'],street:['img/street.jpg',''],hill:['img/scene3.jpg','lift'],dusk:['img/scene4.jpg','lift4'],night:['img/scene5.jpg','lift3'],roof:['img/roof.jpg','dusk'],bemo:['img/pick-bemo.jpg',''],becak:['img/pick-becak.jpg',''],walk:['img/pick-walk.jpg',''],congrats:['img/pick-congrats.jpg',''],loud:['img/pick-loud.jpg',''],title:['img/title.jpg','lift2'],leiden:['img/leiden.jpg',''],braga:['img/scene6.jpg','lift'],store:['img/scene7.jpg','liftR'],pasar:['img/scene8.jpg',''],bike:['img/scene9.jpg',''],veranda:['img/scene10.jpg','liftR'],hall:['img/scene11.jpg',''],piggy:['img/scene12.jpg',''],b9:['img/b9-seni-abadi.jpg','lift'],b10:['img/b10-darkroom.jpg','lift'],b11:['img/b11-print.jpg',''],b12:['img/b12-kerb.jpg','liftRR'],c9:['img/c9-rasa.jpg','lift1'],c10:['img/c10-counter.jpg','lift1'],c11:['img/c11-four.jpg','lift1'],c12:['img/c12-bubos.jpg',''],d9:['img/d9-bamboo.jpg',''],d10:['img/d10-yard.jpg',''],d11:['img/d11-shelter.jpg','lift'],d12:['img/d12-parade.jpg','lift1'],e9:['img/e9-apotek.jpg','liftL'],e10:['img/e10-puyer.jpg','lift'],e11:['img/e11-four.jpg','liftR'],e12:['img/e12-dokter.jpg','lift'],home:['img/pick-home.jpg','']};
+const BG={shop:['img/scene1.jpg','lift'],street:['img/street.jpg',''],hill:['img/scene3.jpg','lift'],dusk:['img/scene4.jpg','lift4'],night:['img/scene5.jpg','lift3'],roof:['img/roof.jpg','dusk'],bemo:['img/pick-bemo.jpg',''],becak:['img/pick-becak.jpg',''],walk:['img/pick-walk.jpg',''],congrats:['img/pick-congrats.jpg',''],loud:['img/pick-loud.jpg',''],title:['img/title.jpg','lift2'],leiden:['img/leiden.jpg',''],braga:['img/scene6.jpg','lift'],store:['img/scene7.jpg','liftR'],pasar:['img/scene8.jpg',''],bike:['img/scene9.jpg',''],veranda:['img/scene10.jpg','liftR'],hall:['img/scene11.jpg',''],piggy:['img/scene12.jpg',''],b9:['img/b9-seni-abadi.jpg','lift'],b10:['img/b10-darkroom.jpg','lift'],b11:['img/b11-print.jpg',''],b12:['img/b12-kerb.jpg','liftRR'],c9:['img/c9-rasa.jpg','lift1'],c10:['img/c10-counter.jpg','lift1'],c11:['img/c11-four.jpg','lift1'],c12:['img/c12-bubos.jpg',''],d9:['img/d9-bamboo.jpg',''],d10:['img/d10-yard.jpg',''],d11:['img/d11-shelter.jpg','lift'],d12:['img/d12-parade.jpg','lift1'],e9:['img/e9-apotek.jpg','liftL'],e10:['img/e10-puyer.jpg','lift'],e11:['img/e11-four.jpg','liftR'],e12:['img/e12-dokter.jpg','lift'],home:['img/pick-home.jpg',''],square:['img/street.jpg','night']};
 // Act One's choices each get their own picture once picked, which stays until the next scene.
 // PICK maps scene -> option -> picture; HAVE lists the pictures that exist so far (the rest keep the scene's own picture).
 const PICK={1:{bemo:'bemo',becak:'becak',walk:'walk'},3:{o0:'congrats',o1:'loud',o2:'roof'},10:{home:'home'}};
@@ -202,7 +202,12 @@ function splitPara(t){const cuts=[];const re=/[.!?…][”’"')]*\s+(?=[“"‘
   const k=Math.ceil(t.length/PAGE_BUDGET);if(k<2||!cuts.length)return [t];const out=[];let from=0;
   for(let i=1;i<k;i++){const goal=t.length*i/k;let best=null;for(const c of cuts)if(c>from+120&&t.length-c>120&&(best===null||Math.abs(c-goal)<Math.abs(best-goal)))best=c;if(best===null)break;out.push(t.slice(from,best).trim());from=best}
   out.push(t.slice(from).trim());return out}
-function P(s){const base=P0(s),key=S.lang+'|'+s+'|'+JSON.stringify(S.pid||{});const hit=_split.get(key);if(hit&&hit.base===base)return hit.pages;const pages=base.flatMap(splitPage);_split.set(key,{base,pages});return pages}
+// A page can be limited to an earlier choice ("when"), such as the station with the tin, the diary or the hug.
+const _when=new Map();
+function PW(s){const base=P0(s),pid=S.pid||{};if(!base.some(p=>p.when))return base;const key=S.lang+'|'+s+'|'+JSON.stringify(pid);let r=_when.get(key);if(!r){r=base.filter(p=>!p.when||Object.keys(p.when).every(k=>pid[k]===p.when[k]));_when.set(key,r)}return r}
+// Scenes with "only" belong to some storylines; Act Three so far exists only for the apotek (E). They come after the shared ones.
+const LAST=()=>{const st=(S.pid||{}).bp3,sc=D().scenes;let i=sc.length-1;while(sc[i].only&&!sc[i].only.includes(st))i--;return i};
+function P(s){const base=PW(s),key=S.lang+'|'+s+'|'+JSON.stringify(S.pid||{});const hit=_split.get(key);if(hit&&hit.base===base)return hit.pages;const pages=base.flatMap(splitPage);_split.set(key,{base,pages});return pages}
 function P0(s){const sc=D().scenes[s],st=(S.pid||{}).bp3,base=(sc.alt&&sc.alt[st])||sc.pages,bp=BP[s],id=bp&&(S.pid||{})[bp],B=bp&&BRANCHES[S.lang][bp],br=id&&B&&B[id];if(!br)return base;const c=base.findIndex(p=>p.opts);return base.slice(0,c+1).concat(((br.alt&&br.alt[st])||br.pages).map((paras,i)=>{if(!Array.isArray(paras))return Object.assign({br:id},paras);const b=br.bg&&br.bg[st];return Object.assign({kind:'text',paras,br:id},b&&i>=b[0]?{bg:b[1]}:{})}))}
 // A branch can change one line later on, such as Cici's first whisper in scene 5.
 function swap(t){const B=BRANCHES[S.lang];for(const bp in B){const b=B[bp][(S.pid||{})[bp]];if(b&&b.swap&&b.swap[0]===t)return b.swap[1]}return t}
@@ -221,8 +226,8 @@ function render(){
   if(fade)h+=bg(fadeFrom);
   h+=fade?bg(bgk).replace('class="bg ','class="bg fadein '):bg(bgk,pg.kind==='cover'&&!S.echo);
   if(sc.slot&&!S.echo)h+=`<div class="tag">${esc(U().picTo)} · ${esc(sc.slot.replace(/^[^:]+:\s*/,''))}</div>`;
-  const lastPage=S.p===P(S.s).length-1, lastScene=S.s===D().scenes.length-1;
-  const nextLabel=lastPage?(lastScene?D().ui.endnote+' →':D().ui.nextscene):D().ui.next;
+  const lastPage=S.p===P(S.s).length-1, lastScene=S.s===LAST();
+  const nextLabel=lastPage?(lastScene?(sc.only?U().endT3:D().ui.endnote)+' →':D().ui.nextscene):D().ui.next;
   const canBack=S.s>0||S.p>0;
   if(S.echo){
     h+=top()+`<section class="card${fade?' late':''}">${meta(sc)}<div class="body"><p class="echo">${esc(S.echo.text)}</p>${S.echo.main?'':`<p class="off">${esc(D().ui.offpath)}</p>`}</div>${nav(D().ui.next,false)}</section>`;
@@ -231,6 +236,8 @@ function render(){
   }else if(pg.kind==='text'){
     const txt=pg.paras.map(swap).join(' ');
     h+=top()+cast(txt)+`<section class="card${pg.one?' one':''}">${meta(sc)}<div class="body">${pg.paras.map(p=>`<p>${marked(swap(p))}</p>`).join('')}</div>${nav(nextLabel,canBack)}</section>`;
+  }else if(pg.kind==='letter'){
+    h+=top()+`<section class="card">${meta(sc)}<div class="body" id="reply">${letter(true)}</div>${nav(nextLabel,canBack)}</section>`;
   }else if(pg.kind==='pins'){
     h+=pg.opts.map(o=>{const [x,y,len,c]=PINS[o.id];return `<button class="pin pulse ${c}" data-o="${o.id}" style="left:${x}%;top:${y}%;--h:${len}cqh"><span><b class="key">${o.key}</b>${esc(o.label)}</span><i></i></button>`}).join('');
     h+=top()+`<section class="card up">${meta(sc)}<h2>${esc(pg.q)}</h2><div class="row" style="align-items:center"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span class="meta"><span>${esc(D().ui.tap)}</span></span></div></section>`;
@@ -278,13 +285,13 @@ function renderTitle(){
 }
 // Older Alin's reply letter, built from the choices the player made.
 function pickIds(){const r=Object.assign({},S.pid||{});for(const s in BP)if(!r[BP[s]]&&S.picks['s'+s]){const pg=D().scenes[s].pages.find(p=>p.opts);const o=pg&&pg.opts.find(o=>S.picks['s'+s].startsWith(o.label));if(o)r[BP[s]]=o.id}return r}
-function letter(){const E=EPILOGUE[S.lang],u=U(),ids=pickIds(),keys=Object.keys(E.choices),made=keys.filter(k=>ids[k]&&E.choices[k][ids[k]]),left=keys.length-made.length;
-  return `<div class="sub" style="margin-top:0">${esc(u.epi)}</div><p class="echo" style="margin:8px 0 10px;font-size:15px">${esc(E.intro)}</p><div class="letter"><p>${esc(E.open)}</p>${made.map(k=>`<p>${esc(E.choices[k][ids[k]])}</p>`).join('')}${left?`<p class="later">${esc(u.later(left))}</p>`:''}<p class="sign">${esc(E.close)}</p></div>`}
+function letter(page){const E=EPILOGUE[S.lang],u=U(),ids=pickIds(),keys=Object.keys(E.choices),made=keys.filter(k=>ids[k]&&E.choices[k][ids[k]]),left=keys.length-made.length;
+  return `${page?'':`<div class="sub" style="margin-top:0">${esc(u.epi)}</div>`}<p class="echo" style="margin:8px 0 10px;font-size:15px">${esc(E.intro)}</p><div class="letter"><p>${esc(E.open)}</p>${made.map(k=>`<p>${esc(E.choices[k][ids[k]+'_'+ids.bp3]||E.choices[k][ids[k]])}</p>`).join('')}${left?`<p class="later">${esc(u.later(left))}</p>`:''}<p class="sign">${esc(E.close)}</p></div>`}
 function renderEnd(){
-  const u=U(),picks=Object.entries(S.picks);
-  app.innerHTML=bg('leiden')+`<div class="title" style="justify-content:flex-end"><div class="eyebrow">${esc(u.endT)}</div><h1 style="font-size:34px">Leiden</h1><p>${esc(u.endP)}</p>
+  const u=U(),picks=Object.entries(S.picks),whole=!!D().scenes[LAST()].only;
+  app.innerHTML=bg('leiden')+`<div class="title" style="justify-content:flex-end"><div class="eyebrow">${esc(whole?u.endT3:u.endT)}</div><h1 style="font-size:34px">${whole?'Lanterns · Lampion':'Leiden'}</h1><p>${esc(whole?u.endP3:u.endP)}</p>
   <div style="background:rgba(255,248,236,.94);color:var(--ink);border-radius:16px;padding:14px 16px;max-height:58%;overflow-y:auto">
-  ${letter()}<div class="sub">${esc(u.found)} · ${S.notes.length}/6</div><ul class="nl">${NOTES[S.lang].map((n,i)=>`<li class="${S.notes.includes(i)?'':'no'}">${esc(S.notes.includes(i)?n[1]:u.nbEmpty)}</li>`).join('')}</ul>
+  ${whole?'':letter()}<div class="sub"${whole?' style="margin-top:0"':''}>${esc(u.found)} · ${S.notes.length}/6</div><ul class="nl">${NOTES[S.lang].map((n,i)=>`<li class="${S.notes.includes(i)?'':'no'}">${esc(S.notes.includes(i)?n[1]:u.nbEmpty)}</li>`).join('')}</ul>
   <div class="sub">${esc(u.scaleR)}</div><p style="margin:6px 0">${esc(u.scaleOk(S.tries))}</p>
   <div class="sub">${esc(u.choices)}</div>${picks.map(([k,v])=>`<p style="margin:6px 0">${esc(v)}</p>`).join('')}</div>
   <div class="col" style="margin-top:12px"><button class="btn" id="again">${esc(u.again)}</button><button class="btn alt" id="lang">${esc(u.lang)}</button></div></div>`;
@@ -310,11 +317,12 @@ function next(){
   if(pg.kind==='scale'&&!S.scaleDone)return;
   advance();
 }
-function advance(){if(S.p<P(S.s).length-1)S.p++;else if(S.s<D().scenes.length-1){S.s++;S.p=0}else S.view='end';go()}
+function advance(){if(S.p<P(S.s).length-1)S.p++;else if(S.s<LAST()){S.s++;S.p=0}else S.view='end';go()}
 function prev(){if(S.echo)return;if(S.p>0)S.p--;else if(S.s>0){S.s--;S.p=P(S.s).length-1}go()}
 // Acts One and Two hold the first four of the story's six choices: bp1 (getting to school), bp2 (at the table),
 // bp3 (what catches Alin's eye at Pasar Baru, which picks the storyline) and bp4 (where she hears the moon landing).
 // A page can also carry its own choice ("bp"), such as what Alin tells Ci Hwa at dinner in scene 11; it changes only the letter.
+// Act Three's bp5 (the money and the idea) and bp6 (the last words) are page choices too, and decide which "when" pages follow.
 const BP={1:'bp1',3:'bp2',7:'bp3',10:'bp4'};
 function choose(id){const pg=P(S.s)[S.p],o=pg.opts.find(x=>x.id===id),bp=pg.bp||BP[S.s];fadeFrom=pg.bg||pickBg()||SC(S.s).bg;if(bp){S.pid=S.pid||{};S.pid[bp]=id}
   S.picks['s'+S.s+(pg.bp||'')]=o.label+(o.hint&&S.s===1?' · '+o.hint:'');S.echo={text:o.echo,main:o.main||o.written||!!(bp&&BRANCHES[S.lang][bp]&&BRANCHES[S.lang][bp][id])};go();fadeFrom=null}

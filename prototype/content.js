@@ -2108,6 +2108,803 @@ window.STORY = {
       "slot": null
      }
     }
+   },
+   {
+    "eyebrow": "Scene 13 of 17 · The empty window",
+    "title": "Scene 13: The empty window",
+    "bg": "braga",
+    "slot": "Scene 13: The empty window",
+    "only": [
+     "E"
+    ],
+    "pages": [
+     {
+      "kind": "text",
+      "paras": [
+       "On the last Saturday before Cici left, Alin tied her money in a handkerchief, pinned it inside her blouse and took the bemo to Braga alone.",
+       "The green velvet was still in the window. The pen was not."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Sold last week, Neng,” said the man behind the counter, not unkindly. “A young lady. Paid cash.” He offered her a pencil set instead, and a diary with a picture of a tulip on it. Alin shook her head. She could not speak.",
+       "She cried quietly all the way home on the bemo. The lady with the basket of salted fish, a different lady but the same basket, handed her a corner of her kain to wipe her face and asked no questions."
+      ]
+     }
+    ]
+   },
+   {
+    "eyebrow": "Scene 14 of 17 · The Alun-alun at night",
+    "title": "Scene 14: The Alun-alun at night",
+    "bg": "square",
+    "slot": "Scene 14: The Alun-alun at night",
+    "only": [
+     "E"
+    ],
+    "pages": [
+     {
+      "kind": "text",
+      "paras": [
+       "Koko found her on the back step after dinner, the handkerchief of money in her lap.",
+       "“Come on,” he said. “Get on.”"
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "He rode her through the cool evening to the Alun-alun, the city square, where the lamps were lit around the Masjid Agung and the food carts were steaming. He bought two bowls of bandrek with his own money, which had never happened before in her life.",
+       "She told him everything: the pen, the deliveries, Bun Bun’s chicken."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her medicine notebook stuck out of it. “But who’s going to make her ginger tea?”",
+       "Alin opened her mouth and shut it again."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“When Bun Bun was ill you wrote down his temperature twice a day,” said Koko. “With the time.” He finished his bandrek. “Nobody else in the world can give her that.”",
+       "Alin looked at the notebook for a long time."
+      ]
+     },
+     {
+      "kind": "list",
+      "bp": "bp5",
+      "q": "What does Alin do with her money and her idea?",
+      "opts": [
+       {
+        "id": "tin",
+        "key": "A",
+        "label": "Fill a tin with everything Cici will need, and spend the rest on something for the family",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "Alin takes out her notebook, turns to a clean page and starts a list."
+       },
+       {
+        "id": "diary",
+        "key": "B",
+        "label": "Rush back to Braga and buy the tulip diary after all",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "Alin thinks of the tulip on the cover. At least it is something she can hold in her hands."
+       },
+       {
+        "id": "hug",
+        "key": "C",
+        "label": "Hand the money to Mama for the shop, and give Cici nothing but a hug",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "Alin knots the handkerchief again, tightly. She knows somebody who needs it more."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "eyebrow": "Scene 15 of 17 · Sixty packets",
+    "title": "Scene 15: Sixty packets",
+    "bg": "e10",
+    "slot": "Scene 15: Sixty packets",
+    "only": [
+     "E"
+    ],
+    "pages": [
+     {
+      "kind": "text",
+      "paras": [
+       "On Monday after school Alin laid a page of her notebook on the counter at Sumber Waras. At the top she had written: What a person needs in a cold country."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Pak Hendra read it with his pencil in his hand. He crossed out two things from the top shelf. He added vitamins. “Plasters,” he said. “New shoes, long streets.” Then he worked out the price to the last sen and let her pay it, and Alin stood up a little straighter, because he hadn’t offered it for nothing."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "There was a delivery for Dago that afternoon, cough drops for Oma Lies. Oma Lies wanted to know everything: who was ill, who was leaving, and what went in the tin.",
+       "“I haven’t got a tin yet,” said Alin."
+      ],
+      "when": {
+       "bp5": "tin"
+      },
+      "bg": "veranda"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Oma Lies went to a cupboard and came back with one that had a windmill on the lid. “My sister sent me biscuits in this, before the war. It came from there. It may as well go back.” She put on her glasses, and they sat on the veranda and did the labels together, Alin’s Indonesian on top and Oma Lies’s Dutch underneath. At minyak kayu putih the old lady began to laugh. “Kajapoetolie. This one they have already, Lientje. They liked it so much they took the word home with them.”"
+      ],
+      "when": {
+       "bp5": "tin"
+      },
+      "bg": "veranda"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "When the last label was dry, she held Alin’s hand for a moment and looked at the ink on it. “My husband drew houses, and people said, what an artist. But he only wanted everyone to be dry when it rained. Do what you love. It’s nearly always for somebody.”"
+      ],
+      "when": {
+       "bp5": "tin"
+      },
+      "bg": "veranda"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
+      ],
+      "when": {
+       "bp5": "tin"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "In the tin there was something for coughs, for blisters and for colds. There was nothing for that.",
+       "“Pak,” she asked the next afternoon, “what do you give people who miss home?”"
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Pak Hendra stopped grinding. “Heimwee,” he said, as if he were reading it off a very old label. He looked along the shelves, all the way to the end and back. “I have nothing for it here. Nobody has.” He picked up the pestle again. “Something sweet helps. And a letter.”"
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "So Alin bought a bag of ginger sweets and cut a stack of papers. Corner to corner, fold the top down twice, tuck the ends under, press with your thumbnail. On half the packets she drew a little sun, and on the other half a little moon. By Wednesday night there were sixty of them, and not one had come undone. On the label she wrote: For missing home. One in the morning, one at night. Enough for one month. When they run out, write."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Keeping a secret in that house had never been easy. When she opened the tin to count everything one last time, there were two things in it that she hadn’t put there.",
+       "One was a button, wrapped in a page from an arithmetic book. FOR EMERGENCIES, said the label, in Bun Bun’s enormous capitals. DO NOT EAT."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "The other was a twist of brown paper from the shop, tied with string. Cloves. For toothache, it said, in the square hand that wrote all the price cards at Toko Halim. 50 grams exactly. Papa."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "With the rest of the money she bought a stack of pale-blue airmail letter sheets from the post office, so Cici would have no excuse not to write. She bought a new clay piggy bank, a cat this time, for Bun Bun, and put his thirty-seven rupiah back inside, plus a little more. What was left she gave to Mama, who looked at her with an expression Alin had never seen before, and said nothing, and squeezed her hand."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.",
+       "There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "braga"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "In the morning she cut one square of paper and folded it around a ginger sweet, corner to corner, not a grain of sugar out of place. She drew a little sun on it and slipped it between the first two pages of the diary. It wasn’t much. But it was the only part of the present that nobody else could have bought."
+      ],
+      "when": {
+       "bp5": "diary"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handkerchief on the shop counter, in front of Mama, and pushed all the rest across.",
+       "“It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”"
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "shop"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "shop"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "In the morning she cut one square of paper, folded it around a ginger sweet and drew a little sun on the front. She didn’t give it to anyone. She put it in her pocket and kept it for the station."
+      ],
+      "when": {
+       "bp5": "hug"
+      }
+     }
+    ]
+   },
+   {
+    "eyebrow": "Scene 16 of 17 · Stasiun Bandung",
+    "title": "Scene 16: Stasiun Bandung",
+    "bg": "street",
+    "slot": "Scene 16: Stasiun Bandung",
+    "only": [
+     "E"
+    ],
+    "pages": [
+     {
+      "kind": "text",
+      "paras": [
+       "The whole family went to the station: Papa in his good shirt, Mama with a tiffin carrier of food for the journey, Ci Hwa checking her list of what was in each suitcase for the third time, Koko carrying the heaviest suitcase without being asked, and Bun Bun carrying nothing and pretending it was very heavy. Cici would take the train to Jakarta, and from there fly to Holland."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "The platform smelled of coal smoke and kue and rain. Yenny came running down it with one sock lower than the other. “I’m here as your doctor,” she told Cici, when she could speak.",
+       "“You’re fourteen,” said Koko."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Your future doctor. Scarf on. Breakfast every day. No skating until you’ve watched somebody else do it first.” She put her arm through Alin’s. “And when I’ve got my hospital, here in Bandung, Alin’s going to run the apotek. It’s all decided.”",
+       "“Nobody asked me,” said Alin. But she didn’t say no."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "When the guard blew the first whistle, Alin pushed the tin into Cici’s hands."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Cici looked at the windmill, and then she lifted the lid. She read the labels one by one, in Alin’s careful handwriting: for colds, for blisters, for coughs. She read Bun Bun’s and laughed. She picked up the twist of brown paper, saw whose writing it was, and put her hand over her mouth and looked at Papa, and Papa looked very hard at the roof of the station.",
+       "Then she found the packets, thirty suns and thirty moons."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“One in the morning, one at night,” she read. Her voice wobbled. “And what if I need two?”",
+       "“Never guess a dose,” said Alin. “If you’re not sure, you ask. You’ll have to write.”"
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Lin-Lin,” said Cici. “Lin-Lin.”"
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "When the guard blew the first whistle, Alin pushed the diary into Cici’s hands. Bun Bun held out his button. “For emergencies,” he said.",
+       "Cici stroked the tulip on the cover. “It’s lovely,” she said, and opened it, and the little packet slid out into her palm. She looked at the sun on it. She knew those folds. Half of Kiaracondong knew those folds by now."
+      ],
+      "when": {
+       "bp5": "diary"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“It’s for missing home,” said Alin. “One in the morning.”",
+       "“There’s only one.”"
+      ],
+      "when": {
+       "bp5": "diary"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Then you’ll have to write for more.”",
+       "“Lin-Lin,” said Cici. “Lin-Lin.”"
+      ],
+      "when": {
+       "bp5": "diary"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "When the guard blew the first whistle, Bun Bun held out his button. “For emergencies,” he said. Then everyone looked at Alin, and Alin had nothing in her hands.",
+       "So she put them round Cici instead. She held on until she could feel Cici’s heart going, and while she held on she slipped the little packet into the pocket of the winter coat over Cici’s arm. Cici felt it. She took it out and looked at the sun."
+      ],
+      "when": {
+       "bp5": "hug"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“It’s for missing home,” said Alin. “One in the morning. If you need more, you’ll have to write.”",
+       "“Lin-Lin,” said Cici. “Lin-Lin.”"
+      ],
+      "when": {
+       "bp5": "hug"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Then she reached into her handbag and pressed a small, flat box into Alin’s hands. “I was going to post it from Jakarta,” she said. “Open it.”",
+       "Inside, on a square of cotton wool, lay a fountain pen, black with a silver clip."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, Dik. You need one for your letters. And for writing prescriptions, one day.”",
+       "“Pharmacists don’t write prescriptions,” said Alin, crying. “Doctors do.”"
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“That’s me,” said Yenny.",
+       "“Then for the labels,” said Cici."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "After that Alin couldn’t say anything at all. So she hugged her sister, hard, the box squashed between them, until the guard blew the second whistle."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“And water my flowers,” Cici whispered into her hair. “You and Ci Hwa. The jasmine sulks if you forget it.”"
+      ]
+     },
+     {
+      "kind": "list",
+      "bp": "bp6",
+      "q": "What are Alin’s last words to Cici?",
+      "opts": [
+       {
+        "id": "write",
+        "key": "A",
+        "label": "“Write first. I’ll write back faster.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "Alin presses her face into Cici’s shoulder. There is time for one thing."
+       },
+       {
+        "id": "canals",
+        "key": "B",
+        "label": "“Don’t forget the canals freeze. Don’t fall in.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "Alin remembers a whisper in the dark, months ago: imagine me on skates."
+       },
+       {
+        "id": "run",
+        "key": "C",
+        "label": "She says nothing and runs alongside the train as far as the platform goes",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "Alin opens her mouth, and nothing comes out."
+       }
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Write first,” Alin said into her shoulder. “I’ll write back faster.”",
+       "The train pulled out. Cici leaned from the window, waving, until she was only a hand, and then only the train, and then only the sound of it."
+      ],
+      "when": {
+       "bp6": "write"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Don’t forget the canals freeze,” Alin said into her shoulder. “Don’t fall in.”",
+       "Cici laughed so suddenly that she hiccupped. She was still laughing when the train pulled out, leaning from the window and pretending to skate with two fingers along the sill, until she was only a hand, and then only the train, and then only the sound of it."
+      ],
+      "when": {
+       "bp6": "canals"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "The train began to move, and Alin found that she had no words left at all. So she ran. She ran beside the window with Cici’s hand stretched out above her, past the porters and the baskets and the last lamp, until the platform stopped and she had to. She stood there with her chest burning until the train was only a sound. Then she walked back to the others, and nobody asked her anything."
+      ],
+      "when": {
+       "bp6": "run"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Mama watched the empty track for a long time. “A bow doesn’t go anywhere,” she said at last. “It stays where it is, and it bends. That’s its job. The arrow’s job is to fly further than the bow ever could.” She put her hand on Alin’s head. “One day you’ll fly too. Don’t keep looking back to see if we’re still standing. We will be.”"
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly. Maybe that was a kind of flying too.",
+       "On the way home, a small plane droned low over the rooftops towards the airfield at Andir, where Papa said a handful of engineers were already building aircraft of their own. Papa stopped on the pavement to watch it, shading his eyes."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“One day,” he said, “Indonesians will build big aeroplanes, passenger planes, right here in Bandung. And the whole city will come out to watch the first one fly.”",
+       "Bun Bun asked if he could be the pilot. Papa said only if he promised not to tell jokes in the cockpit."
+      ]
+     }
+    ]
+   },
+   {
+    "eyebrow": "Scene 17 of 17 · Cita-citaku",
+    "title": "Scene 17: Cita-citaku",
+    "bg": "shop",
+    "slot": "Scene 17: Cita-citaku",
+    "only": [
+     "E"
+    ],
+    "pages": [
+     {
+      "kind": "text",
+      "paras": [
+       "In September the rains came early. Toko Halim smelled of wet sacks and cloves.",
+       "Alin stood behind the counter, weighing red beans for Bu Imas. The weights clinked. The needle settled."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Pas,” she said.",
+       "“Just like Neng Maggie,” said Bu Imas."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“No,” said Mama from the corner, without looking up from the book. “Just like Alin.”"
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Every morning now, before school, Alin and Ci Hwa climbed to the roof to water Cici’s flowers. Ci Hwa had made a list, of course: which pots, how much water, which days for the orchid. One morning the jasmine opened all at once, and the whole roof smelled of it."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“See,” said Ci Hwa, with a small smile Alin hadn’t seen before. “Somebody has to stay and keep things growing.” It didn’t sound like giving something up. It sounded like an answer."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "The hand-washing chart was still on the wall beside the week’s list. One evening Alin noticed that the row marked Ci Maggie was full. Every box had a tick in it, large and slightly crooked, right up to that day.",
+       "“She isn’t here,” she told Bun Bun."
+      ],
+      "bg": "dusk"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“She still has to wash her hands,” said Bun Bun. “I’m only looking after her place.”",
+       "Alin drew a new chart for October, and she put in seven rows."
+      ],
+      "bg": "dusk"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "That week Suster Fransiska returned the essays. At the top of Alin’s two pages, under the title Cita-citaku, she had written: Saya ingin menjadi apoteker. I want to be a pharmacist. I want people to get better and stay well. I want to explain things twice, slowly, to anyone who is frightened, and draw a sun and a moon for anyone who might forget. In the margin, in Suster Fransiska’s spidery red ink: Zeer goed. Very good. And underneath, in Indonesian: Then begin."
+      ],
+      "bg": "hill"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "She took it to Sumber Waras in her satchel. Pak Hendra read both pages standing up. Then he took off his spectacles and polished them, although they weren’t dirty, and moved the little brass scale from his side of the counter to hers.",
+       "“Milk sugar only,” he said. “Until I say so. One gram.”"
+      ],
+      "bg": "e10"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Alin washed her hands. She tapped the powder from the spoon a few grains at a time, holding her breath so as not to blow it away. The needle trembled, and thought about it, and settled.",
+       "Pak Hendra bent down and looked at it for a long moment."
+      ],
+      "bg": "e10"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Pas,” he said."
+      ],
+      "bg": "e10"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "At the end of the month came the Mid-Autumn moon. Once, Papa said, the whole street used to hang lanterns for it, and children carried them up and down the road at night. Now nobody did. Not outside."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "So after the shop closed, they climbed up to the roof instead, all six of them. Ci Hwa hung one small red paper lantern from the washing line, low down among Cici’s flowers, where nobody in the street would see it. Mama cut a single mooncake into six pieces. Bun Bun said his piece was the smallest, and ate it in two bites.",
+       "The moon came up over the hills, huge and round and close enough to touch."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Men walked on that,” Koko said quietly. “In July.”",
+       "“Cici can see it too,” said Alin."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Papa worked it out aloud. It would still be afternoon in Holland, so not yet. “But soon,” he said. “The same moon. A few hours later, that’s all.”",
+       "They stayed up there until the candle in the lantern burned low, the jasmine sweet in the dark, and nobody said very much at all. Alin looked at the little red light swaying among the pots and thought that one lantern, if you hung it in the right place, was enough."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Later that night, back at the table above the shop, with Alin’s lamp lit and Bun Bun asleep with his head on his arms, she unfolded the first pale-blue airmail sheet and uncapped the pen."
+      ],
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Dear Cici, she wrote. Tonight we hung a lantern on the roof for the moon. We saved you a piece of mooncake, but Bun Bun ate it. Everyone is well. Koko took the radio apart to see how it works, and Ci Hwa made him put it back. Bun Bun says to tell you the button is still for emergencies. Your jasmine has flowered. Ci Hwa says that’s because of her list. By my count you have only a few suns and moons left. Write and tell me how many you need, and I will fold them. I have decided what I want to be."
+      ],
+      "when": {
+       "bp5": "tin"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Dear Cici, she wrote. Tonight we hung a lantern on the roof for the moon. We saved you a piece of mooncake, but Bun Bun ate it. Everyone is well. Koko took the radio apart to see how it works, and Ci Hwa made him put it back. Bun Bun says to tell you the button is still for emergencies. Your jasmine has flowered. Ci Hwa says that’s because of her list. I have decided what I want to be."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Dear Cici, she wrote. Tonight we hung a lantern on the roof for the moon. We saved you a piece of mooncake, but Bun Bun ate it. Everyone is well. Koko took the radio apart to see how it works, and Ci Hwa made him put it back. Bun Bun says to tell you the button is still for emergencies. Your jasmine has flowered. Ci Hwa says that’s because of her list. I have decided what I want to be."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "At the bottom of the page she drew the shop: the folded shutters, the buckets, and the sign above the door, TOKO HALIM. Very faintly, just where the light caught them, she drew the shapes underneath."
+      ],
+      "bg": "night"
+     }
+    ]
+   },
+   {
+    "eyebrow": "Epilogue · April 1972",
+    "title": "Epilogue: April 1972",
+    "bg": "night",
+    "slot": null,
+    "only": [
+     "E"
+    ],
+    "pages": [
+     {
+      "kind": "text",
+      "paras": [
+       "The envelope arrived nearly three years later, on a wet April morning. It had Dutch stamps, and it was addressed in Cici’s quick, slanting hand to Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Alin was nearly seventeen now, in her last year at Santa Angela. Her third medicine notebook lay on the table, on top of the forms for the pharmacy entrance exam at ITB. Koko was already there, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of Dheg Dheg Plas, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "They read the letter together, all of them, at the table above the shop."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Lin-Lin, it began. Today I went to the Floriade in Amsterdam. It is the biggest flower show in the world, and it only comes once every ten years. There are gardens as far as you can see, and a cable car that floats right over them. I rode it twice. I thought of Mama, and of the roof, and of all of you."
+      ],
+      "bg": "leiden"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Inside was a photograph. There was Cici, in a long winter coat, standing in front of a sea of tulips, laughing at whoever held the camera. She had a scarf up to her chin, and in her hand, held out to the camera like a prize, was a tin with a windmill on the lid. And on the front of her coat, if you looked closely, one button didn’t match the others.",
+       "Three winters, the letter said, and not one cold."
+      ],
+      "when": {
+       "bp5": "tin"
+      },
+      "bg": "leiden"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Inside was a photograph. There was Cici, in a long winter coat, standing in front of a sea of tulips, laughing at whoever held the camera. She had a scarf up to her chin, and under her arm was a diary with a tulip on the cover, so full that it no longer shut. And on the front of her coat, if you looked closely, one button didn’t match the others."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "leiden"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Inside was a photograph. There was Cici, in a long winter coat, standing in front of a sea of tulips, laughing at whoever held the camera. She had a scarf up to her chin, and both arms wrapped round herself, as if somebody were hugging her. And on the front of her coat, if you looked closely, one button didn’t match the others."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "leiden"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Tell Bun Bun, the letter said, the button held.",
+       "Bun Bun was unbearable for a week."
+      ],
+      "bg": "leiden"
+     },
+     {
+      "kind": "letter",
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "And now, before you close this book, a word just for you.",
+       "Maybe you have a biscuit tin of your own somewhere, full of places you want to see and things you might become. Maybe you don’t yet know what you’d write under Cita-citaku. That’s all right. Alin didn’t either, not at first."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Here is what the Halims would tell you, if you sat with them on the roof among the flowers. A dream isn’t something someone hands you, like a pen in a little box on a railway platform. It’s more like Cici’s jasmine. You plant your own seed. You water it every morning, even the mornings you’d rather stay in bed. The people who love you will help carry the watering can. Some dreams carry you across the sea, and some keep you right where you are, keeping things growing. Both of them count."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Some of the wishes in this story took a very long time to come true, much longer than anyone on that roof could have guessed. Families like the Halims waited more than thirty years to hang red lanterns in the street again. But they did come true, one by one. Seeds are like that.",
+       "And one day, when you’ve almost stopped watching, it opens all at once, and the whole roof smells of it."
+      ],
+      "bg": "roof"
+     }
+    ]
    }
   ]
  },
@@ -4378,6 +5175,899 @@ window.STORY = {
       "slot": null
      }
     }
+   },
+   {
+    "eyebrow": "Adegan 13 dari 17 · Etalase yang Kosong",
+    "title": "Adegan 13: Etalase yang Kosong",
+    "bg": "braga",
+    "slot": "Adegan 13: Etalase yang Kosong",
+    "only": [
+     "E"
+    ],
+    "pages": [
+     {
+      "kind": "text",
+      "paras": [
+       "Hari Sabtu terakhir sebelum Cici berangkat, kuikat uangku dalam saputangan, kusematkan di balik blus dengan peniti, lalu aku naik bemo ke Braga sendirian. Sepanjang jalan tanganku terus meraba peniti itu, memastikan uangnya masih di sana, seperti orang memeriksa detak jantungnya sendiri.",
+       "Beludru hijau itu masih ada di etalase."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Penanya tidak.",
+       "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, tidak ketus. “Seorang nona. Bayar tunai.” Ia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Lucu, bagaimana sepotong beludru bisa terlihat begitu kosong. Lebih kosong daripada kalau beludrunya tidak ada sama sekali."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Sepanjang jalan pulang di bemo aku menangis tanpa suara. Seorang ibu yang membawa keranjang ikan asin (ibu yang lain, tapi keranjangnya sama) menyodorkan ujung kainnya untuk menyeka wajahku, dan tidak bertanya apa-apa. Sampai sekarang aku masih berterima kasih kepadanya. Ada kebaikan yang paling baik justru karena tidak bertanya."
+      ]
+     }
+    ]
+   },
+   {
+    "eyebrow": "Adegan 14 dari 17 · Alun-alun di Malam Hari",
+    "title": "Adegan 14: Alun-alun di Malam Hari",
+    "bg": "square",
+    "slot": "Adegan 14: Alun-alun di Malam Hari",
+    "only": [
+     "E"
+    ],
+    "pages": [
+     {
+      "kind": "text",
+      "paras": [
+       "Selesai makan malam, Koko menemukanku duduk di tangga belakang, saputangan berisi uang di pangkuanku.",
+       "“Ayo,” katanya. “Naik.”"
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua mangkuk bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Kuceritakan semuanya: pena itu, antaran-antaran, celengan ayam Bun Bun."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku catatan obatku menyembul dari dalamnya. “Tapi siapa yang bikinkan dia teh jahe?”"
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Aku membuka mulut, lalu menutupnya lagi.",
+       "“Waktu Bun Bun sakit, kamu catat panasnya dua kali sehari,” kata Koko. “Pakai jam segala.” Ia menghabiskan bandreknya. “Kalau yang itu, tidak ada orang lain di dunia yang bisa kasih.”"
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Aku memandangi buku catatan itu lama sekali. Di sekeliling kami Alun-alun terus berdengung: tukang parkir bersiul, anak-anak berlarian, seseorang menawar harga jagung. Dan di tengah semua itu, kakakku yang paling pendiam baru saja mengucapkan kalimat paling penting yang pernah kudengar darinya."
+      ]
+     },
+     {
+      "kind": "list",
+      "bp": "bp5",
+      "q": "Apa yang kulakukan dengan uang dan gagasanku?",
+      "opts": [
+       {
+        "id": "tin",
+        "key": "A",
+        "label": "Mengisi sebuah kaleng dengan semua yang akan diperlukan Cici, dan memakai sisa uangnya untuk keluarga",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "Kukeluarkan buku catatanku, kubuka halaman yang masih kosong, dan aku mulai membuat daftar."
+       },
+       {
+        "id": "diary",
+        "key": "B",
+        "label": "Kembali ke Braga dan membeli buku harian bergambar tulip itu",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."
+       },
+       {
+        "id": "hug",
+        "key": "C",
+        "label": "Menyerahkan uangnya kepada Mama untuk toko, dan hanya memberi Cici pelukan",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "Kuikat lagi saputangan itu, kencang-kencang. Aku tahu siapa yang lebih memerlukannya."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "eyebrow": "Adegan 15 dari 17 · Enam Puluh Bungkus",
+    "title": "Adegan 15: Enam Puluh Bungkus",
+    "bg": "e10",
+    "slot": "Adegan 15: Enam Puluh Bungkus",
+    "only": [
+     "E"
+    ],
+    "pages": [
+     {
+      "kind": "text",
+      "paras": [
+       "Hari Senin sepulang sekolah, kuletakkan selembar halaman dari buku catatanku di atas meja Sumber Waras. Di bagian atasnya sudah kutulis: Yang diperlukan orang di negeri dingin."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Pak Hendra membacanya dengan pensil di tangan. Dua barang dari rak paling atas dicoretnya. Vitamin ditambahkannya. “Plester,” katanya. “Sepatu baru, jalannya panjang-panjang.” Lalu ia menghitung harganya sampai ke sen terakhir dan membiarkanku membayar. Aku berdiri sedikit lebih tegak, justru karena ia tidak memberikannya cuma-cuma."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Sore itu ada antaran ke Dago, permen batuk untuk Oma Lies. Oma Lies ingin tahu semuanya: siapa yang sakit, siapa yang mau pergi, dan apa saja isi kalengnya.",
+       "“Kalengnya belum ada, Oma,” kataku."
+      ],
+      "when": {
+       "bp5": "tin"
+      },
+      "bg": "veranda"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Oma Lies membuka lemari dan kembali membawa sebuah kaleng bergambar kincir angin di tutupnya. “Dulu adik Oma mengirim biskuit pakai ini, sebelum perang. Datangnya dari sana. Biar saja sekarang pulang ke sana.” Ia memakai kacamatanya, dan kami duduk di beranda mengerjakan labelnya berdua, bahasa Indonesia tulisanku di atas, bahasa Belanda Oma Lies di bawahnya. Sampai di minyak kayu putih, Oma Lies tertawa. “Kajapoetolie. Yang ini mereka sudah punya, Lientje. Saking sukanya, katanya pun mereka bawa pulang.”"
+      ],
+      "when": {
+       "bp5": "tin"
+      },
+      "bg": "veranda"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Waktu label terakhir sudah kering, ia memegang tanganku sebentar dan memandangi bekas tinta di jari-jariku. “Suami Oma menggambar rumah, dan orang bilang, wah, seniman. Padahal dia cuma ingin semua orang tidak kehujanan. Kerjakan apa yang kamu cintai, Lientje. Hampir selalu ada orangnya di ujung sana.”"
+      ],
+      "when": {
+       "bp5": "tin"
+      },
+      "bg": "veranda"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+      ],
+      "when": {
+       "bp5": "tin"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+      ],
+      "when": {
+       "bp5": "tin"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Di dalam kaleng itu ada obat untuk batuk, untuk kaki lecet, untuk masuk angin. Untuk yang satu itu tidak ada.",
+       "“Pak,” tanyaku sore berikutnya, “kalau orang rindu rumah, obatnya apa?”"
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Pak Hendra berhenti menggerus. “Heimwee,” katanya, seperti membaca label yang sudah tua sekali. Ia menyusuri rak-raknya dengan mata, sampai ke ujung, lalu kembali lagi. “Di sini tidak ada. Di mana-mana juga tidak ada.” Ia mengambil alunya lagi. “Yang manis-manis menolong. Dan surat.”"
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Jadi kubeli sebungkus permen jahe dan kupotong setumpuk kertas. Sudut ke sudut, lipat bagian atas dua kali, selipkan ujung-ujungnya, tekan dengan kuku jempol. Di separuh bungkus kugambar matahari kecil, di separuhnya lagi bulan kecil. Rabu malam jumlahnya sudah enam puluh, dan tidak ada yang terbuka satu pun. Di labelnya kutulis: Untuk rindu rumah. Satu pagi, satu malam. Cukup untuk sebulan. Kalau habis, tulis surat."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Di rumah kami menyimpan rahasia memang tidak pernah gampang. Waktu kubuka kaleng itu untuk menghitung semuanya sekali lagi, ada dua barang di dalamnya yang bukan aku yang menaruh.",
+       "Yang satu sebuah kancing, dibungkus sobekan buku berhitung. UNTUK KEADAAN DARURAT, begitu labelnya, dengan huruf kapital Bun Bun yang besar-besar. JANGAN DIMAKAN."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Yang satu lagi bungkusan kertas cokelat dari toko, diikat tali. Cengkih. Untuk sakit gigi, begitu tulisannya, dengan huruf tegak yang menulis semua kartu harga di Toko Halim. Pas 50 gram. Papa."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Dengan sisa uangku kubeli setumpuk kertas surat pos udara berwarna biru muda di kantor pos, supaya Cici tidak punya alasan untuk tidak menulis. Kubelikan Bun Bun celengan tanah yang baru, kali ini berbentuk kucing, dan kumasukkan kembali tiga puluh tujuh rupiah miliknya ke dalamnya, ditambah sedikit. Selebihnya kuberikan kepada Mama. Mama menatapku dengan raut wajah yang belum pernah kulihat, tidak berkata apa-apa, dan meremas tanganku."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Hari Senin sepulang sekolah aku naik bemo lagi ke Braga, dan kali ini aku tidak menoleh ke beludru yang kosong itu. Bapak di balik meja membungkus buku harian itu dengan kertas tipis. Bukunya cantik. Cici pasti suka. Begitu kataku kepada diriku sendiri, sepanjang jalan pulang."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "braga"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Sisa uangnya masih cukup untuk setumpuk kertas surat pos udara berwarna biru muda, dan untuk celengan baru buat Bun Bun, kali ini berbentuk kucing, dengan tiga puluh tujuh rupiahnya kembali di dalam."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "braga"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Paginya kupotong selembar kertas dan kulipat membungkus sebutir permen jahe, sudut ke sudut, tanpa sebutir gula pun yang lolos. Kugambar matahari kecil di atasnya, lalu kuselipkan di antara dua halaman pertama buku harian itu. Tidak seberapa. Tapi cuma itu bagian dari hadiahku yang tidak bisa dibeli orang lain."
+      ],
+      "when": {
+       "bp5": "diary"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Mula-mula kuhitung tiga puluh tujuh rupiah untuk Bun Bun. Lalu kubuka ikatan saputangan itu di atas meja toko, di depan Mama, dan kudorong semua sisanya.",
+       "“Buat toko,” kataku. “Buat gula, atau uang sekolah. Yang mana saja yang perlu.”"
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "shop"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Lama Mama memandangi uang itu. Ia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, ia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "shop"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Paginya kupotong selembar kertas, kulipat membungkus sebutir permen jahe, dan kugambar matahari kecil di depannya. Tidak kuberikan kepada siapa-siapa. Kumasukkan ke saku, kusimpan untuk di stasiun."
+      ],
+      "when": {
+       "bp5": "hug"
+      }
+     }
+    ]
+   },
+   {
+    "eyebrow": "Adegan 16 dari 17 · Stasiun Bandung",
+    "title": "Adegan 16: Stasiun Bandung",
+    "bg": "street",
+    "slot": "Adegan 16: Stasiun Bandung",
+    "only": [
+     "E"
+    ],
+    "pages": [
+     {
+      "kind": "text",
+      "paras": [
+       "Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal perjalanan, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Peron berbau asap batu bara, kue basah, dan hujan. Lokomotif mendesis seperti binatang besar yang tidak sabar. Yenny datang berlari-lari, kaus kakinya tinggi sebelah. “Aku ke sini sebagai dokternya Ci Maggie,” katanya, setelah napasnya kembali.",
+       "“Kamu empat belas tahun,” kata Koko."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Calon dokter. Syalnya dipakai. Sarapan setiap hari. Jangan main sepatu es sebelum lihat orang lain dulu.” Ia menggandeng lenganku. “Dan kalau nanti aku sudah punya rumah sakit, di Bandung sini, Alin yang urus apoteknya. Sudah diputuskan.”",
+       "“Aku belum ditanya,” kataku. Tapi aku tidak bilang tidak."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Ketika kondektur meniup peluit pertama, kusodorkan kaleng itu ke tangan Cici."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Cici memandangi kincir anginnya, lalu membuka tutupnya. Ia membaca labelnya satu per satu, tulisan tanganku yang paling rapi: untuk masuk angin, untuk kaki lecet, untuk batuk. Ia membaca label Bun Bun dan tertawa. Ia mengambil bungkusan kertas cokelat itu, melihat tulisan siapa di situ, lalu menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun lekat-lekat, mengerjap-ngerjap kuat seperti malam itu di meja makan."
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Lalu ia menemukan bungkus-bungkus itu, tiga puluh matahari dan tiga puluh bulan.",
+       "“Satu pagi, satu malam,” bacanya. Suaranya goyah. “Kalau aku perlu dua?”"
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Takaran tidak boleh ditebak,” kataku. “Kalau tidak yakin, tanya. Jadi Cici harus tulis surat.”",
+       "“Lin-Lin,” kata Cici. “Lin-Lin.”"
+      ],
+      "when": {
+       "bp5": "tin"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Ketika kondektur meniup peluit pertama, kusodorkan buku harian itu ke tangan Cici. Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya.",
+       "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan bungkus kecil itu meluncur ke telapak tangannya. Ia memandangi mataharinya. Ia kenal lipatan itu. Waktu itu separuh Kiaracondong sudah kenal lipatan itu."
+      ],
+      "when": {
+       "bp5": "diary"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Itu untuk rindu rumah,” kataku. “Satu pagi.”",
+       "“Cuma ada satu.”"
+      ],
+      "when": {
+       "bp5": "diary"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Kalau mau lagi, Cici harus tulis surat.”",
+       "“Lin-Lin,” kata Cici. “Lin-Lin.”"
+      ],
+      "when": {
+       "bp5": "diary"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Ketika kondektur meniup peluit pertama, Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya. Lalu semua orang menoleh kepadaku, dan tanganku kosong.",
+       "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan bungkus kecil itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan memandangi mataharinya."
+      ],
+      "when": {
+       "bp5": "hug"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Itu untuk rindu rumah,” kataku. “Satu pagi. Kalau mau lagi, Cici harus tulis surat.”",
+       "“Lin-Lin,” kata Cici. “Lin-Lin.”"
+      ],
+      "when": {
+       "bp5": "hug"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Lalu ia merogoh tasnya dan menekankan sebuah kotak kecil pipih ke tanganku. “Tadinya mau kukirim dari Jakarta,” katanya. “Buka.”",
+       "Di dalamnya, di atas segumpal kapas, tergeletak sebatang pena. Hitam, dengan jepit perak."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Ahli hukum sudah punya banyak pena, Dik. Kamu yang butuh, buat surat-suratmu. Dan buat menulis resep, suatu hari nanti.”",
+       "Seorang nona. Bayar tunai."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Apoteker tidak menulis resep,” kataku sambil menangis. “Yang menulis resep itu dokter.”",
+       "“Itu aku,” kata Yenny."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Kalau begitu, buat menulis labelnya,” kata Cici.",
+       "Sesudah itu aku tidak bisa berkata apa-apa lagi. Jadi kupeluk kakakku kuat-kuat, kotak itu terjepit di antara kami, sampai kondektur meniup peluit kedua."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Terus siram bunga-bungaku,” bisik Cici di rambutku. “Kamu sama Ci Hwa. Melatinya suka ngambek kalau dilupakan.”"
+      ]
+     },
+     {
+      "kind": "list",
+      "bp": "bp6",
+      "q": "Apa kata-kata terakhirku kepada Cici?",
+      "opts": [
+       {
+        "id": "write",
+        "key": "A",
+        "label": "“Tulis duluan. Nanti aku balas lebih cepat.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "Kubenamkan mukaku di bahu Cici. Waktunya cuma cukup untuk satu kalimat."
+       },
+       {
+        "id": "canals",
+        "key": "B",
+        "label": "“Ingat, kanalnya membeku. Jangan sampai kecebur.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "Aku teringat bisikan Cici dalam gelap, berbulan-bulan lalu, tentang orang yang meluncur di atas kanal beku."
+       },
+       {
+        "id": "run",
+        "key": "C",
+        "label": "Aku tidak berkata apa-apa, dan berlari di samping kereta sampai ujung peron",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "Aku membuka mulut, dan tidak ada yang keluar."
+       }
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Tulis duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
+       "Kereta mulai bergerak. Cici mencondongkan badan dari jendela, melambai, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
+      ],
+      "when": {
+       "bp6": "write"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”",
+       "Cici tertawa begitu mendadak sampai cegukan. Ia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
+      ],
+      "when": {
+       "bp6": "canals"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Kereta mulai bergerak, dan ternyata aku tidak punya kata-kata lagi. Jadi aku berlari. Aku berlari di samping jendela, tangan Cici terulur di atasku, melewati kuli-kuli angkut dan keranjang-keranjang dan lampu yang terakhir, sampai peronnya habis dan aku terpaksa berhenti. Aku berdiri di situ dengan dada terbakar sampai kereta itu tinggal suara. Lalu aku berjalan kembali ke keluargaku, dan tidak ada yang bertanya apa-apa."
+      ],
+      "when": {
+       "bp6": "run"
+      }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Lama Mama memandangi rel yang kosong. “Busur tidak pergi ke mana-mana,” katanya akhirnya. “Ia tetap di tempatnya, dan melengkung. Memang itu tugasnya. Tugas anak panah adalah terbang lebih jauh daripada yang bisa dicapai busur.” Ia meletakkan tangannya di kepalaku. “Suatu hari kamu juga akan terbang. Jangan terus-terusan menoleh ke belakang untuk melihat apakah kami masih berdiri. Kami pasti masih di sini.”"
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Aku teringat Ci Hwa yang melipat sarung bantal, dan atap yang penuh bunga. Ada yang tinggal dan melengkung, supaya ada yang bisa terbang. Mungkin itu juga salah satu cara terbang. Waktu itu aku belum bisa mengatakannya dengan kalimat. Butuh bertahun-tahun sampai aku bisa."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Dalam perjalanan pulang, sebuah pesawat kecil menderu rendah di atas atap-atap rumah menuju lapangan terbang Andir, tempat, kata Papa, segelintir insinyur sudah mulai membuat pesawat sendiri. Papa berhenti di trotoar untuk melihatnya, tangannya menaungi mata."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Suatu hari,” katanya, “orang Indonesia akan membuat pesawat besar, pesawat penumpang, di sini, di Bandung. Dan seluruh kota akan keluar untuk menonton yang pertama terbang.”",
+       "Bun Bun bertanya apa ia boleh jadi pilotnya. Kata Papa boleh, asal ia berjanji tidak melucu di kokpit. Bun Bun berjanji. Tidak ada seorang pun dari kami yang percaya."
+      ]
+     }
+    ]
+   },
+   {
+    "eyebrow": "Adegan 17 dari 17 · Cita-citaku",
+    "title": "Adegan 17: Cita-citaku",
+    "bg": "shop",
+    "slot": "Adegan 17: Cita-citaku",
+    "only": [
+     "E"
+    ],
+    "pages": [
+     {
+      "kind": "text",
+      "paras": [
+       "Bulan September hujan datang lebih awal. Toko Halim berbau karung basah dan cengkih, dan air menetes dari ujung tenda ke ember yang sengaja diletakkan Ci Hwa di bawahnya.",
+       "Aku berdiri di balik meja, menimbang kacang merah untuk Bu Imas. Anak timbangan berdenting. Jarumnya diam."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Pas,” kataku.",
+       "“Persis Neng Maggie,” kata Bu Imas."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Bukan,” kata Mama dari sudut, tanpa mengangkat mata dari bukunya. “Persis Alin.”",
+       "Dua kata. Kusimpan dua kata itu bertahun-tahun, seperti Cici menyimpan kartu-kartu posnya."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Sekarang setiap pagi sebelum sekolah, aku dan Ci Hwa naik ke atap untuk menyiram bunga-bunga Cici. Ci Hwa tentu saja sudah membuat daftar: pot yang mana, berapa banyak airnya, hari apa untuk anggrek. Suatu pagi melatinya mekar serentak, dan seluruh atap jadi harum."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Tuh,” kata Ci Hwa, dengan senyum kecil yang belum pernah kulihat. “Harus ada yang tinggal dan menjaga semuanya tetap tumbuh.” Kedengarannya bukan seperti orang yang mengalah. Kedengarannya seperti sebuah jawaban."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Tabel cuci tangan itu masih menempel di dinding, di sebelah daftar minggu itu. Suatu malam kulihat baris bertulisan Ci Maggie sudah penuh. Setiap kotaknya dicentang, besar-besar dan agak miring, sampai hari itu juga.",
+       "“Ci Maggie kan tidak ada di sini,” kataku kepada Bun Bun."
+      ],
+      "bg": "dusk"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Dia tetap harus cuci tangan,” kata Bun Bun. “Aku cuma menjagakan tempatnya.”",
+       "Untuk bulan Oktober kubuat tabel yang baru, dan barisnya tetap tujuh."
+      ],
+      "bg": "dusk"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Minggu itu Suster Fransiska mengembalikan karangan. Di bagian atas dua halaman milikku, di bawah judul Cita-citaku, tertulis: Saya ingin menjadi apoteker. Saya ingin orang sembuh dan tetap sehat. Saya ingin menjelaskan dua kali, pelan-pelan, kepada siapa saja yang sedang takut, dan menggambar matahari dan bulan untuk siapa saja yang mungkin lupa. Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: Zeer goed. Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: Kalau begitu, mulailah."
+      ],
+      "bg": "hill"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Karangan itu kubawa ke Sumber Waras di dalam tas. Pak Hendra membaca kedua halamannya sambil berdiri. Lalu ia melepas kacamatanya dan mengelapnya, padahal tidak kotor, dan menggeser timbangan kuningan kecil itu dari sisi mejanya ke sisiku.",
+       "“Gula susu dulu,” katanya. “Sampai saya bilang boleh. Satu gram.”"
+      ],
+      "bg": "e10"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Aku mencuci tangan. Kuketuk-ketuk sendoknya supaya bubuknya jatuh beberapa butir saja setiap kali, sambil menahan napas supaya tidak tertiup. Jarumnya gemetar, berpikir sebentar, lalu diam.",
+       "Pak Hendra membungkuk dan memandanginya lama sekali."
+      ],
+      "bg": "e10"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Pas,” katanya."
+      ],
+      "bg": "e10"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Akhir bulan itu tiba malam Tiong Ciu, bulan purnama yang dirayakan dengan kue bulan. Dulu, kata Papa, seluruh jalan memasang lampion pada malam itu, dan anak-anak membawanya berkeliling naik-turun jalan, cahaya merahnya bergoyang-goyang seperti kunang-kunang yang kebesaran. Sekarang tidak ada lagi yang melakukannya. Tidak di luar rumah."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Jadi selepas toko tutup, kami naik ke atap, berenam. Ci Hwa menggantungkan sebuah lampion kertas merah kecil di tali jemuran, rendah di antara bunga-bunga Cici, supaya tidak kelihatan dari jalan. Mama memotong satu kue bulan menjadi enam. Bun Bun bilang potongannya yang paling kecil, lalu menghabiskannya dalam dua gigitan.",
+       "Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa disentuh."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Orang sudah jalan-jalan di situ,” kata Koko pelan. “Bulan Juli kemarin.”",
+       "“Cici juga bisa melihatnya,” kataku."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Papa menghitungnya keras-keras. Di Belanda masih siang, jadi belum. “Tapi sebentar lagi,” katanya. “Bulan yang sama. Cuma beberapa jam kemudian.”"
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Malamnya, kembali di meja di atas toko, dengan lampu belajarku menyala dan Bun Bun tertidur berbantal lengan, aku membuka lembar pertama kertas surat biru muda itu dan membuka tutup penaku."
+      ],
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Ci tersayang, tulisku. Malam ini kami menggantung lampion di atap untuk bulan. Kami sisakan sepotong kue bulan untuk Cici, tapi dimakan Bun Bun. Semua baik-baik saja. Koko membongkar radio untuk melihat cara kerjanya, dan Ci Hwa menyuruhnya memasang lagi. Kata Bun Bun, kancingnya masih untuk keadaan darurat. Melati Cici sudah berbunga. Kata Ci Hwa, itu berkat daftarnya. Menurut hitunganku, matahari dan bulan Cici tinggal beberapa. Tulis saja perlu berapa, nanti kulipatkan. Aku sudah tahu aku mau jadi apa."
+      ],
+      "when": {
+       "bp5": "tin"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Ci tersayang, tulisku. Malam ini kami menggantung lampion di atap untuk bulan. Kami sisakan sepotong kue bulan untuk Cici, tapi dimakan Bun Bun. Semua baik-baik saja. Koko membongkar radio untuk melihat cara kerjanya, dan Ci Hwa menyuruhnya memasang lagi. Kata Bun Bun, kancingnya masih untuk keadaan darurat. Melati Cici sudah berbunga. Kata Ci Hwa, itu berkat daftarnya. Aku sudah tahu aku mau jadi apa."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Ci tersayang, tulisku. Malam ini kami menggantung lampion di atap untuk bulan. Kami sisakan sepotong kue bulan untuk Cici, tapi dimakan Bun Bun. Semua baik-baik saja. Koko membongkar radio untuk melihat cara kerjanya, dan Ci Hwa menyuruhnya memasang lagi. Kata Bun Bun, kancingnya masih untuk keadaan darurat. Melati Cici sudah berbunga. Kata Ci Hwa, itu berkat daftarnya. Aku sudah tahu aku mau jadi apa."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Di bagian bawah kertas kugambar toko: pintu-pintu lipat yang terbuka, ember-ember, dan papan nama di atas pintu, TOKO HALIM. Samar-samar sekali, tepat di tempat cahaya jatuh, kugambar juga bentuk-bentuk yang ada di bawahnya."
+      ],
+      "bg": "night"
+     }
+    ]
+   },
+   {
+    "eyebrow": "Epilog · April 1972",
+    "title": "Epilog: April 1972",
+    "bg": "night",
+    "slot": null,
+    "only": [
+     "E"
+    ],
+    "pages": [
+     {
+      "kind": "text",
+      "paras": [
+       "Cici menepati janjinya. Hampir tiga tahun lamanya, amplop pos udara biru muda datang ke toko hampir setiap minggu, dan Bun Bun selalu berlari paling dulu untuk menerimanya dari pak pos. Tapi surat yang paling kuingat tiba pada suatu pagi bulan April yang basah, tahun 1972. Perangkonya perangko Belanda, dan alamatnya ditulis dengan tulisan tangan Cici yang cepat dan miring: Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada buku catatan obatku yang ketiga, menindih formulir ujian masuk jurusan farmasi ITB. Koko sudah kuliah di sana, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam Dheg Dheg Plas milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Kami membaca surat itu bersama-sama, semuanya, di meja di atas toko. Aku yang membacakannya keras-keras, karena kata Mama suaraku paling mirip suara Cici. Itu tidak benar, tapi kubacakan juga."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Lin-Lin, begitu surat itu dibuka. Hari ini aku pergi ke Floriade di Amsterdam. Ini pameran bunga paling besar di dunia, dan cuma ada sekali setiap sepuluh tahun. Tamannya luas sejauh mata memandang, dan ada kereta gantung yang melayang tepat di atasnya. Aku naik dua kali. Aku teringat Mama, atap rumah kita, dan kalian semua."
+      ],
+      "bg": "leiden"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Di dalamnya ada selembar foto. Cici dengan mantel musim dingin yang panjang, berdiri di depan lautan bunga tulip, tertawa ke arah siapa pun yang memegang kamera. Syalnya melilit sampai ke dagu, dan di tangannya, disodorkan ke kamera seperti piala, ada sebuah kaleng bergambar kincir angin di tutupnya. Dan di bagian depan mantelnya, kalau diperhatikan baik-baik, ada satu kancing yang tidak sama dengan yang lain."
+      ],
+      "when": {
+       "bp5": "tin"
+      },
+      "bg": "leiden"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Tiga musim dingin, tulis Cici, dan tidak pilek sekali pun."
+      ],
+      "when": {
+       "bp5": "tin"
+      },
+      "bg": "leiden"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Di dalamnya ada selembar foto. Cici dengan mantel musim dingin yang panjang, berdiri di depan lautan bunga tulip, tertawa ke arah siapa pun yang memegang kamera. Syalnya melilit sampai ke dagu, dan di kepitan lengannya ada buku harian bersampul tulip, begitu penuh sampai tidak bisa ditutup lagi. Dan di bagian depan mantelnya, kalau diperhatikan baik-baik, ada satu kancing yang tidak sama dengan yang lain."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "leiden"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Di dalamnya ada selembar foto. Cici dengan mantel musim dingin yang panjang, berdiri di depan lautan bunga tulip, tertawa ke arah siapa pun yang memegang kamera. Syalnya melilit sampai ke dagu, dan kedua lengannya memeluk badannya sendiri, seperti sedang dipeluk seseorang. Dan di bagian depan mantelnya, kalau diperhatikan baik-baik, ada satu kancing yang tidak sama dengan yang lain."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "leiden"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Bilang sama Bun Bun, tulis Cici, kancingnya awet.",
+       "Seminggu penuh Bun Bun tidak tertahankan sombongnya."
+      ],
+      "bg": "leiden"
+     },
+     {
+      "kind": "letter",
+      "bg": "night"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Foto itu masih kusimpan sampai sekarang. Sudah banyak bungkus obat yang kulipat sejak itu, dan lebih banyak lagi yang kujelaskan dua kali. Tapi kalau ada yang bertanya kapan aku mulai menjadi apoteker, jawabanku selalu sama: di depan pintu hijau di sebelah Pasar Baru, waktu seorang nenek keluar memegangi obatnya seperti memegang telur."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Nah, sebelum kamu menutup buku ini, ada sedikit pesan untukmu.",
+       "Barangkali kamu juga punya kaleng biskuit sendiri di suatu tempat, penuh tempat-tempat yang ingin kamu kunjungi dan hal-hal yang mungkin kelak kamu jalani. Barangkali kamu belum tahu apa yang akan kamu tulis di bawah judul Cita-citaku. Tidak apa-apa. Aku juga belum tahu, mula-mula."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Kalau kamu duduk bersama kami di atap, di antara bunga-bunga, beginilah kira-kira yang akan kami katakan. Mimpi bukan sesuatu yang diberikan orang kepadamu, seperti pena dalam kotak kecil di peron stasiun. Mimpi lebih mirip melati Cici. Kamu sendiri yang menanamnya. Kamu menyiramnya setiap pagi, juga pada pagi-pagi ketika kamu lebih suka tetap bergelung di tempat tidur. Orang-orang yang menyayangimu akan ikut membawakan gemboranya. Ada mimpi yang membawamu menyeberangi lautan, dan ada mimpi yang membuatmu tetap di tempatmu, menjaga semuanya tetap tumbuh. Keduanya sama berharganya. Ci Hwa yang mengajariku itu, sambil melipat sarung bantal."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Beberapa harapan dalam cerita ini butuh waktu lama sekali untuk terwujud, jauh lebih lama daripada yang bisa kami duga malam itu di atap. Keluarga seperti keluarga kami menunggu lebih dari tiga puluh tahun sebelum bisa menggantung lampion merah di jalan lagi. Tapi satu per satu, harapan-harapan itu terwujud juga. Yang ditanam memang begitu."
+      ],
+      "bg": "roof"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Dan suatu hari, ketika kamu hampir berhenti menunggu, ia mekar serentak, dan seluruh atap jadi harum."
+      ],
+      "bg": "roof"
+     }
+    ]
    }
   ]
  }
@@ -4406,7 +6096,7 @@ window.EPILOGUE = {
     "B": "I still think about the family portraits in that studio window. A photograph doesn’t keep people still. It just helps you remember how they stood together.",
     "C": "Working behind the counter at Rasa taught me sums Papa’s scale never did. It also taught me I’m braver with a tray in my hands than without one.",
     "D": "When I hear angklung, I still stop walking. One bamboo on its own sounds thin. Only together do they make a song. Our family is like that too.",
-    "E": "I still go into the apotek by the market just to watch. Somebody has to explain things patiently to people who are frightened. I think I’d like that somebody to be me. Yenny is still set on being a doctor, and she keeps saying that when she opens her hospital here in Bandung, I’ll run the apotek. Sometimes I wonder if we really will. I hope so."
+    "E": "I’m still at the apotek by the market most afternoons. Somebody has to explain things patiently to people who are frightened. More and more often, Pak Hendra lets that somebody be me. Yenny is still set on being a doctor, and she keeps saying that when she opens her hospital here in Bandung, I’ll run the apotek. Sometimes I wonder if we really will. I hope so."
    },
    "bp4": {
     "title": "Where Alin heard the moon landing",
@@ -4423,7 +6113,9 @@ window.EPILOGUE = {
     "title": "What Alin did with her money and her idea",
     "sketchbook": "Every time I see the sketchbook under your arm, I’m glad I made it myself and spent the money on all of us. The best gifts take longer than shopping.",
     "diary": "In the end I bought you the tulip diary from Braga. I used to wonder if that was the easy way out. Now I hope you write in it every day, because then it was the right gift after all.",
-    "hug": "I gave the money to Mama for the shop and gave you only a hug. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you."
+    "hug": "I gave the money to Mama for the shop and gave you only a hug. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you.",
+    "tin": "Three winters and not one cold! I’d like to say it was the tin. But Pak Hendra says never guess, so I’ll only say I’m glad you kept asking for more suns and moons.",
+    "hug_E": "I gave the money to Mama for the shop and gave you only a hug and one ginger sweet. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you."
    },
    "bp6": {
     "title": "Alin’s last words to Cici",
@@ -4456,7 +6148,7 @@ window.EPILOGUE = {
     "B": "Aku masih teringat potret-potret keluarga di etalase studio foto itu. Foto tidak bisa membuat orang tetap diam di tempatnya. Foto hanya membantu kita ingat bagaimana mereka dulu berdiri bersama.",
     "C": "Bekerja di balik meja Rasa mengajariku berhitung, lebih dari timbangan Papa. Aku juga jadi tahu, aku lebih berani kalau tanganku memegang nampan.",
     "D": "Kalau mendengar angklung, aku masih suka berhenti berjalan. Satu bambu saja bunyinya tipis. Baru kalau dimainkan bersama, jadilah lagu. Keluarga kita juga begitu.",
-    "E": "Aku masih suka mampir ke apotek di sebelah pasar, hanya untuk melihat. Harus ada orang yang dengan sabar menjelaskan kepada mereka yang sedang takut. Kurasa aku ingin jadi orang itu. Yenny masih bertekad jadi dokter, dan katanya kalau nanti dia membuka rumah sakit di Bandung sini, akulah yang mengurus apoteknya. Kadang aku bertanya-tanya, apa itu benar-benar akan terjadi. Mudah-mudahan."
+    "E": "Hampir setiap sore aku masih di apotek di sebelah pasar. Harus ada orang yang dengan sabar menjelaskan kepada mereka yang sedang takut. Makin lama makin sering Pak Hendra membiarkan aku yang jadi orang itu. Yenny masih bertekad jadi dokter, dan katanya kalau nanti dia membuka rumah sakit di Bandung sini, akulah yang mengurus apoteknya. Kadang aku bertanya-tanya, apa itu benar-benar akan terjadi. Mudah-mudahan."
    },
    "bp4": {
     "title": "Di mana aku mendengar pendaratan di bulan",
@@ -4473,7 +6165,9 @@ window.EPILOGUE = {
     "title": "Apa yang kulakukan dengan uang dan gagasanku",
     "sketchbook": "Setiap kali melihat buku sketsa itu di kepitan lengan Cici, aku senang dulu aku membuatnya sendiri dan memakai uangnya untuk kita semua. Hadiah yang paling baik memang butuh waktu lebih lama daripada belanja.",
     "diary": "Akhirnya aku membelikan Cici buku harian bergambar tulip dari Braga itu. Dulu aku sempat ragu, jangan-jangan itu jalan pintas. Sekarang aku berharap Cici menulis di dalamnya setiap hari, karena kalau begitu, hadiah itu memang tepat.",
-    "hug": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri."
+    "hug": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.",
+    "tin": "Tiga musim dingin, dan tidak pilek sekali pun! Inginnya aku bilang itu berkat kaleng itu. Tapi kata Pak Hendra tidak boleh menebak, jadi aku cuma mau bilang, aku senang Cici terus minta matahari dan bulan lagi.",
+    "hug_E": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan dan sebutir permen jahe. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri."
    },
    "bp6": {
     "title": "Kata-kata terakhirku kepada Cici",
