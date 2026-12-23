@@ -1196,7 +1196,11 @@ The hand-washing chart was still on the wall beside the week’s list. One eveni
 
 Alin drew a new chart for October, and she put in seven rows.
 
-That week Suster Fransiska returned the essays. At the top of Alin’s two pages, under the title *Cita-citaku*, she had written: *Saya ingin menjadi apoteker*. I want to be a pharmacist. I want people to live healthy lives, and to get well quickly when they are ill. I want to explain things twice, slowly, to anyone who is frightened, and draw a sun and a moon for anyone who might forget. In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
+On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had read. Alin was secretly proud that she had filled two whole pages.
+
+Under the title she had written: *Saya ingin menjadi apoteker*. I want to be a pharmacist. I want people to live healthy lives, and to get well quickly when they are ill. Near the bottom she had also written: I want to comfort people who are sick, so that they don’t worry. I will draw a sun and a moon on their packets of medicine, so that they remember to take it.
+
+In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
 
 She took it to Sumber Waras in her satchel. Pak Hendra read both pages standing up. Then he took off his spectacles and polished them, although they weren’t dirty, and moved the little brass scale from his side of the counter to hers.
 

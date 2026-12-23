@@ -2873,7 +2873,14 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "That week Suster Fransiska returned the essays. Under the title Cita-citaku, Alin’s two pages were full. I want to be a pharmacist. I want people to live healthy lives, and to get well quickly when they are ill. I want to explain things twice, slowly, to anyone who is frightened, and draw a sun and a moon for anyone who might forget."
+       "On Monday morning Suster Fransiska handed back the Cita-citaku essays she had read. Alin was secretly proud that she had filled two whole pages."
+      ],
+      "bg": "hill"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "I want to be a pharmacist. I want people to live healthy lives, and to get well quickly when they are ill. Near the bottom she had also written: I want to comfort people who are sick, so that they don’t worry. I will draw a sun and a moon on their packets of medicine, so that they remember to take it."
       ],
       "essay": 1,
       "bg": "hill"
@@ -6191,7 +6198,14 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Minggu itu Suster Fransiska mengembalikan karangan. Di bawah judul Cita-citaku, dua halaman milikku sudah penuh. Di bagian bawah kutulis juga: Saya ingin menjelaskan dua kali, pelan-pelan, kepada siapa saja yang sedang takut, dan menggambar matahari dan bulan untuk siapa saja yang mungkin lupa."
+       "Hari Senin pagi, Suster Fransiska mengembalikan karangan Cita-citaku yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh."
+      ],
+      "bg": "hill"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Di bagian bawah karanganku, kutulis juga: Saya ingin menghibur orang-orang sakit supaya mereka tidak cemas. Akan kugambarkan matahari dan bulan di bungkus obatnya supaya mereka ingat untuk meminumnya."
       ],
       "essay": 1,
       "bg": "hill"

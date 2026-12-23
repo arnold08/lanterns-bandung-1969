@@ -264,7 +264,7 @@ function swap(t){const B=BRANCHES[S.lang];for(const bp in B){const b=B[bp][(S.pi
 // Alin's school essay on lined paper, in Indonesian in both languages (the English card translates it). Suster Fransiska's red ink appears on the second page.
 // "read" is meant to be read; "rest" is the write-up going on, faded and blurred.
 const ESSAY={name:'Theresia Yuliana',title:'Cita-citaku',read:'Saya ingin menjadi apoteker. Saya ingin orang hidup sehat dan cepat sembuh dari sakit.',
-  rest:'Saya ingin menjelaskan dua kali, pelan-pelan, kepada siapa saja yang sedang takut, dan menggambar matahari dan bulan untuk siapa saja yang mungkin lupa. Di apotek saya belajar melipat bungkus obat, ujung bertemu ujung, supaya tidak ada sebutir pun yang tumpah. Saya belajar mencatat panas adik saya dua kali sehari. Saya belajar mencuci tangan sebelum mulai, dan bertanya kalau belum yakin.',
+  rest:'Di apotek saya belajar melipat bungkus obat, ujung bertemu ujung, supaya tidak ada sebutir pun yang tumpah. Saya belajar mencuci tangan sebelum mulai, dan bertanya kalau belum yakin. Saya ingin menghibur orang-orang sakit supaya mereka tidak cemas.',
   red:['Zeer goed.','Kalau begitu, mulailah.']};
 function essaySheet(n){const E=ESSAY;return `<div class="essay" lang="id"><p class="nm">${esc(E.name)}</p><p class="tt">${esc(E.title)}</p><p><span class="hi">${esc(E.read)}</span></p><p class="rest" aria-hidden="true">${esc(E.rest)}</p>${n>1?`<div class="red">${E.red.map((t,i)=>`<p${i?'':' lang="nl"'}>${esc(t)}</p>`).join('')}</div>`:''}</div>`}
 // A scene as played: a storyline can give it its own name ("altInfo").

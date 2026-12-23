@@ -37,8 +37,8 @@ for L,c in CFG.items():
             k=p['k']
             if k=='head': md+=['**'+p['t']+'**','']
             elif k=='text':
-                # essay: in the game Alin's sheet of lined paper shows part of the text, so the card has its own shorter words; the story files keep the paragraph whole
-                if p.get('essay'): o['pages']+=[dict({'kind':'text','paras':[strip(x)],'essay':i+1},**ex) for i,x in enumerate(p['essay'])]
+                # essay: in the game Alin's sheet of lined paper shows part of the text, so the card has its own shorter words, after a first page in the classroom; the story files keep the paragraph whole
+                if p.get('essay'): o['pages']+=[dict({'kind':'text','paras':[strip(x)]},**({'essay':i} if i else {}),**ex) for i,x in enumerate(p['essay'])]
                 else: add(p['paras'])
                 for x in p['paras']: md+=[x,'']
             elif k=='main':

@@ -1244,7 +1244,11 @@ Tabel cuci tangan itu masih menempel di dinding, di sebelah daftar minggu itu. S
 
 Untuk bulan Oktober kubuat tabel yang baru, dan barisnya tetap tujuh.
 
-Minggu itu Suster Fransiska mengembalikan karangan. Di bagian atas dua halaman milikku, di bawah judul *Cita-citaku*, tertulis: *Saya ingin menjadi apoteker. Saya ingin orang hidup sehat dan cepat sembuh dari sakit. Saya ingin menjelaskan dua kali, pelan-pelan, kepada siapa saja yang sedang takut, dan menggambar matahari dan bulan untuk siapa saja yang mungkin lupa.* Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*
+Hari Senin pagi, Suster Fransiska mengembalikan karangan *Cita-citaku* yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh.
+
+Di bawah judulnya tertulis: *Saya ingin menjadi apoteker. Saya ingin orang hidup sehat dan cepat sembuh dari sakit.* Di bagian bawah karanganku, kutulis juga: *Saya ingin menghibur orang-orang sakit supaya mereka tidak cemas. Akan kugambarkan matahari dan bulan di bungkus obatnya supaya mereka ingat untuk meminumnya.*
+
+Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*
 
 Karangan itu kubawa ke Sumber Waras di dalam tas. Pak Hendra membaca kedua halamannya sambil berdiri. Lalu ia melepas kacamatanya dan mengelapnya, padahal tidak kotor, dan menggeser timbangan kuningan kecil itu dari sisi mejanya ke sisiku.
 
