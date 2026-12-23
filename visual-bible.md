@@ -649,6 +649,86 @@ Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e2
 Edit the first image only. Make the boy in the checked sarong look like the boy in the second image: a small, round-faced Chinese-Indonesian boy of eight, sticking out his tongue proudly, with a small tin of coins in his lap. Make the girl in the doorway look like the girl in the third image, aged fourteen, with shoulder-length black hair, a glass thermometer in one hand and a hand on her hip, trying not to laugh. Keep everything else the same: the three children peering at his tongue, the red-and-white paper flags, the becak, the front step, the morning light and the camera angle.
 ```
 
+### Act 3 scenes (main path)
+
+Same two steps as the cover: make the scene in Midjourney, then put the faces in with Gemini. Every prompt keeps the faces in the upper half and something calm in the lower half for the text card. Alin is fourteen in scenes 13 to 17 and seventeen in the epilogue.
+
+Portraits used below: Alin https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png · Cici https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png · Koko https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png · Bun Bun https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png · Papa https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png · Mama https://cdn.midjourney.com/53c1772b-58e1-4251-9599-111eef8e7183/0_0.png · Ci Hwa https://cdn.midjourney.com/5e355a96-4cba-4de5-b3f3-1582a92e0073/0_0.png
+
+**Scene 13, The empty window.** Braga on a wet afternoon. The green velvet in the shop window is empty where the pen used to lie.
+
+```
+a stationery and pen shop window on Jalan Braga, Bandung, 1969, a wet grey afternoon after rain, photographed from inside the shop looking out through the glass, a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair damp from the rain, white school blouse, standing on the pavement outside close to the glass, eyes full of tears, staring at an empty dent in a square of green velvet where something used to lie, raindrops on the window, reflections of the street, a becak with its hood up and a few people with umbrellas behind her, wet tiled pavement shining, framed so that her face sits in the upper half of the picture and the lower half is calm, filled with the green velvet display, a pencil set and a small diary with a tulip on its cover, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, motorbikes, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Alin’s portrait, then the scene 6 picture (`references/scene6-braga.jpg`), and write:
+
+```
+Edit the first image only. Make the girl outside the window look like the girl in the second image, aged fourteen, small and slight, holding back tears, her lips pressed together. Make the shop window, the green velvet and the street behind her match the third image, but on a wet grey afternoon with raindrops on the glass. The velvet is empty where the pen used to lie. Keep her face in the upper half of the picture and the velvet display in the lower half. Keep the camera angle.
+```
+
+**Scene 14, The Alun-alun at night.** Koko and Alin at a bandrek cart on the square, the Masjid Agung lit up behind them, the bicycle leaning nearby.
+
+```
+the Alun-alun, the town square of Bandung, at night in 1969, the old Masjid Agung with its tiered roof lit by warm lamps in the background, steaming food carts with kerosene lamps, photographed at table height, a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair, a cotton dress and cardigan, sitting on a low wooden bench close to the camera holding a small glass of hot bandrek in both hands, listening; beside her a lean young man of eighteen with short black hair in a short-sleeved shirt, turning his glass in his hands and talking seriously, a black bicycle leaning behind them, a canvas satchel at her feet with the corner of an old marbled sketchbook sticking out, framed so that both faces sit in the upper half of the picture and the lower half is calm, filled with the wooden bench, the satchel and the swept ground in lamplight, colour photograph, 1969, Kodachrome night, warm lamplight against deep blue dusk, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, motorbikes, neon, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Alin’s portrait, then Koko’s, and write:
+
+```
+Edit the first image only. Make the girl on the bench look like the girl in the second image, aged fourteen, small and slight, her eyes still a little red from crying, listening. Make the boy beside her look like the young man in the third image, turning his glass in his hands and explaining something seriously. Keep the marbled sketchbook sticking out of her satchel. Keep the mosque, the food carts, the lamplight and the camera angle.
+```
+
+**Scene 15, Bandung untuk Cici.** Alin drawing late at night by the lamp. Behind her, Cici sits on the floor by her half-packed suitcase with the family photograph, crying without a sound.
+
+```
+a small bedroom above a shop in Bandung, 1969, late at night, lit only by one kerosene lamp on a low table, photographed from the far side of the table, a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair tucked behind her ears, in a plain cotton nightdress, close to the camera, bent over a marbled sketchbook, drawing in pencil, glancing up towards the back of the room; behind her in the shadows a young woman of twenty-two with straight shoulder-length black hair sitting on the floor beside a half-packed suitcase, holding a small framed black-and-white family photograph and crying silently, mattresses on the floor, a mosquito net, framed so that both faces sit in the upper half of the picture and the lower half is calm, filled with the lamp-lit tabletop, the open sketchbook and scattered pencils, colour photograph, 1969, Kodachrome, warm lamplight and deep shadow, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, electric light, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Alin’s portrait, then Cici’s, and write:
+
+```
+Edit the first image only. Make the girl drawing at the table look like the girl in the second image, aged fourteen, small and slight, looking up from her drawing with a startled, tender expression. Make the young woman sitting by the suitcase look like the woman in the third image, with straight shoulder-length black hair, crying without a sound over the family photograph. Keep the kerosene lamp as the only light. Keep the sketchbook and pencils on the table, the suitcase and the camera angle.
+```
+
+**Scene 16, Stasiun Bandung.** The second whistle. Cici leans from the carriage window with the sketchbook held to her chest; Alin on the platform holds the small pen box.
+
+```
+the platform of Bandung railway station, 1969, a grey rainy morning, coal smoke drifting under the iron roof, a dark green passenger train with open windows, photographed from the platform, a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair, a white blouse, close to the camera, holding a small flat box against her chest and looking up at the carriage window, her eyes wet; a young woman of twenty-two with straight shoulder-length black hair leaning out of the train window above her, holding an old marbled sketchbook against her chest with one arm and waving with the other, laughing and crying at once; behind on the platform a Chinese-Indonesian couple in their fifties, the man in his good white shirt looking up at the station roof, the woman holding a stacked enamel tiffin carrier, a lean teenage boy carrying a heavy suitcase and a small round-faced boy of eight, framed so that the faces sit in the upper half of the picture and the lower half is calm, filled with the wet platform and the suitcases, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, modern train, electric wires, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Alin’s portrait, then Cici’s, then Papa’s, then Mama’s, and write:
+
+```
+Edit the first image only. Make the girl on the platform look like the girl in the second image, aged fourteen, small and slight, holding the small box against her chest, eyes wet. Make the young woman leaning from the train window look like the woman in the third image, with straight shoulder-length black hair, laughing and crying at once, the marbled sketchbook held to her chest. Make the man behind look like the man in the fourth image, looking up at the station roof, and the woman with the tiffin carrier look like the woman in the fifth image. Keep the steam train, the rain, the wet platform, the suitcases and the camera angle.
+```
+
+Ci Hwa is in this scene too, checking her list. If Gemini can manage one more face, add her portrait sixth and write: “Make the young woman with a notebook look like the woman in the sixth image, in a pale yellow blouse.”
+
+**Scene 17, Cita-citaku.** The roof at night: one small red paper lantern low among Cici’s flowers, the full moon over the hills, the family sharing a mooncake.
+
+```
+a flat rooftop garden above a shop in Bandung, 1969, at night under a huge full moon rising over dark hills, one small red paper lantern hanging low from a washing line among potted jasmine, roses and orchids, the lantern glowing softly, photographed from among the pots, a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair, a cotton dress, close to the camera, looking at the lantern with a quiet smile, the jasmine in white flower; behind her a family sitting on a mat: a lean teenage boy pointing up at the moon, a young woman in a pale yellow blouse, a small round-faced boy of eight eating a piece of mooncake, and a Chinese-Indonesian couple in their fifties sharing a plate of mooncake pieces, framed so that the faces and the moon sit in the upper half of the picture and the lower half is calm, filled with the potted flowers, the woven mat and the plate, colour photograph, 1969, Kodachrome night, moonlight and the warm red glow of one lantern, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, electric light, fireworks, crowds, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Alin’s portrait, then Bun Bun’s, then Koko’s, then the roof picture (`references/roof.jpg`), and write:
+
+```
+Edit the first image only. Make the girl near the camera look like the girl in the second image, aged fourteen, small and slight, with a quiet smile. Make the small boy eating mooncake look like the boy in the third image, a round-faced boy of eight. Make the teenage boy pointing at the moon look like the young man in the fourth image. Make the potted flowers and the parapet match the roof garden in the fifth image, at night. Keep only one small red paper lantern, hung low among the pots. Keep the full moon over the hills and the camera angle.
+```
+
+**Epilogue, April 1972.** The table above the shop on a wet April morning. The family reads Cici’s letter together; Alin, seventeen with a short bob, holds the Floriade photograph.
+
+```
+a family table in the room above a small shop in Bandung, 1972, a wet April morning, rain on the window, photographed across the table, a Chinese-Indonesian girl of seventeen with her hair cut in a short bob, a white blouse, close to the camera, holding a small square colour photograph with a white border and smiling at it, a folder of architectural drawings on the table beside her; gathered round her and leaning in to look: a boy of eleven grinning, a young woman in a pale yellow blouse, a young man of twenty-one, and a Chinese-Indonesian couple in their early fifties, an airmail envelope with Dutch stamps and a pale-blue letter on the table, a vase of jasmine, framed so that the faces sit in the upper half of the picture and the lower half is calm, filled with the tabletop, the letter, the envelope and the folder, colour photograph, 1972, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Alin’s portrait, then Bun Bun’s, then the Floriade picture (https://cdn.midjourney.com/42d3bbd0-c4f1-4a0e-9880-83b040377ac1/0_0.png), and write:
+
+```
+Edit the first image only. Make the girl holding the photograph look like the girl in the second image, but three years older, aged seventeen, taller, with her hair cut in a short bob. Make the grinning boy look like the boy in the third image, now aged eleven and a little taller. Make the small photograph in her hand show the fourth image. Keep the family leaning in, the airmail letter, the folder of drawings, the rain on the window and the camera angle.
+```
+
 ### Act 2 storylines B, C and D
 
 Drafts for scenes 9 to 12 of the three storylines that had no picture prompts yet, written to the same recipe as the main path and Storyline E, and to the rule in the style card: faces in the upper half, a calm lower half for the text card. As with Act One, Gemini is the easier way to put the faces in: upload the scene, then the portraits, and ask it to edit the first image only.
