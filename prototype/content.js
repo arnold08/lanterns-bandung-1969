@@ -6205,7 +6205,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Di bagian bawah karanganku, kutulis juga: Saya ingin menghibur orang-orang sakit supaya mereka tidak cemas. Akan kugambarkan matahari dan bulan di bungkus obatnya supaya mereka ingat untuk meminumnya."
+       "Di bagian bawah karanganku, kutulis juga: Saya ingin menghibur orang-orang sakit supaya mereka tidak cemas. Akan saya gambarkan matahari dan bulan di bungkus obatnya supaya mereka ingat untuk meminumnya."
       ],
       "essay": 1,
       "bg": "hill"

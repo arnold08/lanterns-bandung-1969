@@ -250,10 +250,10 @@ ACT3E['id'] = [
      "“Dia tetap harus cuci tangan,” kata Bun Bun. “Aku cuma menjagakan tempatnya.”",
      "Untuk bulan Oktober kubuat tabel yang baru, dan barisnya tetap tujuh."], bg='dusk'),
   T(["Hari Senin pagi, Suster Fransiska mengembalikan karangan *Cita-citaku* yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh.",
-     "Di bawah judulnya tertulis: *Saya ingin menjadi apoteker. Saya ingin orang hidup sehat dan cepat sembuh dari sakit.* Di bagian bawah karanganku, kutulis juga: *Saya ingin menghibur orang-orang sakit supaya mereka tidak cemas. Akan kugambarkan matahari dan bulan di bungkus obatnya supaya mereka ingat untuk meminumnya.*",
+     "Di bawah judulnya tertulis: *Saya ingin menjadi apoteker. Saya ingin orang hidup sehat dan cepat sembuh dari sakit.* Di bagian bawah karanganku, kutulis juga: *Saya ingin menghibur orang-orang sakit supaya mereka tidak cemas. Akan saya gambarkan matahari dan bulan di bungkus obatnya supaya mereka ingat untuk meminumnya.*",
      "Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*"], bg='hill', essay=[
      "Hari Senin pagi, Suster Fransiska mengembalikan karangan *Cita-citaku* yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh.",
-     "Di bagian bawah karanganku, kutulis juga: *Saya ingin menghibur orang-orang sakit supaya mereka tidak cemas. Akan kugambarkan matahari dan bulan di bungkus obatnya supaya mereka ingat untuk meminumnya.*",
+     "Di bagian bawah karanganku, kutulis juga: *Saya ingin menghibur orang-orang sakit supaya mereka tidak cemas. Akan saya gambarkan matahari dan bulan di bungkus obatnya supaya mereka ingat untuk meminumnya.*",
      "Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*"]),
   T(["Karangan itu kubawa ke Sumber Waras di dalam tas. Pak Hendra membaca kedua halamannya sambil berdiri. Lalu ia melepas kacamatanya dan mengelapnya, padahal tidak kotor, dan menggeser timbangan kuningan kecil itu dari sisi mejanya ke sisiku.",
      "“Gula susu dulu,” katanya. “Sampai saya bilang boleh. Satu gram.”",
