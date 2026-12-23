@@ -266,12 +266,12 @@ function swap(t){const B=BRANCHES[S.lang];for(const bp in B){const b=B[bp][(S.pi
 const ESSAY={name:'Theresia Yuliana',title:'Cita-citaku',read:'Saya ingin menjadi apoteker. Saya ingin orang hidup sehat dan cepat sembuh dari sakit.',
   rest:'Di apotek saya belajar melipat bungkus obat, ujung bertemu ujung, supaya tidak ada sebutir pun yang tumpah. Saya belajar mencuci tangan sebelum mulai, dan bertanya kalau belum yakin. Saya ingin menghibur orang-orang sakit supaya mereka tidak cemas.',
   red:['Zeer goed.','Kalau begitu, mulailah.']};
-// The sheet covers the lower two thirds of the screen, with the classroom above it. On a short screen it sits higher, so the text card never covers
+// The sheet covers the lower three quarters of the screen, with the classroom above it. On a short screen it sits higher, so the text card never covers
 // the lines meant to be read, and the picture moves up with it so Alin's face stays in view. Both essay pages keep the first one's position.
 let essayAt={};
 function placeEssay(n){const sh=app.querySelector('.essay'),card=app.querySelector('.card'),im=[...app.querySelectorAll('img.bg')].pop();if(!sh||!card)return;
   const H=app.clientHeight,W=app.clientWidth,key=[W,H,S.lang,S.big].join(),hi=sh.querySelector('.hi'),need=hi.offsetTop+hi.offsetHeight+W*.035;
-  let top=Math.max(66,Math.min(H/3,card.offsetTop-need));if(n>1&&essayAt.key===key)top=Math.min(top,essayAt.top);else essayAt={key,top};
+  let top=Math.max(66,Math.min(H/4,card.offsetTop-need));if(n>1&&essayAt.key===key)top=Math.min(top,essayAt.top);else essayAt={key,top};
   sh.style.top=top+'px';const chin=1.22*FACE*Math.max(H,W/.4603);im.style.transition='none';im.style.transformOrigin='65% 100%';im.style.transform=`scale(${1.22*Math.max(1,(H-top)/chin)})`}
 const FACE=.515; // how far Alin's chin is from the bottom of the classroom picture, as a share of its height
 const essayFont=document.fonts&&document.fonts.load?document.fonts.load("20px 'Cedarville Cursive'").catch(()=>{}):null;
