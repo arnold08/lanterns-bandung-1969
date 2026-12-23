@@ -5,7 +5,7 @@ const combos=[];for(const lang of ['en','id'])for(const st of 'ABCDE')for(const 
 const pg=await b.newPage({viewport:{width:390,height:844}});const errs=[];pg.on('pageerror',e=>errs.push(e.message));
 await pg.goto(require('url').pathToFileURL(require('path').resolve(__dirname,'../../prototype/index.html')).href);
 for(const [lang,st,br,an] of combos){
-await pg.evaluate(([lang,st])=>localStorage.setItem('lanterns-proto-v2',JSON.stringify({lang,view:'play',s:10,p:0,notes:[],met:[],seen:['alin','koko','cici','hwa','bun','papa','mama','yenny','fransiska','imas'],picks:{},pid:{bp3:st},scaleDone:1})),[lang,st]);await pg.reload();
+await pg.evaluate(([lang,st])=>localStorage.setItem('lanterns-proto-v2',JSON.stringify({lang,view:'play',s:10,p:0,notes:[],nbIntro:1,met:[],seen:['alin','koko','cici','hwa','bun','papa','mama','yenny','fransiska','imas'],picks:{},pid:{bp3:st},scaleDone:1})),[lang,st]);await pg.reload();
 let talks=0,choices=0,fail=[],info='',trail=[],shot=st==='A'&&br==='hall'&&an==='wife'?1:0;
 for(let i=0;i<50;i++){
  const r=await pg.evaluate(()=>{const c=document.querySelector('.card'),y=document.querySelector('.body');return {t:(y||{}).innerText||'',m:(document.querySelector('.meta')||{}).innerText||'',src:[...document.querySelectorAll('img.bg')].pop().getAttribute('src'),h:Math.round(c.getBoundingClientRect().height),scroll:!!y&&y.scrollHeight>y.clientHeight+1}});

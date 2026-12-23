@@ -37,6 +37,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .chip{min-width:44px;height:44px;padding:0 12px;border-radius:22px;border:0;background:var(--cream);font:600 15px Inter,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.3);display:flex;align-items:center;gap:6px}
 .chip b{background:var(--green);color:#fff;border-radius:10px;padding:1px 7px;font-size:12px}
 .sp{flex:1}
+@container (max-width:340px){.top{gap:6px}.chip{padding:0 10px}#nb{font-size:13px;line-height:1.15;gap:4px}#nb b{flex:none;font-size:11px;padding:1px 5px}}
 .cast{position:absolute;right:14px;display:flex;flex-direction:column;gap:6px;z-index:4;transition:top .3s}
 .fig{margin:0;padding:0;border:0;background:none;display:flex;align-items:center;gap:6px;flex-direction:row-reverse;animation:pop .35s ease-out}
 .cast img{width:50px;height:50px;border-radius:50%;border:3px solid var(--cream);box-shadow:0 2px 8px rgba(0,0,0,.4);object-fit:cover}
@@ -121,6 +122,7 @@ h2{font-size:20px;line-height:1.25;margin:0}
 .intro .who{margin:0;font:500 14px/1.4 Inter,sans-serif;color:var(--muted)}
 .intro .voice{margin:6px 0 4px;font-size:17px;line-height:1.5}
 .intro .btn{flex:none;margin-top:10px}
+@container (max-height:640px){.intro.nb>img{width:84px;height:84px}.intro.nb h1{font-size:26px}.intro.nb .voice{font-size:15px}}
 .aka{margin:4px 0 0;padding-left:18px;font-size:15px;line-height:1.5}
 @keyframes up{from{transform:translateY(40px);opacity:0}}
 .fam{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 6px;margin-top:10px}
@@ -256,6 +258,8 @@ function render(){
   h+=`<button class="chip" id="peekShow">${esc(U().showText)}</button>`;
   app.classList.remove('peek');app.innerHTML=h;
   // Everyone who has appeared goes on the notebook's Family page; their card opens from their head.
+  // The first page with a marked word is where Alin introduces her notebook, once per game.
+  if(!S.nbIntro&&app.querySelector('.note')){S.nbIntro=1;save();if(!S.notes.length)notebookIntro()}
   if(!S.echo){const t=pg.kind==='text'?pg.paras.join(' '):pg.kind==='scale'?'Bu Imas':'';const n=present(t).filter(k=>!S.seen.includes(k));if(n.length){S.seen.push(...n);save()}}
 }
 // A 1960s brass weight set, without its half-kilo weight, so the player builds 500 g from smaller ones.
@@ -302,15 +306,21 @@ function renderEnd(){
 function notebook(){
   const u=U(),d=document.createElement('div');d.className='sheet';
   d.innerHTML=`<div role="dialog" aria-label="${esc(u.nbTitle)}"><div class="row" style="align-items:center"><img src="img/p-alin.jpg" alt="" style="width:48px;height:48px;border-radius:50%;object-fit:cover"><h2 style="flex:1">${esc(u.nbTitle)}</h2><button class="chip" id="nbx">${esc(u.close)}</button></div><p style="margin:12px 0 0;font-size:15px;line-height:1.45">${esc(u.nbHelp)}</p><ul class="nl">${NOTES[S.lang].map((n,i)=>`<li class="${S.notes.includes(i)?'':'no'}">${esc(S.notes.includes(i)?n[1]:u.nbEmpty)}</li>`).join('')}</ul><div class="sub">${esc(u.family)} · ${S.seen.length}/${PEOPLE_LIST().length}</div><div class="fam">${PEOPLE_LIST().map(k=>S.seen.includes(k)?`<button data-p="${k}"><img src="img/p-${k}.jpg" alt=""><span>${esc(who(k).name)}</span></button>`:`<div class="unmet"><i>?</i><span>${esc(u.notMet)}</span></div>`).join('')}</div></div>`;
-  app.appendChild(d);d.querySelector('#nbx').focus();
+  app.appendChild(d);d.querySelector('#nbx').focus({preventScroll:true});
   d.addEventListener('click',e=>{const p=e.target.closest('[data-p]');if(p){d.remove();meet(p.dataset.p);return}if(e.target===d||e.target.id==='nbx')d.remove()});
+}
+function notebookIntro(){
+  const u=U(),d=document.createElement('div');d.className='sheet';
+  d.innerHTML=`<div role="dialog" aria-label="${esc(u.nbTitle)}" class="intro nb"><img src="img/p-alin.jpg" alt=""><h1>${esc(u.nbTitle)}</h1>${u.nbIntro.map(t=>`<p class="voice">${esc(t)}</p>`).join('')}<button class="btn" id="ni">${esc(u.nbOk)}</button></div>`;
+  app.appendChild(d);d.querySelector('#ni').focus({preventScroll:true});
+  d.addEventListener('click',e=>{if(e.target===d||e.target.id==='ni')d.remove()});
 }
 function meet(k){if(!S.met.includes(k)){S.met.push(k);save()}intro([k],0)}
 function intro(list,i){
   const u=U(),k=list[i],c=who(k),d=document.createElement('div');d.className='sheet';
   const more=i<list.length-1;
   d.innerHTML=`<div role="dialog" aria-label="${esc(c.name)}" class="intro"><img src="img/p-${k}.jpg" alt=""><div class="sub" style="margin:0">${esc(i===0&&list.length>1?u.meet(list.length):u.meet1)}${list.length>1?` · ${i+1}/${list.length}`:''}</div><h1>${esc(c.name)}</h1><p class="who">${esc(c.who)}</p><p class="voice">${esc(c.voice)}</p>${c.aka.length?`<div class="sub">${esc(u.aka)}</div><ul class="aka">${c.aka.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>`:''}<button class="btn" id="ix">${esc(more?u.nextP+' →':u.close)}</button></div>`;
-  app.appendChild(d);d.querySelector('#ix').focus();
+  app.appendChild(d);d.querySelector('#ix').focus({preventScroll:true});
   d.addEventListener('click',e=>{if(e.target===d||e.target.id==='ix'){d.remove();if(more)intro(list,i+1)}});
 }
 function toast(t){const e=document.createElement('div');e.className='toast';e.textContent=t;app.appendChild(e);setTimeout(()=>e.remove(),2500)}

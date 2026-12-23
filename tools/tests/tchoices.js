@@ -14,7 +14,7 @@ await Promise.all(SIZES.map(async([w,h])=>{const pg=await(await b.newContext({vi
    const look=()=>pg.evaluate(()=>{const o=document.querySelector('.opts'),r=x=>x.getBoundingClientRect(),app=r(document.querySelector('#app')),box=r(o),hit=x=>{const q=r(x);return document.elementFromPoint(q.x+q.width/2,q.bottom-5)?.closest('button')===x&&q.bottom<=box.bottom+1&&q.top>=box.top-1};
      return {all:[...o.children].every(hit),last:hit(o.lastElementChild),back:r(document.querySelector('#prev')).bottom<=app.bottom,clear:r(document.querySelector('.card')).top>=r(document.querySelector('#nb')).bottom,x:box.x+box.width/2,y:box.y+box.height/2}});
    const a=await look();let last=a.last;
-   if(!a.all){scrolled.push([w+'x'+h,lang,st,s,k].join(' '));await pg.mouse.move(a.x,a.y);await pg.mouse.wheel(0,2000);await pg.waitForTimeout(150);last=(await look()).last}
+   if(!a.all){scrolled.push([w+'x'+h,lang,st,s,k].join(' '));await pg.mouse.move(a.x,a.y);await pg.mouse.wheel(0,2000);for(let i=0;i<20&&!last;i++){await pg.waitForTimeout(100);last=(await look()).last}}
    if(!last||!a.back||!a.clear){bad++;console.log('FAIL',w+'x'+h,lang,st,'scene',s,'options',k,JSON.stringify(a))}
    if(process.env.SHOT&&k===5&&st==='A')await pg.screenshot({path:`${process.env.SHOT}/${lang}-${w}x${h}.png`});
    await pg.evaluate(st=>(document.querySelector(`.opts [data-o="${st}"]`)||document.querySelector('.opt')).click(),st)}}
