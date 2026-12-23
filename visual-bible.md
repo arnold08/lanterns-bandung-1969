@@ -4,9 +4,9 @@ Every image in the book follows the style card and the references below, so peop
 
 ## Act Two Gemini to-do list
 
-Work down this list once the Gemini limit resets. Numbers 2 to 16 came back on 23 December and are in the game; only the piggy bank is left. For each picture: upload the files in the order given (the first is the picture to edit, from the project files’ `references/` folder), paste the prompt, then send me the result and I’ll swap it into the game. Every prompt gives Alin as fourteen, small and slight. The same prompts sit under each scene further down; this list is the one to work from.
+Work down this list once the Gemini limit resets. All 16 came back on 23 December and are in the game. For each picture: upload the files in the order given (the first is the picture to edit, from the project files’ `references/` folder), paste the prompt, then send me the result and I’ll swap it into the game. Every prompt gives Alin as fourteen, small and slight. The same prompts sit under each scene further down; this list is the one to work from.
 
-**1. Scene 12, the piggy bank (every storyline shows it).**
+**1. Scene 12, the piggy bank (every storyline shows it).** **Done:** Arnold’s Gemini edit is in the game.
 
 1. `references/scene12-piggy-bank.jpg` (the picture to edit)
 2. Bun Bun: https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png
@@ -567,7 +567,7 @@ a girls’ bedroom above a shop in Bandung, 1969, night, a single oil lamp, phot
 
 Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
 
-**In for now:** Arnold’s piggy-bank picture is in the game as scene 12 for every storyline (`img/scene12.jpg`; full copy in the project files as `references/scene12-piggy-bank.jpg`), with a light zoom (`lift1`). Bun Bun looks about twelve, and on the smallest phones the text card reaches his chin on a few pages, so the faces are to be redone in Gemini.
+**Done:** Arnold’s Gemini edit is in the game since 23 December (`references/scene12-piggy-bank-gemini.jpg`), shown without zoom so Alin’s face stays on screen. Before that: Arnold’s piggy-bank picture is in the game as scene 12 for every storyline (`img/scene12.jpg`; full copy in the project files as `references/scene12-piggy-bank.jpg`), with a light zoom (`lift1`). Bun Bun looks about twelve, and on the smallest phones the text card reaches his chin on a few pages, so the faces are to be redone in Gemini.
 
 Gemini face pass: upload `references/scene12-piggy-bank.jpg` first, then Bun Bun’s portrait (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), then Alin’s (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
 
