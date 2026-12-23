@@ -653,6 +653,8 @@ Edit the first image only. Make the boy in the checked sarong look like the boy 
 
 Same two steps as the cover: make the scene in Midjourney, then put the faces in with Gemini. Every prompt keeps the faces in the upper half and something calm in the lower half for the text card. Alin is fourteen in scenes 13 to 17 and seventeen in the epilogue.
 
+**First pictures in, 23 December:** Arnold made all six; saved in `references/` as scene13-empty-window, scene14-alun-alun, scene15-drawing, scene16-station, scene17-roof-lantern and epilogue-letter, and in `prototype/img/` as scene13 to scene17 and epilogue, ready for when Act Three joins the game.
+
 Portraits used below: Alin https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png · Cici https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png · Koko https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png · Bun Bun https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png · Papa https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png · Mama https://cdn.midjourney.com/53c1772b-58e1-4251-9599-111eef8e7183/0_0.png · Ci Hwa https://cdn.midjourney.com/5e355a96-4cba-4de5-b3f3-1582a92e0073/0_0.png
 
 **Scene 13, The empty window.** Braga on a wet afternoon. The green velvet in the shop window is empty where the pen used to lie.
