@@ -2285,8 +2285,8 @@ window.STORY = {
    {
     "eyebrow": "Scene 13 of 17 · The empty window",
     "title": "Scene 13: The empty window",
-    "bg": "braga",
-    "slot": "Scene 13: The empty window",
+    "bg": "window",
+    "slot": null,
     "only": [
      "E"
     ],
@@ -2310,8 +2310,8 @@ window.STORY = {
    {
     "eyebrow": "Scene 14 of 17 · The Alun-alun at night",
     "title": "Scene 14: The Alun-alun at night",
-    "bg": "square",
-    "slot": "Scene 14: The Alun-alun at night",
+    "bg": "alun",
+    "slot": null,
     "only": [
      "E"
     ],
@@ -2579,8 +2579,8 @@ window.STORY = {
    {
     "eyebrow": "Scene 16 of 17 · Stasiun Bandung",
     "title": "Scene 16: Stasiun Bandung",
-    "bg": "street",
-    "slot": "Scene 16: Stasiun Bandung",
+    "bg": "station",
+    "slot": null,
     "only": [
      "E"
     ],
@@ -2815,7 +2815,7 @@ window.STORY = {
     "eyebrow": "Scene 17 of 17 · Cita-citaku",
     "title": "Scene 17: Cita-citaku",
     "bg": "shop",
-    "slot": "Scene 17: Cita-citaku",
+    "slot": null,
     "only": [
      "E"
     ],
@@ -2905,7 +2905,7 @@ window.STORY = {
       "paras": [
        "At the end of the month came the Mid-Autumn moon. Once, Papa said, the whole street used to hang lanterns for it, and children carried them up and down the road at night. Now nobody did. Not outside."
       ],
-      "bg": "roof"
+      "bg": "lantern"
      },
      {
       "kind": "text",
@@ -2913,7 +2913,7 @@ window.STORY = {
        "So after the shop closed, they climbed up to the roof instead, all six of them. Ci Hwa hung one small red paper lantern from the washing line, low down among Cici’s flowers, where nobody in the street would see it. Mama cut a single mooncake into six pieces. Bun Bun said his piece was the smallest, and ate it in two bites.",
        "The moon came up over the hills, huge and round and close enough to touch."
       ],
-      "bg": "roof"
+      "bg": "lantern"
      },
      {
       "kind": "text",
@@ -2921,7 +2921,7 @@ window.STORY = {
        "“Men walked on that,” Koko said quietly. “In July.”",
        "“Cici can see it too,” said Alin."
       ],
-      "bg": "roof"
+      "bg": "lantern"
      },
      {
       "kind": "text",
@@ -2929,7 +2929,7 @@ window.STORY = {
        "Papa worked it out aloud. It would still be afternoon in Holland, so not yet. “But soon,” he said. “The same moon. A few hours later, that’s all.”",
        "They stayed up there until the candle in the lantern burned low, the jasmine sweet in the dark, and nobody said very much at all. Alin looked at the little red light swaying among the pots and thought that one lantern, if you hung it in the right place, was enough."
       ],
-      "bg": "roof"
+      "bg": "lantern"
      },
      {
       "kind": "text",
@@ -2980,7 +2980,7 @@ window.STORY = {
    {
     "eyebrow": "Epilogue · April 1972",
     "title": "Epilogue: April 1972",
-    "bg": "night",
+    "bg": "letter72",
     "slot": null,
     "only": [
      "E"
@@ -5526,8 +5526,8 @@ window.STORY = {
    {
     "eyebrow": "Adegan 13 dari 17 · Etalase yang Kosong",
     "title": "Adegan 13: Etalase yang Kosong",
-    "bg": "braga",
-    "slot": "Adegan 13: Etalase yang Kosong",
+    "bg": "window",
+    "slot": null,
     "only": [
      "E"
     ],
@@ -5563,8 +5563,8 @@ window.STORY = {
    {
     "eyebrow": "Adegan 14 dari 17 · Alun-alun di Malam Hari",
     "title": "Adegan 14: Alun-alun di Malam Hari",
-    "bg": "square",
-    "slot": "Adegan 14: Alun-alun di Malam Hari",
+    "bg": "alun",
+    "slot": null,
     "only": [
      "E"
     ],
@@ -5881,8 +5881,8 @@ window.STORY = {
    {
     "eyebrow": "Adegan 16 dari 17 · Stasiun Bandung",
     "title": "Adegan 16: Stasiun Bandung",
-    "bg": "street",
-    "slot": "Adegan 16: Stasiun Bandung",
+    "bg": "station",
+    "slot": null,
     "only": [
      "E"
     ],
@@ -6123,7 +6123,7 @@ window.STORY = {
     "eyebrow": "Adegan 17 dari 17 · Cita-citaku",
     "title": "Adegan 17: Cita-citaku",
     "bg": "shop",
-    "slot": "Adegan 17: Cita-citaku",
+    "slot": null,
     "only": [
      "E"
     ],
@@ -6214,7 +6214,7 @@ window.STORY = {
       "paras": [
        "Akhir bulan itu tiba malam Tiong Ciu, bulan purnama yang dirayakan dengan kue bulan. Dulu, kata Papa, seluruh jalan memasang lampion pada malam itu, dan anak-anak membawanya berkeliling naik-turun jalan, cahaya merahnya bergoyang-goyang seperti kunang-kunang yang kebesaran. Sekarang tidak ada lagi yang melakukannya. Tidak di luar rumah."
       ],
-      "bg": "roof"
+      "bg": "lantern"
      },
      {
       "kind": "text",
@@ -6222,7 +6222,7 @@ window.STORY = {
        "Jadi selepas toko tutup, kami naik ke atap, berenam. Ci Hwa menggantungkan sebuah lampion kertas merah kecil di tali jemuran, rendah di antara bunga-bunga Cici, supaya tidak kelihatan dari jalan. Mama memotong satu kue bulan menjadi enam. Bun Bun bilang potongannya yang paling kecil, lalu menghabiskannya dalam dua gigitan.",
        "Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa disentuh."
       ],
-      "bg": "roof"
+      "bg": "lantern"
      },
      {
       "kind": "text",
@@ -6230,21 +6230,21 @@ window.STORY = {
        "“Orang sudah jalan-jalan di situ,” kata Koko pelan. “Bulan Juli kemarin.”",
        "“Cici juga bisa melihatnya,” kataku."
       ],
-      "bg": "roof"
+      "bg": "lantern"
      },
      {
       "kind": "text",
       "paras": [
        "Papa menghitungnya keras-keras. Di Belanda masih siang, jadi belum. “Tapi sebentar lagi,” katanya. “Bulan yang sama. Cuma beberapa jam kemudian.”"
       ],
-      "bg": "roof"
+      "bg": "lantern"
      },
      {
       "kind": "text",
       "paras": [
        "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup."
       ],
-      "bg": "roof"
+      "bg": "lantern"
      },
      {
       "kind": "text",
@@ -6295,7 +6295,7 @@ window.STORY = {
    {
     "eyebrow": "Epilog · April 1972",
     "title": "Epilog: April 1972",
-    "bg": "night",
+    "bg": "letter72",
     "slot": null,
     "only": [
      "E"

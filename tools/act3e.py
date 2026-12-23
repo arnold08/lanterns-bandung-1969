@@ -17,8 +17,8 @@ ACT3E = {}
 # ---------------------------------------------------------------- English
 night_en = "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
 ACT3E['en'] = [
- dict(n=13, t="The empty window", bg='braga', parts=[M("On the last Saturday", "She cried quietly")]),
- dict(n=14, t="The Alun-alun at night", bg='square', parts=[
+ dict(n=13, t="The empty window", bg='window', parts=[M("On the last Saturday", "She cried quietly")]),
+ dict(n=14, t="The Alun-alun at night", bg='alun', parts=[
   M("Koko found her", "She told him everything"),
   T(["Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her medicine notebook stuck out of it. “But who’s going to make her ginger tea?”",
      "Alin opened her mouth and shut it again.",
@@ -58,7 +58,7 @@ ACT3E['en'] = [
   T([night_en], HUG, 'night'),
   T(["In the morning she cut one square of paper, folded it around a ginger sweet and drew a little sun on the front. She didn’t give it to anyone. She put it in her pocket and kept it for the station."], HUG),
  ]),
- dict(n=16, t="Stasiun Bandung", bg='street', parts=[
+ dict(n=16, t="Stasiun Bandung", bg='station', parts=[
   M("The whole family went to the station"),
   T(["The platform smelled of coal smoke and *kue* and rain. Yenny came running down it with one sock lower than the other. “I’m here as your doctor,” she told Cici, when she could speak.",
      "“You’re fourteen,” said Koko.",
@@ -119,13 +119,13 @@ ACT3E['en'] = [
      "Alin washed her hands. She tapped the powder from the spoon a few grains at a time, holding her breath so as not to blow it away. The needle trembled, and thought about it, and settled.",
      "Pak Hendra bent down and looked at it for a long moment.",
      "“*Pas*,” he said."], bg='e10'),
-  M("At the end of the month", "They stayed up there", 'roof'),
+  M("At the end of the month", "They stayed up there", 'lantern'),
   M("Later that night, back at the table", bg='night'),
   SUB("*Dear Cici,*", "I have decided what I want to be.", "By my count you have only a few suns and moons left. Write and tell me how many you need, and I will fold them. I have decided what I want to be.", TIN, 'night'),
   M("*Dear Cici,*", bg='night', when=DIARY), M("*Dear Cici,*", bg='night', when=HUG),
   M("At the bottom of the page", bg='night'),
  ]),
- dict(n=18, t="April 1972", bg='night', parts=[
+ dict(n=18, t="April 1972", bg='letter72', parts=[
   M("The envelope arrived"),
   T(["Alin was nearly seventeen now, in her last year at Santa Angela. Her third medicine notebook lay on the table, on top of the forms for the pharmacy entrance exam at ITB. Koko was already there, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along."]),
   M("They read the letter together"), M("*Lin-Lin,* it began", bg='leiden'),
@@ -146,8 +146,8 @@ ACT3E['en'] = [
 night_id = "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
 sleep_id = "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
 ACT3E['id'] = [
- dict(n=13, t="Etalase yang Kosong", bg='braga', parts=[M("Hari Sabtu terakhir", "Sepanjang jalan pulang")]),
- dict(n=14, t="Alun-alun di Malam Hari", bg='square', parts=[
+ dict(n=13, t="Etalase yang Kosong", bg='window', parts=[M("Hari Sabtu terakhir", "Sepanjang jalan pulang")]),
+ dict(n=14, t="Alun-alun di Malam Hari", bg='alun', parts=[
   M("Selesai makan malam", "Kuceritakan semuanya"),
   T(["Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku catatan obatku menyembul dari dalamnya. “Tapi siapa yang bikinkan dia teh jahe?”",
      "Aku membuka mulut, lalu menutupnya lagi.",
@@ -187,7 +187,7 @@ ACT3E['id'] = [
   T([night_id, sleep_id], HUG, 'night'),
   T(["Paginya kupotong selembar kertas, kulipat membungkus sebutir permen jahe, dan kugambar matahari kecil di depannya. Tidak kuberikan kepada siapa-siapa. Kumasukkan ke saku, kusimpan untuk di stasiun."], HUG),
  ]),
- dict(n=16, t="Stasiun Bandung", bg='street', parts=[
+ dict(n=16, t="Stasiun Bandung", bg='station', parts=[
   M("Seluruh keluarga ikut"),
   T(["Peron berbau asap batu bara, kue basah, dan hujan. Lokomotif mendesis seperti binatang besar yang tidak sabar. Yenny datang berlari-lari, kaus kakinya tinggi sebelah. “Aku ke sini sebagai dokternya Ci Maggie,” katanya, setelah napasnya kembali.",
      "“Kamu empat belas tahun,” kata Koko.",
@@ -249,13 +249,13 @@ ACT3E['id'] = [
      "Aku mencuci tangan. Kuketuk-ketuk sendoknya supaya bubuknya jatuh beberapa butir saja setiap kali, sambil menahan napas supaya tidak tertiup. Jarumnya gemetar, berpikir sebentar, lalu diam.",
      "Pak Hendra membungkuk dan memandanginya lama sekali.",
      "“*Pas*,” katanya."], bg='e10'),
-  M("Akhir bulan itu tiba malam", "Kami tinggal di atas sana", 'roof'),
+  M("Akhir bulan itu tiba malam", "Kami tinggal di atas sana", 'lantern'),
   M("Malamnya, kembali di meja", bg='night'),
   SUB("*Ci tersayang,*", "Aku sudah tahu aku mau jadi apa.", "Menurut hitunganku, matahari dan bulan Cici tinggal beberapa. Tulis saja perlu berapa, nanti kulipatkan. Aku sudah tahu aku mau jadi apa.", TIN, 'night'),
   M("*Ci tersayang,*", bg='night', when=DIARY), M("*Ci tersayang,*", bg='night', when=HUG),
   M("Di bagian bawah kertas", bg='night'),
  ]),
- dict(n=18, t="April 1972", bg='night', parts=[
+ dict(n=18, t="April 1972", bg='letter72', parts=[
   M("Cici menepati janjinya"),
   T(["Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada buku catatan obatku yang ketiga, menindih formulir ujian masuk jurusan farmasi ITB. Koko sudah kuliah di sana, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam *Dheg Dheg Plas* milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu."]),
   M("Kami membaca surat itu"), M("*Lin-Lin,* begitu surat", bg='leiden'),

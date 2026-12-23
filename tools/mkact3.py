@@ -29,7 +29,7 @@ for L,c in CFG.items():
     out=[];md=[c['head'],'',c['intro'],'',c['sub'],'']
     for sc in A[L]:
         n,t=sc['n'],sc['t']; epi=n==18
-        o={'eyebrow':(c['epi']+' · '+t) if epi else c['eb'].format(n=n,t=t),'title':(c['epi']+': '+t) if epi else c['ti'].format(n=n,t=t),'bg':sc['bg'],'slot':None if epi else c['ti'].format(n=n,t=t),'only':['E'],'pages':[]}
+        o={'eyebrow':(c['epi']+' · '+t) if epi else c['eb'].format(n=n,t=t),'title':(c['epi']+': '+t) if epi else c['ti'].format(n=n,t=t),'bg':sc['bg'],'slot':c['ti'].format(n=n,t=t) if n==15 else None,'only':['E'],'pages':[]}
         md+=['#### '+(c['epi']+': '+t if epi else f'{n}. {t}'),'']
         for p in sc['parts']:
             ex={k:p[k] for k in ('when','bg') if p.get(k)}
