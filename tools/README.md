@@ -30,6 +30,7 @@ Other helpers:
 - `tests/tfull.js` plays the whole game on every route, storyline and moon-landing branch, and checks that every keepsake can be found (nine by the end of Act Two, twelve with Act Three).
 - `tests/tchoices.js` opens every choice list in both languages at eight window sizes and checks that no option is cut off.
 - `tests/tfold.js` plays the puyer folding game (storyline E, scene 10) by mouse, touch and keyboard: a neat packet, a loose one that spills, and the fit at four window sizes.
+- `tests/tang.js` plays the angklung game (storyline D, scene 10) by mouse, touch and keyboard: on time, too early, too long, too short and silent, and the fit at four window sizes.
 - `tests/tnotebook.js` checks that Alin introduces her notebook once, at the first marked word.
 
 These were working scripts, so some print debugging output. Text changes still have to go into the story files, `content.py` and the doc by hand, in both languages.

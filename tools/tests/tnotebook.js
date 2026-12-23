@@ -6,7 +6,7 @@ await Promise.all([[1280,600],[1536,730],[390,844],[360,640]].flatMap(([w,h])=>[
  await pg.goto(url);if(lang==='id')await pg.click('#lang');await pg.click('#go');
  for(let i=0;i<12&&!await pg.$('#ni');i++){
   // The scale game comes first: load it as already solved.
-  if(await pg.$('.card.scale')&&!await pg.$('#next')){await pg.evaluate(()=>{const k='lanterns-proto-v2',s=JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(Object.assign(s,{scaleDone:1,foldDone:1,scaleStep:1,grams:500,tries:1})))});await pg.reload()}
+  if(await pg.$('.card.scale')&&!await pg.$('#next')){await pg.evaluate(()=>{const k='lanterns-proto-v2',s=JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(Object.assign(s,{scaleDone:1,foldDone:1,angDone:1,scaleStep:1,grams:500,tries:1})))});await pg.reload()}
   await pg.click('#next')}
  ok(await pg.$('#ni'),at+' never introduced');ok(await pg.$('.note'),at+' no marked word behind it');
  const fit=await pg.evaluate(()=>{const d=document.querySelector('.sheet>div');return d.scrollHeight<=d.clientHeight+1});ok(fit,at+' intro needs scrolling');

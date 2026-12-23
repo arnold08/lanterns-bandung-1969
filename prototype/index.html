@@ -124,6 +124,17 @@ h2{font-size:20px;line-height:1.25;margin:0}
 .fold .gr{animation:grain .8s ease-in both}@keyframes grain{from{transform:none}to{transform:translateY(34px);opacity:.5}}
 .card.folding .speech{min-height:44px;display:flex;align-items:center}
 @container (max-height:640px){.card.folding{gap:6px;padding:10px 14px}.card.folding h2{font-size:15px}.card.folding .speech{font-size:13px;line-height:1.3;min-height:34px}}
+/* playing sol in the angklung group */
+.ang{position:relative;height:min(190px,28cqh);border-radius:12px;overflow:hidden;background:linear-gradient(#e9d3a4,#c9a469);box-shadow:inset 0 2px 8px rgba(0,0,0,.25);flex:none;touch-action:none}
+.ang svg{display:block;width:100%;height:100%;user-select:none;-webkit-user-select:none}
+.ang .yard{transition:transform .35s ease-out;transform-origin:244px 150px}.ang.lean .yard{transform:rotate(7deg)}
+.ang .ak{transform-box:fill-box;transform-origin:50% 100%}.ang .ak.on{animation:rattle .11s linear infinite alternate}
+@keyframes rattle{from{transform:rotate(-3.5deg)}to{transform:rotate(3.5deg)}}
+.ang .mute{position:absolute;right:4px;top:4px;width:44px;height:44px;border:0;background:none;color:#4a3110;display:grid;place-items:center}
+#shake{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}#shake.on{background:var(--gold);color:var(--ink)}
+.card.playing .speech{min-height:44px;display:flex;align-items:center;justify-content:center}
+@container (max-height:640px){.card.playing{gap:6px;padding:10px 14px}.card.playing h2{font-size:15px}.card.playing .speech{font-size:13px;line-height:1.3;min-height:34px}}
+@media (prefers-reduced-motion:reduce){.ang .ak.on{animation:none;opacity:.7}}
 /* sheets */
 .intro{text-align:left;display:flex;flex-direction:column;gap:6px;animation:up .35s ease-out}
 .intro>img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.3);margin:0 0 6px}
@@ -191,6 +202,8 @@ for(const L in STORY)for(const sc of STORY[L].scenes){const i=sc.pages.findIndex
 for(const L in STORY){const a=STORY[L].scenes[9]&&STORY[L].scenes[9].alt,E=a&&a.E;if(!E)continue;const re=/(By Friday|Hari Jumat)/,i=E.findIndex(p=>p.paras&&p.paras.some(t=>re.test(t)));if(i<0)continue;
   const ps=E[i].paras,j=ps.findIndex(t=>re.test(t)),at=ps[j].search(re),pre=ps[j].slice(0,at).trim(),post=ps[j].slice(at);
   const before=ps.slice(0,j).concat(pre||[]);E.splice(i,1,...(before.length?[Object.assign({},E[i],{paras:before})]:[]),{kind:'fold'},Object.assign({},E[i],{paras:[post,...ps.slice(j+1)]}))}
+// On the angklung path the reader plays sol right after Mang Udjo's advice, before Alin thinks it over on the bemo home.
+for(const L in STORY){const D=((STORY[L].scenes[9]||{}).alt||{}).D,i=D?D.findIndex(p=>p.paras&&/^(All the way home|Sepanjang jalan pulang)/.test(p.paras[0])):-1;if(i>0)D.splice(i,0,{kind:'ang'})}
 function migrate(){try{const o=JSON.parse(localStorage.getItem('lanterns-proto-v1'));if(!o)return null;o.p=(o.p|0)+1+(o.s===1&&o.p>=1?1:0);return o}catch(e){return null}}
 const app=document.getElementById('app');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -279,6 +292,7 @@ function render(){
     h+=top()+cast('Bu Imas')+`<section class="card scale">${meta(sc)}<h2>${esc(S.scaleStep||S.scaleDone?u.w2:u.w1)}</h2>${balance()}<div class="row" style="align-items:center;justify-content:center"><img src="img/p-imas.jpg" alt="Bu Imas" style="width:44px;height:44px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)"><div class="speech" id="sp" style="text-align:left">${esc(scaleLine())}</div></div>${ctl}</section>`;
   }
   else if(pg.kind==='fold')h+=top()+cast('Pak Hendra')+foldCard(sc);
+  else if(pg.kind==='ang')h+=top()+angCard(sc);
   h+=`<button class="chip" id="peekShow">${esc(U().showText)}</button>`;
   app.classList.remove('peek');app.innerHTML=h;
   // Everyone who has appeared goes on the notebook's Family page; their card opens from their head.
@@ -365,6 +379,56 @@ addEventListener('pointerup',drop);addEventListener('pointercancel',drop);
 // Without a pointer: Enter or Space on the gold dot makes the fold neatly.
 app.addEventListener('keydown',e=>{if(e.target.id!=='fh'||!onFold()||(e.key!=='Enter'&&e.key!==' '))return;e.preventDefault();if(e.repeat)return;byKey=true;const k=fo().m.length;if(k===5)pressed();else foldTo(FOLDS[k].to)});
 function unfold(){const f=fo();if(!f.m.length)return;f.m.pop();f.loose=f.loose.filter(i=>i<f.m.length);f.msg='';go()}
+// Playing in the angklung group (storyline D, scene 10). Alin has one note, sol, and the others play the rest of a small waltz (our own tune).
+// First time through Mang Udjo's hand points to every note; the second time it leaves sol out, so the reader has to listen for the note before it.
+// In the tune every fa leads to sol. Shaking outside sol makes the whole yard lean, as the story says. TUNE is [note 1-6, beats].
+const TUNE=[[1,1],[3,1],[4,1],[5,2],[3,1],[6,1],[6,1],[4,1],[5,3],[3,1],[2,1],[4,1],[5,2],[3,1],[2,1],[3,1],[2,1],[1,3]],BEAT=620,SOLFA=['do','re','mi','fa','sol','la'],HZ=[349.2,392,440,466.2,523.3,587.3];
+const newAng=()=>({round:0,tries:1,fails:0,msg:''}),an=()=>S.ang||(S.ang=newAng());
+let run=null,ac=null;
+// One rattle of the bamboo: two tubes an octave apart, each a short knock.
+function knock(n){if(S.mute||!ac)return;try{const t=ac.currentTime;[[1,.16],[2,.07]].forEach(([m,v])=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=HZ[n-1]*m*(1+(Math.random()-.5)*.004);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v*(.75+Math.random()*.25),t+.004);g.gain.exponentialRampToValueAtTime(.0008,t+.26);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.28)})}catch(e){}}
+const noteX=n=>36+(n-1)*52;
+function angPic(){const tube=(x,y,w,h,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${w/2.6}" fill="${f}" stroke="#6b4a1c" stroke-width="1"/><path d="M${x+w*.55} ${y+1.5}h${w*.35}v${h*.42}h-${w*.35}z" fill="#6b4a1c" opacity=".55"/>`;
+  const one=n=>{const x=noteX(n),h=86-n*6,me=n===5,f=me?'#F2C14E':'#c98f45',b=132;
+    return `<g class="ak" data-k="${n}"><path d="M${x-19} ${b}V${b-h-6}M${x+2} ${b}V${b-h-6}M${x+19} ${b}V${b-h*.62}M${x-21} ${b-h*.55}H${x+21}" stroke="#7a5a2a" stroke-width="2.4" stroke-linecap="round" fill="none"/>${tube(x-14,b-h,11,h-3,f)}${tube(x+6,b-h*.58,9,h*.58-3,f)}<rect x="${x-23}" y="${b-4}" width="46" height="8" rx="4" fill="${me?'#d9a22e':'#a87436'}" stroke="#6b4a1c"/></g><text x="${x}" y="152" text-anchor="middle" font-family="Inter,sans-serif" font-size="${me?14:12}" font-weight="${me?800:600}" fill="${me?'#1F4038':'#4a3110'}">${SOLFA[n-1]}</text>`};
+  return `<svg viewBox="0 0 332 160" aria-hidden="true"><g class="yard"><rect x="-40" y="118" width="412" height="80" fill="#b98a4e"/>${[1,2,3,4,5,6].map(one).join('')}</g><g id="hand" transform="translate(${noteX(1)} -90)"><rect x="-12" y="-34" width="24" height="26" rx="3" fill="#FFF8EC" stroke="#8b7a5c"/><rect x="-10" y="-10" width="21" height="18" rx="8" fill="#a8703f" stroke="#6b4221"/><rect x="-8" y="0" width="7.5" height="22" rx="3.7" fill="#a8703f" stroke="#6b4221"/><path d="M2 4v5M6.5 3v5" stroke="#6b4221" stroke-linecap="round"/></g></svg>`}
+const muteBtn=()=>`<button class="mute" id="mute" aria-pressed="${!!S.mute}" aria-label="${esc(U().angMute)}" title="${esc(U().angMute)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/>${S.mute?'<path d="M17 9l5 6M22 9l-5 6"/>':'<path d="M17 9a4 4 0 010 6M19.5 6a8 8 0 010 12"/>'}</svg></button>`;
+function angCard(sc){const u=U(),a=an(),done=S.angDone;
+  return `<section class="card scale playing">${meta(sc)}<h2>${esc(done?u.angDone:u.ang[a.round])}</h2><div class="ang" id="ang">${angPic()}${muteBtn()}</div><div class="speech" id="sp" aria-live="polite">${esc(done?u.angGood:a.msg?u[a.msg]:u.angHi)}</div>${done?nav(D().ui.next,true):`<div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>${a.fails>=3?`<button class="btn alt" id="angSkip">${esc(u.angSkip)}</button>`:''}<button class="btn" id="angGo">${esc(a.fails?u.angAgain:u.angGo)}</button></div>`}</section>`}
+function angStart(){const box=document.getElementById('ang'),b=document.getElementById('angGo');if(!box||run)return;
+  try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
+  let t=3*BEAT;const notes=TUNE.map(([n,l])=>{const o={n,s:t,e:t+l*BEAT};t=o.e;return o});
+  run={box,notes,sol:notes.filter(o=>o.n===5),t0:performance.now(),end:t+500,round:an().round,ease:1+.25*(an().fails),extra:0,errs:[],down:0,hit:null,rattle:{}};
+  document.getElementById('angSkip')?.remove();b.id='shake';b.textContent=U().angHold;b.focus({preventScroll:true});document.getElementById('sp').textContent=U().angCount;requestAnimationFrame(angTick)}
+const angNow=()=>performance.now()-run.t0;
+function angDown(){if(!run||run.down)return;const t=angNow(),r=run,o=r.sol.find(o=>!o.r&&t>=o.s-210*r.ease&&t<o.e);r.down=1;r.hit=null;
+  if(!o){r.extra++;r.errs.push('angEarly');lean(true)}else if(t>o.s+400*r.ease){o.r='angLate';r.errs.push(o.r)}else{r.hit=o;o.at=Math.max(t,o.s)}
+  document.getElementById('shake')?.classList.add('on')}
+function angUp(){if(!run||!run.down)return;const r=run,o=r.hit,t=angNow();r.down=0;r.hit=null;lean(false);document.getElementById('shake')?.classList.remove('on');
+  if(o&&!o.r){o.r=t-o.at<(o.e-o.s)*.4/r.ease?'angShort':'ok';if(o.r!=='ok')r.errs.push(o.r)}}
+const lean=on=>run.box.classList.toggle('lean',on);
+function angTick(){const r=run;if(!r)return;if(!r.box.isConnected||r.stop||app.querySelector('.sheet')){run=null;(function wait(){if(!r.box.isConnected)return;if(app.querySelector('.sheet'))requestAnimationFrame(wait);else go()})();return}
+  const t=angNow(),i=r.notes.findIndex(o=>t>=o.s&&t<o.e),o=r.notes[i],nx=r.notes[i<0?(t<r.notes[0].s?0:-1):i+1];
+  r.box.dataset.n=o?o.n:'';
+  if(r.hit&&t>r.hit.e+400*r.ease){r.hit.r='angLong';r.errs.push('angLong');r.hit=null;lean(true)}
+  for(const s of r.sol)if(!s.r&&s!==r.hit&&t>=s.e){s.r='angLate';r.errs.push('angLate')}
+  // The hand travels to the next note over the last part of this one and lands on the beat.
+  const spot=n=>n.n===5&&r.round?[noteX(5),-90]:[noteX(n.n),n.n===5?24:28+n.n*2];let h=o?spot(o):[noteX(1),-90];
+  if(nx){const k=Math.max(0,Math.min(1,1-(nx.s-t)/260)),q=spot(nx),e=k*k*(3-2*k);h=[h[0]+(q[0]-h[0])*e,h[1]+(q[1]-h[1])*e]}else if(!o)h=[noteX(1),-90];
+  document.getElementById('hand').setAttribute('transform',`translate(${h[0].toFixed(1)} ${h[1].toFixed(1)})`);
+  for(let n=1;n<7;n++){const on=n===5?!!r.down:!!o&&o.n===n&&t<o.e-50;r.box.querySelector(`[data-k="${n}"]`).classList.toggle('on',on);if(on&&!(r.rattle[n]>t)){knock(n);r.rattle[n]=t+85+Math.random()*20}}
+  if(t>=r.notes[0].s&&!r.said){r.said=1;document.getElementById('sp').textContent=r.round?U().angListen:U().angWatch}
+  if(t<r.end){requestAnimationFrame(angTick);return}
+  run=null;const a=an(),byK=document.activeElement?.id==='shake',good=r.sol.every(s=>s.r==='ok')&&r.extra<=a.fails;
+  if(good&&a.round){S.angDone=a.tries}else if(good){a.round=1;a.fails=0;a.msg='angNext'}else{a.tries++;a.fails++;a.msg=r.errs[0]}
+  go();if(good&&S.angDone)toast('Pas!');if(byK)document.getElementById(S.angDone?'next':'angGo')?.focus({preventScroll:true})}
+function angSkip(){S.angDone=-1;go();advance()}
+app.addEventListener('pointerdown',e=>{if(!run||e.button||e.target.closest('#mute')||!e.target.closest('#shake,#ang'))return;e.preventDefault();run.pid=e.pointerId;angDown()});
+for(const k of ['pointerup','pointercancel'])addEventListener(k,e=>{if(run&&e.pointerId===run.pid)angUp()});
+app.addEventListener('contextmenu',e=>{if(e.target.closest('#shake,#ang'))e.preventDefault()});
+const angKey=e=>run&&(e.key===' '||e.key==='Enter')&&!e.target.closest?.('button:not(#shake)');
+addEventListener('keydown',e=>{if(angKey(e)){e.preventDefault();if(!e.repeat)angDown()}});addEventListener('keyup',e=>{if(angKey(e)){e.preventDefault();angUp()}});
+addEventListener('blur',()=>angUp());document.addEventListener('visibilitychange',()=>{if(run&&document.hidden)run.stop=1});
 function renderTitle(){
   const has=S.s>0||S.p>0;
   app.innerHTML=bg('title')+`<div class="title"><div class="eyebrow">Bandung, 1969</div><h1>Lanterns · Lampion</h1><p>${esc(U().tagline)}</p><div class="col">${has?`<button class="btn" id="cont">${esc(U().cont)}</button><button class="btn alt" id="restart">${esc(U().restart)}</button>`:`<button class="btn" id="go">${esc(U().start)}</button>`}<button class="btn alt" id="lang">${esc(U().lang)}</button></div><div class="proto">${esc(U().proto)}</div></div>`;
@@ -378,7 +442,7 @@ function renderEnd(){
   app.innerHTML=bg('leiden')+`<div class="title" style="justify-content:flex-end"><div class="eyebrow">${esc(whole?u.endT3:u.endT)}</div><h1 style="font-size:34px">${whole?'Lanterns · Lampion':'Leiden'}</h1><p>${esc(whole?u.endP3:u.endP)}</p>
   <div style="background:rgba(255,248,236,.94);color:var(--ink);border-radius:16px;padding:14px 16px;max-height:58%;overflow-y:auto">
   ${whole?'':letter()}<div class="sub"${whole?' style="margin-top:0"':''}>${esc(u.found)} · ${S.notes.length}/${noteTotal()}</div><ul class="nl">${noteList()}</ul>
-  <div class="sub">${esc(u.scaleR)}</div><p style="margin:6px 0">${esc(u.scaleOk(S.tries))}</p>${S.foldDone&&(S.pid||{}).bp3==='E'?`<div class="sub">${esc(u.foldR)}</div><p style="margin:6px 0">${esc(u.foldOk(S.foldDone))}</p>`:''}
+  <div class="sub">${esc(u.scaleR)}</div><p style="margin:6px 0">${esc(u.scaleOk(S.tries))}</p>${S.foldDone&&(S.pid||{}).bp3==='E'?`<div class="sub">${esc(u.foldR)}</div><p style="margin:6px 0">${esc(u.foldOk(S.foldDone))}</p>`:''}${S.angDone&&(S.pid||{}).bp3==='D'?`<div class="sub">${esc(u.angR)}</div><p style="margin:6px 0">${esc(u.angOk(S.angDone))}</p>`:''}
   <div class="sub">${esc(u.choices)}</div>${picks.map(([k,v])=>`<p style="margin:6px 0">${esc(v)}</p>`).join('')}</div>
   <div class="col" style="margin-top:12px"><button class="btn" id="again">${esc(u.again)}</button><button class="btn alt" id="lang">${esc(u.lang)}</button></div></div>`;
 }
@@ -406,7 +470,7 @@ function toast(t){const e=document.createElement('div');e.className='toast';e.te
 function next(){
   if(S.echo){S.echo=null;return advance()}
   const pg=P(S.s)[S.p];
-  if(pg.kind==='scale'&&!S.scaleDone||pg.kind==='fold'&&!S.foldDone)return;
+  if(pg.kind==='scale'&&!S.scaleDone||pg.kind==='fold'&&!S.foldDone||pg.kind==='ang'&&!S.angDone)return;
   advance();
 }
 function advance(){if(S.p<P(S.s).length-1)S.p++;else if(S.s<LAST()){S.s++;S.p=0}else S.view='end';go()}
@@ -428,7 +492,7 @@ app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return
   if(b.dataset.n!==undefined){const n=+b.dataset.n;if(!S.notes.includes(n)){S.notes.push(n);go();toast(U().saved)}return}
   if(b.dataset.o)return choose(b.dataset.o);
   if(id==='peek'||id==='peekShow'){const on=app.classList.toggle('peek');(on?document.getElementById('peekShow'):b===document.getElementById('peek')?b:document.getElementById('peek'))?.focus();return}
-  ({next,prev,pas,unfold,go:()=>{S.view='play';go()},cont:()=>{S.view='play';go()},restart:()=>{S=fresh(S.lang);S.view='play';go()},again:()=>{S=fresh(S.lang);go()},
+  ({next,prev,pas,unfold,angGo:angStart,angSkip,mute:()=>{S.mute=!S.mute;save();const m=document.getElementById('mute');if(m)m.outerHTML=muteBtn()},go:()=>{S.view='play';go()},cont:()=>{S.view='play';go()},restart:()=>{S=fresh(S.lang);S.view='play';go()},again:()=>{S=fresh(S.lang);go()},
     lang:()=>{S.lang=S.lang==='en'?'id':'en';const n=P(S.s).length;if(S.p>=n)S.p=n-1;S.echo=null;go()},
     home:()=>{S.view='title';S.echo=null;go()},nb:notebook,size:()=>{S.big=!S.big;go()},
     wdone:()=>{if(wsum()===500){S.scaleStep=1;go()}},scoop:()=>weigh('scoop'),more:()=>weigh('more'),less:()=>weigh('less')}[id]||(()=>{}))()});
