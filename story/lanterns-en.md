@@ -335,6 +335,22 @@ At dinner that night, Bun Bun wanted to know whether Indonesia would ever have i
 
 The drawing of the hall was the first page of something, though she didn’t know it yet.
 
+Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.
+
+“An aeroplane, maybe. They teach that at ITB.”
+
+“Or something we can use. A car.”
+
+“Then I’d have to go to Germany.”
+
+“Or help build the country, so one day we can send someone up there too.”
+
+“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”
+
+“So which one?”
+
+“Hm,” said Koko, and went on looking at the moon.
+
 ### 12. Bun Bun’s piggy bank
 
 All through late July and into August, Alin made deliveries. She went to a tailor on Jalan Pasar Selatan, a restaurant near the Alun-alun, and a Sundanese family by the Cikapundung river who paid in coins wrapped in a handkerchief. Each place went into the sketchbook: the Masjid Agung across the square, the tailor’s window, the river with women washing clothes. She added a line for Cici under each one.
@@ -400,6 +416,24 @@ At dinner that night, Bun Bun wanted to know whether Indonesia would ever have i
 Later, in the back of Oma Lies’s sketchbook, she drew the shop as it had been that morning: the radio on the counter, Bu Imas and the baby, the becak driver’s hat in his hands, Papa leaning in to listen. Under it she wrote: *21 Juli 1969. Cici, this is where I was when they walked on the moon. Everyone was there except you.*
 
 It was the first page of something, though she didn’t know it yet.
+
+* * *
+
+Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.
+
+“An aeroplane, maybe. They teach that at ITB.”
+
+“Or something we can use. A car.”
+
+“Then I’d have to go to Germany.”
+
+“Or help build the country, so one day we can send someone up there too.”
+
+“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”
+
+“So which one?”
+
+“Hm,” said Koko, and went on looking at the moon.
 
 Rejoins at *12. Bun Bun’s piggy bank*.
 
@@ -468,6 +502,24 @@ At four o’clock she was in the darkroom at Seni Abadi. Pak Harun stood beside 
 “Your first real one,” said Pak Harun.
 
 On the back, in pencil, Alin wrote: *21 Juli 1969. Ci, this is everyone listening to the moon.*
+
+* * *
+
+Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.
+
+“An aeroplane, maybe. They teach that at ITB.”
+
+“Or something we can use. A car.”
+
+“Then I’d have to go to Germany.”
+
+“Or help build the country, so one day we can send someone up there too.”
+
+“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”
+
+“So which one?”
+
+“Hm,” said Koko, and went on looking at the moon.
 
 #### 12. Eight to a roll
 
@@ -542,6 +594,24 @@ At four o’clock Alin was behind the counter at Rasa when the radio on the shel
 When it was over, Bu Wati took the scoop and filled a little dish for everyone in the room, the bakers too. “For the moon,” she said. “On the house. Don’t get used to it.”
 
 That evening, in the little book under the counter, Alin wrote: *21 Juli 1969. Ci, today a man walked on the moon, and we gave away thirty-one scoops of ice cream. I counted.*
+
+* * *
+
+Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.
+
+“An aeroplane, maybe. They teach that at ITB.”
+
+“Or something we can use. A car.”
+
+“Then I’d have to go to Germany.”
+
+“Or help build the country, so one day we can send someone up there too.”
+
+“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”
+
+“So which one?”
+
+“Hm,” said Koko, and went on looking at the moon.
 
 #### 12. Bu Bos
 
@@ -622,6 +692,24 @@ Late that afternoon Alin took Bun Bun to Padasuka. She had a feeling everyone wo
 When it was over, nobody wanted to go home. One of the children shook a single note, softly, the way you might say something in church. Another answered it. Mang Udjo laughed and stood up with his hands raised, and before long the whole yard was making up a song for the moon, slow and high, with Bun Bun’s tiny angklung at the very top of it like a star. It had no words. It didn’t need any.
 
 That evening, on the back of the bamboo card, Alin wrote in pencil: *21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time.*
+
+* * *
+
+Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.
+
+“An aeroplane, maybe. They teach that at ITB.”
+
+“Or something we can use. A car.”
+
+“Then I’d have to go to Germany.”
+
+“Or help build the country, so one day we can send someone up there too.”
+
+“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”
+
+“So which one?”
+
+“Hm,” said Koko, and went on looking at the moon.
 
 #### 12. Manuk Dadali
 
@@ -706,6 +794,24 @@ At four o’clock, at Sumber Waras, the radio on the shelf played it all again: 
 When it was over he cleared his throat. “Imagine the medicine cabinet on that rocket,” he said. “Every dose counted twice.”
 
 That evening, in the little notebook where she wrote down the names of medicines and what they were for, Alin wrote: *21 Juli 1969. Ci, today a man walked on the moon, and I folded sixty puyer and didn’t spill one.*
+
+* * *
+
+Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.
+
+“An aeroplane, maybe. They teach that at ITB.”
+
+“Or something we can use. A car.”
+
+“Then I’d have to go to Germany.”
+
+“Or help build the country, so one day we can send someone up there too.”
+
+“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”
+
+“So which one?”
+
+“Hm,” said Koko, and went on looking at the moon.
 
 #### 12. Dokter Alin
 

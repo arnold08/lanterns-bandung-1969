@@ -49,12 +49,15 @@ ALTPIC={(9,'B'):'b9',(9,'C'):'c9',(9,'D'):'d9',(10,'D'):'d10',(10,'C'):'c10',(10
 BGS={6:'braga',7:'store',8:'pasar',9:'bike',10:'veranda',11:'hall',12:'piggy'}
 cfg={'en':(R+'story/lanterns-en.md','## Act Two: The Gift','## Act Two branches','Scene {n} of 17 · {t}','Scene {n}: {t}','Nobody was really leaving forever.','She wrote every delivery in the book, as Papa had said.'),
      'id':(R+'story/lampion-id.md','## Hadiah\n','## Cabang Hadiah','Adegan {n} dari 17 · {t}','Adegan {n}: {t}','Tidak ada yang benar-benar pergi untuk selamanya.','Kucatat setiap antaran di buku, seperti pesan Papa.')}
+def moontalk(a): return {"kind":"text","paras":[strip(x) for x in a['koko_moon']],"bg":"roof","one":1}  # Alin and Koko on the roof: ends every version of scene 11, always one screen
 NEW={};BR={}
 for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
     a=A[L]; out=[]
     for title,paras in scenes_md(path,st,en):
         n=int(title.split('.')[0]); t=title.split('. ',1)[1]
         sc={"eyebrow":eb.format(n=n,t=t),"title":ti.format(n=n,t=t),"bg":BGS[n],"slot":None if BGS[n] in DONE else ti.format(n=n,t=t),"pages":[]}
+        if n==11:  # the roof talk is added as its own page below
+            k=paras.index(a['koko_moon'][0]); assert paras[k:]==a['koko_moon'],'roof talk differs from act2.py'; paras=paras[:k]
         before=[];after=[];choice=None
         i=0
         while i<len(paras):
@@ -90,6 +93,7 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
                 for pgo in sc['alt'][S][len(alt):]:
                     on=on or any(CODAFROM[S][L] in x for x in pgo.get('paras',[]))
                     if on: pgo['bg']=k
+            for v in [pages,*sc['alt'].values()]: v.append(moontalk(a))
         if n==12:
             j=[k for k,x in enumerate(after or before) if x.startswith(rejoin12[:20])]
             src=before; j=[k for k,x in enumerate(src) if x.startswith(rejoin12[:20])][0]
@@ -110,6 +114,8 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
     # a storyline's coda keeps its own picture on the stay-home branch too: [first coda page, picture]
     coda={S:rc(a[S+'11_coda']) for S in CODAPIC}
     cbg={S:[len(hp)+next((j for j,pg in enumerate(coda[S]) if S not in CODAFROM or any(CODAFROM[S][L] in x for x in pg)),0),k] for S,k in CODAPIC.items()}
+    home.append(moontalk(a))
+    for v in alts.values(): v.append(moontalk(a))
     BR[L]={'bp4':{'home':{'rejoin':'12','pages':home,'alt':alts,'bg':cbg}}}
 json.dump({'scenes':NEW,'branches':BR},open('act2proto.json','w'),ensure_ascii=False,indent=1)
 for L in NEW:

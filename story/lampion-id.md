@@ -359,6 +359,22 @@ Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu 
 
 Gambar aula itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu. Halaman pertama memang jarang tahu dirinya halaman pertama.
 
+Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.
+
+“Pesawat, mungkin. Di ITB ada kuliahnya.”
+
+“Atau yang bisa kita pakai. Mobil.”
+
+“Kalau itu, harus ke Jerman.”
+
+“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”
+
+“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”
+
+“Jadi yang mana?”
+
+“Hm,” kata Koko, lalu kembali memandangi bulan.
+
 ### 12. Celengan Bun Bun
 
 Sepanjang akhir Juli sampai Agustus, aku mengantar pesanan. Ke tukang jahit di Jalan Pasar Selatan, yang mulutnya selalu penuh jarum pentul tapi tetap bisa mengobrol. Ke rumah makan dekat Alun-alun, yang dapurnya berbau bawang goreng dari pagi sampai malam. Ke keluarga Sunda di tepi Sungai Cikapundung, yang membayar dengan uang receh terbungkus saputangan dan selalu menyelipkan sepotong ubi rebus ke tanganku sebelum aku pergi. Setiap tempat masuk ke buku sketsa: Masjid Agung di seberang alun-alun, etalase tukang jahit, sungai dengan ibu-ibu yang mencuci baju. Di bawah setiap gambar kutuliskan sebaris kalimat untuk Cici.
@@ -427,6 +443,24 @@ Malamnya, di halaman belakang buku sketsa Oma Lies, aku menggambar toko kami pag
 
 Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu.
 
+* * *
+
+Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.
+
+“Pesawat, mungkin. Di ITB ada kuliahnya.”
+
+“Atau yang bisa kita pakai. Mobil.”
+
+“Kalau itu, harus ke Jerman.”
+
+“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”
+
+“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”
+
+“Jadi yang mana?”
+
+“Hm,” kata Koko, lalu kembali memandangi bulan.
+
 Kembali ke *12. Celengan Bun Bun*.
 
 ### Cerita B: Potret (Hadiah)
@@ -494,6 +528,24 @@ Jam empat sore aku sudah di kamar gelap Seni Abadi. Pak Harun berdiri di samping
 “Foto pertamamu yang sungguhan,” kata Pak Harun.
 
 Di baliknya, dengan pensil, kutulis: *21 Juli 1969. Ci, ini semua orang yang sedang mendengarkan bulan.*
+
+* * *
+
+Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.
+
+“Pesawat, mungkin. Di ITB ada kuliahnya.”
+
+“Atau yang bisa kita pakai. Mobil.”
+
+“Kalau itu, harus ke Jerman.”
+
+“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”
+
+“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”
+
+“Jadi yang mana?”
+
+“Hm,” kata Koko, lalu kembali memandangi bulan.
 
 #### 12. Delapan Jepretan
 
@@ -568,6 +620,24 @@ Jam empat sore aku sedang di balik meja Rasa ketika radio di atas rak memutar se
 Sesudah selesai, Bu Wati mengambil sendok es krim dan mengisi sepiring kecil untuk setiap orang di ruangan itu, para pembuat roti juga. “Untuk bulan,” katanya. “Gratis. Jangan jadi kebiasaan.”
 
 Malam itu, di buku kecil di bawah meja, kutulis: *21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membagikan tiga puluh satu sendok es krim. Aku menghitungnya.*
+
+* * *
+
+Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.
+
+“Pesawat, mungkin. Di ITB ada kuliahnya.”
+
+“Atau yang bisa kita pakai. Mobil.”
+
+“Kalau itu, harus ke Jerman.”
+
+“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”
+
+“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”
+
+“Jadi yang mana?”
+
+“Hm,” kata Koko, lalu kembali memandangi bulan.
 
 #### 12. Bu Bos
 
@@ -648,6 +718,24 @@ Sore itu aku membawa Bun Bun ke Padasuka. Rasanya semua orang pasti ada di sana,
 Sesudah selesai, tak ada yang mau pulang. Salah seorang anak menggoyang satu nada, pelan, seperti orang berbisik di gereja. Anak lain menjawabnya. Mang Udjo tertawa dan berdiri dengan tangan terangkat, dan tak lama kemudian seisi halaman sudah mengarang lagu untuk bulan, pelan dan tinggi, dengan angklung mungil Bun Bun di puncaknya seperti bintang. Lagu itu tidak ada kata-katanya. Memang tidak perlu.
 
 Malam itu, di balik kartu bambu, kutulis dengan pensil: *21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu.*
+
+* * *
+
+Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.
+
+“Pesawat, mungkin. Di ITB ada kuliahnya.”
+
+“Atau yang bisa kita pakai. Mobil.”
+
+“Kalau itu, harus ke Jerman.”
+
+“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”
+
+“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”
+
+“Jadi yang mana?”
+
+“Hm,” kata Koko, lalu kembali memandangi bulan.
 
 #### 12. Manuk Dadali
 
@@ -732,6 +820,24 @@ Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi:
 Waktu siarannya selesai, ia berdeham. “Bayangkan lemari obat di roket itu,” katanya. “Setiap takaran dihitung dua kali.”
 
 Malamnya, di buku catatan kecil tempat aku menulis nama-nama obat dan kegunaannya, aku menulis: *21 Juli 1969. Ci, hari ini ada orang berjalan di bulan, dan aku melipat enam puluh puyer tanpa ada yang bocor satu pun.*
+
+* * *
+
+Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.
+
+“Pesawat, mungkin. Di ITB ada kuliahnya.”
+
+“Atau yang bisa kita pakai. Mobil.”
+
+“Kalau itu, harus ke Jerman.”
+
+“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”
+
+“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”
+
+“Jadi yang mana?”
+
+“Hm,” kata Koko, lalu kembali memandangi bulan.
 
 #### 12. Dokter Alin
 

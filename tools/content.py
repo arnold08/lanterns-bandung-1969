@@ -334,6 +334,16 @@ ACT1_BRANCHES = {
 # Act Two: moon choice moved to the start of scene 11, the "at home" branch, and Storyline E's Act Two scenes.
 ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the whole world was waiting for a man to step onto the moon. In Bandung it would happen just before ten o’clock, when Alin should '
                       'be sitting in class.',
+        'koko_moon': [
+                      'Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.',
+                      '“An aeroplane, maybe. They teach that at ITB.”',
+                      '“Or something we can use. A car.”',
+                      '“Then I’d have to go to Germany.”',
+                      '“Or help build the country, so one day we can send someone up there too.”',
+                      '“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”',
+                      '“So which one?”',
+                      '“Hm,” said Koko, and went on looking at the moon.',
+                      ],
         'moon_hall_lead': 'Just before ten, Suster Fransiska wheeled a radio into the school hall on a trolley. The whole school sat on the floor in rows, girls in white blouses, sisters along the '
                           'walls.',
         'home': [['Alin woke up with a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the '
@@ -591,6 +601,16 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                        'market seller over the price of one egg, and lost. “He’s worse than Koko,” Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat.']])},
  'id': {'moon_setup': 'Senin pagi, tanggal dua puluh satu Juli, seluruh dunia menunggu seorang manusia menginjakkan kakinya di bulan. Di Bandung, kejadiannya sebentar sebelum jam sepuluh pagi, waktu '
                       'aku seharusnya duduk di kelas.',
+        'koko_moon': [
+                      'Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.',
+                      '“Pesawat, mungkin. Di ITB ada kuliahnya.”',
+                      '“Atau yang bisa kita pakai. Mobil.”',
+                      '“Kalau itu, harus ke Jerman.”',
+                      '“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”',
+                      '“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”',
+                      '“Jadi yang mana?”',
+                      '“Hm,” kata Koko, lalu kembali memandangi bulan.',
+                      ],
         'moon_hall_lead': 'Sebentar sebelum jam sepuluh, Suster Fransiska mendorong sebuah radio di atas troli ke aula sekolah. Seluruh murid duduk di lantai, berbaris rapi dalam blus putih, dan '
                           'para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga.',
         'home': [['Pagi itu aku bangun dengan sakit perut. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu '

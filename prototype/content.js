@@ -1017,6 +1017,21 @@ window.STORY = {
       "paras": [
        "The drawing of the hall was the first page of something, though she didn’t know it yet."
       ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+       "“An aeroplane, maybe. They teach that at ITB.”",
+       "“Or something we can use. A car.”",
+       "“Then I’d have to go to Germany.”",
+       "“Or help build the country, so one day we can send someone up there too.”",
+       "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+       "“So which one?”",
+       "“Hm,” said Koko, and went on looking at the moon."
+      ],
+      "bg": "roof",
+      "one": 1
      }
     ],
     "alt": {
@@ -1082,6 +1097,21 @@ window.STORY = {
         "On the back, in pencil, Alin wrote: 21 Juli 1969. Ci, this is everyone listening to the moon."
        ],
        "bg": "b11"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "“An aeroplane, maybe. They teach that at ITB.”",
+        "“Or something we can use. A car.”",
+        "“Then I’d have to go to Germany.”",
+        "“Or help build the country, so one day we can send someone up there too.”",
+        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“So which one?”",
+        "“Hm,” said Koko, and went on looking at the moon."
+       ],
+       "bg": "roof",
+       "one": 1
       }
      ],
      "C": [
@@ -1140,6 +1170,21 @@ window.STORY = {
         "That evening, in the little book under the counter, Alin wrote: 21 Juli 1969. Ci, today a man walked on the moon, and we gave away thirty-one scoops of ice cream. I counted."
        ],
        "bg": "c11"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "“An aeroplane, maybe. They teach that at ITB.”",
+        "“Or something we can use. A car.”",
+        "“Then I’d have to go to Germany.”",
+        "“Or help build the country, so one day we can send someone up there too.”",
+        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“So which one?”",
+        "“Hm,” said Koko, and went on looking at the moon."
+       ],
+       "bg": "roof",
+       "one": 1
       }
      ],
      "D": [
@@ -1204,6 +1249,21 @@ window.STORY = {
         "That evening, on the back of the bamboo card, Alin wrote in pencil: 21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time."
        ],
        "bg": "d11"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "“An aeroplane, maybe. They teach that at ITB.”",
+        "“Or something we can use. A car.”",
+        "“Then I’d have to go to Germany.”",
+        "“Or help build the country, so one day we can send someone up there too.”",
+        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“So which one?”",
+        "“Hm,” said Koko, and went on looking at the moon."
+       ],
+       "bg": "roof",
+       "one": 1
       }
      ],
      "E": [
@@ -1262,6 +1322,21 @@ window.STORY = {
         "That evening, in the little notebook where she wrote down the names of medicines and what they were for, Alin wrote: 21 Juli 1969. Ci, today a man walked on the moon, and I folded sixty puyer and didn’t spill one."
        ],
        "bg": "e11"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "“An aeroplane, maybe. They teach that at ITB.”",
+        "“Or something we can use. A car.”",
+        "“Then I’d have to go to Germany.”",
+        "“Or help build the country, so one day we can send someone up there too.”",
+        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“So which one?”",
+        "“Hm,” said Koko, and went on looking at the moon."
+       ],
+       "bg": "roof",
+       "one": 1
       }
      ]
     }
@@ -2935,6 +3010,21 @@ window.STORY = {
       "paras": [
        "Gambar aula itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu. Halaman pertama memang jarang tahu dirinya halaman pertama."
       ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+       "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
+       "“Atau yang bisa kita pakai. Mobil.”",
+       "“Kalau itu, harus ke Jerman.”",
+       "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
+       "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+       "“Jadi yang mana?”",
+       "“Hm,” kata Koko, lalu kembali memandangi bulan."
+      ],
+      "bg": "roof",
+      "one": 1
      }
     ],
     "alt": {
@@ -3005,6 +3095,21 @@ window.STORY = {
         "Di baliknya, dengan pensil, kutulis: 21 Juli 1969. Ci, ini semua orang yang sedang mendengarkan bulan."
        ],
        "bg": "b11"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
+        "“Atau yang bisa kita pakai. Mobil.”",
+        "“Kalau itu, harus ke Jerman.”",
+        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Jadi yang mana?”",
+        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+       ],
+       "bg": "roof",
+       "one": 1
       }
      ],
      "C": [
@@ -3068,6 +3173,21 @@ window.STORY = {
         "Malam itu, di buku kecil di bawah meja, kutulis: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membagikan tiga puluh satu sendok es krim. Aku menghitungnya."
        ],
        "bg": "c11"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
+        "“Atau yang bisa kita pakai. Mobil.”",
+        "“Kalau itu, harus ke Jerman.”",
+        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Jadi yang mana?”",
+        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+       ],
+       "bg": "roof",
+       "one": 1
       }
      ],
      "D": [
@@ -3137,6 +3257,21 @@ window.STORY = {
         "Malam itu, di balik kartu bambu, kutulis dengan pensil: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu."
        ],
        "bg": "d11"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
+        "“Atau yang bisa kita pakai. Mobil.”",
+        "“Kalau itu, harus ke Jerman.”",
+        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Jadi yang mana?”",
+        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+       ],
+       "bg": "roof",
+       "one": 1
       }
      ],
      "E": [
@@ -3200,6 +3335,21 @@ window.STORY = {
         "Malamnya, di buku catatan kecil tempat aku menulis nama-nama obat dan kegunaannya, aku menulis: 21 Juli 1969. Ci, hari ini ada orang berjalan di bulan, dan aku melipat enam puluh puyer tanpa ada yang bocor satu pun."
        ],
        "bg": "e11"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
+        "“Atau yang bisa kita pakai. Mobil.”",
+        "“Kalau itu, harus ke Jerman.”",
+        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Jadi yang mana?”",
+        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+       ],
+       "bg": "roof",
+       "one": 1
       }
      ]
     }
@@ -3983,7 +4133,22 @@ window.BRANCHES = {
      [
       "Later, in the back of Oma Lies’s sketchbook, she drew the shop as it had been that morning: the radio on the counter, Bu Imas and the baby, the becak driver’s hat in his hands, Papa leaning in to listen. Under it she wrote: 21 Juli 1969. Cici, this is where I was when they walked on the moon. Everyone was there except you.",
       "It was the first page of something, though she didn’t know it yet."
-     ]
+     ],
+     {
+      "kind": "text",
+      "paras": [
+       "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+       "“An aeroplane, maybe. They teach that at ITB.”",
+       "“Or something we can use. A car.”",
+       "“Then I’d have to go to Germany.”",
+       "“Or help build the country, so one day we can send someone up there too.”",
+       "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+       "“So which one?”",
+       "“Hm,” said Koko, and went on looking at the moon."
+      ],
+      "bg": "roof",
+      "one": 1
+     }
     ],
     "alt": {
      "B": [
@@ -4011,7 +4176,22 @@ window.BRANCHES = {
       ],
       [
        "On the back, in pencil, Alin wrote: 21 Juli 1969. Ci, this is everyone listening to the moon."
-      ]
+      ],
+      {
+       "kind": "text",
+       "paras": [
+        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "“An aeroplane, maybe. They teach that at ITB.”",
+        "“Or something we can use. A car.”",
+        "“Then I’d have to go to Germany.”",
+        "“Or help build the country, so one day we can send someone up there too.”",
+        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“So which one?”",
+        "“Hm,” said Koko, and went on looking at the moon."
+       ],
+       "bg": "roof",
+       "one": 1
+      }
      ],
      "C": [
       [
@@ -4035,7 +4215,22 @@ window.BRANCHES = {
       [
        "When it was over, Bu Wati took the scoop and filled a little dish for everyone in the room, the bakers too. “For the moon,” she said. “On the house. Don’t get used to it.”",
        "That evening, in the little book under the counter, Alin wrote: 21 Juli 1969. Ci, today a man walked on the moon, and we gave away thirty-one scoops of ice cream. I counted."
-      ]
+      ],
+      {
+       "kind": "text",
+       "paras": [
+        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "“An aeroplane, maybe. They teach that at ITB.”",
+        "“Or something we can use. A car.”",
+        "“Then I’d have to go to Germany.”",
+        "“Or help build the country, so one day we can send someone up there too.”",
+        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“So which one?”",
+        "“Hm,” said Koko, and went on looking at the moon."
+       ],
+       "bg": "roof",
+       "one": 1
+      }
      ],
      "D": [
       [
@@ -4061,7 +4256,22 @@ window.BRANCHES = {
       ],
       [
        "That evening, on the back of the bamboo card, Alin wrote in pencil: 21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time."
-      ]
+      ],
+      {
+       "kind": "text",
+       "paras": [
+        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "“An aeroplane, maybe. They teach that at ITB.”",
+        "“Or something we can use. A car.”",
+        "“Then I’d have to go to Germany.”",
+        "“Or help build the country, so one day we can send someone up there too.”",
+        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“So which one?”",
+        "“Hm,” said Koko, and went on looking at the moon."
+       ],
+       "bg": "roof",
+       "one": 1
+      }
      ],
      "E": [
       [
@@ -4085,7 +4295,22 @@ window.BRANCHES = {
       [
        "When it was over he cleared his throat. “Imagine the medicine cabinet on that rocket,” he said. “Every dose counted twice.”",
        "That evening, in the little notebook where she wrote down the names of medicines and what they were for, Alin wrote: 21 Juli 1969. Ci, today a man walked on the moon, and I folded sixty puyer and didn’t spill one."
-      ]
+      ],
+      {
+       "kind": "text",
+       "paras": [
+        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "“An aeroplane, maybe. They teach that at ITB.”",
+        "“Or something we can use. A car.”",
+        "“Then I’d have to go to Germany.”",
+        "“Or help build the country, so one day we can send someone up there too.”",
+        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“So which one?”",
+        "“Hm,” said Koko, and went on looking at the moon."
+       ],
+       "bg": "roof",
+       "one": 1
+      }
      ]
     },
     "bg": {
@@ -4212,7 +4437,22 @@ window.BRANCHES = {
      [
       "Malamnya, di halaman belakang buku sketsa Oma Lies, aku menggambar toko kami pagi itu: radio di atas meja, Bu Imas dan bayinya, caping tukang becak di tangannya, Papa yang mencondongkan badan untuk mendengar. Di bawahnya kutulis: 21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan. Semua orang ada, kecuali Cici.",
       "Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu."
-     ]
+     ],
+     {
+      "kind": "text",
+      "paras": [
+       "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+       "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
+       "“Atau yang bisa kita pakai. Mobil.”",
+       "“Kalau itu, harus ke Jerman.”",
+       "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
+       "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+       "“Jadi yang mana?”",
+       "“Hm,” kata Koko, lalu kembali memandangi bulan."
+      ],
+      "bg": "roof",
+      "one": 1
+     }
     ],
     "alt": {
      "B": [
@@ -4240,7 +4480,22 @@ window.BRANCHES = {
       ],
       [
        "Di baliknya, dengan pensil, kutulis: 21 Juli 1969. Ci, ini semua orang yang sedang mendengarkan bulan."
-      ]
+      ],
+      {
+       "kind": "text",
+       "paras": [
+        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
+        "“Atau yang bisa kita pakai. Mobil.”",
+        "“Kalau itu, harus ke Jerman.”",
+        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Jadi yang mana?”",
+        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+       ],
+       "bg": "roof",
+       "one": 1
+      }
      ],
      "C": [
       [
@@ -4264,7 +4519,22 @@ window.BRANCHES = {
       [
        "Sesudah selesai, Bu Wati mengambil sendok es krim dan mengisi sepiring kecil untuk setiap orang di ruangan itu, para pembuat roti juga. “Untuk bulan,” katanya. “Gratis. Jangan jadi kebiasaan.”",
        "Malam itu, di buku kecil di bawah meja, kutulis: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membagikan tiga puluh satu sendok es krim. Aku menghitungnya."
-      ]
+      ],
+      {
+       "kind": "text",
+       "paras": [
+        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
+        "“Atau yang bisa kita pakai. Mobil.”",
+        "“Kalau itu, harus ke Jerman.”",
+        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Jadi yang mana?”",
+        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+       ],
+       "bg": "roof",
+       "one": 1
+      }
      ],
      "D": [
       [
@@ -4290,7 +4560,22 @@ window.BRANCHES = {
       ],
       [
        "Malam itu, di balik kartu bambu, kutulis dengan pensil: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu."
-      ]
+      ],
+      {
+       "kind": "text",
+       "paras": [
+        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
+        "“Atau yang bisa kita pakai. Mobil.”",
+        "“Kalau itu, harus ke Jerman.”",
+        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Jadi yang mana?”",
+        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+       ],
+       "bg": "roof",
+       "one": 1
+      }
      ],
      "E": [
       [
@@ -4314,7 +4599,22 @@ window.BRANCHES = {
       [
        "Waktu siarannya selesai, ia berdeham. “Bayangkan lemari obat di roket itu,” katanya. “Setiap takaran dihitung dua kali.”",
        "Malamnya, di buku catatan kecil tempat aku menulis nama-nama obat dan kegunaannya, aku menulis: 21 Juli 1969. Ci, hari ini ada orang berjalan di bulan, dan aku melipat enam puluh puyer tanpa ada yang bocor satu pun."
-      ]
+      ],
+      {
+       "kind": "text",
+       "paras": [
+        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
+        "“Atau yang bisa kita pakai. Mobil.”",
+        "“Kalau itu, harus ke Jerman.”",
+        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Jadi yang mana?”",
+        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+       ],
+       "bg": "roof",
+       "one": 1
+      }
      ]
     },
     "bg": {
