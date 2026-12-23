@@ -791,6 +791,14 @@ Gemini pass: upload the Midjourney picture first, then Alin’s portrait, then B
 Edit the first image only. Make the girl near the camera look like the girl in the second image, aged fourteen, small and slight, with a quiet smile. Make the small boy eating mooncake look like the boy in the third image, a round-faced boy of eight. Make the teenage boy pointing at the moon look like the young man in the fourth image. Make the potted flowers and the parapet match the roof garden in the fifth image, at night. Keep only one small red paper lantern, hung low among the pots. Keep the full moon over the hills and the camera angle.
 ```
 
+**Scene 17, dinner without Cici (Cita-citaku, pages 7 and 8).** Asked for on 24 December. The hand-washing chart, with Cici’s row still ticked. The game shows the Act One dinner here, with Cici at the table. This is the same table from the same angle, so her empty chair is what the reader notices. Save as `references/scene17-dinner-without-cici.jpg`.
+
+Gemini, no new Midjourney picture needed. Upload `references/scene4-gemini.jpg` (the Act One dinner) and write:
+
+```
+Edit the first image only. Remove the young woman at the front right of the table, in the cream floral blouse with her hair pinned up, completely, including her hands and her bowl. In her place put an empty wooden chair, pushed in at the table, its back clearly visible, with a bare stretch of table in front of it. Nobody else sits there. Exactly six people remain: the mother, the father, the laughing girl in the yellow blouse, the small boy, the teenage boy and the girl at the front left. It is the end of a quiet meal a few weeks later: nobody is laughing now. The small boy points proudly at a hand-drawn paper chart pinned to the wall on the left, a simple grid of seven rows filled with large crooked pencil ticks, with no readable writing. The girl at the front left looks towards the empty chair with a small, tender smile. The others are calm and warm, not sad. Outside the window it is a rainy blue-grey dusk instead of a sunset. Keep everyone’s faces, hair and clothes, the lamp, the badminton racquet, the room, the table and the camera angle the same.
+```
+
 **Epilogue, April 1972.** The table above the shop on a wet April morning. The family reads Cici’s letter together; Alin, seventeen with a short bob, holds the Floriade photograph.
 
 ```
