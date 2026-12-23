@@ -799,6 +799,14 @@ Gemini, no new Midjourney picture needed. Upload `references/scene4-gemini.jpg` 
 Edit the first image only. Remove the young woman at the front right of the table, in the cream floral blouse with her hair pinned up, completely, including her hands and her bowl. In her place put an empty wooden chair, pushed in at the table, its back clearly visible, with a bare stretch of table in front of it. Nobody else sits there. Exactly six people remain: the mother, the father, the laughing girl in the yellow blouse, the small boy, the teenage boy and the girl at the front left. It is the end of a quiet meal a few weeks later: nobody is laughing now. The small boy points proudly at a hand-drawn paper chart pinned to the wall on the left, a simple grid of seven rows filled with large crooked pencil ticks, with no readable writing. The girl at the front left looks towards the empty chair with a small, tender smile. The others are calm and warm, not sad. Outside the window it is a rainy blue-grey dusk instead of a sunset. Keep everyone’s faces, hair and clothes, the lamp, the badminton racquet, the room, the table and the camera angle the same.
 ```
 
+**Scene 17, lights out without Cici (Cita-citaku, pages 20 to 23).** Asked for on 24 December. Alin writes the first letter in the bedroom, beside Cici’s empty mattress. The game shows the Act One bedroom here, with Cici smiling on her mattress. Save as `references/scene17-empty-mattress.jpg`.
+
+Gemini, no new Midjourney picture needed. Upload `references/scene5-gemini.jpg` (the Act One bedroom) and write:
+
+```
+Edit the first image only. Remove the young woman lying on the mattress on the left completely, including her arm, her hand, her hair and her blanket. Leave her mattress where it is, clearly empty and neatly made: a smooth plain sheet, one plump pillow with nobody on it, and a folded blanket at the end. Nobody else is on it. Only two people remain: the girl in front and the sister asleep on the bed behind. The girl in front stays on her own mattress in the same place, propped on her elbow, but now she is writing a letter: a sheet of pale-blue airmail paper lies on a closed notebook in front of her, with no readable writing, and she holds a black fountain pen with a silver clip. She has paused and is looking across at the empty mattress with a small, tender smile, missing her sister but not crying. Replace the candle with a small lit oil lamp on the floor between the two mattresses. Through the window it is deep night with a bright full moon. Keep the faces, the hair, the sleeping sister, the postcards on the wall, the wooden floor, the warm light and the camera angle the same.
+```
+
 **Epilogue, April 1972.** The table above the shop on a wet April morning. The family reads Cici’s letter together; Alin, seventeen with a short bob, holds the Floriade photograph.
 
 ```
