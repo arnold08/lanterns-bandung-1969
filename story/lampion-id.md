@@ -965,7 +965,7 @@ Di bagian bawah kertas kugambar toko: pintu-pintu lipat yang terbuka, ember-embe
 
 ### Epilog: April 1972
 
-Cici menepati janjinya. Hampir tiga tahun lamanya, amplop pos udara biru muda datang ke toko hampir setiap minggu, dan Bun Bun selalu berlari paling dulu untuk menerimanya dari pak pos. Tapi surat yang paling kuingat tiba pada suatu pagi bulan April yang basah, tahun 1972. Perangkonya perangko Belanda, dan alamatnya ditulis dengan tulisan tangan Cici yang cepat dan miring: *Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia*.
+Cici menepati janjinya. Hampir tiga tahun lamanya, amplop pos udara biru muda datang ke toko hampir setiap bulan, dan Bun Bun selalu berlari paling dulu untuk menerimanya dari pak pos. Tapi surat yang paling kuingat tiba pada suatu pagi bulan April yang basah, tahun 1972. Perangkonya perangko Belanda, dan alamatnya ditulis dengan tulisan tangan Cici yang cepat dan miring: *Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia*.
 
 Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada map berisi gambar-gambarku, siap untuk ujian masuk jurusan arsitektur ITB. Koko sudah kuliah di sana, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam *Dheg Dheg Plas* milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.
 

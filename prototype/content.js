@@ -6322,7 +6322,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Cici menepati janjinya. Hampir tiga tahun lamanya, amplop pos udara biru muda datang ke toko hampir setiap minggu, dan Bun Bun selalu berlari paling dulu untuk menerimanya dari pak pos. Tapi surat yang paling kuingat tiba pada suatu pagi bulan April yang basah, tahun 1972. Perangkonya perangko Belanda, dan alamatnya ditulis dengan tulisan tangan Cici yang cepat dan miring: Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia."
+       "Cici menepati janjinya. Hampir tiga tahun lamanya, amplop pos udara biru muda datang ke toko hampir setiap bulan, dan Bun Bun selalu berlari paling dulu untuk menerimanya dari pak pos. Tapi surat yang paling kuingat tiba pada suatu pagi bulan April yang basah, tahun 1972. Perangkonya perangko Belanda, dan alamatnya ditulis dengan tulisan tangan Cici yang cepat dan miring: Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia."
       ]
      },
      {
