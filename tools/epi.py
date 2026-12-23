@@ -2,7 +2,7 @@
 EPILOGUE_REFLECTIONS = {
  "en": {
   "intro": "That night, Alin sat at the table above the shop and wrote back. She had promised to write back faster.",
-  "open": "Ci, I’m seventeen now. Some days I still feel fourteen, but not as often. I’ve been thinking about 1969.",
+  "open": "Ci, I’m nearly seventeen now. Some days I still feel fourteen, but not as often. I’ve been thinking about 1969.",
   "close": "The jasmine has reached the end of the wall. Come home and see it. Lin-Lin.",
   "choices": {
    "bp1": {"title": "How Alin got to school",
@@ -25,7 +25,7 @@ EPILOGUE_REFLECTIONS = {
    "hwa": {"title": "What Alin told Ci Hwa at dinner",
     "wife": "Ci Hwa says I’m not to make a fuss, but there is a gentleman. He is kind, he is never late, and he keeps her lists in his wallet as if they were love letters. She once said she’d be happy as a housewife. When I see how he looks at her, I think she will be.",
     "business": "Ci Hwa is at Parahyangan now, your old campus, studying business. In her first month she found three mistakes in Papa’s books. I only told her at dinner once that women would run big businesses one day. I think she wrote it on a list.",
-    "scholar": "Ci Hwa is studying at ITB now, and after class she helps one of the researchers with the work for her doctorate. The whole laboratory runs on Ci Hwa’s lists. I give it a few years before she starts on a doctorate of her own."},
+    "scholar": "Ci Hwa is studying at ITB now, and after class she helps a researcher who is working on a doctorate. The whole laboratory runs on Ci Hwa’s lists. I give it a few years before she starts on a doctorate of her own."},
    "bp5": {"title": "What Alin did with her money and her idea",
     "sketchbook": "Every time I see the sketchbook under your arm, I’m glad I made it myself and spent the money on all of us. The best gifts take longer than shopping.",
     "diary": "In the end I bought you the tulip diary from Braga. I used to wonder if that was the easy way out. Now I hope you write in it every day, because then it was the right gift after all.",
@@ -38,7 +38,7 @@ EPILOGUE_REFLECTIONS = {
  },
  "id": {
   "intro": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah janji akan membalas lebih cepat.",
-  "open": "Ci, sekarang aku sudah tujuh belas tahun. Kadang aku masih merasa empat belas, tapi tidak sesering dulu. Akhir-akhir ini aku sering teringat tahun 1969.",
+  "open": "Ci, sekarang umurku hampir tujuh belas tahun. Kadang aku masih merasa empat belas, tapi tidak sesering dulu. Akhir-akhir ini aku sering teringat tahun 1969.",
   "close": "Melatinya sudah merambat sampai ujung tembok. Pulanglah dan lihat sendiri. Lin-Lin.",
   "choices": {
    "bp1": {"title": "Bagaimana aku pergi ke sekolah",

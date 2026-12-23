@@ -21,21 +21,21 @@ def chunk(paras,maxc=430):
 def tp(pages): return [{"kind":"text","paras":[strip(x) for x in pg]} for pg in pages]
 def rc(groups): return [c for g in groups for c in chunk(g)]
 CH={
-'en':{'bp3':{"kind":"list","q":"Walking out of Pasar Baru, what catches Alin’s eye?","opts":[
+'en':{'bp3':{"kind":"list","q":"What from Pasar Baru stays in Alin’s mind?","opts":[
   {"id":"A","key":"A","label":"Her own drawing of Mang Ujang","hint":"Main path","main":True,"echo":"On the bemo home Alin looks at the drawing again. It really does look like him."},
-  {"id":"B","key":"B","label":"A photo studio window full of family portraits","hint":"","main":False,"written":True,"echo":"Alin stops at the studio window, where a whole family smiles out of a frame."},
-  {"id":"C","key":"C","label":"A Rasa bakery van loading spices at the market gate","hint":"","main":False,"written":True,"echo":"Alin watches the cream van with RASA on its side being loaded with Mang Ujang’s spices."},
-  {"id":"D","key":"D","label":"Children playing angklung outside a bamboo stall","hint":"","main":False,"written":True,"echo":"Alin follows the sound of bamboo to a stall where children are playing angklung."},
-  {"id":"E","key":"E","label":"The apotek next to the market, where a pharmacist is patiently explaining a prescription to an old woman","hint":"","main":False,"written":True,"echo":"Alin stops at the apotek door and watches the pharmacist explain it slowly, twice over."}]},
+  {"id":"B","key":"B","label":"A second parcel from Mang Ujang, for the bakery next to a photo studio","hint":"","main":False,"written":True,"echo":"The little parcel sits in Alin’s lap all the way home. Jalan Merdeka, next to the photo studio."},
+  {"id":"C","key":"C","label":"A Rasa bakery van loading spices at the market gate","hint":"","main":False,"written":True,"echo":"Alin keeps thinking of the cream van with RASA on its side, being loaded with Mang Ujang’s spices."},
+  {"id":"D","key":"D","label":"Children playing angklung outside a bamboo stall","hint":"","main":False,"written":True,"echo":"The sound of bamboo follows Alin home, from the stall where the children were playing angklung."},
+  {"id":"E","key":"E","label":"The apotek next to the market, where a pharmacist is patiently explaining a prescription to an old woman","hint":"","main":False,"written":True,"echo":"Alin keeps thinking of the pharmacist, explaining it slowly, twice over."}]},
  'bp4':{"kind":"list","q":"Where does Alin hear the moon landing?","opts":[
   {"id":"hall","key":"A","label":"In the school hall at Santa Angela","hint":"Main path","main":True,"echo":"Alin goes to school and sits on the hall floor, squashed between Yenny and the window."},
   {"id":"home","key":"B","label":"At home, pretending to be sick, around the shop radio with half the street","hint":"","main":False,"echo":"Alin clutches her stomach, and Mama looks at the calendar."}]}},
-'id':{'bp3':{"kind":"list","q":"Keluar dari Pasar Baru, apa yang menarik perhatianku?","opts":[
+'id':{'bp3':{"kind":"list","q":"Apa dari Pasar Baru yang terus teringat olehku?","opts":[
   {"id":"A","key":"A","label":"Gambarku sendiri, gambar Mang Ujang","hint":"Jalur utama","main":True,"echo":"Di bemo aku memandangi gambar itu lagi. Ternyata memang mirip sekali."},
-  {"id":"B","key":"B","label":"Etalase studio foto yang penuh potret keluarga","hint":"","main":False,"written":True,"echo":"Aku berhenti di depan etalase studio foto, tempat sekeluarga tersenyum dari dalam bingkai."},
-  {"id":"C","key":"C","label":"Mobil antaran toko kue Rasa yang sedang dimuati rempah di gerbang pasar","hint":"","main":False,"written":True,"echo":"Aku memperhatikan mobil krem bertulisan RASA dimuati rempah-rempah Mang Ujang."},
-  {"id":"D","key":"D","label":"Anak-anak bermain angklung di depan sebuah lapak bambu","hint":"","main":False,"written":True,"echo":"Aku mengikuti bunyi bambu sampai ke lapak tempat anak-anak bermain angklung."},
-  {"id":"E","key":"E","label":"Apotek di sebelah pasar, tempat seorang apoteker dengan sabar menjelaskan resep kepada seorang nenek","hint":"","main":False,"written":True,"echo":"Aku berhenti di pintu apotek dan memperhatikan apoteker itu menjelaskan pelan-pelan, dua kali."}]},
+  {"id":"B","key":"B","label":"Bungkusan kedua dari Mang Ujang, untuk toko roti di sebelah studio foto","hint":"","main":False,"written":True,"echo":"Bungkusan kecil itu ada di pangkuanku sepanjang jalan pulang. Jalan Merdeka, sebelah studio foto."},
+  {"id":"C","key":"C","label":"Mobil antaran toko kue Rasa yang sedang dimuati rempah di gerbang pasar","hint":"","main":False,"written":True,"echo":"Aku terus teringat mobil krem bertulisan RASA yang dimuati rempah-rempah Mang Ujang."},
+  {"id":"D","key":"D","label":"Anak-anak bermain angklung di depan sebuah lapak bambu","hint":"","main":False,"written":True,"echo":"Bunyi bambu itu mengikutiku sampai ke rumah, dari lapak tempat anak-anak bermain angklung."},
+  {"id":"E","key":"E","label":"Apotek di sebelah pasar, tempat seorang apoteker dengan sabar menjelaskan resep kepada seorang nenek","hint":"","main":False,"written":True,"echo":"Aku terus teringat apoteker itu, yang menjelaskan pelan-pelan, dua kali."}]},
  'bp4':{"kind":"list","q":"Di mana aku mendengar pendaratan di bulan?","opts":[
   {"id":"hall","key":"A","label":"Di aula sekolah Santa Angela","hint":"Jalur utama","main":True,"echo":"Aku berangkat ke sekolah dan duduk di lantai aula, terjepit di antara Yenny dan jendela."},
   {"id":"home","key":"B","label":"Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga","hint":"","main":False,"echo":"Aku memegangi perut, dan Mama melirik kalender."}]}}}
@@ -123,7 +123,11 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
     hs=[x for g in a['home'] for x in g]; k,ht=withdinner(hs,L,a)
     home=[[strip(x) for x in pg] for pg in rc(a['home'][:-1])+chunk(hs[sum(map(len,a['home'][:-1])):k])]+[p if p.get('bg') else p['paras'] for p in ht]
     hp=rc(a['home'][:-1])+[[a['home'][-1][0]]]
-    alts={S:[[strip(x) for x in pg] for pg in hp]+[[strip(x) for x in pg] for pg in rc(a[S+'11_coda'])] for S in 'BCDE'}
+    # B to E: Mama notices Alin is well again in time to go out; in B the photograph is taken before the tea
+    def homealt(S):
+        c=rc(a[S+'11_coda']); tea=[a['home_tea']['D' if S=='D' else 'work']]; n=1 if S=='B' else 0
+        return [[strip(x) for x in pg] for pg in hp[:-1]+c[:n]+tea+c[n:]]
+    alts={S:homealt(S) for S in 'BCDE'}
     # a storyline's coda keeps its own picture on the stay-home branch too: [first coda page, picture]
     coda={S:rc(a[S+'11_coda']) for S in CODAPIC}
     cbg={S:[len(hp)+next((j for j,pg in enumerate(coda[S]) if S not in CODAFROM or any(CODAFROM[S][L] in x for x in pg)),0),k] for S,k in CODAPIC.items()}

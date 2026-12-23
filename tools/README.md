@@ -24,4 +24,6 @@ Other helpers:
 
 `tests/` has Playwright playthroughs of the prototype: `t3.js`, `t4.js` and `t5.js` play every storyline through Act Two in both languages; `tall.js` and `tpick.js` check the Act One choice pictures. Run with `node tests/tall.js`.
 
+- `tests/tfull.js` plays the whole game on every route, storyline and moon-landing branch, and checks that all six keepsakes can be found.
+
 These were working scripts, so some print debugging output. Text changes still have to go into the story files, `content.py` and the doc by hand, in both languages.
