@@ -523,7 +523,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 
 **Done:** Arnold’s bicycle picture is in the game as scene 9 on the main path (`img/scene9.jpg`; full copy in the project files as `references/scene9-bicycle.jpg`). Storylines B to E still show the old street picture in scene 9 until theirs are made.
 
-Gemini pass: upload `references/scene9-bicycle.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
+**Touched up 23 December:** Arnold’s Gemini edit with this prompt is in the game (`-gemini` copy in `references/`). Gemini pass: upload `references/scene9-bicycle.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
 
 ```
 Edit the first image only. Make the girl riding sideways on the back of the bicycle look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair blowing in the wind, a simple cotton dress with her knees together and both feet tucked on the same side, holding the basket of pandan leaves on her lap and looking back over her shoulder with a shy smile. Keep the boy pedalling seen only from behind, with the badminton racquet across his back. Keep everything else the same: the tree-lined hill road, the students by the wall, Gedung Sate far behind, the late-afternoon light and the camera angle.
@@ -643,7 +643,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e2
 
 **Done:** Arnold’s front-step picture is in the game for Storyline E, scene 12 (`img/e12-dokter.jpg`; full copy in the project files as `references/e12-dokter-alin.jpg`). It shows from the start of the scene until Bun Bun comes in with the piggy bank, where the piggy-bank picture takes over.
 
-Gemini pass: upload `references/e12-dokter-alin.jpg` first, then Bun Bun’s portrait (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), then Alin’s (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
+**Touched up 23 December:** Arnold’s Gemini edit with this prompt is in the game (`-gemini` copy in `references/`). Gemini pass: upload `references/e12-dokter-alin.jpg` first, then Bun Bun’s portrait (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), then Alin’s (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
 
 ```
 Edit the first image only. Make the boy in the checked sarong look like the boy in the second image: a small, round-faced Chinese-Indonesian boy of eight, sticking out his tongue proudly, with a small tin of coins in his lap. Make the girl in the doorway look like the girl in the third image, aged fourteen, with shoulder-length black hair, a glass thermometer in one hand and a hand on her hip, trying not to laugh. Keep everything else the same: the three children peering at his tongue, the red-and-white paper flags, the becak, the front step, the morning light and the camera angle.
