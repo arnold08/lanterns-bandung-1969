@@ -491,7 +491,7 @@ a stationer’s shop window on Jalan Braga in Bandung, 1969, photographed from i
 
 Then: `the girl at the window is the first girl, the young woman behind her is the second --edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png`
 
-**Done:** Arnold’s Braga picture is in the game as scene 6 (`img/scene6.jpg`; full copy in the project files as `references/scene6-braga.jpg`). Both faces stay above the text card on every page.
+**Done:** Arnold’s Braga picture is in the game as scene 6 (`img/scene6.jpg`; full copy in the project files as `references/scene6-braga-touchup.jpg`, his touched-up version of 24 December; the earlier one is `references/scene6-braga.jpg`). Both faces stay above the text card on every page.
 
 **Scene 7, a deal with Papa.** The storeroom at the back of the shop: Alin holding out her hand, Papa with his glasses pushed up on his forehead.
 
@@ -699,7 +699,7 @@ Portraits used below: Alin https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 a stationery and pen shop window on Jalan Braga, Bandung, 1969, a wet grey afternoon after rain, photographed from inside the shop looking out through the glass, a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair damp from the rain, white school blouse, standing on the pavement outside close to the glass, eyes full of tears, staring at an empty dent in a square of green velvet where something used to lie, raindrops on the window, reflections of the street, a becak with its hood up and a few people with umbrellas behind her, wet tiled pavement shining, framed so that her face sits in the upper half of the picture and the lower half is calm, filled with the green velvet display, a pencil set and a small diary with a tulip on its cover, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, motorbikes, borders, frame
 ```
 
-Gemini pass: upload the Midjourney picture first, then Alin’s portrait, then the scene 6 picture (`references/scene6-braga.jpg`), and write:
+Gemini pass: upload the Midjourney picture first, then Alin’s portrait, then the scene 6 picture (`references/scene6-braga-touchup.jpg`), and write:
 
 ```
 Edit the first image only. Make the girl outside the window look like the girl in the second image, aged fourteen, small and slight, holding back tears, her lips pressed together. Make the shop window, the green velvet and the street behind her match the third image, but on a wet grey afternoon with raindrops on the glass. The velvet is empty where the pen used to lie. Keep her face in the upper half of the picture and the velvet display in the lower half. Keep the camera angle.
