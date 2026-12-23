@@ -565,6 +565,8 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 
 **Done:** Arnold’s shop picture is in the game for readers who stay home (`img/pick-home.jpg`, shown from the moment they pick it; full copy in the project files as `references/scene11-home.jpg`).
 
+**Being replaced (24 December):** the coins should be banknotes; the new prompt is under “Scenes 11 and 12: three new pictures”.
+
 **Scene 12, Bun Bun’s piggy bank.** The bedroom at night, coins on the mattress, the smashed chicken.
 
 ```
@@ -647,6 +649,38 @@ Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e2
 
 ```
 Edit the first image only. Make the boy in the checked sarong look like the boy in the second image: a small, round-faced Chinese-Indonesian boy of eight, sticking out his tongue proudly, with a small tin of coins in his lap. Make the girl in the doorway look like the girl in the third image, aged fourteen, with shoulder-length black hair, a glass thermometer in one hand and a hand on her hip, trying not to laugh. Keep everything else the same: the three children peering at his tongue, the red-and-white paper flags, the becak, the front step, the morning light and the camera angle.
+```
+
+### Scenes 11 and 12: three new pictures
+
+Asked for on 24 December. Until each one arrives, the game keeps the picture it has now.
+
+**1. Scene 11, the dinner on moon night (every storyline).** Alin, Koko and Ci Hwa at the end of the meal, for the talk about rockets and the talk about being a housewife. Today these pages reuse the Act One dinner. Save as `references/scene11-dinner.jpg`.
+
+```
+late dinner on the upper floor above a shop in Bandung, 1969, night outside the open window with a pale half moon, one hanging lamp over a wooden table, photographed from the near end of the table, three Chinese-Indonesian siblings close together: on the left a girl of fourteen, small and slight, shoulder-length black hair, a simple cotton dress, leaning forward on her elbows and talking; in the middle a lean quiet young man of eighteen in a white short-sleeved shirt, a rice bowl in one hand and the rice spoon in the other, thinking; on the right a teenage girl in a pale yellow blouse stacking empty enamel bowls, looking up with a small private smile, framed so that every face sits in the upper half of the picture and the lower half is calm, filled with the worn wooden table, a few bowls and glasses of tea, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Alin (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), Koko (https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png) and Ci Hwa (https://cdn.midjourney.com/5e355a96-4cba-4de5-b3f3-1582a92e0073/0_0.png), and write:
+
+```
+Edit the first image only. Make the girl on the left look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair. Make the young man in the middle look like the young man in the third image, aged eighteen, lean and quiet. Make the girl on the right look like the girl in the fourth image, in a pale yellow blouse, stacking the empty bowls with the biggest at the bottom. Keep everything else the same: the table, the bowls, the lamp light, the window and the camera angle.
+```
+
+**2. Scene 12, the piggy bank, with banknotes instead of coins (every storyline).** In August 1969 people paid with paper. The old sen coins stopped being made in 1961 and were worthless, and the new rupiah coins only came out on 1 January 1971 ([Wikipedia](https://en.wikipedia.org/wiki/Coins_of_the_rupiah)). None of them were copper: the old ones were silver-grey, nearly all aluminium. The small notes were the 1968 Sudirman series: 1 rupiah orange, 2½ blue, 5 violet, 10 brown ([Wikipedia](https://en.wikipedia.org/wiki/Banknotes_of_the_Rupiah)). Thirty-seven rupiah could be two tens, two fives, two two-and-a-halfs and two ones, folded small enough for the slot. Save as `references/scene12-piggy-bank-notes.jpg`.
+
+Gemini, no new Midjourney picture needed. Upload `references/scene12-piggy-bank-gemini.jpg` first, then photos of a 1968 Sudirman 1 rupiah and 10 rupiah note ([1 rupiah](https://en.numista.com/225362)), and write:
+
+```
+Edit the first image only. Remove every copper coin. In the place of the big pile of coins in front of the laughing girl, put a loose heap of small, worn Indonesian banknotes from 1968 like the notes in the other images, creased from being folded very small: mostly orange, blue, violet and brown, some flat, some still folded. Around the broken rooster piggy bank put a few tightly folded notes and three or four small, dull, silver-grey aluminium coins. No copper, gold or shiny coins anywhere, and no large or modern banknotes. Keep everything else exactly the same: the boy and the button on his palm, the laughing girl, their faces, the rooster, the tiled floor, the lamp light and the camera angle.
+```
+
+**3. Scene 11, four o’clock at the apotek, for readers who stayed at home (storyline E).** The game shows the same four o’clock picture on both routes. In it Alin wears a white blouse that looks like her school uniform, which is wrong on the day she stayed home. Save as `references/e11-four-oclock-home.jpg`.
+
+Gemini: upload `references/e11-four-oclock-gemini.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
+
+```
+Edit the first image only. Change the girl’s white school blouse to a simple everyday cotton dress with short sleeves and small faded flowers, 1969, modest and a little worn. Keep her face the same as it is now, like the girl in the second image, aged fourteen. Keep everything else exactly the same: the pharmacist, the radio, the medicine bottles, the folded paper packets, the afternoon light and the camera angle.
 ```
 
 ### Act 3 scenes (main path)

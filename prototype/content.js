@@ -1035,16 +1035,45 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Alin turned to Koko. “You could build a rocket like that,” she said.",
-       "“An aeroplane, maybe. They teach that at ITB.”",
-       "“Or something we can use. A car.”",
-       "“That’s ITB too. Mechanical engineering.”",
-       "“Or help build the country, so one day we can send someone up there too.”",
-       "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
-       "“So which one?”",
-       "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
+       "“An aeroplane, maybe. They teach that at ITB.”"
       ],
       "bg": "dusk",
       "one": 1
+     },
+     {
+      "kind": "list",
+      "bp": "koko",
+      "bg": "dusk",
+      "q": "What does Alin say to Koko?",
+      "opts": [
+       {
+        "id": "plane",
+        "key": "A",
+        "label": "“Then an aeroplane. A real one, made here.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+       },
+       {
+        "id": "car",
+        "key": "B",
+        "label": "“Or something we can use. A car.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“That’s ITB too. Mechanical engineering,” says Koko, and takes more rice. “And after that, maybe Germany.”"
+       },
+       {
+        "id": "country",
+        "key": "C",
+        "label": "“Or help build the country, so one day we can send someone up there too.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”"
+       }
+      ]
      },
      {
       "kind": "text",
@@ -1164,16 +1193,45 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
-        "“An aeroplane, maybe. They teach that at ITB.”",
-        "“Or something we can use. A car.”",
-        "“That’s ITB too. Mechanical engineering.”",
-        "“Or help build the country, so one day we can send someone up there too.”",
-        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
-        "“So which one?”",
-        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
+        "“An aeroplane, maybe. They teach that at ITB.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "What does Alin say to Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Then an aeroplane. A real one, made here.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Or something we can use. A car.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“That’s ITB too. Mechanical engineering,” says Koko, and takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Or help build the country, so one day we can send someone up there too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -1280,16 +1338,45 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
-        "“An aeroplane, maybe. They teach that at ITB.”",
-        "“Or something we can use. A car.”",
-        "“That’s ITB too. Mechanical engineering.”",
-        "“Or help build the country, so one day we can send someone up there too.”",
-        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
-        "“So which one?”",
-        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
+        "“An aeroplane, maybe. They teach that at ITB.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "What does Alin say to Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Then an aeroplane. A real one, made here.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Or something we can use. A car.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“That’s ITB too. Mechanical engineering,” says Koko, and takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Or help build the country, so one day we can send someone up there too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -1402,16 +1489,45 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
-        "“An aeroplane, maybe. They teach that at ITB.”",
-        "“Or something we can use. A car.”",
-        "“That’s ITB too. Mechanical engineering.”",
-        "“Or help build the country, so one day we can send someone up there too.”",
-        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
-        "“So which one?”",
-        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
+        "“An aeroplane, maybe. They teach that at ITB.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "What does Alin say to Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Then an aeroplane. A real one, made here.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Or something we can use. A car.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“That’s ITB too. Mechanical engineering,” says Koko, and takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Or help build the country, so one day we can send someone up there too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -1518,16 +1634,45 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
-        "“An aeroplane, maybe. They teach that at ITB.”",
-        "“Or something we can use. A car.”",
-        "“That’s ITB too. Mechanical engineering.”",
-        "“Or help build the country, so one day we can send someone up there too.”",
-        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
-        "“So which one?”",
-        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
+        "“An aeroplane, maybe. They teach that at ITB.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "What does Alin say to Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Then an aeroplane. A real one, made here.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Or something we can use. A car.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“That’s ITB too. Mechanical engineering,” says Koko, and takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Or help build the country, so one day we can send someone up there too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -1744,21 +1889,24 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. Lately he called her Teh Alin, like the Sundanese kids down the street, because he knew it drove her mad. Tonight it was Ci Alin, which meant he was serious. “I want to be in it.” And before she could stop him he smashed it on the floor."
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Rp 37 and a button.",
         "“The button is for Holland,” Bun Bun explained. “In case her coat falls off.”"
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Alin laughed until she cried, and hugged him so hard he squeaked.",
         "Now, at last, she had enough."
-       ]
+       ],
+       "bg": "piggy"
       }
      ],
      "C": [
@@ -1847,21 +1995,24 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. Lately he called her Teh Alin, like the Sundanese kids down the street, because he knew it drove her mad. Tonight it was Ci Alin, which meant he was serious. “I want to be in it.” And before she could stop him he smashed it on the floor."
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Rp 37 and a button.",
         "“The button is for Holland,” Bun Bun explained. “In case her coat falls off.”"
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Alin laughed until she cried, and hugged him so hard he squeaked.",
         "Now, at last, she had enough."
-       ]
+       ],
+       "bg": "piggy"
       }
      ],
      "D": [
@@ -1956,21 +2107,24 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. Lately he called her Teh Alin, like the Sundanese kids down the street, because he knew it drove her mad. Tonight it was Ci Alin, which meant he was serious. “I want to be in it.” And before she could stop him he smashed it on the floor."
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Rp 37 and a button.",
         "“The button is for Holland,” Bun Bun explained. “In case her coat falls off.”"
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Alin laughed until she cried, and hugged him so hard he squeaked.",
         "Now, at last, she had enough."
-       ]
+       ],
+       "bg": "piggy"
       }
      ],
      "E": [
@@ -2080,21 +2234,24 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. Lately he called her Teh Alin, like the Sundanese kids down the street, because he knew it drove her mad. Tonight it was Ci Alin, which meant he was serious. “I want to be in it.” And before she could stop him he smashed it on the floor."
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Rp 37 and a button.",
         "“The button is for Holland,” Bun Bun explained. “In case her coat falls off.”"
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Alin laughed until she cried, and hugged him so hard he squeaked.",
         "Now, at last, she had enough."
-       ]
+       ],
+       "bg": "piggy"
       }
      ]
     },
@@ -2102,22 +2259,26 @@ window.STORY = {
      "B": {
       "eyebrow": "Scene 12 of 17 · Eight to a roll",
       "title": "Scene 12: Eight to a roll",
-      "slot": null
+      "slot": null,
+      "bg": "b12"
      },
      "C": {
       "eyebrow": "Scene 12 of 17 · Bu Bos",
       "title": "Scene 12: Bu Bos",
-      "slot": null
+      "slot": null,
+      "bg": "c12"
      },
      "D": {
       "eyebrow": "Scene 12 of 17 · Manuk Dadali",
       "title": "Scene 12: Manuk Dadali",
-      "slot": null
+      "slot": null,
+      "bg": "d12"
      },
      "E": {
       "eyebrow": "Scene 12 of 17 · Dokter Alin",
       "title": "Scene 12: Dokter Alin",
-      "slot": null
+      "slot": null,
+      "bg": "e12"
      }
     }
    },
@@ -4060,16 +4221,45 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Aku menoleh ke Koko. “Koko bisa bikin roket seperti itu,” kataku.",
-       "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
-       "“Atau yang bisa kita pakai. Mobil.”",
-       "“Itu juga di ITB. Teknik mesin.”",
-       "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
-       "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
-       "“Jadi yang mana?”",
-       "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+       "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
       ],
       "bg": "dusk",
       "one": 1
+     },
+     {
+      "kind": "list",
+      "bp": "koko",
+      "bg": "dusk",
+      "q": "Apa kataku kepada Koko?",
+      "opts": [
+       {
+        "id": "plane",
+        "key": "A",
+        "label": "“Kalau begitu, pesawat. Pesawat sungguhan, buatan sini.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Buatan sini,” ulang Koko, seperti sedang mencicipi kata-kata itu. “Hm.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+       },
+       {
+        "id": "car",
+        "key": "B",
+        "label": "“Atau yang bisa kita pakai. Mobil.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Itu juga di ITB. Teknik mesin,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+       },
+       {
+        "id": "country",
+        "key": "C",
+        "label": "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+       }
+      ]
      },
      {
       "kind": "text",
@@ -4194,16 +4384,45 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
-        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
-        "“Atau yang bisa kita pakai. Mobil.”",
-        "“Itu juga di ITB. Teknik mesin.”",
-        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
-        "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Kalau begitu, pesawat. Pesawat sungguhan, buatan sini.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Buatan sini,” ulang Koko, seperti sedang mencicipi kata-kata itu. “Hm.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Atau yang bisa kita pakai. Mobil.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Itu juga di ITB. Teknik mesin,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -4315,16 +4534,45 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
-        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
-        "“Atau yang bisa kita pakai. Mobil.”",
-        "“Itu juga di ITB. Teknik mesin.”",
-        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
-        "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Kalau begitu, pesawat. Pesawat sungguhan, buatan sini.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Buatan sini,” ulang Koko, seperti sedang mencicipi kata-kata itu. “Hm.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Atau yang bisa kita pakai. Mobil.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Itu juga di ITB. Teknik mesin,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -4442,16 +4690,45 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
-        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
-        "“Atau yang bisa kita pakai. Mobil.”",
-        "“Itu juga di ITB. Teknik mesin.”",
-        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
-        "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Kalau begitu, pesawat. Pesawat sungguhan, buatan sini.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Buatan sini,” ulang Koko, seperti sedang mencicipi kata-kata itu. “Hm.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Atau yang bisa kita pakai. Mobil.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Itu juga di ITB. Teknik mesin,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -4563,16 +4840,45 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
-        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
-        "“Atau yang bisa kita pakai. Mobil.”",
-        "“Itu juga di ITB. Teknik mesin.”",
-        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
-        "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Kalau begitu, pesawat. Pesawat sungguhan, buatan sini.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Buatan sini,” ulang Koko, seperti sedang mencicipi kata-kata itu. “Hm.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Atau yang bisa kita pakai. Mobil.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Itu juga di ITB. Teknik mesin,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -4806,21 +5112,24 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. Akhir-akhir ini ia suka memanggilku “Teh Alin”, seperti anak-anak Sunda di ujung jalan, karena ia tahu itu membuatku jengkel. Malam ini ia memanggilku “Ci Alin”. Berarti ia sungguh-sungguh. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Tiga puluh tujuh rupiah dan sebutir kancing.",
         "“Kancingnya buat di Belanda,” jelas Bun Bun. “Kalau-kalau kancing mantelnya copot.”"
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai ia mencicit seperti anak ayam.",
         "Akhirnya, uangnya cukup."
-       ]
+       ],
+       "bg": "piggy"
       }
      ],
      "C": [
@@ -4915,21 +5224,24 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. Akhir-akhir ini ia suka memanggilku “Teh Alin”, seperti anak-anak Sunda di ujung jalan, karena ia tahu itu membuatku jengkel. Malam ini ia memanggilku “Ci Alin”. Berarti ia sungguh-sungguh. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Tiga puluh tujuh rupiah dan sebutir kancing.",
         "“Kancingnya buat di Belanda,” jelas Bun Bun. “Kalau-kalau kancing mantelnya copot.”"
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai ia mencicit seperti anak ayam.",
         "Akhirnya, uangnya cukup."
-       ]
+       ],
+       "bg": "piggy"
       }
      ],
      "D": [
@@ -5030,21 +5342,24 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. Akhir-akhir ini ia suka memanggilku “Teh Alin”, seperti anak-anak Sunda di ujung jalan, karena ia tahu itu membuatku jengkel. Malam ini ia memanggilku “Ci Alin”. Berarti ia sungguh-sungguh. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Tiga puluh tujuh rupiah dan sebutir kancing.",
         "“Kancingnya buat di Belanda,” jelas Bun Bun. “Kalau-kalau kancing mantelnya copot.”"
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai ia mencicit seperti anak ayam.",
         "Akhirnya, uangnya cukup."
-       ]
+       ],
+       "bg": "piggy"
       }
      ],
      "E": [
@@ -5160,21 +5475,24 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. Akhir-akhir ini ia suka memanggilku “Teh Alin”, seperti anak-anak Sunda di ujung jalan, karena ia tahu itu membuatku jengkel. Malam ini ia memanggilku “Ci Alin”. Berarti ia sungguh-sungguh. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Tiga puluh tujuh rupiah dan sebutir kancing.",
         "“Kancingnya buat di Belanda,” jelas Bun Bun. “Kalau-kalau kancing mantelnya copot.”"
-       ]
+       ],
+       "bg": "piggy"
       },
       {
        "kind": "text",
        "paras": [
         "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai ia mencicit seperti anak ayam.",
         "Akhirnya, uangnya cukup."
-       ]
+       ],
+       "bg": "piggy"
       }
      ]
     },
@@ -5182,22 +5500,26 @@ window.STORY = {
      "B": {
       "eyebrow": "Adegan 12 dari 17 · Delapan Jepretan",
       "title": "Adegan 12: Delapan Jepretan",
-      "slot": null
+      "slot": null,
+      "bg": "b12"
      },
      "C": {
       "eyebrow": "Adegan 12 dari 17 · Bu Bos",
       "title": "Adegan 12: Bu Bos",
-      "slot": null
+      "slot": null,
+      "bg": "c12"
      },
      "D": {
       "eyebrow": "Adegan 12 dari 17 · Manuk Dadali",
       "title": "Adegan 12: Manuk Dadali",
-      "slot": null
+      "slot": null,
+      "bg": "d12"
      },
      "E": {
       "eyebrow": "Adegan 12 dari 17 · Dokter Alin",
       "title": "Adegan 12: Dokter Alin",
-      "slot": null
+      "slot": null,
+      "bg": "e12"
      }
     }
    },
@@ -6320,16 +6642,45 @@ window.BRANCHES = {
       "kind": "text",
       "paras": [
        "Alin turned to Koko. “You could build a rocket like that,” she said.",
-       "“An aeroplane, maybe. They teach that at ITB.”",
-       "“Or something we can use. A car.”",
-       "“That’s ITB too. Mechanical engineering.”",
-       "“Or help build the country, so one day we can send someone up there too.”",
-       "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
-       "“So which one?”",
-       "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
+       "“An aeroplane, maybe. They teach that at ITB.”"
       ],
       "bg": "dusk",
       "one": 1
+     },
+     {
+      "kind": "list",
+      "bp": "koko",
+      "bg": "dusk",
+      "q": "What does Alin say to Koko?",
+      "opts": [
+       {
+        "id": "plane",
+        "key": "A",
+        "label": "“Then an aeroplane. A real one, made here.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+       },
+       {
+        "id": "car",
+        "key": "B",
+        "label": "“Or something we can use. A car.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“That’s ITB too. Mechanical engineering,” says Koko, and takes more rice. “And after that, maybe Germany.”"
+       },
+       {
+        "id": "country",
+        "key": "C",
+        "label": "“Or help build the country, so one day we can send someone up there too.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”"
+       }
+      ]
      },
      {
       "kind": "text",
@@ -6415,16 +6766,45 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
-        "“An aeroplane, maybe. They teach that at ITB.”",
-        "“Or something we can use. A car.”",
-        "“That’s ITB too. Mechanical engineering.”",
-        "“Or help build the country, so one day we can send someone up there too.”",
-        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
-        "“So which one?”",
-        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
+        "“An aeroplane, maybe. They teach that at ITB.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "What does Alin say to Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Then an aeroplane. A real one, made here.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Or something we can use. A car.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“That’s ITB too. Mechanical engineering,” says Koko, and takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Or help build the country, so one day we can send someone up there too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -6498,16 +6878,45 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
-        "“An aeroplane, maybe. They teach that at ITB.”",
-        "“Or something we can use. A car.”",
-        "“That’s ITB too. Mechanical engineering.”",
-        "“Or help build the country, so one day we can send someone up there too.”",
-        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
-        "“So which one?”",
-        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
+        "“An aeroplane, maybe. They teach that at ITB.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "What does Alin say to Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Then an aeroplane. A real one, made here.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Or something we can use. A car.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“That’s ITB too. Mechanical engineering,” says Koko, and takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Or help build the country, so one day we can send someone up there too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -6583,16 +6992,45 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
-        "“An aeroplane, maybe. They teach that at ITB.”",
-        "“Or something we can use. A car.”",
-        "“That’s ITB too. Mechanical engineering.”",
-        "“Or help build the country, so one day we can send someone up there too.”",
-        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
-        "“So which one?”",
-        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
+        "“An aeroplane, maybe. They teach that at ITB.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "What does Alin say to Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Then an aeroplane. A real one, made here.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Or something we can use. A car.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“That’s ITB too. Mechanical engineering,” says Koko, and takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Or help build the country, so one day we can send someone up there too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -6666,16 +7104,45 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
-        "“An aeroplane, maybe. They teach that at ITB.”",
-        "“Or something we can use. A car.”",
-        "“That’s ITB too. Mechanical engineering.”",
-        "“Or help build the country, so one day we can send someone up there too.”",
-        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
-        "“So which one?”",
-        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
+        "“An aeroplane, maybe. They teach that at ITB.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "What does Alin say to Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Then an aeroplane. A real one, made here.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Or something we can use. A car.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“That’s ITB too. Mechanical engineering,” says Koko, and takes more rice. “And after that, maybe Germany.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Or help build the country, so one day we can send someone up there too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -6858,16 +7325,45 @@ window.BRANCHES = {
       "kind": "text",
       "paras": [
        "Aku menoleh ke Koko. “Koko bisa bikin roket seperti itu,” kataku.",
-       "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
-       "“Atau yang bisa kita pakai. Mobil.”",
-       "“Itu juga di ITB. Teknik mesin.”",
-       "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
-       "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
-       "“Jadi yang mana?”",
-       "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+       "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
       ],
       "bg": "dusk",
       "one": 1
+     },
+     {
+      "kind": "list",
+      "bp": "koko",
+      "bg": "dusk",
+      "q": "Apa kataku kepada Koko?",
+      "opts": [
+       {
+        "id": "plane",
+        "key": "A",
+        "label": "“Kalau begitu, pesawat. Pesawat sungguhan, buatan sini.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Buatan sini,” ulang Koko, seperti sedang mencicipi kata-kata itu. “Hm.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+       },
+       {
+        "id": "car",
+        "key": "B",
+        "label": "“Atau yang bisa kita pakai. Mobil.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Itu juga di ITB. Teknik mesin,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+       },
+       {
+        "id": "country",
+        "key": "C",
+        "label": "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+       }
+      ]
      },
      {
       "kind": "text",
@@ -6953,16 +7449,45 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
-        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
-        "“Atau yang bisa kita pakai. Mobil.”",
-        "“Itu juga di ITB. Teknik mesin.”",
-        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
-        "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Kalau begitu, pesawat. Pesawat sungguhan, buatan sini.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Buatan sini,” ulang Koko, seperti sedang mencicipi kata-kata itu. “Hm.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Atau yang bisa kita pakai. Mobil.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Itu juga di ITB. Teknik mesin,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -7036,16 +7561,45 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
-        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
-        "“Atau yang bisa kita pakai. Mobil.”",
-        "“Itu juga di ITB. Teknik mesin.”",
-        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
-        "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Kalau begitu, pesawat. Pesawat sungguhan, buatan sini.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Buatan sini,” ulang Koko, seperti sedang mencicipi kata-kata itu. “Hm.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Atau yang bisa kita pakai. Mobil.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Itu juga di ITB. Teknik mesin,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -7121,16 +7675,45 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
-        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
-        "“Atau yang bisa kita pakai. Mobil.”",
-        "“Itu juga di ITB. Teknik mesin.”",
-        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
-        "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Kalau begitu, pesawat. Pesawat sungguhan, buatan sini.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Buatan sini,” ulang Koko, seperti sedang mencicipi kata-kata itu. “Hm.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Atau yang bisa kita pakai. Mobil.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Itu juga di ITB. Teknik mesin,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        }
+       ]
       },
       {
        "kind": "text",
@@ -7204,16 +7787,45 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
-        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
-        "“Atau yang bisa kita pakai. Mobil.”",
-        "“Itu juga di ITB. Teknik mesin.”",
-        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
-        "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        "“Pesawat, mungkin. Di ITB ada kuliahnya.”"
        ],
        "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "list",
+       "bp": "koko",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Koko?",
+       "opts": [
+        {
+         "id": "plane",
+         "key": "A",
+         "label": "“Kalau begitu, pesawat. Pesawat sungguhan, buatan sini.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Buatan sini,” ulang Koko, seperti sedang mencicipi kata-kata itu. “Hm.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "car",
+         "key": "B",
+         "label": "“Atau yang bisa kita pakai. Mobil.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Itu juga di ITB. Teknik mesin,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        },
+        {
+         "id": "country",
+         "key": "C",
+         "label": "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
+        }
+       ]
       },
       {
        "kind": "text",

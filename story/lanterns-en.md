@@ -347,17 +347,11 @@ Alin turned to Koko. “You could build a rocket like that,” she said.
 
 “An aeroplane, maybe. They teach that at ITB.”
 
-“Or something we can use. A car.”
+**◆ At dinner: What does Alin say to Koko?**
 
-“That’s ITB too. Mechanical engineering.”
-
-“Or help build the country, so one day we can send someone up there too.”
-
-“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”
-
-“So which one?”
-
-“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”
+- “Then an aeroplane. A real one, made here.” “Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”
+- “Or something we can use. A car.” “That’s ITB too. Mechanical engineering,” says Koko, and takes more rice. “And after that, maybe Germany.”
+- “Or help build the country, so one day we can send someone up there too.” “Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”
 
 “I think I’d be happy as a housewife,” said Ci Hwa.
 

@@ -373,17 +373,11 @@ Aku menoleh ke Koko. “Koko bisa bikin roket seperti itu,” kataku.
 
 “Pesawat, mungkin. Di ITB ada kuliahnya.”
 
-“Atau yang bisa kita pakai. Mobil.”
+**◆ Waktu makan malam: Apa kata Alin kepada Koko?**
 
-“Itu juga di ITB. Teknik mesin.”
-
-“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”
-
-“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”
-
-“Jadi yang mana?”
-
-“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”
+- “Kalau begitu, pesawat. Pesawat sungguhan, buatan sini.” “Buatan sini,” ulang Koko, seperti sedang mencicipi kata-kata itu. “Hm.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”
+- “Atau yang bisa kita pakai. Mobil.” “Itu juga di ITB. Teknik mesin,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”
+- “Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.” “Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”
 
 “Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.
 

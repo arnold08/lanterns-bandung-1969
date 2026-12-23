@@ -49,10 +49,10 @@ ALTPIC={(9,'B'):'b9',(9,'C'):'c9',(9,'D'):'d9',(10,'D'):'d10',(10,'C'):'c10',(10
 BGS={6:'braga',7:'store',8:'pasar',9:'bike',10:'veranda',11:'hall',12:'piggy'}
 cfg={'en':(R+'story/lanterns-en.md','## Act Two: The Gift','## Act Two branches','Scene {n} of 17 · {t}','Scene {n}: {t}','Nobody was really leaving forever.','She wrote every delivery in the book, as Papa had said.'),
      'id':(R+'story/lampion-id.md','## Hadiah\n','## Cabang Hadiah','Adegan {n} dari 17 · {t}','Adegan {n}: {t}','Tidak ada yang benar-benar pergi untuk selamanya.','Kucatat setiap antaran di buku, seperti pesan Papa.')}
-def dinner(a,alt=False):  # the moon-night dinner in every version of scene 11: Koko on one screen, then Ci Hwa and Alin's answer
+def dinner(a,alt=False):  # the moon-night dinner in every version of scene 11: Koko and Alin's answer, then Ci Hwa and Alin's answer
     d=a['dinner']; t=lambda ps,**k:{"kind":"text","paras":[strip(x) for x in ps],"bg":"dusk",**k}
-    return [t([d['open_alt' if alt else 'open']]+d['koko'],one=1),t(d['hwa']),
-            {"kind":"list","bp":"hwa","bg":"dusk","q":d['q'],"opts":[{"id":o[0],"key":k,"label":o[1],"hint":"","main":False,"written":True,"echo":o[2]} for k,o in zip('ABC',d['opts'])]}]
+    ask=lambda bp,q,os:{"kind":"list","bp":bp,"bg":"dusk","q":q,"opts":[{"id":o[0],"key":k,"label":o[1],"hint":"","main":False,"written":True,"echo":o[2]} for k,o in zip('ABC',os)]}
+    return [t([d['open_alt' if alt else 'open']]+d['koko'],one=1),ask('koko',d['koko_q'],d['koko_opts']),t(d['hwa']),ask('hwa',d['q'],d['opts'])]
 STAR={'en':'At dinner that night, Bun Bun','id':'Waktu makan malam, Bun Bun'}  # the main dinner opens here
 def withdinner(paras,L,a):  # pages from the dinner on; the paragraphs after the talk go back to the scene's own picture
     k=[i for i,x in enumerate(paras) if x.startswith(STAR[L])][0]; end=[i for i,x in enumerate(paras) if x==a['dinner']['open']]
@@ -114,10 +114,12 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
             if BGS[n] in DONE:
                 for S in 'BCDE': sc['altInfo'][S]['slot']=None  # every storyline reaches the piggy bank
             # a storyline's own scene 12 picture, until Bun Bun comes in with the piggy bank
+            # (its title page shows it too)
             for S,k in OPEN12.items():
+                sc['altInfo'][S]['bg']=k; cur=k
                 for pgo in sc['alt'][S]:
-                    if pgo.get('kind')=='text' and any(PIGGY[L] in x for x in pgo['paras']): break
-                    if pgo.get('kind')=='text': pgo['bg']=k
+                    if any(PIGGY[L] in x for x in pgo.get('paras',[])): cur=BGS[n]
+                    pgo['bg']=cur
         out.append(sc)
     NEW[L]=out
     hs=[x for g in a['home'] for x in g]; k,ht=withdinner(hs,L,a)
