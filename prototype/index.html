@@ -139,6 +139,7 @@ h2{font-size:20px;line-height:1.25;margin:0}
 .nl{list-style:none;padding:0;margin:14px 0;display:flex;flex-direction:column;gap:10px}
 .nl li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.4}
 .nl li::before{content:"✦";color:#B8860B;flex:none}
+.nl li.after{font-style:italic;color:var(--muted);border-top:1px solid #e3d6bd;padding-top:10px}.nl li.after::before{content:none}
 .nl li.no{color:#9a8f80}
 .nl li.no::before{content:"·";color:#9a8f80}
 .sub{font:600 12px Inter,sans-serif;color:var(--muted);letter-spacing:.05em;text-transform:uppercase;margin-top:14px}
@@ -185,11 +186,20 @@ const fresh=lang=>({lang:lang||'en',view:'title',s:0,p:0,echo:null,notes:[],met:
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const D=()=>STORY[S.lang], U=()=>T[S.lang];
 function bg(k,full){const [src,cls]=BG[k];return `<img class="bg ${full&&/^lift/.test(cls)?'':cls}" src="${src}" alt="">`}
-function top(extra){return `<div class="top"><button class="chip" id="home" aria-label="Title screen">⌂</button><span class="sp"></span>${extra||''}<button class="chip" id="peek" aria-label="${esc(U().hideText)}" title="${esc(U().hideText)}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15l5-5 4 4 3-3 6 6"/></svg></button><button class="chip" id="nb">${esc(U().notebook)} <b>${S.notes.length}/6</b></button><button class="chip" id="size" aria-label="${esc(D().ui.size)}">${S.big?'A−':'A+'}</button></div>`}
+function top(extra){return `<div class="top"><button class="chip" id="home" aria-label="Title screen">⌂</button><span class="sp"></span>${extra||''}<button class="chip" id="peek" aria-label="${esc(U().hideText)}" title="${esc(U().hideText)}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15l5-5 4 4 3-3 6 6"/></svg></button><button class="chip" id="nb">${esc(U().notebook)} <b>${S.notes.length}/${noteTotal()}</b></button><button class="chip" id="size" aria-label="${esc(D().ui.size)}">${S.big?'A−':'A+'}</button></div>`}
 const present=text=>Object.keys(CAST).filter(k=>CAST[k].test(text));
 function cast(text){const ks=present(text).slice(0,4);
   return ks.length?`<div class="cast" style="top:66px">${ks.map(k=>`<button class="fig${S.met.includes(k)?'':' new'}" data-p="${k}" aria-label="${esc(who(k).name)}"><img src="img/p-${k}.jpg" alt=""><span>${esc(who(k).name)}</span></button>`).join('')}</div>`:''}
-function marked(t){let h=esc(t);NOTES[S.lang].forEach(([kw],i)=>{const e=esc(kw);if(h.includes(e))h=h.replace(e,`<button class="note${S.notes.includes(i)?' got':''}" data-n="${i}">${e}</button>`)});return h}
+// Keepsakes come act by act: the first six in Act One, then three more in each act, so the count grows as the story does.
+// The gift is made in scene 15, so the ones from scene 16 on are memories Alin keeps for herself, under their own line in the notebook.
+const sceneNo=()=>+(/^(?:Scene|Adegan) (\d+)/.exec(D().scenes[S.s].eyebrow)||[0,18])[1];
+const notes=()=>NOTES[S.lang].map(n=>n[3]&&((S.pid||{}).bp3||'A')!=='A'?[...n[3],n[2]]:n);
+const actOf=n=>n>12?3:n>5?2:1,noteAct=i=>actOf(NOTES[S.lang][i][2]||1);
+const actNow=()=>Math.max(actOf(sceneNo()),...S.notes.map(noteAct));
+const noteTotal=()=>NOTES[S.lang].filter((n,i)=>noteAct(i)<=actNow()).length;
+function noteList(){const u=U(),left=sceneNo()>=16||S.notes.some(i=>NOTES[S.lang][i][2]>=16);
+  return notes().map((n,i)=>noteAct(i)>actNow()?'':(left&&n[2]===16?`<li class="after">${esc(u.nbAfter)}</li>`:'')+`<li class="${S.notes.includes(i)?'':'no'}">${esc(S.notes.includes(i)?n[1]:u.nbEmpty)}</li>`).join('')}
+function marked(t){let h=esc(t);notes().forEach(([kw,,at],i)=>{if(at&&at!==sceneNo())return;const e=esc(kw);if(h.includes(e))h=h.replace(e,`<button class="note${S.notes.includes(i)?' got':''}" data-n="${i}">${e}</button>`)});return h}
 function nav(nextLabel,canBack){return `<div class="row"><button class="back" id="prev" ${canBack?'':'disabled'} aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="btn" id="next">${esc(nextLabel)}</button></div>`}
 function meta(sc){return `<div class="meta"><span>${esc(sc.eyebrow)}</span><span>${S.p+1} / ${P(S.s).length}</span></div>`}
 // A scene's pages as played. The storyline picked at branch point 3 can give a scene its own pages ("alt"),
@@ -298,14 +308,14 @@ function renderEnd(){
   const u=U(),picks=Object.entries(S.picks),whole=!!D().scenes[LAST()].only;
   app.innerHTML=bg('leiden')+`<div class="title" style="justify-content:flex-end"><div class="eyebrow">${esc(whole?u.endT3:u.endT)}</div><h1 style="font-size:34px">${whole?'Lanterns · Lampion':'Leiden'}</h1><p>${esc(whole?u.endP3:u.endP)}</p>
   <div style="background:rgba(255,248,236,.94);color:var(--ink);border-radius:16px;padding:14px 16px;max-height:58%;overflow-y:auto">
-  ${whole?'':letter()}<div class="sub"${whole?' style="margin-top:0"':''}>${esc(u.found)} · ${S.notes.length}/6</div><ul class="nl">${NOTES[S.lang].map((n,i)=>`<li class="${S.notes.includes(i)?'':'no'}">${esc(S.notes.includes(i)?n[1]:u.nbEmpty)}</li>`).join('')}</ul>
+  ${whole?'':letter()}<div class="sub"${whole?' style="margin-top:0"':''}>${esc(u.found)} · ${S.notes.length}/${noteTotal()}</div><ul class="nl">${noteList()}</ul>
   <div class="sub">${esc(u.scaleR)}</div><p style="margin:6px 0">${esc(u.scaleOk(S.tries))}</p>
   <div class="sub">${esc(u.choices)}</div>${picks.map(([k,v])=>`<p style="margin:6px 0">${esc(v)}</p>`).join('')}</div>
   <div class="col" style="margin-top:12px"><button class="btn" id="again">${esc(u.again)}</button><button class="btn alt" id="lang">${esc(u.lang)}</button></div></div>`;
 }
 function notebook(){
   const u=U(),d=document.createElement('div');d.className='sheet';
-  d.innerHTML=`<div role="dialog" aria-label="${esc(u.nbTitle)}"><div class="row" style="align-items:center"><img src="img/p-alin.jpg" alt="" style="width:48px;height:48px;border-radius:50%;object-fit:cover"><h2 style="flex:1">${esc(u.nbTitle)}</h2><button class="chip" id="nbx">${esc(u.close)}</button></div><p style="margin:12px 0 0;font-size:15px;line-height:1.45">${esc(u.nbHelp)}</p><ul class="nl">${NOTES[S.lang].map((n,i)=>`<li class="${S.notes.includes(i)?'':'no'}">${esc(S.notes.includes(i)?n[1]:u.nbEmpty)}</li>`).join('')}</ul><div class="sub">${esc(u.family)} · ${S.seen.length}/${PEOPLE_LIST().length}</div><div class="fam">${PEOPLE_LIST().map(k=>S.seen.includes(k)?`<button data-p="${k}"><img src="img/p-${k}.jpg" alt=""><span>${esc(who(k).name)}</span></button>`:`<div class="unmet"><i>?</i><span>${esc(u.notMet)}</span></div>`).join('')}</div></div>`;
+  d.innerHTML=`<div role="dialog" aria-label="${esc(u.nbTitle)}"><div class="row" style="align-items:center"><img src="img/p-alin.jpg" alt="" style="width:48px;height:48px;border-radius:50%;object-fit:cover"><h2 style="flex:1">${esc(u.nbTitle)}</h2><button class="chip" id="nbx">${esc(u.close)}</button></div><p style="margin:12px 0 0;font-size:15px;line-height:1.45">${esc(u.nbHelp)}</p><ul class="nl">${noteList()}</ul><div class="sub">${esc(u.family)} · ${S.seen.length}/${PEOPLE_LIST().length}</div><div class="fam">${PEOPLE_LIST().map(k=>S.seen.includes(k)?`<button data-p="${k}"><img src="img/p-${k}.jpg" alt=""><span>${esc(who(k).name)}</span></button>`:`<div class="unmet"><i>?</i><span>${esc(u.notMet)}</span></div>`).join('')}</div></div>`;
   app.appendChild(d);d.querySelector('#nbx').focus({preventScroll:true});
   d.addEventListener('click',e=>{const p=e.target.closest('[data-p]');if(p){d.remove();meet(p.dataset.p);return}if(e.target===d||e.target.id==='nbx')d.remove()});
 }

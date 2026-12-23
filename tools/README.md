@@ -27,7 +27,7 @@ Other helpers:
 `tests/` has Playwright playthroughs of the prototype: `t3.js`, `t4.js` and `t5.js` play every storyline through Act Two in both languages; `tall.js` and `tpick.js` check the Act One choice pictures. Run with `node tests/tall.js`.
 
 - `tests/tact3.js` plays Act Three on storyline E with every gift and every last word, in both languages.
-- `tests/tfull.js` plays the whole game on every route, storyline and moon-landing branch, and checks that all six keepsakes can be found.
+- `tests/tfull.js` plays the whole game on every route, storyline and moon-landing branch, and checks that every keepsake can be found (nine by the end of Act Two, twelve with Act Three).
 - `tests/tchoices.js` opens every choice list in both languages at eight window sizes and checks that no option is cut off.
 - `tests/tnotebook.js` checks that Alin introduces her notebook once, at the first marked word.
 
