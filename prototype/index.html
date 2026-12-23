@@ -115,6 +115,15 @@ h2{font-size:20px;line-height:1.25;margin:0}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .grid3 .btn{font-size:14px;padding:0 6px}
 .speech{font-size:15px;font-style:italic;text-align:center;min-height:22px}
+/* folding a puyer packet */
+.fold{position:relative;height:min(214px,31cqh);border-radius:12px;overflow:hidden;background:linear-gradient(160deg,#cfc8bc,#b5ada0);box-shadow:inset 0 2px 8px rgba(0,0,0,.25);flex:none}
+.fold svg{display:block;width:100%;height:100%;touch-action:none;user-select:none;-webkit-user-select:none}
+.fold .hd{cursor:grab;outline:none}.fold .hd:focus-visible .ring{stroke:var(--gold);stroke-width:4}
+.fold.shake .pk{animation:shake .8s ease-in-out;transform-box:fill-box;transform-origin:50% 50%}
+@keyframes shake{20%,60%{transform:rotate(-9deg) translateX(-3px)}40%,80%{transform:rotate(9deg) translateX(3px)}}
+.fold .gr{animation:grain .8s ease-in both}@keyframes grain{from{transform:none}to{transform:translateY(34px);opacity:.5}}
+.card.folding .speech{min-height:44px;display:flex;align-items:center}
+@container (max-height:640px){.card.folding{gap:6px;padding:10px 14px}.card.folding h2{font-size:15px}.card.folding .speech{font-size:13px;line-height:1.3;min-height:34px}}
 /* sheets */
 .intro{text-align:left;display:flex;flex-direction:column;gap:6px;animation:up .35s ease-out}
 .intro>img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.3);margin:0 0 6px}
@@ -178,6 +187,10 @@ const PINS={bemo:[31,52,3.8,''],becak:[8,50,9.5,'l'],walk:[82,58,13,'r']};
 const KEY='lanterns-proto-v2';
 // Each scene opens on its picture alone; the pin question's narration gets its own page before the pins.
 for(const L in STORY)for(const sc of STORY[L].scenes){const i=sc.pages.findIndex(p=>p.kind==='pins');if(i>=0)sc.pages.splice(i,0,{kind:'text',paras:[sc.pages[i].text]});sc.pages.unshift({kind:'cover'});for(const k in sc.alt||{})sc.alt[k].unshift({kind:'cover'})}
+// On the apotek path the reader folds a packet right after Pak Hendra has shown Alin how, before the sentence that says she can do it by Friday.
+for(const L in STORY){const a=STORY[L].scenes[9]&&STORY[L].scenes[9].alt,E=a&&a.E;if(!E)continue;const re=/(By Friday|Hari Jumat)/,i=E.findIndex(p=>p.paras&&p.paras.some(t=>re.test(t)));if(i<0)continue;
+  const ps=E[i].paras,j=ps.findIndex(t=>re.test(t)),at=ps[j].search(re),pre=ps[j].slice(0,at).trim(),post=ps[j].slice(at);
+  const before=ps.slice(0,j).concat(pre||[]);E.splice(i,1,...(before.length?[Object.assign({},E[i],{paras:before})]:[]),{kind:'fold'},Object.assign({},E[i],{paras:[post,...ps.slice(j+1)]}))}
 function migrate(){try{const o=JSON.parse(localStorage.getItem('lanterns-proto-v1'));if(!o)return null;o.p=(o.p|0)+1+(o.s===1&&o.p>=1?1:0);return o}catch(e){return null}}
 const app=document.getElementById('app');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -265,12 +278,13 @@ function render(){
       :`<div class="grid3"><button class="btn alt" id="less">${esc(u.less)}</button><button class="btn alt" id="scoop">${esc(u.scoop)}</button><button class="btn alt" id="more">${esc(u.more)}</button></div><div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="btn" id="pas">${esc(u.done)}</button></div>`;
     h+=top()+cast('Bu Imas')+`<section class="card scale">${meta(sc)}<h2>${esc(S.scaleStep||S.scaleDone?u.w2:u.w1)}</h2>${balance()}<div class="row" style="align-items:center;justify-content:center"><img src="img/p-imas.jpg" alt="Bu Imas" style="width:44px;height:44px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)"><div class="speech" id="sp" style="text-align:left">${esc(scaleLine())}</div></div>${ctl}</section>`;
   }
+  else if(pg.kind==='fold')h+=top()+cast('Pak Hendra')+foldCard(sc);
   h+=`<button class="chip" id="peekShow">${esc(U().showText)}</button>`;
   app.classList.remove('peek');app.innerHTML=h;
   // Everyone who has appeared goes on the notebook's Family page; their card opens from their head.
   // The first page with a marked word is where Alin introduces her notebook, once per game.
   if(!S.nbIntro&&app.querySelector('.note')){S.nbIntro=1;save();if(!S.notes.length)notebookIntro()}
-  if(!S.echo){const t=pg.kind==='text'?pg.paras.join(' '):pg.kind==='scale'?'Bu Imas':'';const n=present(t).filter(k=>!S.seen.includes(k));if(n.length){S.seen.push(...n);save()}}
+  if(!S.echo){const t=pg.kind==='text'?pg.paras.join(' '):pg.kind==='scale'?'Bu Imas':pg.kind==='fold'?'Pak Hendra':'';const n=present(t).filter(k=>!S.seen.includes(k));if(n.length){S.seen.push(...n);save()}}
 }
 // A 1960s brass weight set, without its half-kilo weight, so the player builds 500 g from smaller ones.
 const WTS=[1000,200,200,100,50,20,10];
@@ -296,6 +310,61 @@ function balance(){const w=wsum(),d=S.grams-w,o=Math.max(-9,Math.min(9,Math.sign
   <path d="M40 96 H220 L226 140 H34 Z" fill="#c41a1f" stroke="#e2b54a" stroke-width="2"/><path d="M44 100 H216" stroke="#e2b54a" stroke-width="1.5"/>${[58,78,182,202].map(cx=>`<circle cx="${cx}" cy="120" r="6" fill="#7a0d10" stroke="#e2b54a" stroke-width="1.2"/>`).join('')}${[100,160].map(cx=>`<rect x="${cx-8}" y="110" width="16" height="20" rx="3" fill="#7a0d10" stroke="#e2b54a" stroke-width="1.2"/>`).join('')}
   <circle cx="130" cy="120" r="17" fill="#c41a1f" stroke="#e2b54a" stroke-width="2.5"/><text x="130" y="116" text-anchor="middle" font-family="Inter,sans-serif" font-size="6" font-weight="700" fill="#e2b54a">RAJA</text><text x="130" y="127" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#f6e3a8">10 kg</text></svg></div>
   <div class="wt-sum">${S.scaleStep||S.scaleDone?(level||S.scaleDone?esc(U().lvl):'&nbsp;'):`${w} g`}</div>`}
+// Folding a puyer packet (storyline E, scene 10), in Pak Hendra's order: corner to corner, the top down twice, the ends under, press.
+// The paper is a stack of flat polygons. Each fold mirrors whatever lies on the dragged point's side of the crease, so a careless fold really comes out crooked.
+// A fold that lands close to its mark is neat; a loose one holds, but the packet spills when it is shaken, and the powder goes back to the mortar.
+const PAPER=[[150,10],[240,100],[150,190],[60,100]];
+const extreme=(ls,dir)=>ls.flatMap(l=>l.p).reduce((a,b)=>b[0]*dir>a[0]*dir?b:a);
+const FOLDS=[{from:()=>[150,190],to:[150,10],ok:9,view:[0,-6,300,212]},{from:()=>[150,10],to:[150,64],ok:6,view:[45,-15,210,140]},
+  {from:(ls,m)=>[(150+m[1][0])/2,(10+m[1][1])/2],to:[150,91],ok:6,view:[45,-5,210,140]},
+  {from:ls=>extreme(ls,-1),to:[180,100],ok:7,under:1,view:[45,14,210,140]},{from:ls=>extreme(ls,1),to:[120,100],ok:7,under:1,view:[45,14,210,140]}];
+const newFold=()=>({m:[],loose:[],tries:1,msg:''});
+const fo=()=>S.foldDone&&!S.fold?Object.assign(newFold(),{m:FOLDS.map(f=>f.to)}):S.fold||(S.fold=newFold());
+function halve(p,mid,n){const a=[],b=[],d=q=>(q[0]-mid[0])*n[0]+(q[1]-mid[1])*n[1];
+  p.forEach((u,i)=>{const v=p[(i+1)%p.length],du=d(u),dv=d(v);if(du<=0)a.push(u);if(du>=0)b.push(u);if(du*dv<0){const t=du/(du-dv),x=[u[0]+(v[0]-u[0])*t,u[1]+(v[1]-u[1])*t];a.push(x);b.push(x)}});return [a,b]}
+function crease(ls,h,q,under){const dx=h[0]-q[0],dy=h[1]-q[1],len=Math.hypot(dx,dy);if(len<1)return ls;
+  const n=[dx/len,dy/len],mid=[(h[0]+q[0])/2,(h[1]+q[1])/2],stay=[],flap=[];
+  for(const l of ls){const [a,b]=halve(l.p,mid,n);if(a.length>2)stay.push({p:a,back:l.back,flap:0});
+    if(b.length>2)flap.unshift({p:b.map(u=>{const k=2*((u[0]-mid[0])*n[0]+(u[1]-mid[1])*n[1]);return [u[0]-k*n[0],u[1]-k*n[1]]}),back:!l.back,flap:1})}
+  return under?flap.concat(stay):stay.concat(flap)}
+function foldLayers(m,q){let ls=[{p:PAPER,back:false,flap:0}];const all=q?m.concat([q]):m;
+  all.forEach((to,i)=>{const f=FOLDS[i];ls=crease(ls,f.from(ls,all),to,f.under)});return ls}
+const GRAINS=[[-9,2],[-4,6],[2,3],[7,7],[11,1],[-1,10],[5,12]];
+function grains(at,cls){return GRAINS.map(([x,y],i)=>`<circle class="${cls||''}" cx="${at[0]+x}" cy="${at[1]+y}" r="${1+i%3*.4}" fill="#fff" stroke="#8f8778" stroke-width=".4"/>`).join('')}
+function foldPic(q,spill){const f=fo(),k=f.m.length,F=FOLDS[k],ls=foldLayers(f.m,q),poly=l=>`<polygon points="${l.p.map(u=>u.map(v=>v.toFixed(1)).join()).join(' ')}" fill="${l.back?'#ead9b0':'#fbf3dc'}" stroke="#a8946a" stroke-width=".8" stroke-linejoin="round"/>`;
+  const powder='<ellipse cx="150" cy="82" rx="25" ry="11" fill="#d8cfbf"/><ellipse cx="149" cy="79" rx="22" ry="9.5" fill="#fff"/><ellipse cx="145" cy="76" rx="10" ry="4" fill="#f3efe8"/>';
+  const at=F&&F.from(foldLayers(f.m),f.m),h=q||at,view=F?F.view:[90,42,120,80];
+  let o='<g class="pk">'+(k?ls.map(poly).join(''):ls.filter(l=>!l.flap).map(poly).join('')+powder+ls.filter(l=>l.flap).map(poly).join(''))+'</g>';
+  f.loose.forEach(i=>{o+=grains(i<3?[150+(i?18:40),i?66:96]:[i===3?116:182,88],spill?'gr':'')});
+  if(!spill&&F)o+=`<line x1="${at[0]}" y1="${at[1]}" x2="${F.to[0]}" y2="${F.to[1]}" stroke="#2F5D50" stroke-width="1.2" stroke-dasharray="3 4" opacity=".6"/><circle cx="${F.to[0]}" cy="${F.to[1]}" r="${k?7:10}" fill="none" stroke="#2F5D50" stroke-width="1.6" stroke-dasharray="3 2.5"/><g class="hd" id="fh" tabindex="0" role="button" aria-label="${esc(U().fold[k])}"><circle cx="${h[0]}" cy="${h[1]}" r="${k?20:28}" fill="transparent"/><circle class="ring" cx="${h[0]}" cy="${h[1]}" r="${k?6:8.5}" fill="#F2C14E" stroke="#fff" stroke-width="2"/></g>`;
+  else if(!spill&&!S.foldDone)o+=`<g class="hd" id="fh" tabindex="0" role="button" aria-label="${esc(U().fold[5])}"><circle cx="150" cy="82" r="24" fill="transparent"/><circle class="ring" cx="150" cy="82" r="11" fill="rgba(242,193,78,.55)" stroke="#fff" stroke-width="1.6"/><circle id="fp" cx="150" cy="82" r="14" fill="none" stroke="#2F5D50" stroke-width="3" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 150 82)"/></g>`;
+  return `<svg viewBox="${view.join(' ')}">${o}</svg>`}
+function foldCard(sc){const u=U(),f=fo(),k=f.m.length,done=S.foldDone;
+  return `<section class="card scale folding">${meta(sc)}<h2>${esc(done?u.foldDone:u.fold[k])}</h2><div class="fold" id="fold">${foldPic()}</div><div class="row" style="align-items:center"><img src="img/p-hendra.jpg" alt="Pak Hendra" style="width:44px;height:44px;flex:none;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)"><div class="speech" id="sp" style="text-align:left">${esc(done?u.foldGood:typeof f.msg==='number'?u.foldSpill(u.foldAt[f.msg]):f.msg?u[f.msg]:u.foldHi)}</div></div>${done?nav(D().ui.next,true):`<div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="btn alt" id="unfold" ${k?'':'disabled'}>${esc(u.unfold)}</button></div>`}</section>`}
+let drag=null;
+const onFold=()=>S&&S.view==='play'&&!S.echo&&!S.foldDone&&document.getElementById('fold');
+function foldTo(q){const f=fo(),k=f.m.length,F=FOLDS[k],d=Math.hypot(q[0]-F.to[0],q[1]-F.to[1]),ok=F.ok*(1+.5*(f.tries-1));
+  if(d<=ok){f.m.push(F.to);f.msg='foldNeat'}else if(d<=Math.max(ok,F.ok*3)){f.m.push(q);f.loose.push(k);f.msg='foldGap'}else f.msg='foldFar';go();refocus()}
+let byKey=false;const refocus=()=>{if(byKey)document.getElementById('fh')?.focus({preventScroll:true})};
+function pressed(){const f=fo(),box=document.getElementById('fold');if(!box)return;const bad=f.loose[0];
+  box.innerHTML=foldPic(null,true);box.classList.add('shake');document.getElementById('unfold').disabled=true;drag=null;
+  setTimeout(()=>{if(S.fold!==f||S.foldDone||f.m.length<5)return;
+    if(bad===undefined){S.foldDone=f.tries;save();if(document.getElementById('fold')){go();toast('Pas!')}}
+    else{S.fold=Object.assign(newFold(),{tries:f.tries+1,msg:bad});save();if(document.getElementById('fold')){go();refocus()}}},1000)}
+app.addEventListener('pointerdown',e=>{const box=onFold();if(!box||!box.contains(e.target)||box.classList.contains('shake')||drag)return;const hd=e.target.closest('#fh');if(!hd)return;e.preventDefault();byKey=false;
+  const svg=box.querySelector('svg'),pt=ev=>{const p=new DOMPoint(ev.clientX,ev.clientY).matrixTransform(svg.getScreenCTM().inverse());return [p.x,p.y]},f=fo(),k=f.m.length;
+  if(k===5){const t0=performance.now(),d=drag={id:e.pointerId,hold:1};const tick=()=>{if(drag!==d)return;const v=Math.min(1,(performance.now()-t0)/900),c=document.getElementById('fp');if(!c){drag=null;return}c.setAttribute('stroke-dasharray',v*100+' 100');if(v>=1)pressed();else requestAnimationFrame(tick)};tick();return}
+  const h=FOLDS[k].from(foldLayers(f.m),f.m),p=pt(e);drag={id:e.pointerId,h,off:[h[0]-p[0],h[1]-p[1]],q:h,pt,box}});
+addEventListener('pointermove',e=>{if(!drag||drag.hold||e.pointerId!==drag.id)return;const p=drag.pt(e),q=[p[0]+drag.off[0],p[1]+drag.off[1]],n=document.createElement('div');drag.q=q;
+  // Redraw inside the same svg, so a finger that started on it keeps sending moves.
+  n.innerHTML=foldPic(q);const svg=drag.box.querySelector('svg');if(!svg.isConnected){drag=null;return}
+  svg.querySelectorAll('.old').forEach(x=>x.remove());[...svg.children].forEach(x=>{if(x.id==='fh'&&!x.dataset.keep){x.dataset.keep=1;x.removeAttribute('id');x.style.opacity=0}else if(!x.dataset.keep)x.remove()});
+  svg.append(...n.firstChild.children)});
+const drop=e=>{if(!drag||e.pointerId!==drag.id)return;const d=drag;drag=null;if(!onFold())return;if(d.hold){fo().msg='foldShort';go();return}if(e.type==='pointercancel'||Math.hypot(d.q[0]-d.h[0],d.q[1]-d.h[1])<3){go();return}foldTo(d.q)};
+addEventListener('pointerup',drop);addEventListener('pointercancel',drop);
+// Without a pointer: Enter or Space on the gold dot makes the fold neatly.
+app.addEventListener('keydown',e=>{if(e.target.id!=='fh'||!onFold()||(e.key!=='Enter'&&e.key!==' '))return;e.preventDefault();if(e.repeat)return;byKey=true;const k=fo().m.length;if(k===5)pressed();else foldTo(FOLDS[k].to)});
+function unfold(){const f=fo();if(!f.m.length)return;f.m.pop();f.loose=f.loose.filter(i=>i<f.m.length);f.msg='';go()}
 function renderTitle(){
   const has=S.s>0||S.p>0;
   app.innerHTML=bg('title')+`<div class="title"><div class="eyebrow">Bandung, 1969</div><h1>Lanterns · Lampion</h1><p>${esc(U().tagline)}</p><div class="col">${has?`<button class="btn" id="cont">${esc(U().cont)}</button><button class="btn alt" id="restart">${esc(U().restart)}</button>`:`<button class="btn" id="go">${esc(U().start)}</button>`}<button class="btn alt" id="lang">${esc(U().lang)}</button></div><div class="proto">${esc(U().proto)}</div></div>`;
@@ -309,7 +378,7 @@ function renderEnd(){
   app.innerHTML=bg('leiden')+`<div class="title" style="justify-content:flex-end"><div class="eyebrow">${esc(whole?u.endT3:u.endT)}</div><h1 style="font-size:34px">${whole?'Lanterns · Lampion':'Leiden'}</h1><p>${esc(whole?u.endP3:u.endP)}</p>
   <div style="background:rgba(255,248,236,.94);color:var(--ink);border-radius:16px;padding:14px 16px;max-height:58%;overflow-y:auto">
   ${whole?'':letter()}<div class="sub"${whole?' style="margin-top:0"':''}>${esc(u.found)} · ${S.notes.length}/${noteTotal()}</div><ul class="nl">${noteList()}</ul>
-  <div class="sub">${esc(u.scaleR)}</div><p style="margin:6px 0">${esc(u.scaleOk(S.tries))}</p>
+  <div class="sub">${esc(u.scaleR)}</div><p style="margin:6px 0">${esc(u.scaleOk(S.tries))}</p>${S.foldDone&&(S.pid||{}).bp3==='E'?`<div class="sub">${esc(u.foldR)}</div><p style="margin:6px 0">${esc(u.foldOk(S.foldDone))}</p>`:''}
   <div class="sub">${esc(u.choices)}</div>${picks.map(([k,v])=>`<p style="margin:6px 0">${esc(v)}</p>`).join('')}</div>
   <div class="col" style="margin-top:12px"><button class="btn" id="again">${esc(u.again)}</button><button class="btn alt" id="lang">${esc(u.lang)}</button></div></div>`;
 }
@@ -337,7 +406,7 @@ function toast(t){const e=document.createElement('div');e.className='toast';e.te
 function next(){
   if(S.echo){S.echo=null;return advance()}
   const pg=P(S.s)[S.p];
-  if(pg.kind==='scale'&&!S.scaleDone)return;
+  if(pg.kind==='scale'&&!S.scaleDone||pg.kind==='fold'&&!S.foldDone)return;
   advance();
 }
 function advance(){if(S.p<P(S.s).length-1)S.p++;else if(S.s<LAST()){S.s++;S.p=0}else S.view='end';go()}
@@ -359,7 +428,7 @@ app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return
   if(b.dataset.n!==undefined){const n=+b.dataset.n;if(!S.notes.includes(n)){S.notes.push(n);go();toast(U().saved)}return}
   if(b.dataset.o)return choose(b.dataset.o);
   if(id==='peek'||id==='peekShow'){const on=app.classList.toggle('peek');(on?document.getElementById('peekShow'):b===document.getElementById('peek')?b:document.getElementById('peek'))?.focus();return}
-  ({next,prev,pas,go:()=>{S.view='play';go()},cont:()=>{S.view='play';go()},restart:()=>{S=fresh(S.lang);S.view='play';go()},again:()=>{S=fresh(S.lang);go()},
+  ({next,prev,pas,unfold,go:()=>{S.view='play';go()},cont:()=>{S.view='play';go()},restart:()=>{S=fresh(S.lang);S.view='play';go()},again:()=>{S=fresh(S.lang);go()},
     lang:()=>{S.lang=S.lang==='en'?'id':'en';const n=P(S.s).length;if(S.p>=n)S.p=n-1;S.echo=null;go()},
     home:()=>{S.view='title';S.echo=null;go()},nb:notebook,size:()=>{S.big=!S.big;go()},
     wdone:()=>{if(wsum()===500){S.scaleStep=1;go()}},scoop:()=>weigh('scoop'),more:()=>weigh('more'),less:()=>weigh('less')}[id]||(()=>{}))()});

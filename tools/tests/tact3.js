@@ -3,7 +3,7 @@
 const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();let bad=0,n=0;
 const pg=await b.newPage({viewport:{width:390,height:844}}),errs=[];pg.on('pageerror',e=>errs.push(e.message));
 await pg.goto(require('url').pathToFileURL(require('path').resolve(__dirname,'../../prototype/index.html')).href);
-const load=(lang,st)=>pg.evaluate(([lang,st])=>localStorage.setItem('lanterns-proto-v2',JSON.stringify({lang,view:'play',s:11,p:0,notes:[],nbIntro:1,met:[],seen:['alin'],picks:{},pid:{bp1:'walk',bp2:'o0',bp3:st,bp4:'hall',hwa:'wife'},scaleDone:1})),[lang,st]).then(()=>pg.reload());
+const load=(lang,st)=>pg.evaluate(([lang,st])=>localStorage.setItem('lanterns-proto-v2',JSON.stringify({lang,view:'play',s:11,p:0,notes:[],nbIntro:1,met:[],seen:['alin'],picks:{},pid:{bp1:'walk',bp2:'o0',bp3:st,bp4:'hall',hwa:'wife'},scaleDone:1,foldDone:1})),[lang,st]).then(()=>pg.reload());
 const HAS={en:{tin:[/thirty suns/,/not one cold/,/only a few suns/],diary:[/There’s only one/,/no longer shut/],hug:[/nothing in her hands/,/hugging her/],write:[/said into her shoulder. “I’ll write/],canals:[/hiccupped/],run:[/So she ran/]},
  id:{tin:[/tiga puluh matahari/,/tidak pilek sekali pun/,/tinggal beberapa/],diary:[/Cuma ada satu/,/tidak bisa ditutup/],hug:[/tanganku kosong/,/dipeluk seseorang/],write:[/kataku di bahunya. “Nanti/],canals:[/cegukan/],run:[/Jadi aku berlari/]}};
 for(const lang of ['en','id']){

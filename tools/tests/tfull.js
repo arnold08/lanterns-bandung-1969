@@ -5,7 +5,7 @@ const pg=await b.newPage({viewport:{width:390,height:844}}),errs=[];pg.on('pagee
 await pg.goto(require('url').pathToFileURL(require('path').resolve(__dirname,'../../prototype/index.html')).href);
 const O2=['o0','o1','o2'],HW=['wife','business','scholar'];
 for(const lang of ['en','id'])for(const [i,way] of ['bemo','becak','walk'].entries())for(const st of 'ABCDE')for(const br of ['hall','home']){
- await pg.evaluate(lang=>localStorage.setItem('lanterns-proto-v2',JSON.stringify({lang,view:'play',s:0,p:0,echo:null,notes:[],met:[],seen:['alin'],picks:{},grams:500,tries:1,scaleDone:1,scaleStep:1,wts:[],big:false})),lang);await pg.reload();
+ await pg.evaluate(lang=>localStorage.setItem('lanterns-proto-v2',JSON.stringify({lang,view:'play',s:0,p:0,echo:null,notes:[],met:[],seen:['alin'],picks:{},grams:500,tries:1,scaleDone:1,foldDone:1,scaleStep:1,wts:[],big:false})),lang);await pg.reload();
  const picks=[way,O2[i],st,br,HW[i],['tin','diary','hug'][i],['write','canals','run'][i]],fail=[];let pages=0;
  for(;pages<400;pages++){
   const r=await pg.evaluate(picks=>{const c=document.querySelector('.card');if(!c)return 'end';const y=document.querySelector('.body:not(#reply)'),sc=!!y&&y.scrollHeight>y.clientHeight+1?y.innerText.slice(0,50):'';

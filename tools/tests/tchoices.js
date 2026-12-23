@@ -6,7 +6,7 @@ const url=require('url').pathToFileURL(require('path').resolve(__dirname,'../../
 const SIZES=[[1280,600],[1366,680],[1280,720],[1536,730],[1920,950],[390,844],[375,667],[360,640]];
 await Promise.all(SIZES.map(async([w,h])=>{const pg=await(await b.newContext({viewport:{width:w,height:h}})).newPage();let seen=0;await pg.goto(url);
  for(const lang of ['id','en'])for(const st of ['A','E']){
-  await pg.evaluate(lang=>localStorage.setItem('lanterns-proto-v2',JSON.stringify({lang,view:'play',s:0,p:0,echo:null,notes:[],met:[],seen:['alin'],picks:{},grams:500,tries:1,scaleDone:1,scaleStep:1,wts:[],big:false})),lang);await pg.reload();
+  await pg.evaluate(lang=>localStorage.setItem('lanterns-proto-v2',JSON.stringify({lang,view:'play',s:0,p:0,echo:null,notes:[],met:[],seen:['alin'],picks:{},grams:500,tries:1,scaleDone:1,foldDone:1,scaleStep:1,wts:[],big:false})),lang);await pg.reload();
   for(let turn=0;turn<40;turn++){
    // Page on to the next choice list, taking a pin when the street asks for one.
    const k=await pg.evaluate(()=>{for(let i=0;i<200;i++){const o=document.querySelector('.opts');if(o)return o.children.length;const x=document.querySelector('.pin')||document.querySelector('#next');if(!x)return 0;x.click()}return 0});

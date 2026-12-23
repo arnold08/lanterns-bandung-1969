@@ -3,7 +3,7 @@ const {chromium}=require('playwright');
 for(const [lang,bp3] of [['en','B'],['id','B']]){
  const p=await b.newPage({viewport:{width:400,height:800}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(require('url').pathToFileURL('/home/user/lanterns-bandung-1969/prototype/index.html').href);
- await p.evaluate(l=>{localStorage.setItem('lanterns-proto-v2',JSON.stringify({lang:l,view:'play',s:5,p:0,notes:[],met:[],seen:['alin'],picks:{},pid:{bp1:'bemo',bp2:'o0'},scaleDone:1}))},lang);
+ await p.evaluate(l=>{localStorage.setItem('lanterns-proto-v2',JSON.stringify({lang:l,view:'play',s:5,p:0,notes:[],met:[],seen:['alin'],picks:{},pid:{bp1:'bemo',bp2:'o0'},scaleDone:1,foldDone:1}))},lang);
  await p.reload();let intro=false,guard=0;
  while(guard++<120){const d=await p.$('.intro');if(d){if((await d.innerHTML()).includes('p-hendra')){intro=true;await p.screenshot({path:`/tmp/hendra-${lang}.png`})}await p.evaluate(()=>document.querySelectorAll('.intro').forEach(x=>x.closest('div[role=dialog]')?.parentElement?.remove()));}
   const st=await p.evaluate(()=>JSON.parse(localStorage.getItem('lanterns-proto-v2')));if(st.s>=9)break;

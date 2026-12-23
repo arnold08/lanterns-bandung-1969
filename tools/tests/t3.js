@@ -3,7 +3,7 @@ const {chromium}=require('playwright');
 for(const [lang,bp3,bp4] of [['en','D','hall'],['en','D','home'],['id','D','home'],['id','E','hall'],['en','A','hall']]){
  const p=await b.newPage({viewport:{width:400,height:800}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(''+require('url').pathToFileURL(require('path').resolve(__dirname,'../../prototype/index.html')).href+'');
- await p.evaluate(l=>{localStorage.setItem('lanterns-proto-v2',JSON.stringify({lang:l,view:'play',s:5,p:0,notes:[],nbIntro:1,met:[],seen:['alin'],picks:{},pid:{bp1:'bemo',bp2:'o0'},scaleDone:1}))},lang);
+ await p.evaluate(l=>{localStorage.setItem('lanterns-proto-v2',JSON.stringify({lang:l,view:'play',s:5,p:0,notes:[],nbIntro:1,met:[],seen:['alin'],picks:{},pid:{bp1:'bemo',bp2:'o0'},scaleDone:1,foldDone:1}))},lang);
  await p.reload();
  const log=[];let guard=0;
  while(guard++<200){
