@@ -4,9 +4,9 @@ Every image in the book follows the style card and the references below, so peop
 
 ## Act Two Gemini to-do list
 
-Work down this list once the Gemini limit resets. For each picture: upload the files in the order given (the first is the picture to edit, from the project files’ `references/` folder), paste the prompt, then send me the result and I’ll swap it into the game. Every prompt gives Alin as fourteen, small and slight. The same prompts sit under each scene further down; this list is the one to work from.
+Work down this list once the Gemini limit resets. All 16 came back on 23 December and are in the game. For each picture: upload the files in the order given (the first is the picture to edit, from the project files’ `references/` folder), paste the prompt, then send me the result and I’ll swap it into the game. Every prompt gives Alin as fourteen, small and slight. The same prompts sit under each scene further down; this list is the one to work from.
 
-**1. Scene 12, the piggy bank (every storyline shows it).**
+**1. Scene 12, the piggy bank (every storyline shows it).** **Done:** Arnold’s Gemini edit is in the game.
 
 1. `references/scene12-piggy-bank.jpg` (the picture to edit)
 2. Bun Bun: https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png
@@ -16,7 +16,7 @@ Work down this list once the Gemini limit resets. For each picture: upload the f
 Edit the first image only. Make the boy in front look like the boy in the second image: a small, round-faced boy of eight, solemn and proud, a little smaller in the frame so that his chin sits higher up. He holds out a single shirt button on his palm, not a coin. Make the laughing girl behind him look like the girl in the third image, aged fourteen, laughing with tears in her eyes. Keep everything else the same: the coins, the broken rooster piggy bank, the tiled floor, the warm lamp light and the camera angle.
 ```
 
-**2. Scene 11, the school hall (main path, and every storyline before four o’clock).** Alin is already right here; this pass is for Yenny and the stray foot.
+**2. Scene 11, the school hall (main path, and every storyline before four o’clock).** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`). Alin is already right here; this pass is for Yenny and the stray foot.
 
 1. `references/scene11-hall.jpg` (the picture to edit)
 2. Yenny: https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png
@@ -25,7 +25,7 @@ Edit the first image only. Make the boy in front look like the boy in the second
 Edit the first image only. Turn the head of the girl with two long plaits and white ribbon bows, seated just left of centre, a little to the left so that her face shows in profile, eyes on the radio at the front, and make her face look like the girl in the second image, aged fourteen. Leave the girl with shoulder-length black hair looking at the camera exactly as she is. Remove the bare foot in the bottom-left corner and fill it with polished dark wooden floor. Keep everything else the same: the nuns, the radio, the green shutters, the seated schoolgirls, the light and the camera angle.
 ```
 
-**3. Pak Hendra (apotek) storyline, scene 10, Puyer.**
+**3. Pak Hendra (apotek) storyline, scene 10, Puyer.** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
 
 1. `references/e10-puyer.jpg` (the picture to edit)
 2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
@@ -35,7 +35,7 @@ Edit the first image only. Turn the head of the girl with two long plaits and wh
 Edit the first image only. Make the girl in front look like the girl in the second image, aged fourteen, with shoulder-length black hair tucked behind her ears and a white school blouse, concentrating hard on the paper packet in her fingers. Make the man behind her look like the man in the third image: a thin, upright pharmacist in his mid-sixties with neat grey hair, round spectacles and a white short-sleeved shirt, arms folded, with the beginning of a smile. Keep everything else the same: the paper packets, the marble mortar, the shelves of brown bottles, the enamel basin and towel, the light and the camera angle.
 ```
 
-**4. Pak Hendra (apotek) storyline, scene 11, four o’clock.**
+**4. Pak Hendra (apotek) storyline, scene 11, four o’clock.** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
 
 1. `references/e11-four-oclock.jpg` (the picture to edit)
 2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
@@ -45,7 +45,7 @@ Edit the first image only. Make the girl in front look like the girl in the seco
 Edit the first image only. Make the girl on the right look like the girl in the second image, aged fourteen, with shoulder-length black hair and a white school blouse, looking up at the radio on the shelf. Make the man at the counter look like the man in the third image: a thin, upright pharmacist in his mid-sixties, clean-shaven, with neat grey hair, round spectacles and a white short-sleeved shirt, his hands still on the counter, listening. Keep everything else the same: the radio, the shelves of brown bottles, the paper packets on the counter, the open door, the afternoon light and the camera angle.
 ```
 
-**5. Pak Harun (Seni Abadi) storyline, scene 9, Seni Abadi.**
+**5. Pak Harun (Seni Abadi) storyline, scene 9, Seni Abadi.** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
 
 1. `references/b9-seni-abadi.jpg` (the picture to edit)
 2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
@@ -54,7 +54,7 @@ Edit the first image only. Make the girl on the right look like the girl in the 
 Edit the first image only. Make the girl at the window look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair and a white school blouse, gazing at the family photographs in the window. Across the street, remove the air conditioner under the upstairs window and leave plain wall with a wooden shutter; replace the red and yellow banner on the right with a faded hand-painted wooden shop sign; and take the helmet off the man on the motorcycle, giving him short black hair. Keep everything else the same: the framed photographs, the velvet cloth, the cream Mercedes, the building, the light and the camera angle.
 ```
 
-**6. Pak Harun (Seni Abadi) storyline, scene 10, The darkroom.**
+**6. Pak Harun (Seni Abadi) storyline, scene 10, The darkroom.** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
 
 1. `references/b10-darkroom.jpg` (the picture to edit)
 2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
@@ -64,7 +64,7 @@ Edit the first image only. Make the girl at the window look like the girl in the
 Edit the first image only. Make the girl in front look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair and a white school blouse, leaning in and forgetting to breathe. Make the man look like the man in the third image: a photographer in his sixties with short, untidy grey hair and a grey moustache, in a faded work shirt, lifting a print out of the tray with bamboo tongs. Replace the bare white light bulb with a single small red safelight bulb, and bathe the whole room in its deep red glow. Make every hanging photograph a black-and-white studio print with a white border: brides, babies and family portraits. Keep everything else the same: the row of enamel developing trays, the bride's face coming up in the nearest tray, the narrow room and the camera angle.
 ```
 
-**7. Pak Harun (Seni Abadi) storyline, scene 11, four o’clock.**
+**7. Pak Harun (Seni Abadi) storyline, scene 11, four o’clock.** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
 
 1. `references/b11-moon-print.jpg` (the picture to edit)
 2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
@@ -74,7 +74,7 @@ Edit the first image only. Make the girl in front look like the girl in the seco
 Edit the first image only. Make the girl look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair and a white school blouse, rocking the developing tray and staring at the print. Make the man look like the man in the third image: a photographer in his sixties with short, untidy grey hair and a grey moustache, no glasses, in a faded work shirt, leaning on the bench beside her. Remove the small face low down behind the girl's arm and leave dark wooden wall there. Make the print in the tray a black-and-white photograph of a school hall full of girls in white blouses and nuns gathered round a radio. Bathe the whole room in the deep red glow of the small red safelight. Keep everything else the same: the box camera on the shelf, the enamel tray, the narrow room and the camera angle.
 ```
 
-**8. Pak Harun (Seni Abadi) storyline, scene 12, Eight to a roll.**
+**8. Pak Harun (Seni Abadi) storyline, scene 12, Eight to a roll.** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
 
 1. `references/b12-kerb.jpg` (the picture to edit)
 2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
@@ -85,7 +85,7 @@ Edit the first image only. Make the girl look like the girl in the second image,
 Edit the first image only. Make the girl in the right foreground look like the girl in the second image, aged fourteen, in a white school blouse and a dark pleated school skirt, looking down into an old black box camera held at her waist, an Agfa box camera, not a 35mm camera. Make the young woman with the paper flag look like the woman in the third image, with straight, shoulder-length black hair. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight, solemn as a general. Keep everything else the same: the kerb, the flags and bunting, Gedung Sate and the school procession behind, the morning light and the camera angle.
 ```
 
-**9. Rasa storyline, scene 9, Rasa.**
+**9. Rasa storyline, scene 9, Rasa.** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
 
 1. `references/c9-rasa.jpg` (the picture to edit)
 2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
@@ -95,7 +95,7 @@ Edit the first image only. Make the girl in the right foreground look like the g
 Edit the first image only. Make the girl at the counter look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair and a white school blouse, watching the scale and working out the price. Make the woman behind the counter look like the woman in the third image: stout and full-faced, hair in a tight bun with a pencil behind her ear, white blouse and apron, turned a little more towards the girl so that her face shows in three-quarter view with a calm, testing half-smile. Instead of the paper slip, she is tipping a small paper bag of sugared almonds into the brass scale, with a few pale almonds already in the pan. Keep everything else the same: the glass counter full of cakes and chocolates, the ceiling fan, the old ladies at the marble tables, the light and the camera angle.
 ```
 
-**10. Rasa storyline, scene 10, Behind the counter.**
+**10. Rasa storyline, scene 10, Behind the counter.** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
 
 1. `references/c10-counter.jpg` (the picture to edit)
 2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
@@ -105,7 +105,7 @@ Edit the first image only. Make the girl at the counter look like the girl in th
 Edit the first image only. Make the girl in the apron look like the girl in the second image, aged fourteen, with shoulder-length black hair, her hands still on the counter, glancing sideways at the woman with a nervous, hopeful look, as if waiting to hear what she thinks. Make the woman reading the little notebook look like the woman in the third image: stout and full-faced, hair in a tight bun with a pencil behind her ear, reading calmly with no expression at all. Keep everything else the same: the stacks of cake boxes, the ice cream glasses, the students sharing a sundae, the Dutch ladies at the back, the light and the camera angle.
 ```
 
-**11. Rasa storyline, scene 11, four o’clock.**
+**11. Rasa storyline, scene 11, four o’clock.** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
 
 1. `references/c11-four-oclock.jpg` (the picture to edit)
 2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
@@ -115,7 +115,7 @@ Edit the first image only. Make the girl in the apron look like the girl in the 
 Edit the first image only. Make the girl in the apron look like the girl in the second image, aged fourteen, with shoulder-length black hair, holding the ice cream scoop still and turned to look at the old radio on the shelf at the left. Make the woman beside her look like the woman in the third image: stout and full-faced, hair in a tight bun with a pencil behind her ear, also turned towards the radio, listening. Everyone in the room has stopped what they are doing to listen to the radio. Give the whole picture warm, rich 1969 Kodachrome colour, with clean, sharp detail and only very fine grain, golden afternoon light through the tall windows. Keep everything else the same: the marble counter, the tall glasses of melting ice cream, the customers and the baker, the layout and the camera angle.
 ```
 
-**12. Rasa storyline, scene 12, Bu Bos.**
+**12. Rasa storyline, scene 12, Bu Bos.** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
 
 1. `references/c12-bu-bos.jpg` (the picture to edit)
 2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
@@ -127,7 +127,7 @@ Edit the first image only. Make the girl in the apron look like the girl in the 
 Edit the first image only. Make the girl writing in the book look like the girl in the second image, aged fourteen, with shoulder-length black hair worn loose, not in a ponytail, busy and sure of herself. Make the young man fixing the radio look like the young man in the third image. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight with a gap-toothed grin. Make the woman at the left look like the woman in the fifth image. Replace the hanging strips of shiny plastic sachets with brown paper packets tied with string, tins and glass jars. Keep everything else the same: the brass scale, the open buckets of beans, the shelves, the light and the camera angle.
 ```
 
-**13. Angklung storyline, scene 12, Manuk Dadali.**
+**13. Angklung storyline, scene 12, Manuk Dadali.** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
 
 1. `references/d12-manuk-dadali.jpg` (the picture to edit)
 2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
@@ -138,7 +138,7 @@ Edit the first image only. Make the girl writing in the book look like the girl 
 Edit the first image only. Make the marching girl in front look like the girl in the second image, aged fourteen, in a white school blouse, glaring back over her shoulder at the little boy; make her a little smaller and higher in the frame, so that her chin sits in the upper half of the picture and the street shows below her. Make the laughing young woman on the right look like the woman in the third image, with straight, shoulder-length black hair. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight, humming happily with his mouth only a little open. Keep everything else the same: the rows of schoolgirls in white, the flags and bunting, Gedung Sate at the end of the street, the late-afternoon light and the camera angle.
 ```
 
-**14. Angklung storyline, scene 9, The bamboo card (needs the angklung photo).**
+**14. Angklung storyline, scene 9, The bamboo card (needs the angklung photo).** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
 
 1. `references/d9-bamboo-stall.jpg` (the picture to edit)
 2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
@@ -148,7 +148,7 @@ Edit the first image only. Make the marching girl in front look like the girl in
 Edit the first image only. Make the girl on the right look like the girl in the second image, aged fourteen, with shoulder-length black hair and a white school blouse, a brown-paper parcel of cloves in the crook of one arm, holding up a thin, smooth slip of bamboo like a card and staring at it. Use the last image only to show what an angklung looks like. Give each of the three small children a real Sundanese angklung of that shape: a small upright frame of two or three bamboo tubes of different lengths, held by the top of the frame in one hand and shaken with the other. Remove the bits of plastic litter on the road and leave dust and bamboo shavings. Keep everything else the same: the stacked bamboo, the stall, the man cycling away seen from behind, the light and the camera angle.
 ```
 
-**15. Angklung storyline, scene 10, One note (needs the angklung photo).**
+**15. Angklung storyline, scene 10, One note (needs the angklung photo).** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
 
 1. `references/d10-one-note.jpg` (the picture to edit)
 2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
@@ -159,7 +159,7 @@ Edit the first image only. Make the girl on the right look like the girl in the 
 Edit the first image only. Make the girl sitting in front look like the girl in the second image, aged fourteen, with shoulder-length black hair, holding her angklung still and waiting for her turn. Make the boy beside her look like the boy in the third image, a round-faced boy of eight, shaking his angklung with his eyes squeezed shut. Use the last image only to show what an angklung looks like: make every angklung in the picture that shape, a small upright bamboo frame holding two or three hollow bamboo tubes of different lengths, each playing a single note, held by the top of the frame. Keep the man in the foreground exactly as he is, seen only from behind, with no face showing. Keep everything else the same: the woven mats, the yard, the bamboo stacked under the roof, the other children, the light and the camera angle.
 ```
 
-**16. Angklung storyline, scene 11, four o’clock (needs the angklung photo).**
+**16. Angklung storyline, scene 11, four o’clock (needs the angklung photo).** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
 
 1. `references/d11-four-oclock.jpg` (the picture to edit)
 2. Alin: https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png
@@ -523,6 +523,12 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 
 **Done:** Arnold’s bicycle picture is in the game as scene 9 on the main path (`img/scene9.jpg`; full copy in the project files as `references/scene9-bicycle.jpg`). Storylines B to E still show the old street picture in scene 9 until theirs are made.
 
+**Touched up 23 December:** Arnold’s Gemini edit with this prompt is in the game (`-gemini` copy in `references/`). Gemini pass: upload `references/scene9-bicycle.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
+
+```
+Edit the first image only. Make the girl riding sideways on the back of the bicycle look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair blowing in the wind, a simple cotton dress with her knees together and both feet tucked on the same side, holding the basket of pandan leaves on her lap and looking back over her shoulder with a shy smile. Keep the boy pedalling seen only from behind, with the badminton racquet across his back. Keep everything else the same: the tree-lined hill road, the students by the wall, Gedung Sate far behind, the late-afternoon light and the camera angle.
+```
+
 **Scene 10, Oma Lies.** On the veranda, Oma Lies holding out the marbled sketchbook; Koko at the gate behind.
 
 ```
@@ -541,7 +547,7 @@ a school hall in Bandung, 1969, wooden floor and tall green-shuttered windows, m
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png https://cdn.midjourney.com/38b07d96-bd9c-4663-866f-93ceb49fa148/0_0.png`
 
-**In for now:** Arnold’s school hall picture, with Alin replaced, is in the game as scene 11 (`img/scene11.jpg`; full copy in the project files as `references/scene11-hall.jpg`). It stands in until a Gemini polish pass for Yenny and the stray foot at bottom left.
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s school hall picture, with Alin replaced, is in the game as scene 11 (`img/scene11.jpg`; full copy in the project files as `references/scene11-hall.jpg`). It stands in until a Gemini polish pass for Yenny and the stray foot at bottom left.
 
 Gemini pass: upload `references/scene11-hall.jpg` first, then Yenny’s portrait (https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png), and write:
 
@@ -567,7 +573,7 @@ a girls’ bedroom above a shop in Bandung, 1969, night, a single oil lamp, phot
 
 Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
 
-**In for now:** Arnold’s piggy-bank picture is in the game as scene 12 for every storyline (`img/scene12.jpg`; full copy in the project files as `references/scene12-piggy-bank.jpg`), with a light zoom (`lift1`). Bun Bun looks about twelve, and on the smallest phones the text card reaches his chin on a few pages, so the faces are to be redone in Gemini.
+**Done:** Arnold’s Gemini edit is in the game since 23 December (`references/scene12-piggy-bank-gemini.jpg`), shown without zoom so Alin’s face stays on screen. Before that: Arnold’s piggy-bank picture is in the game as scene 12 for every storyline (`img/scene12.jpg`; full copy in the project files as `references/scene12-piggy-bank.jpg`), with a light zoom (`lift1`). Bun Bun looks about twelve, and on the smallest phones the text card reaches his chin on a few pages, so the faces are to be redone in Gemini.
 
 Gemini face pass: upload `references/scene12-piggy-bank.jpg` first, then Bun Bun’s portrait (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), then Alin’s (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
 
@@ -603,7 +609,7 @@ behind the counter of a small old apotek in Bandung, 1969, photographed at count
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/e87678ac-78f2-4f5f-80c0-55b2d3c9f775/0_1.png`
 
-**In for now:** Arnold’s folding picture is in the game for Storyline E, scene 10 (`img/e10-puyer.jpg`; full copy in the project files as `references/e10-puyer.jpg`). Alin looks about seventeen and Pak Hendra doesn’t match his portrait yet, so the faces are to be redone in Gemini.
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s folding picture is in the game for Storyline E, scene 10 (`img/e10-puyer.jpg`; full copy in the project files as `references/e10-puyer.jpg`). Alin looks about seventeen and Pak Hendra doesn’t match his portrait yet, so the faces are to be redone in Gemini.
 
 Gemini face pass: upload `references/e10-puyer.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Pak Hendra’s (https://cdn.midjourney.com/e87678ac-78f2-4f5f-80c0-55b2d3c9f775/0_1.png), and write:
 
@@ -619,7 +625,7 @@ inside a small old apotek in Bandung, 1969, late afternoon, golden light slantin
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/e87678ac-78f2-4f5f-80c0-55b2d3c9f775/0_1.png`
 
-**In for now:** Arnold’s four o’clock picture is in the game from the “At four o’clock” page of Storyline E, scene 11, whether Alin heard the landing at school or at home (`img/e11-four.jpg`; full copy in the project files as `references/e11-four-oclock.jpg`). Alin looks too old, and Pak Hendra has a moustache and doesn’t match his portrait, so the faces are to be redone in Gemini.
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s four o’clock picture is in the game from the “At four o’clock” page of Storyline E, scene 11, whether Alin heard the landing at school or at home (`img/e11-four.jpg`; full copy in the project files as `references/e11-four-oclock.jpg`). Alin looks too old, and Pak Hendra has a moustache and doesn’t match his portrait, so the faces are to be redone in Gemini.
 
 Gemini face pass: upload `references/e11-four-oclock.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Pak Hendra’s (https://cdn.midjourney.com/e87678ac-78f2-4f5f-80c0-55b2d3c9f775/0_1.png), and write:
 
@@ -636,6 +642,12 @@ the front step of a dry-goods shop on a low-rise street in Bandung, 1969, red-an
 Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
 
 **Done:** Arnold’s front-step picture is in the game for Storyline E, scene 12 (`img/e12-dokter.jpg`; full copy in the project files as `references/e12-dokter-alin.jpg`). It shows from the start of the scene until Bun Bun comes in with the piggy bank, where the piggy-bank picture takes over.
+
+**Touched up 23 December:** Arnold’s Gemini edit with this prompt is in the game (`-gemini` copy in `references/`). Gemini pass: upload `references/e12-dokter-alin.jpg` first, then Bun Bun’s portrait (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), then Alin’s (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
+
+```
+Edit the first image only. Make the boy in the checked sarong look like the boy in the second image: a small, round-faced Chinese-Indonesian boy of eight, sticking out his tongue proudly, with a small tin of coins in his lap. Make the girl in the doorway look like the girl in the third image, aged fourteen, with shoulder-length black hair, a glass thermometer in one hand and a hand on her hip, trying not to laugh. Keep everything else the same: the three children peering at his tongue, the red-and-white paper flags, the becak, the front step, the morning light and the camera angle.
+```
 
 ### Act 2 storylines B, C and D
 
@@ -671,7 +683,7 @@ the display window of an old photo studio on the corner of Jalan Merdeka in Band
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
 
-**In for now:** Arnold’s studio-window picture is in the game for Storyline B, scene 9 (`img/b9-seni-abadi.jpg`; full copy in the project files as `references/b9-seni-abadi.jpg`). Alin looks about seventeen, and three things across the street are too modern for 1969, so this is to be redone in Gemini.
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s studio-window picture is in the game for Storyline B, scene 9 (`img/b9-seni-abadi.jpg`; full copy in the project files as `references/b9-seni-abadi.jpg`). Alin looks about seventeen, and three things across the street are too modern for 1969, so this is to be redone in Gemini.
 
 Gemini pass: upload `references/b9-seni-abadi.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
 
@@ -687,7 +699,7 @@ a narrow darkroom behind a curtain in an old photo studio in Bandung, 1969, lit 
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/69ef44b1-523a-487d-bf0d-01839305b128/0_2.png`
 
-**In for now:** Arnold’s darkroom picture is in the game for Storyline B, scene 10 (`img/b10-darkroom.jpg`; full copy in the project files as `references/b10-darkroom.jpg`). To fix in Gemini: Alin looks like an adult and isn’t in her school blouse; Pak Harun doesn’t match his portrait (he has a goatee and slicked-back hair, where the portrait has a grey moustache and short, untidy grey hair); the bare white bulb should be the single red safelight from the story; and the hanging prints look like colour instant photos instead of black-and-white studio prints.
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s darkroom picture is in the game for Storyline B, scene 10 (`img/b10-darkroom.jpg`; full copy in the project files as `references/b10-darkroom.jpg`). To fix in Gemini: Alin looks like an adult and isn’t in her school blouse; Pak Harun doesn’t match his portrait (he has a goatee and slicked-back hair, where the portrait has a grey moustache and short, untidy grey hair); the bare white bulb should be the single red safelight from the story; and the hanging prints look like colour instant photos instead of black-and-white studio prints.
 
 Gemini pass: upload `references/b10-darkroom.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Pak Harun’s (https://cdn.midjourney.com/69ef44b1-523a-487d-bf0d-01839305b128/0_2.png), and write:
 
@@ -703,7 +715,7 @@ a narrow darkroom in an old photo studio in Bandung, 1969, late afternoon, red s
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/69ef44b1-523a-487d-bf0d-01839305b128/0_2.png`
 
-**In for now:** Arnold’s darkroom print picture is in the game from the “At four o’clock” page of Storyline B, scene 11, whether Alin heard the landing at school or at home (`img/b11-print.jpg`; full copy in the project files as `references/b11-moon-print.jpg`). To fix in Gemini: Alin looks too old and isn’t in her school blouse; Pak Harun has glasses and no moustache, where his portrait has a grey moustache and no glasses; there’s a stray face low down behind Alin’s arm; the print in the tray is in colour and should be black and white; and the room could be redder.
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s darkroom print picture is in the game from the “At four o’clock” page of Storyline B, scene 11, whether Alin heard the landing at school or at home (`img/b11-print.jpg`; full copy in the project files as `references/b11-moon-print.jpg`). To fix in Gemini: Alin looks too old and isn’t in her school blouse; Pak Harun has glasses and no moustache, where his portrait has a grey moustache and no glasses; there’s a stray face low down behind Alin’s arm; the print in the tray is in colour and should be black and white; and the room could be redder.
 
 Gemini pass: upload `references/b11-moon-print.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Pak Harun’s (https://cdn.midjourney.com/69ef44b1-523a-487d-bf0d-01839305b128/0_2.png), and write:
 
@@ -719,7 +731,7 @@ the kerb of a wide street in Bandung on 17 August 1969, red-and-white flags on e
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png`
 
-**In for now:** Arnold’s kerb picture is in the game for Storyline B, scene 12 (`img/b12-kerb.jpg`; full copy in the project files as `references/b12-kerb.jpg`), from the start of the scene until Bun Bun comes in with the piggy bank. To fix in Gemini: Alin looks like an adult, isn’t in her school uniform (she has just marched) and holds a 35mm camera instead of the Agfa box camera; Cici has a curled, set hairdo where her portrait has straight, shoulder-length hair. Bun Bun is close to his portrait, but he should be a little rounder in the face.
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s kerb picture is in the game for Storyline B, scene 12 (`img/b12-kerb.jpg`; full copy in the project files as `references/b12-kerb.jpg`), from the start of the scene until Bun Bun comes in with the piggy bank. To fix in Gemini: Alin looks like an adult, isn’t in her school uniform (she has just marched) and holds a 35mm camera instead of the Agfa box camera; Cici has a curled, set hairdo where her portrait has straight, shoulder-length hair. Bun Bun is close to his portrait, but he should be a little rounder in the face.
 
 Gemini pass: upload `references/b12-kerb.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), Cici’s (https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png) and Bun Bun’s (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), and write:
 
@@ -737,7 +749,7 @@ inside an old Dutch-style bakery on Jalan Tamblong in Bandung, 1969, cool and di
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/1878f683-8871-4f27-9ab2-a792410c1062/0_1.png`
 
-**In for now:** Arnold’s Rasa counter picture is in the game for Storyline C, scene 9 (`img/c9-rasa.jpg`; full copy in the project files as `references/c9-rasa.jpg`). To fix in Gemini: Alin looks several years too old; Bu Wati is slimmer than her chosen Gemini portrait and has her back half turned, so her face hardly shows; and she is putting a white paper slip on the scale, where the story has her tipping a paper bag of sugared almonds into it.
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s Rasa counter picture is in the game for Storyline C, scene 9 (`img/c9-rasa.jpg`; full copy in the project files as `references/c9-rasa.jpg`). To fix in Gemini: Alin looks several years too old; Bu Wati is slimmer than her chosen Gemini portrait and has her back half turned, so her face hardly shows; and she is putting a white paper slip on the scale, where the story has her tipping a paper bag of sugared almonds into it.
 
 Gemini pass: upload `references/c9-rasa.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Bu Wati’s Gemini portrait (the project files’ `references/bu-wati-gemini.jpg`), and write:
 
@@ -753,7 +765,7 @@ behind the counter of an old Dutch-style bakery in Bandung, 1969, late afternoon
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/1878f683-8871-4f27-9ab2-a792410c1062/0_1.png`
 
-**In for now:** Arnold’s behind-the-counter picture is in the game for Storyline C, scene 10 (`img/c10-counter.jpg`; full copy in the project files as `references/c10-counter.jpg`). Bu Wati’s build is close to her portrait; Alin looks a couple of years too old and stern, where the text has her nervous while Bu Wati reads her little book in silence.
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s behind-the-counter picture is in the game for Storyline C, scene 10 (`img/c10-counter.jpg`; full copy in the project files as `references/c10-counter.jpg`). Bu Wati’s build is close to her portrait; Alin looks a couple of years too old and stern, where the text has her nervous while Bu Wati reads her little book in silence.
 
 Gemini pass: upload `references/c10-counter.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Bu Wati’s Gemini portrait (the project files’ `references/bu-wati-gemini.jpg`), and write:
 
@@ -769,7 +781,7 @@ inside an old Dutch-style bakery in Bandung, 1969, late afternoon, golden light 
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/1878f683-8871-4f27-9ab2-a792410c1062/0_1.png`
 
-**In for now:** Arnold’s Rasa four o’clock picture is in the game from the “At four o’clock” page of Storyline C, scene 11, school or home (`img/c11-four.jpg`; full copy in the project files as `references/c11-four-oclock.jpg`). To fix in Gemini: the colours are grey and grainy next to the other pictures; Alin and Bu Wati look off to the right instead of at the radio on the shelf at the left; Alin looks a little too old; and Bu Wati should match her Gemini portrait.
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s Rasa four o’clock picture is in the game from the “At four o’clock” page of Storyline C, scene 11, school or home (`img/c11-four.jpg`; full copy in the project files as `references/c11-four-oclock.jpg`). To fix in Gemini: the colours are grey and grainy next to the other pictures; Alin and Bu Wati look off to the right instead of at the radio on the shelf at the left; Alin looks a little too old; and Bu Wati should match her Gemini portrait.
 
 Gemini pass: upload `references/c11-four-oclock.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Bu Wati’s Gemini portrait (the project files’ `references/bu-wati-gemini.jpg`), and write:
 
@@ -785,7 +797,7 @@ inside a dry-goods shop in Bandung, 1969, a busy Saturday morning, sunlight from
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png`
 
-**In for now:** Arnold’s Bu Bos picture is in the game for Storyline C, scene 12 (`img/c12-bubos.jpg`; full copy in the project files as `references/c12-bu-bos.jpg`), from the start of the scene until Bun Bun comes in with the piggy bank. To fix in Gemini: Alin has a ponytail and looks a little too old; the hanging strips of shiny plastic sachets are too modern for 1969; Koko is close to his portrait but should look like him; Bun Bun looks about ten and thin-faced, where his portrait is a round-faced eight-year-old with a gap-toothed grin. The woman at the left can be Bu Imas, since the text has Koko undercharging her.
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s Bu Bos picture is in the game for Storyline C, scene 12 (`img/c12-bubos.jpg`; full copy in the project files as `references/c12-bu-bos.jpg`), from the start of the scene until Bun Bun comes in with the piggy bank. To fix in Gemini: Alin has a ponytail and looks a little too old; the hanging strips of shiny plastic sachets are too modern for 1969; Koko is close to his portrait but should look like him; Bun Bun looks about ten and thin-faced, where his portrait is a round-faced eight-year-old with a gap-toothed grin. The woman at the left can be Bu Imas, since the text has Koko undercharging her.
 
 Gemini pass: upload `references/c12-bu-bos.jpg` first, then the portraits of Alin (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), Koko (https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png), Bun Bun (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png) and Bu Imas (https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png), and write:
 
@@ -805,7 +817,7 @@ a bamboo stall just outside a market gate in Bandung, 1969, poles of bamboo stac
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
 
-**In for now:** Arnold’s bamboo-stall picture is in the game for Storyline D, scene 9 (`img/d9-bamboo.jpg`; full copy in the project files as `references/d9-bamboo-stall.jpg`). Mang Udjo is seen only from behind, cycling away, which is right, since he is a real person. To fix in Gemini: the children’s instruments aren’t real angklung; Alin holds thin sticks, where the text has the brown-paper parcel of cloves in her arms and the bamboo card; there are bits of plastic litter on the road; and her face should match her portrait (her age is about right).
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s bamboo-stall picture is in the game for Storyline D, scene 9 (`img/d9-bamboo.jpg`; full copy in the project files as `references/d9-bamboo-stall.jpg`). Mang Udjo is seen only from behind, cycling away, which is right, since he is a real person. To fix in Gemini: the children’s instruments aren’t real angklung; Alin holds thin sticks, where the text has the brown-paper parcel of cloves in her arms and the bamboo card; there are bits of plastic litter on the road; and her face should match her portrait (her age is about right).
 
 Gemini pass: upload `references/d9-bamboo-stall.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then a photo of a real angklung, and write:
 
@@ -821,7 +833,7 @@ a family’s yard in a village at the edge of Bandung, 1969, swept clean, a bamb
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png`
 
-**In for now:** Arnold’s yard picture is in the game for Storyline D, scene 10 (`img/d10-yard.jpg`; full copy in the project files as `references/d10-one-note.jpg`). It fits the text closely: Bun Bun shaking his note with his eyes squeezed shut, Alin waiting for hers, and Mang Udjo seen only from behind, which must stay that way. To fix in Gemini: each angklung has a row of many thin sticks, where each should be a small frame of two or three upright bamboo tubes that plays a single note; Alin looks a little young and should match her portrait; Bun Bun is close, but should be rounder in the face like his portrait.
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s yard picture is in the game for Storyline D, scene 10 (`img/d10-yard.jpg`; full copy in the project files as `references/d10-one-note.jpg`). It fits the text closely: Bun Bun shaking his note with his eyes squeezed shut, Alin waiting for hers, and Mang Udjo seen only from behind, which must stay that way. To fix in Gemini: each angklung has a row of many thin sticks, where each should be a small frame of two or three upright bamboo tubes that plays a single note; Alin looks a little young and should match her portrait; Bun Bun is close, but should be rounder in the face like his portrait.
 
 Gemini pass: upload `references/d10-one-note.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Bun Bun’s (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), then a photo of a real angklung, and write:
 
@@ -837,7 +849,7 @@ a bamboo shelter in a village yard at the edge of Bandung, 1969, late afternoon 
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png`
 
-**In for now:** Arnold’s shelter picture is in the game for Storyline D, scene 11, from the coda’s first page (“Late that afternoon Alin took Bun Bun to Padasuka”), school or home (`img/d11-shelter.jpg`; full copy in the project files as `references/d11-four-oclock.jpg`). To fix in Gemini: Alin looks like an adult; there are two radios where the text has one on the bench; there are round gourd rattles on sticks that don’t belong; and the angklung are wrong again.
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s shelter picture is in the game for Storyline D, scene 11, from the coda’s first page (“Late that afternoon Alin took Bun Bun to Padasuka”), school or home (`img/d11-shelter.jpg`; full copy in the project files as `references/d11-four-oclock.jpg`). To fix in Gemini: Alin looks like an adult; there are two radios where the text has one on the bench; there are round gourd rattles on sticks that don’t belong; and the angklung are wrong again.
 
 Gemini pass: upload `references/d11-four-oclock.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Bun Bun’s (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), then a photo of a real angklung, and write:
 
@@ -853,7 +865,7 @@ a school procession on a wide street in Bandung on 17 August 1969, red-and-white
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png`
 
-**In for now:** Arnold’s procession picture is in the game for Storyline D, scene 12 (`img/d12-parade.jpg`; full copy in the project files as `references/d12-manuk-dadali.jpg`), from the start of the scene until Bun Bun comes in with the piggy bank. Alin’s face sits low, so the game zooms in hard from the right (`liftR3`) to keep her eyes above the text card; her chin still goes under it on longer pages. To fix in Gemini: Alin looks like an adult and should sit higher and a little smaller in the frame; Cici has a set, curled hairdo where her portrait has straight, shoulder-length hair; Bun Bun should be the round-faced eight-year-old of his portrait, humming, not shouting.
+**Done:** Arnold’s Gemini edit replaced this stand-in on 23 December (full copy in `references/` with `-gemini` added to the name). Before that: Arnold’s procession picture is in the game for Storyline D, scene 12 (`img/d12-parade.jpg`; full copy in the project files as `references/d12-manuk-dadali.jpg`), from the start of the scene until Bun Bun comes in with the piggy bank. Alin’s face sits low, so the game zooms in hard from the right (`liftR3`) to keep her eyes above the text card; her chin still goes under it on longer pages. To fix in Gemini: Alin looks like an adult and should sit higher and a little smaller in the frame; Cici has a set, curled hairdo where her portrait has straight, shoulder-length hair; Bun Bun should be the round-faced eight-year-old of his portrait, humming, not shouting.
 
 Gemini pass: upload `references/d12-manuk-dadali.jpg` first, then the portraits of Alin (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), Cici (https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png) and Bun Bun (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), and write:
 
