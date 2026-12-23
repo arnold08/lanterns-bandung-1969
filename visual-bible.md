@@ -1009,6 +1009,22 @@ a flat concrete rooftop above a shop in Bandung, 1969, potted jasmine and roses,
 
 The two inside views use the phone-screen shape (`--ar 6:13`) so they can go straight in as full-screen backgrounds; the outside view is wider so it can also serve as a reference sheet.
 
+**Cover with Alin (asked for 23 December).** The title screen puts the title, blurb and buttons over the bottom half of a phone, so Alin’s face and the TOKO HALIM sign go in the upper half, with pavement and sacks below.
+
+Midjourney:
+
+```
+a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair, white short-sleeved blouse and a dark skirt, standing on the pavement in front of the open corner doorway of a small two-storey dry-goods shop in Bandung, 1969, looking straight at the camera with a small, quiet smile, hands clasped in front of her, a cream painted sign board reading TOKO HALIM just above her head, folding wooden shutter doors fully open, weathered whitewashed plaster gone grey at the base, red clay tile roof, open sacks of rice and beans and enamel buckets on the step beside her, a becak passing in the background, late-afternoon golden light, photographed from slightly below at her eye level, framed so that the sign and her face sit in the upper half of the picture and the lower half is calm, filled with the pavement, the shop step and the sacks, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, motorbikes, borders, frame
+```
+
+Then: `--edit [cover link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/01a5b0d8-5895-4d9c-926b-0746047edd29/0_1.png`
+
+Gemini pass: upload the Midjourney picture first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then the current cover (`references/toko-halim-outside.jpg`), and write:
+
+```
+Edit the first image only. Make the girl look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair, looking straight at the camera with a small, quiet smile. Make the shop behind her match the shop in the third image: the same weathered corner building, the cream sign reading TOKO HALIM in black capitals, the green folding shutter doors and the red tile roof. Keep her face and the sign in the upper half of the picture, and keep the pavement, the step and the sacks in the lower half. Keep the late-afternoon light and the camera angle.
+```
+
 ## The rest of the family
 
 One anchor portrait each, made the same way as Alin’s and Cici’s. The family likeness is described in words rather than borrowed from another portrait, so nobody comes out as a copy of Alin. For Ci Hwa and Bun Bun, keep to head and shoulders and leave out exact ages, as with Alin; once a portrait is chosen, use it after `--edit` for that character’s scenes.
