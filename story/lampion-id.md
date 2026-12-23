@@ -469,9 +469,9 @@ Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu.
 
 Di alur B sampai E, akhir bagian teh jahe berbeda. “Tidak ada di antara kami yang membahasnya lagi” menjadi:
 
-Setengah empat aku sudah mengikat tali sepatu. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon.
+Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke Sumber Waras. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon.
 
-Di alur D, Mama bilang “Sembuhnya pas waktu ke Padasuka, ya.” Di alur B, aku memotret sebelum minum teh.
+Di alur B aku berangkat ke Seni Abadi, dan di alur C ke Rasa. Di alur D bagian “siap berangkat” tidak ada, dan Mama bilang “Sembuhnya pas waktu ke Padasuka, ya.” Di alur B, aku memotret sebelum minum teh.
 
 Kembali ke *12. Celengan Bun Bun*.
 

@@ -6753,7 +6753,7 @@ window.BRANCHES = {
       ],
       [
        "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop.",
-       "By half past three she was tying her shoes. “Better in time for work, I see,” said Mama, without looking up from the credit book."
+       "By half past three she was tying her shoes, ready to leave for Seni Abadi. “Better in time for work, I see,” said Mama, without looking up from the credit book."
       ],
       [
        "At four o’clock she was in the darkroom at Seni Abadi. Pak Harun stood beside her while she rocked the tray, and they watched the faces come up out of the paper one by one, still listening.",
@@ -6865,7 +6865,7 @@ window.BRANCHES = {
       ],
       [
        "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop.",
-       "By half past three she was tying her shoes. “Better in time for work, I see,” said Mama, without looking up from the credit book."
+       "By half past three she was tying her shoes, ready to leave for Rasa. “Better in time for work, I see,” said Mama, without looking up from the credit book."
       ],
       [
        "At four o’clock Alin was behind the counter at Rasa when the radio on the shelf played it all again: the crackle, the long silence, the voice. The two Dutch ladies put down their forks. The students stopped arguing. Nobody touched their ice cream. It melted slowly in the tall glasses, and nobody minded."
@@ -7091,7 +7091,7 @@ window.BRANCHES = {
       ],
       [
        "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop.",
-       "By half past three she was tying her shoes. “Better in time for work, I see,” said Mama, without looking up from the credit book."
+       "By half past three she was tying her shoes, ready to leave for Sumber Waras. “Better in time for work, I see,” said Mama, without looking up from the credit book."
       ],
       [
        "At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter. “Ongelooflijk,” he murmured, to no one in particular. Alin didn’t ask."
@@ -7436,7 +7436,7 @@ window.BRANCHES = {
       ],
       [
        "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir.",
-       "Setengah empat aku sudah mengikat tali sepatu. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
+       "Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke Seni Abadi. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
       ],
       [
        "Jam empat sore aku sudah di kamar gelap Seni Abadi. Pak Harun berdiri di sampingku sementara aku menggoyang baki, dan kami melihat wajah-wajah itu muncul dari kertas satu per satu, masih mendengarkan.",
@@ -7548,7 +7548,7 @@ window.BRANCHES = {
       ],
       [
        "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir.",
-       "Setengah empat aku sudah mengikat tali sepatu. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
+       "Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke Rasa. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
       ],
       [
        "Jam empat sore aku sedang di balik meja Rasa ketika radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Dua nyonya Belanda meletakkan garpu mereka. Para mahasiswa berhenti berdebat. Tak ada yang menyentuh es krimnya. Es krim itu meleleh pelan-pelan di gelas-gelas tinggi, dan tak ada yang keberatan."
@@ -7774,7 +7774,7 @@ window.BRANCHES = {
       ],
       [
        "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir.",
-       "Setengah empat aku sudah mengikat tali sepatu. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
+       "Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke Sumber Waras. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
       ],
       [
        "Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang laki-laki berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja. “Ongelooflijk,” gumamnya, entah kepada siapa. Aku tidak bertanya."

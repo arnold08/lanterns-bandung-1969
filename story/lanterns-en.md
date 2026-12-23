@@ -441,9 +441,9 @@ It was the first page of something, though she didn’t know it yet.
 
 In storylines B to E, the ginger tea ends differently. “Neither of them said another word about it” becomes:
 
-By half past three she was tying her shoes. “Better in time for work, I see,” said Mama, without looking up from the credit book.
+By half past three she was tying her shoes, ready to leave for Sumber Waras. “Better in time for work, I see,” said Mama, without looking up from the credit book.
 
-In storyline D, Mama says “Better in time for Padasuka, I see.” In storyline B, Alin takes her photograph before the tea.
+In storyline B she leaves for Seni Abadi, and in C for Rasa. In storyline D the line about leaving is not there, and Mama says “Better in time for Padasuka, I see.” In storyline B, Alin takes her photograph before the tea.
 
 Rejoins at *12. Bun Bun’s piggy bank*.
 

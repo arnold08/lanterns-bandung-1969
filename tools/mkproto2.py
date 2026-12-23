@@ -44,6 +44,7 @@ ALTBG={9:'street',10:'title'}  # storylines B-E keep the old picture until their
 CODAPIC={'E':'e11','B':'b11','C':'c11','D':'d11'}  # scene 11 codas with their own picture
 CODAFROM={'B':{'en':'At four o’clock she was in the darkroom','id':'Jam empat sore aku sudah di kamar gelap'}}  # picture starts at this page, not the coda's first
 OPEN12={'B':'b12','C':'c12','D':'d12','E':'e12'}
+WORK={'B':'Seni Abadi','C':'Rasa','E':'Sumber Waras'}  # where Alin goes at half past three on the stay-home branch
 PIGGY={'en':'carrying his clay piggy bank','id':'membawa celengan tanahnya'}
 ALTPIC={(9,'B'):'b9',(9,'C'):'c9',(9,'D'):'d9',(10,'D'):'d10',(10,'C'):'c10',(10,'B'):'b10',(9,'E'):'e9',(10,'E'):'e10'}  # storyline pictures that are in (no 'Picture to come' tag)  # Act 2 scenes whose own picture is in
 BGS={6:'braga',7:'store',8:'pasar',9:'bike',10:'veranda',11:'hall',12:'piggy'}
@@ -127,7 +128,7 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
     hp=rc(a['home'][:-1])+[[a['home'][-1][0]]]
     # B to E: Mama notices Alin is well again in time to go out; in B the photograph is taken before the tea
     def homealt(S):
-        c=rc(a[S+'11_coda']); tea=[a['home_tea']['D' if S=='D' else 'work']]; n=1 if S=='B' else 0
+        c=rc(a[S+'11_coda']); tea=[[x.replace('{place}',WORK.get(S,'')) for x in a['home_tea']['D' if S=='D' else 'work']]]; n=1 if S=='B' else 0
         return [[strip(x) for x in pg] for pg in hp[:-1]+c[:n]+tea+c[n:]]
     alts={S:homealt(S) for S in 'BCDE'}
     # a storyline's coda keeps its own picture on the stay-home branch too: [first coda page, picture]

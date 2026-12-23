@@ -635,7 +635,7 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                        'the wooden puppets fight and weep and sing, doing every voice himself. When Cepot came on, the red-faced clown who made fun of everyone, even the gods, he haggled with a '
                        'market seller over the price of one egg, and lost. “He’s worse than Ko Awan,” Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat.']]),
         'home_tea': {'work': ['Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop.',
-                              'By half past three she was tying her shoes. “Better in time for work, I see,” said Mama, without looking up from the credit book.'],
+                              'By half past three she was tying her shoes, ready to leave for {place}. “Better in time for work, I see,” said Mama, without looking up from the credit book.'],
                      'D': ['Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop.',
                            'By half past three she was tying her shoes. “Better in time for Padasuka, I see,” said Mama, without looking up from the credit book.']}},
  'id': {'moon_setup': 'Senin pagi, tanggal dua puluh satu Juli, seluruh dunia menunggu seorang manusia menginjakkan kakinya di bulan. Di Bandung, kejadiannya sebentar sebelum jam sepuluh pagi, waktu '
@@ -940,6 +940,6 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                        'orang, bahkan para dewa, ia menawar harga sebutir telur dengan seorang pedagang pasar, dan kalah. “Dia lebih payah daripada Ko Awan,” bisik Bun Bun, cukup keras sampai Koko '
                        'mendengar, dan Koko mendorongnya jatuh dari tikar.']]),
         'home_tea': {'work': ['Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir.',
-                              'Setengah empat aku sudah mengikat tali sepatu. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon.'],
+                              'Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke {place}. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon.'],
                      'D': ['Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir.',
                            'Setengah empat aku sudah mengikat tali sepatu. “Sembuhnya pas waktu ke Padasuka, ya,” kata Mama, tanpa mengangkat mata dari buku bon.']}}}
