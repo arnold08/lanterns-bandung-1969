@@ -1,15 +1,13 @@
 ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the whole world was waiting for a man to step onto the moon. In Bandung it would happen just before ten o’clock, when Alin should '
                       'be sitting in class.',
-        'koko_moon': [
-                      'Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.',
-                      '“An aeroplane, maybe. They teach that at ITB.”',
-                      '“Or something we can use. A car.”',
-                      '“Then I’d have to go to Germany.”',
-                      '“Or help build the country, so one day we can send someone up there too.”',
-                      '“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”',
-                      '“So which one?”',
-                      '“Hm,” said Koko, and went on looking at the moon.',
-                      ],
+        'dinner': {
+                   'open': 'Alin turned to Koko. “You could build a rocket like that,” she said.',
+                   'open_alt': 'At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.',
+                   'koko': ['“An aeroplane, maybe. They teach that at ITB.”', '“Or something we can use. A car.”', '“That’s ITB too. Mechanical engineering.”', '“Or help build the country, so one day we can send someone up there too.”', '“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”', '“So which one?”', '“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”'],
+                   'hwa': ['“I think I’d be happy as a housewife,” said Ci Hwa.', 'Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom.'],
+                   'q': 'What does Alin say to Ci Hwa?',
+                   'opts': [['wife', '“You’d make an excellent housewife.”', '“The whole street will come to borrow your lists,” Alin added. Ci Hwa laughed, and her ears turned pink.'], ['business', '“One day women will run big businesses too.”', '“You already run this house,” Alin added. Papa coughed into his tea. Ci Hwa didn’t say yes, but she didn’t say no.'], ['scholar', '“You could go on studying. You could be a professor.”', '“Professors are only people with very long lists,” Alin added. Ci Hwa put down the bowls and thought about that for a while.']],
+                   },
         'moon_hall_lead': 'Just before ten, Suster Fransiska wheeled a radio into the school hall on a trolley. The whole school sat on the floor in rows, girls in white blouses, sisters along the '
                           'walls.',
         'home': [['Alin woke up with a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the '
@@ -267,16 +265,14 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                        'market seller over the price of one egg, and lost. “He’s worse than Koko,” Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat.']])},
  'id': {'moon_setup': 'Senin pagi, tanggal dua puluh satu Juli, seluruh dunia menunggu seorang manusia menginjakkan kakinya di bulan. Di Bandung, kejadiannya sebentar sebelum jam sepuluh pagi, waktu '
                       'aku seharusnya duduk di kelas.',
-        'koko_moon': [
-                      'Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.',
-                      '“Pesawat, mungkin. Di ITB ada kuliahnya.”',
-                      '“Atau yang bisa kita pakai. Mobil.”',
-                      '“Kalau itu, harus ke Jerman.”',
-                      '“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”',
-                      '“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”',
-                      '“Jadi yang mana?”',
-                      '“Hm,” kata Koko, lalu kembali memandangi bulan.',
-                      ],
+        'dinner': {
+                   'open': 'Aku menoleh ke Koko. “Koko bisa bikin roket seperti itu,” kataku.',
+                   'open_alt': 'Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.',
+                   'koko': ['“Pesawat, mungkin. Di ITB ada kuliahnya.”', '“Atau yang bisa kita pakai. Mobil.”', '“Itu juga di ITB. Teknik mesin.”', '“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”', '“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”', '“Jadi yang mana?”', '“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”'],
+                   'hwa': ['“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.', 'Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah.'],
+                   'q': 'Apa kataku kepada Ci Hwa?',
+                   'opts': [['wife', '“Ci Hwa pasti jadi ibu rumah tangga yang hebat.”', '“Nanti orang sejalan datang semua, mau pinjam daftar Ci Hwa,” tambahku. Ci Hwa tertawa, dan telinganya memerah.'], ['business', '“Suatu hari nanti perempuan juga akan memimpin perusahaan besar.”', '“Rumah ini saja sudah Ci Hwa yang pimpin,” tambahku. Papa tersedak tehnya. Ci Hwa tidak bilang ya, tapi juga tidak bilang tidak.'], ['scholar', '“Ci Hwa bisa kuliah terus. Bisa jadi profesor.”', '“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama.']],
+                   },
         'moon_hall_lead': 'Sebentar sebelum jam sepuluh, Suster Fransiska mendorong sebuah radio di atas troli ke aula sekolah. Seluruh murid duduk di lantai, berbaris rapi dalam blus putih, dan '
                           'para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga.',
         'home': [['Pagi itu aku bangun dengan sakit perut. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu '

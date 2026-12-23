@@ -314,9 +314,10 @@ function advance(){if(S.p<P(S.s).length-1)S.p++;else if(S.s<D().scenes.length-1)
 function prev(){if(S.echo)return;if(S.p>0)S.p--;else if(S.s>0){S.s--;S.p=P(S.s).length-1}go()}
 // Acts One and Two hold the first four of the story's six choices: bp1 (getting to school), bp2 (at the table),
 // bp3 (what catches Alin's eye at Pasar Baru, which picks the storyline) and bp4 (where she hears the moon landing).
+// A page can also carry its own choice ("bp"), such as what Alin tells Ci Hwa at dinner in scene 11; it changes only the letter.
 const BP={1:'bp1',3:'bp2',7:'bp3',10:'bp4'};
-function choose(id){const pg=P(S.s)[S.p],o=pg.opts.find(x=>x.id===id);fadeFrom=pickBg()||SC(S.s).bg;if(BP[S.s]){S.pid=S.pid||{};S.pid[BP[S.s]]=id}
-  S.picks['s'+S.s]=o.label+(o.hint&&S.s===1?' · '+o.hint:'');S.echo={text:o.echo,main:o.main||o.written||!!(BP[S.s]&&BRANCHES[S.lang][BP[S.s]]&&BRANCHES[S.lang][BP[S.s]][id])};go();fadeFrom=null}
+function choose(id){const pg=P(S.s)[S.p],o=pg.opts.find(x=>x.id===id);bp=pg.bp||BP[S.s];fadeFrom=pg.bg||pickBg()||SC(S.s).bg;if(bp){S.pid=S.pid||{};S.pid[bp]=id}
+  S.picks['s'+S.s+(pg.bp||'')]=o.label+(o.hint&&S.s===1?' · '+o.hint:'');S.echo={text:o.echo,main:o.main||o.written||!!(bp&&BRANCHES[S.lang][bp]&&BRANCHES[S.lang][bp][id])};go();fadeFrom=null}
 function weigh(kind){if(S.scaleDone||!S.scaleStep)return;const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
   if(kind==='scoop')S.grams+=r(85,130);else if(kind==='more')S.grams+=r(4,14);else S.grams=Math.max(0,S.grams-r(4,14));go()}
 function pas(){S.tries++;if(Math.abs(S.grams-500)<=5){S.scaleDone=1;go();toast('Pas!')}else{go();document.getElementById('sp').textContent=U().scaleTry+' '+scaleLine()}}

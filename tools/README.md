@@ -13,8 +13,7 @@ The scripts that turn the story text into the game data. Run them from this fold
 ## Building the game
 
 1. `python3 mkproto2.py` reads `act2.py` and the story files and writes `act2proto.json` (not committed).
-2. `node merge.js ../prototype/content.js` puts Act Two (scenes 6 to 12 and the moon-landing choice) into the game's `content.js`.
-3. After merging, put back the `// Off-path picks…` comment line just before `window.BRANCHES` in `content.js`.
+2. `node merge.js ../prototype/content.js` puts Act Two (scenes 6 to 12 and the moon-landing choice) and the epilogue lines into the game's `content.js`.
 
 Other helpers:
 - `mkact2.py` writes Act Two into `../story/lanterns-en.md` and `../story/lampion-id.md`.

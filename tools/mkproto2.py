@@ -49,15 +49,26 @@ ALTPIC={(9,'B'):'b9',(9,'C'):'c9',(9,'D'):'d9',(10,'D'):'d10',(10,'C'):'c10',(10
 BGS={6:'braga',7:'store',8:'pasar',9:'bike',10:'veranda',11:'hall',12:'piggy'}
 cfg={'en':(R+'story/lanterns-en.md','## Act Two: The Gift','## Act Two branches','Scene {n} of 17 · {t}','Scene {n}: {t}','Nobody was really leaving forever.','She wrote every delivery in the book, as Papa had said.'),
      'id':(R+'story/lampion-id.md','## Hadiah\n','## Cabang Hadiah','Adegan {n} dari 17 · {t}','Adegan {n}: {t}','Tidak ada yang benar-benar pergi untuk selamanya.','Kucatat setiap antaran di buku, seperti pesan Papa.')}
-def moontalk(a): return {"kind":"text","paras":[strip(x) for x in a['koko_moon']],"bg":"roof","one":1}  # Alin and Koko on the roof: ends every version of scene 11, always one screen
+def dinner(a,alt=False):  # the moon-night dinner in every version of scene 11: Koko on one screen, then Ci Hwa and Alin's answer
+    d=a['dinner']; t=lambda ps,**k:{"kind":"text","paras":[strip(x) for x in ps],"bg":"dusk",**k}
+    return [t([d['open_alt' if alt else 'open']]+d['koko'],one=1),t(d['hwa']),
+            {"kind":"list","bp":"hwa","bg":"dusk","q":d['q'],"opts":[{"id":o[0],"key":k,"label":o[1],"hint":"","main":False,"written":True,"echo":o[2]} for k,o in zip('ABC',d['opts'])]}]
+STAR={'en':'At dinner that night, Bun Bun','id':'Waktu makan malam, Bun Bun'}  # the main dinner opens here
+def withdinner(paras,L,a):  # pages from the dinner on; the paragraphs after the talk go back to the scene's own picture
+    k=[i for i,x in enumerate(paras) if x.startswith(STAR[L])][0]; end=[i for i,x in enumerate(paras) if x==a['dinner']['open']]
+    m=end[0] if end else k+1; rest=[x for x in paras[m:] if not end]
+    if end: n=[i for i,x in enumerate(paras) if x.startswith('- ')][-1]; rest=paras[n+1:]
+    return k,[dict(p,bg='dusk') for p in tp(chunk(paras[k:m]))]+dinner(a)+tp(chunk(rest))
 NEW={};BR={}
 for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
     a=A[L]; out=[]
     for title,paras in scenes_md(path,st,en):
         n=int(title.split('.')[0]); t=title.split('. ',1)[1]
         sc={"eyebrow":eb.format(n=n,t=t),"title":ti.format(n=n,t=t),"bg":BGS[n],"slot":None if BGS[n] in DONE else ti.format(n=n,t=t),"pages":[]}
-        if n==11:  # the roof talk is added as its own page below
-            k=paras.index(a['koko_moon'][0]); assert paras[k:]==a['koko_moon'],'roof talk differs from act2.py'; paras=paras[:k]
+        tail=[]
+        if n==11:
+            q=[z for x in paras for z in ([x] if not x.startswith('- ') else x.split('\n'))]
+            k,tail=withdinner(q,L,a); paras=q[:k]
         before=[];after=[];choice=None
         i=0
         while i<len(paras):
@@ -93,7 +104,8 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
                 for pgo in sc['alt'][S][len(alt):]:
                     on=on or any(CODAFROM[S][L] in x for x in pgo.get('paras',[]))
                     if on: pgo['bg']=k
-            for v in [pages,*sc['alt'].values()]: v.append(moontalk(a))
+            pages+=tail
+            for v in sc['alt'].values(): v+=dinner(a,True)
         if n==12:
             j=[k for k,x in enumerate(after or before) if x.startswith(rejoin12[:20])]
             src=before; j=[k for k,x in enumerate(src) if x.startswith(rejoin12[:20])][0]
@@ -108,15 +120,15 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
                     if pgo.get('kind')=='text': pgo['bg']=k
         out.append(sc)
     NEW[L]=out
-    home=[[strip(x) for x in pg] for pg in rc(a['home'])]
+    hs=[x for g in a['home'] for x in g]; k,ht=withdinner(hs,L,a)
+    home=[[strip(x) for x in pg] for pg in rc(a['home'][:-1])+chunk(hs[sum(map(len,a['home'][:-1])):k])]+[p if p.get('bg') else p['paras'] for p in ht]
     hp=rc(a['home'][:-1])+[[a['home'][-1][0]]]
     alts={S:[[strip(x) for x in pg] for pg in hp]+[[strip(x) for x in pg] for pg in rc(a[S+'11_coda'])] for S in 'BCDE'}
     # a storyline's coda keeps its own picture on the stay-home branch too: [first coda page, picture]
     coda={S:rc(a[S+'11_coda']) for S in CODAPIC}
     cbg={S:[len(hp)+next((j for j,pg in enumerate(coda[S]) if S not in CODAFROM or any(CODAFROM[S][L] in x for x in pg)),0),k] for S,k in CODAPIC.items()}
-    home.append(moontalk(a))
-    for v in alts.values(): v.append(moontalk(a))
+    for v in alts.values(): v+=dinner(a,True)
     BR[L]={'bp4':{'home':{'rejoin':'12','pages':home,'alt':alts,'bg':cbg}}}
-json.dump({'scenes':NEW,'branches':BR},open('act2proto.json','w'),ensure_ascii=False,indent=1)
+json.dump({'scenes':NEW,'branches':BR,'epilogue':runpy.run_path('epi.py')['EPILOGUE_REFLECTIONS']},open('act2proto.json','w'),ensure_ascii=False,indent=1)
 for L in NEW:
     for sc in NEW[L]: print(L,sc['title'],[p['kind'][0]+str(len(p.get('paras',p.get('opts',[])))) for p in sc['pages']],{k:len(v) for k,v in sc.get('alt',{}).items()})

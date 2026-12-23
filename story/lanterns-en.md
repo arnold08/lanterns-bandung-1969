@@ -333,23 +333,33 @@ At dinner that night, Bun Bun wanted to know whether Indonesia would ever have i
 
 “No. A star. Our own star, so we can telephone Ci Maggie from anywhere.” Everyone laughed, and Papa said maybe, one day. Bun Bun looked very satisfied, as if it were already settled.
 
-The drawing of the hall was the first page of something, though she didn’t know it yet.
-
-Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.
+Alin turned to Koko. “You could build a rocket like that,” she said.
 
 “An aeroplane, maybe. They teach that at ITB.”
 
 “Or something we can use. A car.”
 
-“Then I’d have to go to Germany.”
+“That’s ITB too. Mechanical engineering.”
 
 “Or help build the country, so one day we can send someone up there too.”
 
-“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”
+“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”
 
 “So which one?”
 
-“Hm,” said Koko, and went on looking at the moon.
+“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”
+
+“I think I’d be happy as a housewife,” said Ci Hwa.
+
+Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom.
+
+**◆ At dinner: What does Alin say to Ci Hwa?**
+
+- “You’d make an excellent housewife.” “The whole street will come to borrow your lists,” Alin added. Ci Hwa laughed, and her ears turned pink.
+- “One day women will run big businesses too.” “You already run this house,” Alin added. Papa coughed into his tea. Ci Hwa didn’t say yes, but she didn’t say no.
+- “You could go on studying. You could be a professor.” “Professors are only people with very long lists,” Alin added. Ci Hwa put down the bowls and thought about that for a while.
+
+The drawing of the hall was the first page of something, though she didn’t know it yet.
 
 ### 12. Bun Bun’s piggy bank
 
@@ -373,7 +383,7 @@ The secret did not stay secret for long. Koko worked it out from the delivery bo
 
 Ah Hwa stopped it. She sat them both on the bottom step and heard each side without interrupting. “Ko Awan, you shouldn’t have told,” she said. “Alin, he only did the sums because he wanted to help. Now we’re all in it, so we do it properly.” By the next morning there was a new list in her neat handwriting: who would keep Cici busy on Saturdays, where the delivery money would be hidden, and who would make sure everyone got to the station on time.
 
-That night, folding laundry together, Alin asked Ci Hwa what she wanted to be. Ci Hwa’s class had written the same essay for Suster Fransiska two years before.
+That night, folding laundry together, Alin asked Ci Hwa if she had meant it, about being a housewife. Ci Hwa’s class had written the same essay for Suster Fransiska two years before.
 
 Ah Hwa smoothed a pillowcase flat. “I wrote ‘teacher’, because that’s what everyone wrote.” She folded it in half, then in half again. “Ci Maggie is going to Holland. Ko Awan reads about Germany under the blanket with a torch. Papa and Mama can’t send all of us, Alin. And if everyone goes, who looks after the house? The shop, Mama, Bun Bun, Ci Maggie’s flowers?”
 
@@ -413,27 +423,13 @@ Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” 
 
 At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space. “A rocket?” said Koko. “No. A star. Our own star, so we can telephone Ci Maggie from anywhere.” Everyone laughed, and Papa said maybe, one day.
 
+Alin turned to Koko. “You could build a rocket like that,” she said.
+
+*Then as the main path, from “An aeroplane, maybe” to Alin’s answer to Ci Hwa.*
+
 Later, in the back of Oma Lies’s sketchbook, she drew the shop as it had been that morning: the radio on the counter, Bu Imas and the baby, the becak driver’s hat in his hands, Papa leaning in to listen. Under it she wrote: *21 Juli 1969. Cici, this is where I was when they walked on the moon. Everyone was there except you.*
 
 It was the first page of something, though she didn’t know it yet.
-
-* * *
-
-Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.
-
-“An aeroplane, maybe. They teach that at ITB.”
-
-“Or something we can use. A car.”
-
-“Then I’d have to go to Germany.”
-
-“Or help build the country, so one day we can send someone up there too.”
-
-“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”
-
-“So which one?”
-
-“Hm,” said Koko, and went on looking at the moon.
 
 Rejoins at *12. Bun Bun’s piggy bank*.
 
@@ -505,21 +501,9 @@ On the back, in pencil, Alin wrote: *21 Juli 1969. Ci, this is everyone listenin
 
 * * *
 
-Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.
+At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.
 
-“An aeroplane, maybe. They teach that at ITB.”
-
-“Or something we can use. A car.”
-
-“Then I’d have to go to Germany.”
-
-“Or help build the country, so one day we can send someone up there too.”
-
-“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”
-
-“So which one?”
-
-“Hm,” said Koko, and went on looking at the moon.
+*Then as the main path, from “An aeroplane, maybe” to Alin’s answer to Ci Hwa.*
 
 #### 12. Eight to a roll
 
@@ -597,21 +581,9 @@ That evening, in the little book under the counter, Alin wrote: *21 Juli 1969. C
 
 * * *
 
-Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.
+At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.
 
-“An aeroplane, maybe. They teach that at ITB.”
-
-“Or something we can use. A car.”
-
-“Then I’d have to go to Germany.”
-
-“Or help build the country, so one day we can send someone up there too.”
-
-“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”
-
-“So which one?”
-
-“Hm,” said Koko, and went on looking at the moon.
+*Then as the main path, from “An aeroplane, maybe” to Alin’s answer to Ci Hwa.*
 
 #### 12. Bu Bos
 
@@ -695,21 +667,9 @@ That evening, on the back of the bamboo card, Alin wrote in pencil: *21 Juli 196
 
 * * *
 
-Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.
+At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.
 
-“An aeroplane, maybe. They teach that at ITB.”
-
-“Or something we can use. A car.”
-
-“Then I’d have to go to Germany.”
-
-“Or help build the country, so one day we can send someone up there too.”
-
-“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”
-
-“So which one?”
-
-“Hm,” said Koko, and went on looking at the moon.
+*Then as the main path, from “An aeroplane, maybe” to Alin’s answer to Ci Hwa.*
 
 #### 12. Manuk Dadali
 
@@ -797,21 +757,9 @@ That evening, in the little notebook where she wrote down the names of medicines
 
 * * *
 
-Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.
+At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.
 
-“An aeroplane, maybe. They teach that at ITB.”
-
-“Or something we can use. A car.”
-
-“Then I’d have to go to Germany.”
-
-“Or help build the country, so one day we can send someone up there too.”
-
-“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”
-
-“So which one?”
-
-“Hm,” said Koko, and went on looking at the moon.
+*Then as the main path, from “An aeroplane, maybe” to Alin’s answer to Ci Hwa.*
 
 #### 12. Dokter Alin
 
@@ -1008,6 +956,12 @@ That night, Alin sat at the table above the shop and wrote back. She had promise
 - School hall: *I heard the moon landing in the school hall, squashed between Yenny and the window. A man so far away, and all of us holding our breath together. I still think about it.*
 - At home: *I’m still a little ashamed that I pretended to be sick for the moon landing. Then again, I heard it with half the street around the shop radio, and Mama pretended not to know. Some secrets belong to everyone.*
 
+*What Alin told Ci Hwa at dinner*
+
+- An excellent housewife: *Ci Hwa says I’m not to make a fuss, but there is a gentleman. He is kind, he is never late, and he keeps her lists in his wallet as if they were love letters. She once said she’d be happy as a housewife. When I see how he looks at her, I think she will be.*
+- Women in business: *Ci Hwa is at Parahyangan now, your old campus, studying business. In her first month she found three mistakes in Papa’s books. I only told her at dinner once that women would run big businesses one day. I think she wrote it on a list.*
+- A professor: *Ci Hwa is studying at ITB now, and after class she helps one of the researchers with the work for her doctorate. The whole laboratory runs on Ci Hwa’s lists. I give it a few years before she starts on a doctorate of her own.*
+
 *Choice 5: What Alin did with her money and her idea*
 
 - Sketchbook: *Every time I see the sketchbook under your arm, I’m glad I made it myself and spent the money on all of us. The best gifts take longer than shopping.*
@@ -1068,6 +1022,7 @@ The book is built as branch and bottleneck, not a gauntlet: no choice is a mista
 | 2 | 4. The announcement | Stay quiet (main); blurt out a worry; slip up to the roof, where Cici follows her (written, see Act One branches) | 5. Lights out |
 | 3 | End of 8. Pasar Baru | The big split into Storylines A to E | Each storyline rejoins at 11, 16 and the epilogue |
 | 4 | Start of 11. The moon | School hall (main); at home around the shop radio (written, see Act Two branches) | 12 |
+| – | Dinner in 11. The moon | What Alin tells Ci Hwa: an excellent housewife; a businesswoman; a professor. Every storyline has it | Same dinner; changes one line of the 1972 letter |
 | 5 | 14. The Alun-alun | How she spends the money: airmail sheets, Bun Bun’s piggy bank or Mama (main does all three); only one of them | 15 |
 | 6 | 16. Stasiun Bandung | “Write first” (main); a joke about the canals; running beside the train | 17 |
 

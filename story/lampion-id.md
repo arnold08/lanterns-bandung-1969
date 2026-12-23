@@ -357,23 +357,33 @@ Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu 
 
 “Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti. Bun Bun kelihatan puas sekali, seakan urusan itu sudah beres dan tinggal menunggu pemerintah.
 
-Gambar aula itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu. Halaman pertama memang jarang tahu dirinya halaman pertama.
-
-Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.
+Aku menoleh ke Koko. “Koko bisa bikin roket seperti itu,” kataku.
 
 “Pesawat, mungkin. Di ITB ada kuliahnya.”
 
 “Atau yang bisa kita pakai. Mobil.”
 
-“Kalau itu, harus ke Jerman.”
+“Itu juga di ITB. Teknik mesin.”
 
-“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”
+“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”
 
-“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”
+“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”
 
 “Jadi yang mana?”
 
-“Hm,” kata Koko, lalu kembali memandangi bulan.
+“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”
+
+“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.
+
+Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah.
+
+**◆ Waktu makan malam: Apa kata Alin kepada Ci Hwa?**
+
+- “Ci Hwa pasti jadi ibu rumah tangga yang hebat.” “Nanti orang sejalan datang semua, mau pinjam daftar Ci Hwa,” tambahku. Ci Hwa tertawa, dan telinganya memerah.
+- “Suatu hari nanti perempuan juga akan memimpin perusahaan besar.” “Rumah ini saja sudah Ci Hwa yang pimpin,” tambahku. Papa tersedak tehnya. Ci Hwa tidak bilang ya, tapi juga tidak bilang tidak.
+- “Ci Hwa bisa kuliah terus. Bisa jadi profesor.” “Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama.
+
+Gambar aula itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu. Halaman pertama memang jarang tahu dirinya halaman pertama.
 
 ### 12. Celengan Bun Bun
 
@@ -399,7 +409,7 @@ Rahasia itu tidak lama jadi rahasia. Di rumah kami tidak ada rahasia yang berumu
 
 Ci Hwa yang melerai. Ia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya ia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu.
 
-Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa ingin jadi apa. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska.
+Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah ia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska.
 
 Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Ia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”
 
@@ -439,27 +449,13 @@ Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katany
 
 Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa. “Roket?” tanya Koko. “Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti.
 
+Aku menoleh ke Koko. “Koko bisa bikin roket seperti itu,” kataku.
+
+*Lalu sama dengan jalur utama, dari “Pesawat, mungkin” sampai jawabanku kepada Ci Hwa.*
+
 Malamnya, di halaman belakang buku sketsa Oma Lies, aku menggambar toko kami pagi itu: radio di atas meja, Bu Imas dan bayinya, caping tukang becak di tangannya, Papa yang mencondongkan badan untuk mendengar. Di bawahnya kutulis: *21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan. Semua orang ada, kecuali Cici.*
 
 Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu.
-
-* * *
-
-Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.
-
-“Pesawat, mungkin. Di ITB ada kuliahnya.”
-
-“Atau yang bisa kita pakai. Mobil.”
-
-“Kalau itu, harus ke Jerman.”
-
-“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”
-
-“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”
-
-“Jadi yang mana?”
-
-“Hm,” kata Koko, lalu kembali memandangi bulan.
 
 Kembali ke *12. Celengan Bun Bun*.
 
@@ -531,21 +527,9 @@ Di baliknya, dengan pensil, kutulis: *21 Juli 1969. Ci, ini semua orang yang sed
 
 * * *
 
-Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.
+Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.
 
-“Pesawat, mungkin. Di ITB ada kuliahnya.”
-
-“Atau yang bisa kita pakai. Mobil.”
-
-“Kalau itu, harus ke Jerman.”
-
-“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”
-
-“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”
-
-“Jadi yang mana?”
-
-“Hm,” kata Koko, lalu kembali memandangi bulan.
+*Lalu sama dengan jalur utama, dari “Pesawat, mungkin” sampai jawabanku kepada Ci Hwa.*
 
 #### 12. Delapan Jepretan
 
@@ -623,21 +607,9 @@ Malam itu, di buku kecil di bawah meja, kutulis: *21 Juli 1969. Ci, hari ini ada
 
 * * *
 
-Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.
+Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.
 
-“Pesawat, mungkin. Di ITB ada kuliahnya.”
-
-“Atau yang bisa kita pakai. Mobil.”
-
-“Kalau itu, harus ke Jerman.”
-
-“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”
-
-“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”
-
-“Jadi yang mana?”
-
-“Hm,” kata Koko, lalu kembali memandangi bulan.
+*Lalu sama dengan jalur utama, dari “Pesawat, mungkin” sampai jawabanku kepada Ci Hwa.*
 
 #### 12. Bu Bos
 
@@ -721,21 +693,9 @@ Malam itu, di balik kartu bambu, kutulis dengan pensil: *21 Juli 1969. Ci, hari 
 
 * * *
 
-Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.
+Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.
 
-“Pesawat, mungkin. Di ITB ada kuliahnya.”
-
-“Atau yang bisa kita pakai. Mobil.”
-
-“Kalau itu, harus ke Jerman.”
-
-“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”
-
-“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”
-
-“Jadi yang mana?”
-
-“Hm,” kata Koko, lalu kembali memandangi bulan.
+*Lalu sama dengan jalur utama, dari “Pesawat, mungkin” sampai jawabanku kepada Ci Hwa.*
 
 #### 12. Manuk Dadali
 
@@ -823,21 +783,9 @@ Malamnya, di buku catatan kecil tempat aku menulis nama-nama obat dan kegunaanny
 
 * * *
 
-Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.
+Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.
 
-“Pesawat, mungkin. Di ITB ada kuliahnya.”
-
-“Atau yang bisa kita pakai. Mobil.”
-
-“Kalau itu, harus ke Jerman.”
-
-“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”
-
-“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”
-
-“Jadi yang mana?”
-
-“Hm,” kata Koko, lalu kembali memandangi bulan.
+*Lalu sama dengan jalur utama, dari “Pesawat, mungkin” sampai jawabanku kepada Ci Hwa.*
 
 #### 12. Dokter Alin
 
@@ -1045,6 +993,12 @@ Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah
 
 - Aula sekolah: *Aku mendengar pendaratan di bulan di aula sekolah, terjepit di antara Yenny dan jendela. Seorang manusia nun jauh di sana, dan kami semua menahan napas bersama-sama. Sampai sekarang aku masih memikirkannya.*
 - Di rumah: *Aku masih agak malu karena pura-pura sakit waktu pendaratan di bulan. Tapi aku mendengarnya bersama separuh tetangga di depan radio toko, dan Mama pura-pura tidak tahu. Ada rahasia yang jadi milik semua orang.*
+
+*Apa yang kukatakan kepada Ci Hwa waktu makan malam*
+
+- Ibu rumah tangga yang hebat: *Kata Ci Hwa aku tidak boleh heboh, tapi sekarang ada seseorang. Orangnya baik, tidak pernah terlambat, dan daftar-daftar Ci Hwa disimpannya di dompet seperti surat cinta. Dulu Ci Hwa pernah bilang akan bahagia jadi ibu rumah tangga. Kalau melihat cara orang itu memandangnya, kurasa memang begitu nanti.*
+- Perempuan memimpin perusahaan: *Ci Hwa sekarang kuliah di Parahyangan, kampus Cici dulu, belajar mengelola perusahaan. Baru sebulan, ia sudah menemukan tiga kesalahan di buku Papa. Padahal aku cuma pernah bilang waktu makan malam, suatu hari nanti perempuan juga akan memimpin perusahaan besar. Rasanya itu langsung ia masukkan ke daftar.*
+- Profesor: *Ci Hwa sekarang kuliah di ITB, dan sepulang kuliah ia membantu seorang peneliti perempuan di sana mengerjakan penelitian doktornya. Seluruh laboratorium berjalan menurut daftar Ci Hwa. Kurasa beberapa tahun lagi ia mulai mengerjakan gelar doktornya sendiri.*
 
 *Pilihan 5: Apa yang kulakukan dengan uang dan gagasanku*
 

@@ -1001,15 +1001,80 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "After school, in the back of Oma Lies’s sketchbook, she drew the hall: rows of girls, the radio on its trolley, Suster Fransiska with her hands pressed together. Under it she wrote: 21 Juli 1969. Cici, this is where I was when they walked on the moon.",
-       "At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space."
+       "After school, in the back of Oma Lies’s sketchbook, she drew the hall: rows of girls, the radio on its trolley, Suster Fransiska with her hands pressed together. Under it she wrote: 21 Juli 1969. Cici, this is where I was when they walked on the moon."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "“A rocket?” said Koko.",
+       "At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space.",
+       "“A rocket?” said Koko."
+      ],
+      "bg": "dusk"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "“No. A star. Our own star, so we can telephone Ci Maggie from anywhere.” Everyone laughed, and Papa said maybe, one day. Bun Bun looked very satisfied, as if it were already settled."
+      ],
+      "bg": "dusk"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Alin turned to Koko. “You could build a rocket like that,” she said.",
+       "“An aeroplane, maybe. They teach that at ITB.”",
+       "“Or something we can use. A car.”",
+       "“That’s ITB too. Mechanical engineering.”",
+       "“Or help build the country, so one day we can send someone up there too.”",
+       "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
+       "“So which one?”",
+       "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
+      ],
+      "bg": "dusk",
+      "one": 1
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“I think I’d be happy as a housewife,” said Ci Hwa.",
+       "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
+      ],
+      "bg": "dusk"
+     },
+     {
+      "kind": "list",
+      "bp": "hwa",
+      "bg": "dusk",
+      "q": "What does Alin say to Ci Hwa?",
+      "opts": [
+       {
+        "id": "wife",
+        "key": "A",
+        "label": "“You’d make an excellent housewife.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“The whole street will come to borrow your lists,” Alin added. Ci Hwa laughed, and her ears turned pink."
+       },
+       {
+        "id": "business",
+        "key": "B",
+        "label": "“One day women will run big businesses too.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“You already run this house,” Alin added. Papa coughed into his tea. Ci Hwa didn’t say yes, but she didn’t say no."
+       },
+       {
+        "id": "scholar",
+        "key": "C",
+        "label": "“You could go on studying. You could be a professor.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Professors are only people with very long lists,” Alin added. Ci Hwa put down the bowls and thought about that for a while."
+       }
       ]
      },
      {
@@ -1017,21 +1082,6 @@ window.STORY = {
       "paras": [
        "The drawing of the hall was the first page of something, though she didn’t know it yet."
       ]
-     },
-     {
-      "kind": "text",
-      "paras": [
-       "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
-       "“An aeroplane, maybe. They teach that at ITB.”",
-       "“Or something we can use. A car.”",
-       "“Then I’d have to go to Germany.”",
-       "“Or help build the country, so one day we can send someone up there too.”",
-       "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
-       "“So which one?”",
-       "“Hm,” said Koko, and went on looking at the moon."
-      ],
-      "bg": "roof",
-      "one": 1
      }
     ],
     "alt": {
@@ -1101,17 +1151,60 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”",
         "“Or something we can use. A car.”",
-        "“Then I’d have to go to Germany.”",
+        "“That’s ITB too. Mechanical engineering.”",
         "“Or help build the country, so one day we can send someone up there too.”",
-        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
         "“So which one?”",
-        "“Hm,” said Koko, and went on looking at the moon."
+        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“I think I’d be happy as a housewife,” said Ci Hwa.",
+        "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "What does Alin say to Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“You’d make an excellent housewife.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“The whole street will come to borrow your lists,” Alin added. Ci Hwa laughed, and her ears turned pink."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“One day women will run big businesses too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“You already run this house,” Alin added. Papa coughed into his tea. Ci Hwa didn’t say yes, but she didn’t say no."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“You could go on studying. You could be a professor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Professors are only people with very long lists,” Alin added. Ci Hwa put down the bowls and thought about that for a while."
+        }
+       ]
       }
      ],
      "C": [
@@ -1174,17 +1267,60 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”",
         "“Or something we can use. A car.”",
-        "“Then I’d have to go to Germany.”",
+        "“That’s ITB too. Mechanical engineering.”",
         "“Or help build the country, so one day we can send someone up there too.”",
-        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
         "“So which one?”",
-        "“Hm,” said Koko, and went on looking at the moon."
+        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“I think I’d be happy as a housewife,” said Ci Hwa.",
+        "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "What does Alin say to Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“You’d make an excellent housewife.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“The whole street will come to borrow your lists,” Alin added. Ci Hwa laughed, and her ears turned pink."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“One day women will run big businesses too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“You already run this house,” Alin added. Papa coughed into his tea. Ci Hwa didn’t say yes, but she didn’t say no."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“You could go on studying. You could be a professor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Professors are only people with very long lists,” Alin added. Ci Hwa put down the bowls and thought about that for a while."
+        }
+       ]
       }
      ],
      "D": [
@@ -1253,17 +1389,60 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”",
         "“Or something we can use. A car.”",
-        "“Then I’d have to go to Germany.”",
+        "“That’s ITB too. Mechanical engineering.”",
         "“Or help build the country, so one day we can send someone up there too.”",
-        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
         "“So which one?”",
-        "“Hm,” said Koko, and went on looking at the moon."
+        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“I think I’d be happy as a housewife,” said Ci Hwa.",
+        "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "What does Alin say to Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“You’d make an excellent housewife.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“The whole street will come to borrow your lists,” Alin added. Ci Hwa laughed, and her ears turned pink."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“One day women will run big businesses too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“You already run this house,” Alin added. Papa coughed into his tea. Ci Hwa didn’t say yes, but she didn’t say no."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“You could go on studying. You could be a professor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Professors are only people with very long lists,” Alin added. Ci Hwa put down the bowls and thought about that for a while."
+        }
+       ]
       }
      ],
      "E": [
@@ -1326,17 +1505,60 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”",
         "“Or something we can use. A car.”",
-        "“Then I’d have to go to Germany.”",
+        "“That’s ITB too. Mechanical engineering.”",
         "“Or help build the country, so one day we can send someone up there too.”",
-        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
         "“So which one?”",
-        "“Hm,” said Koko, and went on looking at the moon."
+        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“I think I’d be happy as a housewife,” said Ci Hwa.",
+        "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "What does Alin say to Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“You’d make an excellent housewife.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“The whole street will come to borrow your lists,” Alin added. Ci Hwa laughed, and her ears turned pink."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“One day women will run big businesses too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“You already run this house,” Alin added. Papa coughed into his tea. Ci Hwa didn’t say yes, but she didn’t say no."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“You could go on studying. You could be a professor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Professors are only people with very long lists,” Alin added. Ci Hwa put down the bowls and thought about that for a while."
+        }
+       ]
       }
      ]
     }
@@ -1395,7 +1617,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "That night, folding laundry together, Alin asked Ci Hwa what she wanted to be. Ci Hwa’s class had written the same essay for Suster Fransiska two years before."
+       "That night, folding laundry together, Alin asked Ci Hwa if she had meant it, about being a housewife. Ci Hwa’s class had written the same essay for Suster Fransiska two years before."
       ]
      },
      {
@@ -1488,7 +1710,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "That night, folding laundry together, Alin asked Ci Hwa what she wanted to be. Ci Hwa’s class had written the same essay for Suster Fransiska two years before."
+        "That night, folding laundry together, Alin asked Ci Hwa if she had meant it, about being a housewife. Ci Hwa’s class had written the same essay for Suster Fransiska two years before."
        ],
        "bg": "b12"
       },
@@ -1591,7 +1813,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "That night, folding laundry together, Alin asked Ci Hwa what she wanted to be. Ci Hwa’s class had written the same essay for Suster Fransiska two years before."
+        "That night, folding laundry together, Alin asked Ci Hwa if she had meant it, about being a housewife. Ci Hwa’s class had written the same essay for Suster Fransiska two years before."
        ],
        "bg": "c12"
       },
@@ -1700,7 +1922,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "That night, folding laundry together, Alin asked Ci Hwa what she wanted to be. Ci Hwa’s class had written the same essay for Suster Fransiska two years before."
+        "That night, folding laundry together, Alin asked Ci Hwa if she had meant it, about being a housewife. Ci Hwa’s class had written the same essay for Suster Fransiska two years before."
        ],
        "bg": "d12"
       },
@@ -1824,7 +2046,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "That night, folding laundry together, Alin asked Ci Hwa what she wanted to be. Ci Hwa’s class had written the same essay for Suster Fransiska two years before."
+        "That night, folding laundry together, Alin asked Ci Hwa if she had meant it, about being a housewife. Ci Hwa’s class had written the same essay for Suster Fransiska two years before."
        ],
        "bg": "e12"
       },
@@ -2994,15 +3216,80 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Sepulang sekolah, di halaman belakang buku sketsa Oma Lies, aku menggambar aula itu: barisan anak perempuan, radio di atas troli, Suster Fransiska dengan kedua tangan tertangkup. Di bawahnya kutulis: 21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan.",
-       "Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa."
+       "Sepulang sekolah, di halaman belakang buku sketsa Oma Lies, aku menggambar aula itu: barisan anak perempuan, radio di atas troli, Suster Fransiska dengan kedua tangan tertangkup. Di bawahnya kutulis: 21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "“Roket?” tanya Koko.",
+       "Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa.",
+       "“Roket?” tanya Koko."
+      ],
+      "bg": "dusk"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "“Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti. Bun Bun kelihatan puas sekali, seakan urusan itu sudah beres dan tinggal menunggu pemerintah."
+      ],
+      "bg": "dusk"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Aku menoleh ke Koko. “Koko bisa bikin roket seperti itu,” kataku.",
+       "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
+       "“Atau yang bisa kita pakai. Mobil.”",
+       "“Itu juga di ITB. Teknik mesin.”",
+       "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+       "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
+       "“Jadi yang mana?”",
+       "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
+      ],
+      "bg": "dusk",
+      "one": 1
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
+       "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+      ],
+      "bg": "dusk"
+     },
+     {
+      "kind": "list",
+      "bp": "hwa",
+      "bg": "dusk",
+      "q": "Apa kataku kepada Ci Hwa?",
+      "opts": [
+       {
+        "id": "wife",
+        "key": "A",
+        "label": "“Ci Hwa pasti jadi ibu rumah tangga yang hebat.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Nanti orang sejalan datang semua, mau pinjam daftar Ci Hwa,” tambahku. Ci Hwa tertawa, dan telinganya memerah."
+       },
+       {
+        "id": "business",
+        "key": "B",
+        "label": "“Suatu hari nanti perempuan juga akan memimpin perusahaan besar.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Rumah ini saja sudah Ci Hwa yang pimpin,” tambahku. Papa tersedak tehnya. Ci Hwa tidak bilang ya, tapi juga tidak bilang tidak."
+       },
+       {
+        "id": "scholar",
+        "key": "C",
+        "label": "“Ci Hwa bisa kuliah terus. Bisa jadi profesor.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+       }
       ]
      },
      {
@@ -3010,21 +3297,6 @@ window.STORY = {
       "paras": [
        "Gambar aula itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu. Halaman pertama memang jarang tahu dirinya halaman pertama."
       ]
-     },
-     {
-      "kind": "text",
-      "paras": [
-       "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
-       "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
-       "“Atau yang bisa kita pakai. Mobil.”",
-       "“Kalau itu, harus ke Jerman.”",
-       "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
-       "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
-       "“Jadi yang mana?”",
-       "“Hm,” kata Koko, lalu kembali memandangi bulan."
-      ],
-      "bg": "roof",
-      "one": 1
      }
     ],
     "alt": {
@@ -3099,17 +3371,60 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
         "“Atau yang bisa kita pakai. Mobil.”",
-        "“Kalau itu, harus ke Jerman.”",
-        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Itu juga di ITB. Teknik mesin.”",
+        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
         "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
+        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“Ci Hwa pasti jadi ibu rumah tangga yang hebat.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Nanti orang sejalan datang semua, mau pinjam daftar Ci Hwa,” tambahku. Ci Hwa tertawa, dan telinganya memerah."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“Suatu hari nanti perempuan juga akan memimpin perusahaan besar.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Rumah ini saja sudah Ci Hwa yang pimpin,” tambahku. Papa tersedak tehnya. Ci Hwa tidak bilang ya, tapi juga tidak bilang tidak."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“Ci Hwa bisa kuliah terus. Bisa jadi profesor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+        }
+       ]
       }
      ],
      "C": [
@@ -3177,17 +3492,60 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
         "“Atau yang bisa kita pakai. Mobil.”",
-        "“Kalau itu, harus ke Jerman.”",
-        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Itu juga di ITB. Teknik mesin.”",
+        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
         "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
+        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“Ci Hwa pasti jadi ibu rumah tangga yang hebat.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Nanti orang sejalan datang semua, mau pinjam daftar Ci Hwa,” tambahku. Ci Hwa tertawa, dan telinganya memerah."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“Suatu hari nanti perempuan juga akan memimpin perusahaan besar.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Rumah ini saja sudah Ci Hwa yang pimpin,” tambahku. Papa tersedak tehnya. Ci Hwa tidak bilang ya, tapi juga tidak bilang tidak."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“Ci Hwa bisa kuliah terus. Bisa jadi profesor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+        }
+       ]
       }
      ],
      "D": [
@@ -3261,17 +3619,60 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
         "“Atau yang bisa kita pakai. Mobil.”",
-        "“Kalau itu, harus ke Jerman.”",
-        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Itu juga di ITB. Teknik mesin.”",
+        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
         "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
+        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“Ci Hwa pasti jadi ibu rumah tangga yang hebat.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Nanti orang sejalan datang semua, mau pinjam daftar Ci Hwa,” tambahku. Ci Hwa tertawa, dan telinganya memerah."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“Suatu hari nanti perempuan juga akan memimpin perusahaan besar.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Rumah ini saja sudah Ci Hwa yang pimpin,” tambahku. Papa tersedak tehnya. Ci Hwa tidak bilang ya, tapi juga tidak bilang tidak."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“Ci Hwa bisa kuliah terus. Bisa jadi profesor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+        }
+       ]
       }
      ],
      "E": [
@@ -3339,17 +3740,60 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
         "“Atau yang bisa kita pakai. Mobil.”",
-        "“Kalau itu, harus ke Jerman.”",
-        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Itu juga di ITB. Teknik mesin.”",
+        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
         "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
+        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“Ci Hwa pasti jadi ibu rumah tangga yang hebat.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Nanti orang sejalan datang semua, mau pinjam daftar Ci Hwa,” tambahku. Ci Hwa tertawa, dan telinganya memerah."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“Suatu hari nanti perempuan juga akan memimpin perusahaan besar.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Rumah ini saja sudah Ci Hwa yang pimpin,” tambahku. Papa tersedak tehnya. Ci Hwa tidak bilang ya, tapi juga tidak bilang tidak."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“Ci Hwa bisa kuliah terus. Bisa jadi profesor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+        }
+       ]
       }
      ]
     }
@@ -3419,7 +3863,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa ingin jadi apa. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
+       "Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah ia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
       ]
      },
      {
@@ -3518,7 +3962,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa ingin jadi apa. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
+        "Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah ia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
        ],
        "bg": "b12"
       },
@@ -3627,7 +4071,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa ingin jadi apa. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
+        "Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah ia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
        ],
        "bg": "c12"
       },
@@ -3742,7 +4186,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa ingin jadi apa. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
+        "Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah ia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
        ],
        "bg": "d12"
       },
@@ -3872,7 +4316,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa ingin jadi apa. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
+        "Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah ia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
        ],
        "bg": "e12"
       },
@@ -3969,6 +4413,12 @@ window.EPILOGUE = {
     "hall": "I heard the moon landing in the school hall, squashed between Yenny and the window. A man so far away, and all of us holding our breath together. I still think about it.",
     "home": "I’m still a little ashamed that I pretended to be sick for the moon landing. Then again, I heard it with half the street around the shop radio, and Mama pretended not to know. Some secrets belong to everyone."
    },
+   "hwa": {
+    "title": "What Alin told Ci Hwa at dinner",
+    "wife": "Ci Hwa says I’m not to make a fuss, but there is a gentleman. He is kind, he is never late, and he keeps her lists in his wallet as if they were love letters. She once said she’d be happy as a housewife. When I see how he looks at her, I think she will be.",
+    "business": "Ci Hwa is at Parahyangan now, your old campus, studying business. In her first month she found three mistakes in Papa’s books. I only told her at dinner once that women would run big businesses one day. I think she wrote it on a list.",
+    "scholar": "Ci Hwa is studying at ITB now, and after class she helps one of the researchers with the work for her doctorate. The whole laboratory runs on Ci Hwa’s lists. I give it a few years before she starts on a doctorate of her own."
+   },
    "bp5": {
     "title": "What Alin did with her money and her idea",
     "sketchbook": "Every time I see the sketchbook under your arm, I’m glad I made it myself and spent the money on all of us. The best gifts take longer than shopping.",
@@ -4012,6 +4462,12 @@ window.EPILOGUE = {
     "title": "Di mana aku mendengar pendaratan di bulan",
     "hall": "Aku mendengar pendaratan di bulan di aula sekolah, terjepit di antara Yenny dan jendela. Seorang manusia nun jauh di sana, dan kami semua menahan napas bersama-sama. Sampai sekarang aku masih memikirkannya.",
     "home": "Aku masih agak malu karena pura-pura sakit waktu pendaratan di bulan. Tapi aku mendengarnya bersama separuh tetangga di depan radio toko, dan Mama pura-pura tidak tahu. Ada rahasia yang jadi milik semua orang."
+   },
+   "hwa": {
+    "title": "Apa yang kukatakan kepada Ci Hwa waktu makan malam",
+    "wife": "Kata Ci Hwa aku tidak boleh heboh, tapi sekarang ada seseorang. Orangnya baik, tidak pernah terlambat, dan daftar-daftar Ci Hwa disimpannya di dompet seperti surat cinta. Dulu Ci Hwa pernah bilang akan bahagia jadi ibu rumah tangga. Kalau melihat cara orang itu memandangnya, kurasa memang begitu nanti.",
+    "business": "Ci Hwa sekarang kuliah di Parahyangan, kampus Cici dulu, belajar mengelola perusahaan. Baru sebulan, ia sudah menemukan tiga kesalahan di buku Papa. Padahal aku cuma pernah bilang waktu makan malam, suatu hari nanti perempuan juga akan memimpin perusahaan besar. Rasanya itu langsung ia masukkan ke daftar.",
+    "scholar": "Ci Hwa sekarang kuliah di ITB, dan sepulang kuliah ia membantu seorang peneliti perempuan di sana mengerjakan penelitian doktornya. Seluruh laboratorium berjalan menurut daftar Ci Hwa. Kurasa beberapa tahun lagi ia mulai mengerjakan gelar doktornya sendiri."
    },
    "bp5": {
     "title": "Apa yang kulakukan dengan uang dan gagasanku",
@@ -4127,28 +4583,75 @@ window.BRANCHES = {
      [
       "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop. Neither of them said another word about it."
      ],
-     [
-      "At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space. “A rocket?” said Koko. “No. A star. Our own star, so we can telephone Ci Maggie from anywhere.” Everyone laughed, and Papa said maybe, one day."
-     ],
-     [
-      "Later, in the back of Oma Lies’s sketchbook, she drew the shop as it had been that morning: the radio on the counter, Bu Imas and the baby, the becak driver’s hat in his hands, Papa leaning in to listen. Under it she wrote: 21 Juli 1969. Cici, this is where I was when they walked on the moon. Everyone was there except you.",
-      "It was the first page of something, though she didn’t know it yet."
-     ],
      {
       "kind": "text",
       "paras": [
-       "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+       "At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space. “A rocket?” said Koko. “No. A star. Our own star, so we can telephone Ci Maggie from anywhere.” Everyone laughed, and Papa said maybe, one day."
+      ],
+      "bg": "dusk"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Alin turned to Koko. “You could build a rocket like that,” she said.",
        "“An aeroplane, maybe. They teach that at ITB.”",
        "“Or something we can use. A car.”",
-       "“Then I’d have to go to Germany.”",
+       "“That’s ITB too. Mechanical engineering.”",
        "“Or help build the country, so one day we can send someone up there too.”",
-       "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+       "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
        "“So which one?”",
-       "“Hm,” said Koko, and went on looking at the moon."
+       "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
       ],
-      "bg": "roof",
+      "bg": "dusk",
       "one": 1
-     }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“I think I’d be happy as a housewife,” said Ci Hwa.",
+       "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
+      ],
+      "bg": "dusk"
+     },
+     {
+      "kind": "list",
+      "bp": "hwa",
+      "bg": "dusk",
+      "q": "What does Alin say to Ci Hwa?",
+      "opts": [
+       {
+        "id": "wife",
+        "key": "A",
+        "label": "“You’d make an excellent housewife.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“The whole street will come to borrow your lists,” Alin added. Ci Hwa laughed, and her ears turned pink."
+       },
+       {
+        "id": "business",
+        "key": "B",
+        "label": "“One day women will run big businesses too.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“You already run this house,” Alin added. Papa coughed into his tea. Ci Hwa didn’t say yes, but she didn’t say no."
+       },
+       {
+        "id": "scholar",
+        "key": "C",
+        "label": "“You could go on studying. You could be a professor.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Professors are only people with very long lists,” Alin added. Ci Hwa put down the bowls and thought about that for a while."
+       }
+      ]
+     },
+     [
+      "Later, in the back of Oma Lies’s sketchbook, she drew the shop as it had been that morning: the radio on the counter, Bu Imas and the baby, the becak driver’s hat in his hands, Papa leaning in to listen. Under it she wrote: 21 Juli 1969. Cici, this is where I was when they walked on the moon. Everyone was there except you.",
+      "It was the first page of something, though she didn’t know it yet."
+     ]
     ],
     "alt": {
      "B": [
@@ -4180,17 +4683,60 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”",
         "“Or something we can use. A car.”",
-        "“Then I’d have to go to Germany.”",
+        "“That’s ITB too. Mechanical engineering.”",
         "“Or help build the country, so one day we can send someone up there too.”",
-        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
         "“So which one?”",
-        "“Hm,” said Koko, and went on looking at the moon."
+        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“I think I’d be happy as a housewife,” said Ci Hwa.",
+        "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "What does Alin say to Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“You’d make an excellent housewife.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“The whole street will come to borrow your lists,” Alin added. Ci Hwa laughed, and her ears turned pink."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“One day women will run big businesses too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“You already run this house,” Alin added. Papa coughed into his tea. Ci Hwa didn’t say yes, but she didn’t say no."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“You could go on studying. You could be a professor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Professors are only people with very long lists,” Alin added. Ci Hwa put down the bowls and thought about that for a while."
+        }
+       ]
       }
      ],
      "C": [
@@ -4219,17 +4765,60 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”",
         "“Or something we can use. A car.”",
-        "“Then I’d have to go to Germany.”",
+        "“That’s ITB too. Mechanical engineering.”",
         "“Or help build the country, so one day we can send someone up there too.”",
-        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
         "“So which one?”",
-        "“Hm,” said Koko, and went on looking at the moon."
+        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“I think I’d be happy as a housewife,” said Ci Hwa.",
+        "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "What does Alin say to Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“You’d make an excellent housewife.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“The whole street will come to borrow your lists,” Alin added. Ci Hwa laughed, and her ears turned pink."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“One day women will run big businesses too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“You already run this house,” Alin added. Papa coughed into his tea. Ci Hwa didn’t say yes, but she didn’t say no."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“You could go on studying. You could be a professor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Professors are only people with very long lists,” Alin added. Ci Hwa put down the bowls and thought about that for a while."
+        }
+       ]
       }
      ],
      "D": [
@@ -4260,17 +4849,60 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”",
         "“Or something we can use. A car.”",
-        "“Then I’d have to go to Germany.”",
+        "“That’s ITB too. Mechanical engineering.”",
         "“Or help build the country, so one day we can send someone up there too.”",
-        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
         "“So which one?”",
-        "“Hm,” said Koko, and went on looking at the moon."
+        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“I think I’d be happy as a housewife,” said Ci Hwa.",
+        "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "What does Alin say to Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“You’d make an excellent housewife.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“The whole street will come to borrow your lists,” Alin added. Ci Hwa laughed, and her ears turned pink."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“One day women will run big businesses too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“You already run this house,” Alin added. Papa coughed into his tea. Ci Hwa didn’t say yes, but she didn’t say no."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“You could go on studying. You could be a professor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Professors are only people with very long lists,” Alin added. Ci Hwa put down the bowls and thought about that for a while."
+        }
+       ]
       }
      ],
      "E": [
@@ -4299,17 +4931,60 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "Before bed, Alin found Koko up on the roof, looking at the half moon. “You could build a rocket like that,” she said.",
+        "At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.",
         "“An aeroplane, maybe. They teach that at ITB.”",
         "“Or something we can use. A car.”",
-        "“Then I’d have to go to Germany.”",
+        "“That’s ITB too. Mechanical engineering.”",
         "“Or help build the country, so one day we can send someone up there too.”",
-        "“Then we’d need roads and bridges first. They teach that at Ci Maggie’s campus.”",
+        "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.”",
         "“So which one?”",
-        "“Hm,” said Koko, and went on looking at the moon."
+        "“Hm,” said Koko, and took more rice. “And after that, maybe Germany.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“I think I’d be happy as a housewife,” said Ci Hwa.",
+        "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "What does Alin say to Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“You’d make an excellent housewife.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“The whole street will come to borrow your lists,” Alin added. Ci Hwa laughed, and her ears turned pink."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“One day women will run big businesses too.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“You already run this house,” Alin added. Papa coughed into his tea. Ci Hwa didn’t say yes, but she didn’t say no."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“You could go on studying. You could be a professor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Professors are only people with very long lists,” Alin added. Ci Hwa put down the bowls and thought about that for a while."
+        }
+       ]
       }
      ]
     },
@@ -4431,28 +5106,75 @@ window.BRANCHES = {
      [
       "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir. Tidak ada di antara kami yang membahasnya lagi."
      ],
-     [
-      "Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa. “Roket?” tanya Koko. “Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti."
-     ],
-     [
-      "Malamnya, di halaman belakang buku sketsa Oma Lies, aku menggambar toko kami pagi itu: radio di atas meja, Bu Imas dan bayinya, caping tukang becak di tangannya, Papa yang mencondongkan badan untuk mendengar. Di bawahnya kutulis: 21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan. Semua orang ada, kecuali Cici.",
-      "Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu."
-     ],
      {
       "kind": "text",
       "paras": [
-       "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+       "Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa. “Roket?” tanya Koko. “Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti."
+      ],
+      "bg": "dusk"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Aku menoleh ke Koko. “Koko bisa bikin roket seperti itu,” kataku.",
        "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
        "“Atau yang bisa kita pakai. Mobil.”",
-       "“Kalau itu, harus ke Jerman.”",
-       "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
-       "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+       "“Itu juga di ITB. Teknik mesin.”",
+       "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+       "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
        "“Jadi yang mana?”",
-       "“Hm,” kata Koko, lalu kembali memandangi bulan."
+       "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
       ],
-      "bg": "roof",
+      "bg": "dusk",
       "one": 1
-     }
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
+       "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+      ],
+      "bg": "dusk"
+     },
+     {
+      "kind": "list",
+      "bp": "hwa",
+      "bg": "dusk",
+      "q": "Apa kataku kepada Ci Hwa?",
+      "opts": [
+       {
+        "id": "wife",
+        "key": "A",
+        "label": "“Ci Hwa pasti jadi ibu rumah tangga yang hebat.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Nanti orang sejalan datang semua, mau pinjam daftar Ci Hwa,” tambahku. Ci Hwa tertawa, dan telinganya memerah."
+       },
+       {
+        "id": "business",
+        "key": "B",
+        "label": "“Suatu hari nanti perempuan juga akan memimpin perusahaan besar.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Rumah ini saja sudah Ci Hwa yang pimpin,” tambahku. Papa tersedak tehnya. Ci Hwa tidak bilang ya, tapi juga tidak bilang tidak."
+       },
+       {
+        "id": "scholar",
+        "key": "C",
+        "label": "“Ci Hwa bisa kuliah terus. Bisa jadi profesor.”",
+        "hint": "",
+        "main": false,
+        "written": true,
+        "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+       }
+      ]
+     },
+     [
+      "Malamnya, di halaman belakang buku sketsa Oma Lies, aku menggambar toko kami pagi itu: radio di atas meja, Bu Imas dan bayinya, caping tukang becak di tangannya, Papa yang mencondongkan badan untuk mendengar. Di bawahnya kutulis: 21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan. Semua orang ada, kecuali Cici.",
+      "Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu."
+     ]
     ],
     "alt": {
      "B": [
@@ -4484,17 +5206,60 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
         "“Atau yang bisa kita pakai. Mobil.”",
-        "“Kalau itu, harus ke Jerman.”",
-        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Itu juga di ITB. Teknik mesin.”",
+        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
         "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
+        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“Ci Hwa pasti jadi ibu rumah tangga yang hebat.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Nanti orang sejalan datang semua, mau pinjam daftar Ci Hwa,” tambahku. Ci Hwa tertawa, dan telinganya memerah."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“Suatu hari nanti perempuan juga akan memimpin perusahaan besar.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Rumah ini saja sudah Ci Hwa yang pimpin,” tambahku. Papa tersedak tehnya. Ci Hwa tidak bilang ya, tapi juga tidak bilang tidak."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“Ci Hwa bisa kuliah terus. Bisa jadi profesor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+        }
+       ]
       }
      ],
      "C": [
@@ -4523,17 +5288,60 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
         "“Atau yang bisa kita pakai. Mobil.”",
-        "“Kalau itu, harus ke Jerman.”",
-        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Itu juga di ITB. Teknik mesin.”",
+        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
         "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
+        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“Ci Hwa pasti jadi ibu rumah tangga yang hebat.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Nanti orang sejalan datang semua, mau pinjam daftar Ci Hwa,” tambahku. Ci Hwa tertawa, dan telinganya memerah."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“Suatu hari nanti perempuan juga akan memimpin perusahaan besar.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Rumah ini saja sudah Ci Hwa yang pimpin,” tambahku. Papa tersedak tehnya. Ci Hwa tidak bilang ya, tapi juga tidak bilang tidak."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“Ci Hwa bisa kuliah terus. Bisa jadi profesor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+        }
+       ]
       }
      ],
      "D": [
@@ -4564,17 +5372,60 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
         "“Atau yang bisa kita pakai. Mobil.”",
-        "“Kalau itu, harus ke Jerman.”",
-        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Itu juga di ITB. Teknik mesin.”",
+        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
         "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
+        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“Ci Hwa pasti jadi ibu rumah tangga yang hebat.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Nanti orang sejalan datang semua, mau pinjam daftar Ci Hwa,” tambahku. Ci Hwa tertawa, dan telinganya memerah."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“Suatu hari nanti perempuan juga akan memimpin perusahaan besar.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Rumah ini saja sudah Ci Hwa yang pimpin,” tambahku. Papa tersedak tehnya. Ci Hwa tidak bilang ya, tapi juga tidak bilang tidak."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“Ci Hwa bisa kuliah terus. Bisa jadi profesor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+        }
+       ]
       }
      ],
      "E": [
@@ -4603,17 +5454,60 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "Sebelum tidur, kutemukan Koko di atap, sedang memandangi bulan separuh. “Koko bisa bikin roket seperti itu,” kataku.",
+        "Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.",
         "“Pesawat, mungkin. Di ITB ada kuliahnya.”",
         "“Atau yang bisa kita pakai. Mobil.”",
-        "“Kalau itu, harus ke Jerman.”",
-        "“Atau ikut membangun negeri kita, supaya suatu hari kita juga bisa mengirim orang ke sana.”",
-        "“Berarti jalan dan jembatan dulu. Itu ada di kampusnya Ci Maggie.”",
+        "“Itu juga di ITB. Teknik mesin.”",
+        "“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”",
+        "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”",
         "“Jadi yang mana?”",
-        "“Hm,” kata Koko, lalu kembali memandangi bulan."
+        "“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”"
        ],
-       "bg": "roof",
+       "bg": "dusk",
        "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
+        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+       ],
+       "bg": "dusk"
+      },
+      {
+       "kind": "list",
+       "bp": "hwa",
+       "bg": "dusk",
+       "q": "Apa kataku kepada Ci Hwa?",
+       "opts": [
+        {
+         "id": "wife",
+         "key": "A",
+         "label": "“Ci Hwa pasti jadi ibu rumah tangga yang hebat.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Nanti orang sejalan datang semua, mau pinjam daftar Ci Hwa,” tambahku. Ci Hwa tertawa, dan telinganya memerah."
+        },
+        {
+         "id": "business",
+         "key": "B",
+         "label": "“Suatu hari nanti perempuan juga akan memimpin perusahaan besar.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Rumah ini saja sudah Ci Hwa yang pimpin,” tambahku. Papa tersedak tehnya. Ci Hwa tidak bilang ya, tapi juga tidak bilang tidak."
+        },
+        {
+         "id": "scholar",
+         "key": "C",
+         "label": "“Ci Hwa bisa kuliah terus. Bisa jadi profesor.”",
+         "hint": "",
+         "main": false,
+         "written": true,
+         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+        }
+       ]
       }
      ]
     },

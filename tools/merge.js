@@ -8,10 +8,11 @@ for(const L of ['en','id']){const sc=w.STORY[L].scenes;
   for(const k of Object.keys(o)) if(!(k in ns)) ns[k]=o[k];
   sc[5+i]=ns;});
  w.BRANCHES[L].bp4=N.branches[L].bp4;}
+w.EPILOGUE=N.epilogue;
 let out=src.slice(0,src.indexOf('window.STORY'));
 out=out.replace('(B, D and E are written so far)','(all five are written)');
 const body=src.slice(src.indexOf('window.STORY'));
 // rebuild each window.X in original order
 const names=[...body.matchAll(/^window\.(\w+) = /gm)].map(m=>m[1]);
-out+=names.map(n=>`window.${n} = ${JSON.stringify(w[n],null,1)};`).join('\n')+'\n';
+out+=names.map(n=>(n==='BRANCHES'?'// Off-path picks: pages that replace the rest of their scene, and a line they change later ("swap"). A branch\'s "alt" is its version for a storyline.\n':'')+`window.${n} = ${JSON.stringify(w[n],null,1)};`).join('\n')+'\n';
 fs.writeFileSync(f,out);console.log(names);
