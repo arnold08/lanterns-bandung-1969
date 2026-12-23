@@ -266,6 +266,16 @@ function swap(t){const B=BRANCHES[S.lang];for(const bp in B){const b=B[bp][(S.pi
 const ESSAY={name:'Theresia Yuliana',title:'Cita-citaku',read:'Saya ingin menjadi apoteker. Saya ingin orang hidup sehat dan cepat sembuh dari sakit.',
   rest:'Di apotek saya belajar melipat bungkus obat, ujung bertemu ujung, supaya tidak ada sebutir pun yang tumpah. Saya belajar mencuci tangan sebelum mulai, dan bertanya kalau belum yakin. Saya ingin menghibur orang-orang sakit supaya mereka tidak cemas.',
   red:['Zeer goed.','Kalau begitu, mulailah.']};
+// The sheet covers the lower two thirds of the screen, with the classroom above it. On a short screen it sits higher, so the text card never covers
+// the lines meant to be read, and the picture moves up with it so Alin's face stays in view. Both essay pages keep the first one's position.
+let essayAt={};
+function placeEssay(n){const sh=app.querySelector('.essay'),card=app.querySelector('.card'),im=[...app.querySelectorAll('img.bg')].pop();if(!sh||!card)return;
+  const H=app.clientHeight,W=app.clientWidth,key=[W,H,S.lang,S.big].join(),hi=sh.querySelector('.hi'),need=hi.offsetTop+hi.offsetHeight+W*.035;
+  let top=Math.max(66,Math.min(H/3,card.offsetTop-need));if(n>1&&essayAt.key===key)top=Math.min(top,essayAt.top);else essayAt={key,top};
+  sh.style.top=top+'px';const chin=1.22*FACE*Math.max(H,W/.4603);im.style.transition='none';im.style.transformOrigin='65% 100%';im.style.transform=`scale(${1.22*Math.max(1,(H-top)/chin)})`}
+const FACE=.515; // how far Alin's chin is from the bottom of the classroom picture, as a share of its height
+const essayFont=document.fonts&&document.fonts.load?document.fonts.load("20px 'Cedarville Cursive'").catch(()=>{}):null;
+addEventListener('resize',()=>{const pg=S&&S.view==='play'&&!S.echo&&P(S.s)[S.p];if(pg&&pg.essay)placeEssay(pg.essay)});
 function essaySheet(n){const E=ESSAY;return `<div class="essay" lang="id"><p class="nm">${esc(E.name)}</p><p class="tt">${esc(E.title)}</p><p><span class="hi">${esc(E.read)}</span></p><p class="rest" aria-hidden="true">${esc(E.rest)}</p>${n>1?`<div class="red">${E.red.map((t,i)=>`<p${i?'':' lang="nl"'}>${esc(t)}</p>`).join('')}</div>`:''}</div>`}
 // A scene as played: a storyline can give it its own name ("altInfo").
 function SC(s){const sc=D().scenes[s],st=(S.pid||{}).bp3;return sc.altInfo&&sc.altInfo[st]?Object.assign({},sc,sc.altInfo[st]):sc}
@@ -308,7 +318,7 @@ function render(){
   else if(pg.kind==='fold')h+=top()+cast('Pak Hendra')+foldCard(sc);
   else if(pg.kind==='ang')h+=top()+angCard(sc);
   h+=`<button class="chip" id="peekShow">${esc(U().showText)}</button>`;
-  app.classList.remove('peek');app.innerHTML=h;
+  app.classList.remove('peek');app.innerHTML=h;if(!S.echo&&pg.essay){placeEssay(pg.essay);if(essayFont)essayFont.then(()=>{if(S.view==='play'&&!S.echo&&P(S.s)[S.p]===pg){essayAt=pg.essay>1?essayAt:{};placeEssay(pg.essay)}})}
   // Everyone who has appeared goes on the notebook's Family page; their card opens from their head.
   // The first page with a marked word is where Alin introduces her notebook, once per game.
   if(!S.nbIntro&&app.querySelector('.note')){S.nbIntro=1;save();if(!S.notes.length)notebookIntro()}
