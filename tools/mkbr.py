@@ -14,8 +14,8 @@ T={'en':dict(h='## Act One branches',intro='The off-path choices in Act One. Eac
    bp1='After *2. The way to school*',bp2='After *4. The announcement*',rej='Rejoins at',sw='In scene 5, Cici’s first whisper becomes:',
    names={'becak':'A becak','walk':'Walk with Yenny','o1':'Asking too loudly','o2':'The roof'},sc={'Scene 3':'3. Santa Angela','Scene 5':'5. Lights out'}),
    'id':dict(h='## Cabang Bab I',intro='Pilihan di luar jalur utama di Bab I. Masing-masing menggantikan sisa adegannya, lalu cerita kembali ke jalur utama.',
-   bp1='Sesudah *2. Sekolah*',bp2='Sesudah *4. Meja Makan*',rej='Kembali ke',sw='Di adegan 5, bisikan pertama Cici menjadi:',
-   names={'becak':'Becak','walk':'Jalan kaki bersama Yenny','o1':'Bertanya terlalu keras','o2':'Atap'},sc={'Adegan 3':'3. Santa Angela','Adegan 5':'5. Lampu Padam'})}
+   bp1='Sesudah *2. Sekolah*',bp2='Sesudah *4. Makan Malam*',rej='Kembali ke',sw='Di adegan 5, bisikan pertama Cici menjadi:',
+   names={'becak':'Becak','walk':'Jalan kaki bersama Yenny','o1':'Bertanya terlalu keras','o2':'Atap'},sc={'Adegan 3':'3. Santa Angela','Adegan 5':'5. Jam Tidur'})}
 for L in ['en','id']:
     t=T[L]; out=[t['h'],'',t['intro'],'']
     for bp in ['bp1','bp2']:

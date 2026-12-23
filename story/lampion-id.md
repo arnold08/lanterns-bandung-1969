@@ -156,7 +156,7 @@ Memang pelan. Tapi di persimpangan berikutnya ia membelok dari Jalan Ahmad Yani 
 
 * * *
 
-“Tapi lewat sini mah tidak ketemu Gedung Merdeka, Neng,” tambahnya. Kalau naik bemo, aku selalu menoleh ke gedung itu. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku bahkan belum lahir.
+“Tapi lewat sini mah tidak ketemu Gedung Merdeka, Neng,” tambahnya. Kalau naik bemo, aku selalu menoleh ke gedung itu. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku baru lahir.
 
 * * *
 
@@ -184,7 +184,7 @@ Kami berjalan ke barat menyusuri Jalan Ahmad Yani sambil mengayun-ayunkan tas, m
 
 * * *
 
-Aku selalu berhenti untuk melihat Gedung Merdeka. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku bahkan belum lahir.
+Aku selalu berhenti untuk melihat Gedung Merdeka. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku baru lahir.
 
 “Ayo,” kata Yenny sambil menarik lengan bajuku.
 
@@ -206,9 +206,9 @@ Kami terlambat. Suster Fransiska memandangi kami berdua dari balik kacamatanya w
 
 Kembali ke *3. Santa Angela*.
 
-### Sesudah *4. Meja Makan*: Bertanya terlalu keras
+### Sesudah *4. Makan Malam*: Bertanya terlalu keras
 
-*Bertanya, mungkin terlalu keras, “Terus siapa yang bantu Mama mengurus rumah?”*
+*Bertanya keras-keras, “Terus siapa yang bantu Mama mengurus rumah?”*
 
 Kata-kata itu keluar sebelum sempat kutahan, dan seluruh meja menoleh kepadaku.
 
@@ -226,9 +226,9 @@ Tidak lama kemudian Koko masuk, mengambil lap dari gantungan, dan mulai mengerin
 
 Ia tidak berkata apa-apa lagi, tapi ia menemaniku sampai mangkuk terakhir kering.
 
-Kembali ke *5. Lampu Padam*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-Lin,” bisik Cici. “Kamu keras sekali tadi.”
+Kembali ke *5. Jam Tidur*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-Lin,” bisik Cici. “Kamu keras sekali tadi.”
 
-### Sesudah *4. Meja Makan*: Atap
+### Sesudah *4. Makan Malam*: Atap
 
 *Meninggalkan meja dan naik ke atap*
 
@@ -246,7 +246,7 @@ Tidak lama kemudian tangga berderit. Cici naik membawa dua piring nasi dan tempe
 
 Jadi aku diam saja. Kami makan dalam gelap, berdampingan, sementara lampu-lampu Kiaracondong menyala satu per satu.
 
-Kembali ke *5. Lampu Padam*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-Lin,” bisik Cici. “Makasih, ya, sudah makan sama aku di atap tadi.”
+Kembali ke *5. Jam Tidur*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-Lin,” bisik Cici. “Makasih, ya, sudah makan sama aku di atap tadi.”
 
 ## Hadiah
 

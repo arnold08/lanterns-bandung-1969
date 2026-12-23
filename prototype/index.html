@@ -170,7 +170,7 @@ h2{font-size:20px;line-height:1.25;margin:0}
 <script>
 {
 // Who appears on a page, found by any of the names people call them.
-const CAST={cici:/\bCici\b|Maggie/,hwa:/Ah Hwa|Ci Hwa/,koko:/\bKoko\b|Ko Awan/,bun:/Bun Bun/,mama:/\bMama\b/,papa:/\bPapa\b/,yenny:/Yenny/,imas:/Bu Imas/,fransiska:/Fransiska/,hendra:/Pak Hendra/,ujang:/Mang Ujang/,lies:/Oma Lies/,harun:/Pak Harun/,wati:/Bu Wati/};
+const CAST={cici:/\bCici\b|Maggie/,hwa:/Ah Hwa|Ci Hwa/,koko:/\bKoko\b|Ko Awan/,bun:/Bun Bun/,mama:/\bMama\b/,papa:/\bPapa\b/,yenny:/Yenny/,imas:/[Bb]u Imas/,fransiska:/Fransiska/,hendra:/Pak Hendra/,ujang:/Mang Ujang/,lies:/Oma Lies/,harun:/Pak Harun/,wati:/Bu Wati/};
 const ORDER=['alin','cici','hwa','koko','bun','mama','papa','imas','yenny','fransiska'];
 // People who appear in only one storyline join the notebook list once the reader has met them.
 const EXTRA=['ujang','lies','hendra','harun','wati'],PEOPLE_LIST=()=>ORDER.concat(EXTRA.filter(k=>S.seen.includes(k)));

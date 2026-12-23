@@ -31,14 +31,14 @@ window.LANTERNS = {
      "kind": "text",
      "paras": [
       "Kalau ada yang bertanya aroma masa kecilku, jawabannya bukan masakan Mama. Aroma masa kecilku adalah karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang.",
-      "Pagi itu aku berdiri di balik meja dengan blus seragam tertutup celemek, menimbang kacang hijau untuk Bu Imas, tetangga dua pintu dari kami. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang."
+      "Pagi itu aku berdiri di belakang meja, sudah lengkap dengan blus seragam sekolah, tertutup celemek supaya tidak kotor. Ibu Imas, langganan setia kami, mau beli kacang hijau untuk masak. Dia tinggal hanya dua rumah dari kami. Aku timbang kacang hijau pesanannya. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang."
      ]
     },
     {
      "kind": "text",
      "paras": [
       "“Pas,” kataku.",
-      "“Euleuh, Neng Alin,” kata Bu Imas, mengintip jarum itu seakan tidak percaya. “Tanganmu sudah secekatan Neng Maggie.”",
+      "“Euleuh, Neng Alin,” kata Bu Imas, mengintip jarum itu seakan tidak percaya. “Tangan kamu sudah cekatan kaya Neng Maggie.”",
       "Aku tertegun. Disamakan dengan Cici adalah pujian tertinggi.",
       "“Terima kasih,” jawabku singkat."
      ]
@@ -52,20 +52,20 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang ujung kirinya, menutup aksara Tionghoa yang dulu ada di situ, sehingga yang tersisa hanya TOKO HALIM dengan huruf yang dicat rapi. Tapi cat itu tidak pernah benar-benar menang. Kalau kamu berdiri di tempat yang tepat dan matahari datang dari sudut tertentu, huruf-huruf lama itu masih samar terlihat, seperti bekas telapak tangan di kaca jendela. Aku suka mencarinya."
+      "Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang ujung kirinya, menutup aksara Tionghoa yang dulu ada di situ, sehingga yang tersisa hanya TOKO HALIM dengan huruf yang dicat rapi. Tapi cat itu tidak pernah benar-benar menang. Kalau kamu berdiri di tempat yang tepat dan matahari datang dari sudut tertentu, huruf-huruf lama itu masih samar terlihat, seperti bekas telapak tangan di kaca jendela. Aku suka mencarinya, penasaran seperti apa tampaknya toko kita dengan papan nama Tionghoanya."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Di rumah tidak ada yang membicarakannya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” kata Mama.",
-      "Ada hal-hal yang di rumah yang tidak kami bicarakan. Bukan karena tidak penting, tapi karena terlalu penting."
+      "Di rumah tidak ada yang menyinggungnya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” kata Mama.",
+      "Ada hal-hal yang tidak kami diskusikan di rumah. Bukan karena tidak penting, tapi karena terlalu penting."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Di pojok ruangan, Mama menyusurkan jarinya di sepanjang buku bon, buku hutang para tetangga yang ditulis dengan pensil, supaya bisa dihapus kalau sudah lunas. “Bu Imas, empat puluh rupiah yang minggu kemarin,” katanya lembut. Bu Imas tertawa dan berjanji hari Jumat. Selalu hari Jumat. Kurasa di seluruh Kiaracondong tidak ada hari yang menyeret janji sebanyak hari Jumat."
+      "Di pojok ruangan, Mama menyusurkan jarinya di sepanjang buku bon, buku hutang para tetangga yang ditulis dengan pensil, supaya bisa dihapus kalau sudah lunas. “Bu Imas, empat puluh rupiah yang minggu kemarin,” katanya lembut. Bu Imas tertawa dan berjanji hari Jumat. Selalu hari Jumat. Kurasa di seluruh Kiaracondong tidak ada hari yang menanggung janji sebanyak hari Jumat."
      ]
     },
     {
@@ -84,21 +84,21 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Koko duduk di ujung meja, makan nasi dengan satu tangan sementara tangan yang lain membolak-balik gembok rusak. Ia mengerutkan dahi ke arah gembok itu seolah-olah gembok itu baru saja menanyakan sesuatu yang kurang sopan. Bun Bun memasang kacamata baca Papa di ujung hidungnya, mengangkat koran terbalik, dan berkata “Hm. Hm. Harga-harga,” dengan suara Papa yang paling berat. Bahkan Koko pun mendengus ke dalam nasinya."
+      "Koko duduk di ujung meja, makan nasi dengan satu tangan sementara tangan satunya membolak-balik sebuah gembok rusak. Ia mengerutkan dahi ke arah gembok itu seolah-olah gembok itu baru bilang sesuatu yang kurang sopan. Bun Bun memasang kacamata baca Papa di ujung hidungnya, mengangkat koran terbalik, dan berkata “Hm. Hm. Harga-harga,” dengan suara Papa yang paling berat. Bahkan Koko pun mendengus ke dalam nasinya."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok, seperti suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura tersedak, lengkap dengan kaki menendang-nendang. Koko menelan bagiannya tanpa mengangkat mata dari gembok. “Cuci tangan,” tambahku. “Koko, gembok itu sudah diutak-atik dari subuh.”",
-      "Minyak ikan itu rasanya unik, dan sepertinya tidak semua anak di Bandung suka. Tapi aku suka memegang sendoknya. Menolong orang-orang untuk hidup sehat rasanya menenangkan, seperti panggilan hidup."
+      "Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok, seperti seorang suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura tersedak, lengkap dengan kaki menendang-nendang. Koko menelan bagiannya tanpa mengangkat mata dari gembok. “Cuci tangan,” tambahku. “Koko, gembok itu sudah diutak-atik dari subuh.”",
+      "Minyak ikan itu rasanya unik, dan sepertinya tidak semua anak di Bandung suka. Tapi aku suka memegang sendoknya dan menyuapi kakak-adikku. Menolong orang-orang untuk hidup sehat rasanya menenangkan, seperti sebuah panggilan hidup."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Lalu Cici berseru dari bawah tangga, “Ayo, semua. Telat,” dan semua orang bergerak sekaligus. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah semestinya sedari dulu.",
-      "Sebelum sarapan, Cici sudah naik ke atap datar di atas toko untuk menyiram bunga-bunganya: melati, dua pohon mawar, sederet krisan di kaleng-kaleng biskuit bekas, dan sebatang anggrek pemberian Mama bertahun-tahun lalu. Mama sudah menanam bunga di belakang toko sejak sebelum kami lahir, dan Cici mewarisi bakat berkebun-nya. Apa saja yang ia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin dia. Diam-diam pula aku ragu."
+      "Lalu Cici berseru dari bawah tangga, “Ayo, semua. Telat,” dan semua serentak bergerak. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah tertanam sedari dulu.",
+      "Sebelum sarapan, Cici sudah naik ke atap atas toko untuk menyiram bunga-bunganya: ada melati, dua pohon mawar, sederet krisan di kaleng-kaleng biskuit bekas, dan sebatang anggrek pemberian Mama bertahun-tahun lalu. Mama sudah menanam bunga di belakang toko sejak sebelum kami lahir, dan Cici mewarisi bakat berkebunnya. Apa saja yang dia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin tangan dia. Diam-diam pula aku pikir, sepertinya tidak."
      ]
     }
    ],
@@ -112,9 +112,9 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Di tikungan, Bun Bun berjongkok di pinggir selokan, memperhatikan barisan semut. Celana seragamnya sudah berdebu padahal sekolah belum mulai.",
-      "“Tolong antar dia sampai ujung jalan,” seru Mama dari pintu. “Baru kamu berangkat.”",
-      "Kuantar ia sampai gerbang sekolahnya, lalu bergegas kembali ke jalan besar, tas memukul-mukul pinggulku. Ada tiga cara untuk sampai ke sekolah, dan uang di sakuku hanya cukup untuk sekali naik."
+      "Di tikungan dekat rumah kita, Bun Bun sedang jongkok di pinggir selokan, ada barisan semut yang menarik perhatiannya. Celana seragamnya sudah berdebu, padahal sekolah belum mulai.",
+      "“Tolong antar dedemu sampai ujung jalan ya,” seru Mama dari pintu. “Baru kamu berangkat.”",
+      "Kuantar ia sampai gerbang sekolahnya, lalu bergegas kembali ke jalan besar, tas memukul-mukul pinggulku. Ada tiga cara aku bisa pergi ke sekolah, dan uang di sakuku hanya cukup untuk satu."
      ]
     },
     {
@@ -157,7 +157,7 @@ window.LANTERNS = {
          "Memang pelan. Tapi di persimpangan berikutnya ia membelok dari Jalan Ahmad Yani ke Jalan Gudang Utara, lewat jalan yang tidak biasa dilalui bemo, lalu menyusuri Jalan Jawa, dan tiba-tiba keramaian lenyap. “Bemo mah harus muter jauh,” katanya, bangga. “Becak bisa lewat mana saja.”"
         ],
         [
-         "“Tapi lewat sini mah tidak ketemu Gedung Merdeka, Neng,” tambahnya. Kalau naik bemo, aku selalu menoleh ke gedung itu. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku bahkan belum lahir."
+         "“Tapi lewat sini mah tidak ketemu Gedung Merdeka, Neng,” tambahnya. Kalau naik bemo, aku selalu menoleh ke gedung itu. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku baru lahir."
         ],
         [
          "Di sepanjang Jalan Jawa berdiri rumah-rumah Belanda tua: tembok putih, beranda yang dalam, atap genteng merah, jendela-jendela tinggi dengan daun jendela setengah tertutup. Ada yang papan nama di pagarnya sudah berganti. Ada yang seperti tidak berpenghuni sama sekali.",
@@ -189,7 +189,7 @@ window.LANTERNS = {
          "Kami berjalan ke barat menyusuri Jalan Ahmad Yani sambil mengayun-ayunkan tas, melewati warung nasi dan tukang jahit yang baru membuka pintu tokonya. Seperti biasa, Yenny bicara sepanjang jalan."
         ],
         [
-         "Aku selalu berhenti untuk melihat Gedung Merdeka. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku bahkan belum lahir.",
+         "Aku selalu berhenti untuk melihat Gedung Merdeka. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku baru lahir.",
          "“Ayo,” kata Yenny sambil menarik lengan bajuku."
         ],
         [
@@ -209,19 +209,31 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Bemo datang terbatuk-batuk dengan moncongnya yang pendek dan asap birunya. Sudah penuh, tapi sopirnya tetap melambai menyuruhku naik. Di Bandung, bemo tidak pernah benar-benar penuh. Selalu ada tempat untuk satu orang lagi, asal orang itu mau melipat dirinya seperti kertas lipat. Aku melipat diri di bangku, di antara seorang ibu dengan keranjang ikan asin dan seorang anak laki-laki yang asyik membaca komik silat."
+      "Bemoku dengan moncongnya yang pendek dan asap knalpotnya seakan terbatuk-batuk. Dari jauh sudah kelihatan bemo itu penuh, tapi pak sopirnya tetap melambai menyuruhku naik. Di Bandung, bemo itu seakan melawan hukum fisika, dia tidak pernah benar-benar penuh. Selalu ada tempat untuk satu orang lagi, asal orang itu mau melipat dirinya seperti main akrobat."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Bemo berderak ke barat menyusuri Jalan Ahmad Yani, yang di ujungnya berganti nama menjadi Jalan Asia Afrika. Kami melewati Hotel Savoy Homann, putih dan melengkung seperti haluan kapal yang sedang berlayar entah ke mana. Lalu Gedung Merdeka."
+      "Aku lihat sejengkal ruang di bangku bemo, di antara seorang ibu dengan keranjang ikan asin dan seorang anak laki-laki yang asyik membaca komik silat. Aku permisi, dan entah bagaimana, aku duduk."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Aku selalu menoleh ke Gedung Merdeka. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di dalamnya. Kata Papa, seluruh kota digosok dan dicat untuk menyambut mereka. Papa berdiri di tepi Jalan Asia Afrika dengan Cici di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Cici waktu itu delapan tahun. Aku bahkan belum lahir.",
+      "Bemoku berangkat berderak ke barat menyusuri Jalan Ahmad Yani, dan terus ke Jalan Asia Afrika. Kami melewati Hotel Savoy Homann, putih dan melengkung seperti haluan kapal yang sedang berlayar entah ke mana. Lalu Gedung Merdeka."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Aku selalu menoleh ke Gedung Merdeka. Tahun 1955, ada dua peristiwa bersejarah: pertama, aku lahir, dan kedua, Konferensi Asia-Afrika diadakan di Bandung, kota kelahiranku. Pemimpin dua puluh sembilan negara dari Asia dan Afrika datang ke Bandung dan bertemu di dalam gedung ini."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
+      "Kata Papa, seluruh kota dibersihkan dan dicat untuk menyambut mereka. Papa berdiri di tepi Jalan Asia Afrika dengan Cici di pundaknya, melambai-lambaikan bendera kertas ketika para delegasi lewat. Cici waktu itu sudah umur delapan tahun. Aku baru lahir.",
       "Kadang-kadang rasanya Cici sudah lebih dulu berada di mana-mana, mengalami segala sesuatu. Aku selalu datang sesudahnya, seperti tamu yang datang ke pesta waktu setengah makanannya sudah habis."
      ]
     }
@@ -236,34 +248,35 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Santa Angela berdiri di Jalan Merdeka dengan lorong-lorongnya yang panjang dan putih, dan jendela-jendela berdaun hijau. Katedral Santo Petrus hanya beberapa langkah dari situ, dan loncengnya menandai jam demi jam. Walaupun kita jarang melihat gereja itu dari sekolah, kita selalu mendengarnya. Para suster Ursulin melintas di lorong dengan jubah mereka, cepat dan tanpa suara, seperti burung yang melesat ke mana mereka harus terbang."
+      "Sekolah Santa Angela berdiri di Jalan Merdeka dengan lorong-lorongnya yang panjang dan putih, dan jendela-jendela berdaun hijau. Katedral Santo Petrus hanya beberapa langkah dari situ, dan loncengnya berbunyi setiap jam. Walaupun kita jarang melihat gereja itu dari sekolah, kita selalu mendengarnya. Para suster Ursulin melintas di lorong dengan jubah mereka, gesit dan tanpa suara, seperti burung yang melesat ke mana mereka harus terbang."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Suster Fransiska datang dari Negeri Belanda sebelum perang dan tidak pernah pulang lagi. Ia mengetukkan kapur ke papan tulis. “Cita-citaku,” tulisnya. “Dua halaman. Dikumpulkan akhir Agustus. Saya ingin tahu kalian ingin menjadi siapa.”"
+      "Suster Fransiska datang dari Negeri Belanda sebelum perang dan tidak pernah pulang lagi. Sepertinya dia betah di Bandung, di sekolah ini, dan sekarang dia mengajar kelas kami. Dia mengambil kapur lalu mulai menggoreskannya di papan tulis. “Cita-citaku,” tulisnya. “Dua halaman. Dikumpulkan akhir Agustus. Saya ingin tahu kalian ingin menjadi siapa.”"
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Yenny, di bangku sebelah, sudah tahu jawabannya: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Aku menatap kertas kosong. Cici akan menjadi sarjana hukum, mungkin jaksa atau pengacara, atau mungkin notaris. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi… Alin.",
+      "Yenny duduk di bangku sebelah, aku yakin dia sudah tahu jawabannya: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Sementara aku menatap kertas kosong. Cici akan menjadi sarjana hukum, mungkin jaksa atau pengacara, atau mungkin notaris. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi… Alin.",
       "Kutulis namaku di bagian atas kertas. “Theresia Yuliana”. Lalu, kosong.",
-      "Ternyata kertas kosong bisa lebih berisik daripada Pasar Kosambi."
+      "Ternyata kertas kosong bisa lebih berisik daripada Pasar Kosambi.",
+      "Mungkin nanti aku pikir-pikir lagi."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Selepas makan siang datang rombongan juru vaksin membawa kotak pendingin, disambut sebaris anak perempuan yang mendadak pucat. Pemerintah sedang berusaha memberantas cacar, jelas ibu mantri, satu desa dan satu sekolah demi satu. Seperti biasa, aku yang pertama menggulung lengan baju. Sementara ia bekerja, aku bertanya, “Bu, nanti suatu hari tidak ada lagi orang yang kena cacar, ya?”"
+      "Selepas makan siang, kami didatangi serombongan juru vaksin yang membawa kotak pendingin, disambut sebaris anak perempuan yang mendadak pucat. Pemerintah sedang berusaha memberantas cacar, jelas ibu mantri, satu desa dan satu sekolah demi satu. Seperti biasa, aku yang pertama menggulung lengan baju. Sambil dia bekerja, aku bertanya, “Bu, dengan vaksin ini suatu hari nanti tidak ada lagi orang yang kena cacar, ya?”"
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "“Memang itu maksudnya, Neng,” kata ibu mantri. “Makanya kami datang.”",
-      "Ia mengatakannya dengan yakin sekali, seperti Bu Imas berkata soal hari Jumat. Bedanya, aku percaya pada ibu mantri."
+      "“Betul, Neng, itu tujuannya,” kata ibu mantri. “Makanya kami datang.”",
+      "Dia mengatakannya dengan yakin sekali, seperti Bu Imas berkata soal hari Jumat. Bedanya, aku percaya pada ibu mantri."
      ]
     }
    ],
@@ -271,35 +284,35 @@ window.LANTERNS = {
    "alt": "Ruang kelas Santa Angela yang terang, Bandung, 1969, dilihat dari bangkuku: buku tulis terbuka dan pena di depan, Yenny tersenyum menoleh dari bangku sebelah, Suster Fransiska di dekat papan tulis, jendela tinggi berdaun jendela hijau."
   },
   {
-   "eyebrow": "Adegan 4 dari 17 · Meja Makan",
-   "title": "Adegan 4: Meja Makan",
+   "eyebrow": "Adegan 4 dari 17 · Makan Malam",
+   "title": "Adegan 4: Makan Malam",
    "pages": [
     {
      "kind": "text",
      "paras": [
       "Makan malam di keluarga Halim selalu ramai. Nasi, sayur asem, tempe goreng, ikan asin, dan tujuh orang yang bicara bersamaan di ruang atas toko. Ralat: enam. Koko biasanya datang, menyimpan raket bulutangkisnya, dan menyimak obrolan di meja, hanya sesekali menyahut. Bun Bun sedang menjelaskan soal semut baris-berbaris yang dia lihat tadi pagi, penuh semangat, matanya memburu tatapan, mencari perhatian siapa pun yang mau mendengar.",
-      "Lalu Papa mengetuk gelasnya dengan sumpit."
+      "Lalu, Papa mengetuk gelasnya dengan sendoknya."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Papa tidak pernah melakukan itu sebelumnya. Papa adalah orang yang membiarkan meja makan ribut seperti membiarkan hujan turun.",
-      "Cici meletakkan sendoknya. Suaranya bergetar, sekali saja. “Aku diterima,” katanya. “Di Leiden. Untuk melanjutkan kuliah hukum. Bulan Agustus aku berangkat.”",
-      "Sejenak tidak ada yang bersuara. Bahkan sendok-sendok pun diam."
+      "Aku tertegun. Papa tidak pernah melakukan itu sebelumnya. Papa biasanya membiarkan semua ngobrol seperti membiarkan hujan turun.",
+      "Cici meletakkan sendoknya. Suaranya bergetar. “Aku diterima,” katanya. “Di Leiden. Untuk melanjutkan kuliah hukum. Aku berangkat bulan Agustus.”",
+      "Hening. Beberapa saat, tidak ada yang bersuara. Bahkan angin pun seperti terdiam."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Bun Bun yang pertama bersorak. Lalu Mama tersenyum dan memeluk Cici, adik-adiknya mulai sadar dan bertanya-tanya. Papa tersenyum bangga, di balik senyum yang menyimpan entah berapa ratus macam emosi. Koko, yang jarang sekali bicara, mengulurkan tangan menyeberangi meja dan meremas bahu Cici. Ci Hwa langsung mengajukan pertanyaan praktis: kapan persisnya, naik pesawat atau kapal, dan apa yang dipakai orang kalau kanal-kanal membeku."
+      "Bun Bun yang pertama bersorak. Lalu Mama tersenyum dan memeluk Cici, adik-adiknya mulai sadar dan bertanya-tanya. Papa tersenyum bangga, di baliknya entah berapa ratus macam emosi tersimpan. Koko, yang jarang bicara, mengulurkan tangan menyeberangi meja dan meremas bahu Cici. Ci Hwa langsung melontarkan pertanyaan praktis: kapan persisnya, naik pesawat atau kapal, dan apa yang dipakai orang waktu kanal-kanal membeku."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Aku tersenyum karena semua orang tersenyum. Di dalam, ada sesuatu yang mendadak sunyi, seperti toko pada malam hari, ketika pintu-pintu lipat sudah ditutup, lampu sudah dimatikan, dan yang tersisa hanya bau karung.",
-      "Belakangan aku tahu, begitulah rasanya akan ditinggal. Mula-mula hanya sunyi. Perasaannya datang kemudian, kalau sudah tidak ada yang melihat."
+      "Aku tersenyum karena semua orang tersenyum. Dalam hati, rasanya mendadak sunyi, seperti toko pada malam hari, ketika pintu-pintu sudah ditutup, lampu sudah dimatikan, dan yang tersisa hanya bau karung.",
+      "Belakangan aku tahu, itu perasaan orang yang ditinggalkan. Mula-mula hanya sunyi. Lalu redup. Dan kita baru benar-benar sadar, waktu sudah tidak ada yang melihat."
      ]
     },
     {
@@ -317,7 +330,7 @@ window.LANTERNS = {
       {
        "id": "o1",
        "key": "B",
-       "label": "Bertanya, mungkin terlalu keras, “Terus siapa yang bantu Mama mengurus rumah?”",
+       "label": "Bertanya keras-keras, “Terus siapa yang bantu Mama mengurus rumah?”",
        "hint": "",
        "main": false,
        "echo": "Kata-kata itu keluar sebelum sempat kutahan, dan seluruh meja menoleh kepadaku.",
@@ -367,13 +380,13 @@ window.LANTERNS = {
    "alt": "Makan malam di atas toko, Bandung, 1969: aku di sebelah kiri dekat kamera, tersenyum diam-diam, Cici di seberang meja berblus bunga-bunga baru saja bicara, keluarga mengelilingi meja di bawah lampu, raket bulu tangkis di dinding dan senja di atas gunung di luar jendela."
   },
   {
-   "eyebrow": "Adegan 5 dari 17 · Lampu Padam",
-   "title": "Adegan 5: Lampu Padam",
+   "eyebrow": "Adegan 5 dari 17 · Jam Tidur",
+   "title": "Adegan 5: Jam Tidur",
    "pages": [
     {
      "kind": "text",
      "paras": [
-      "Malam itu kami bertiga berbaring di kasur masing-masing, di kamar yang kami tempati bersama. Ci Hwa langsung tertidur begitu kepalanya menyentuh bantal, seperti biasa, dengan daftar untuk besok terselip di bawahnya. Aku sering curiga Ci Hwa bisa tidur secepat itu justru karena semua yang perlu ia pikirkan sudah ditulis. Dari jendela terdengar penjual bajigur yang lewat larut malam, dan dentang kereta di stasiun Kiaracondong, jauh di sana."
+      "Malam itu kami bertiga berbaring di kasur masing-masing, di kamar yang kami tempati bersama. Ci Hwa langsung tertidur begitu kepalanya menyentuh bantal, seperti biasa, dengan daftar untuk besok terselip di bawahnya. Aku sering curiga Ci Hwa bisa tidur secepat itu karena semua yang ada di pikirannya sudah ditulis. Dari jendela terdengar penjual bajigur yang lewat larut malam, dan dentang kereta di stasiun Kiaracondong, jauh di sana."
      ]
     },
     {
@@ -389,14 +402,14 @@ window.LANTERNS = {
      "kind": "text",
      "paras": [
       "“Di sana dingin?”",
-      "“Dingin sekali. Kata Oma Lies, kalau musim dingin kanal-kanalnya membeku dan orang-orang main sepatu es di atasnya.” Cici tertawa pelan. “Bayangkan aku pakai sepatu es.”",
-      "Aku membayangkannya. Cici, yang seumur hidupnya belum pernah terjatuh dari apa pun, terpeleset di atas es di luar negeri. Aku tertawa sedikit, lalu berhenti. Rasanya tidak adil membayangkan Cici jatuh di tempat yang tidak bisa kulihat.", "“Agustus masih zomer. Musim panas. Kesempatan buatku menyesuaikan diri dan menyiapkan tempat tinggal dan pakaian-pakaian.”"
+      "“Dingin sekali. Kata Oma Lies, kalau musim dingin kanal-kanalnya membeku dan orang-orang main sepatu es di kanal.” Cici tertawa pelan. “Bayangkan aku pakai sepatu es.”",
+      "Aku membayangkannya. Cici, yang aku yakin seumur hidupnya belum pernah terjatuh dari apa pun, terpeleset di atas es di luar negeri. Aku tertawa kecil. Rasanya tidak adil membayangkan Cici jatuh di tempat yang tidak bisa kulihat.", "“Agustus masih zomer. Musim panas. Kesempatan buatku menyesuaikan diri dan menyiapkan tempat tinggal dan pakaian-pakaian,” lanjut Cici."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Di bawah ranjang Cici ada sebuah kaleng biskuit yang sudah kukenal seumur hidupku. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus tingkat merah di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkannya waktu ia lebih kecil daripada Bun Bun. Kalau sedang sedih, ia mengeluarkan kaleng itu dan menjajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang salah satu tempat di dalam kaleng itu akan menjadi sungguhan."
+      "Di bawah ranjang Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus double decker di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang, salah satu gambar-gambar di dalam kaleng itu akan menjadi nyata."
      ]
     },
     {
@@ -404,15 +417,15 @@ window.LANTERNS = {
      "paras": [
       "Malam itu, untuk pertama kalinya, aku iri pada sebuah kaleng biskuit.",
       "“Cici bakal kirim surat setiap bulan?” bisikku.",
-      "“Setiap bulan.” Cici diam sebentar. “Kamu tahu, apa yang paling aku pingin? Telepon yang ada televisi kecilnya, supaya kita bisa saling lihat sambil bicara di telepon, biarpun kita di dua ujung dunia. Seperti di komik-komik.”",
+      "“Setiap bulan.” Cici diam sebentar. “Kamu tahu, apa yang aku pingin? Telepon yang ada televisi kecilnya. Bayangkan, kita bisa saling lihat sambil bicara di telepon, biarpun kita di ujung dunia satunya. Seperti di komik-komik.”",
       "Aku cekikikan ke dalam bantal. Itu hal paling konyol yang pernah kudengar."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Tapi aku tidak bisa membayangkannya. Aku tidak bisa membayangkan kamar ini tanpa suara napas Cici. Setelah ia tertidur, aku masih terjaga lama sekali, menghitung retak-retak di langit-langit yang sudah kuhafal, dan membulatkan niat.",
-      "Cici tidak boleh meninggalkan Bandung dengan tangan kosong. Aku akan memberinya hadiah. Kenang-kenangan. Sesuatu yang akan mengingatkan dia akan kampung halamannya, setiap hari, biarpun di tengah kanal-kanal yang membeku atau kincir-kincir angin di ladang tulip."
+      "Lalu, aku teringat lagi. Cici tidak akan tidur di kamar ini lagi. Aku tidak bisa membayangkan kamar ini tanpa suara napas Cici. Dia sudah tidur, tapi aku masih terjaga, menghitung retak-retak di langit-langit yang sudah kuhafal. Lalu, aku membulatkan niat.",
+      "Cici tidak boleh meninggalkan Bandung dengan tangan kosong. Aku akan memberinya hadiah. Kenang-kenangan. Sesuatu yang akan mengingatkan dia akan kampung halamannya, akan rumah ini, akan aku dan keluarganya, setiap hari. Biarpun dia jauh di sana, di tengah kanal-kanal yang membeku atau kincir-kincir angin di ladang tulip."
      ]
     }
    ],
