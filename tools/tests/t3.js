@@ -10,7 +10,7 @@ for(const [lang,bp3,bp4] of [['en','D','hall'],['en','D','home'],['id','D','home
   if(await p.$('.title h1')){log.push('END: '+(await p.textContent('.title')).slice(0,200).replace(/\s+/g,' '));break}
   const meta=await p.$('.meta');const m=meta?(await meta.textContent()):'';
   const opt=await p.$('[data-o]');
-  if(opt){const want=(await p.$(`[data-o="${bp3}"]`))?bp3:bp4;log.push(m+' CHOOSE '+want);await p.click(`[data-o="${want}"]`);continue}
+  if(opt){const want=(await p.$('[data-o="wife"]'))?'wife':(await p.$(`[data-o="${bp3}"]`))?bp3:bp4;log.push(m+' CHOOSE '+want);await p.click(`[data-o="${want}"]`);continue}
   const body=await p.$('.body');if(body){const t=(await body.textContent()).slice(0,70);log.push(m+' | '+t)}
   await p.click('#next');
  }

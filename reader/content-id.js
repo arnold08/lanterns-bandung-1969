@@ -58,7 +58,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Di rumah tidak ada yang membicarakannya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” katanya.",
+      "Di rumah tidak ada yang membicarakannya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” kata Mama.",
       "Ada hal-hal yang di rumah yang tidak kami bicarakan. Bukan karena tidak penting, tapi karena terlalu penting."
      ]
     },
@@ -97,7 +97,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Lalu Cici berkata, “Ayo, semua. Telat,” dan semua orang bergerak sekaligus. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah semestinya sedari dulu.",
+      "Lalu Cici berseru dari bawah tangga, “Ayo, semua. Telat,” dan semua orang bergerak sekaligus. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah semestinya sedari dulu.",
       "Sebelum sarapan, Cici sudah naik ke atap datar di atas toko untuk menyiram bunga-bunganya: melati, dua pohon mawar, sederet krisan di kaleng-kaleng biskuit bekas, dan sebatang anggrek pemberian Mama bertahun-tahun lalu. Mama sudah menanam bunga di belakang toko sejak sebelum kami lahir, dan Cici mewarisi bakat berkebun-nya. Apa saja yang ia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin dia. Diam-diam pula aku ragu."
      ]
     }
@@ -114,7 +114,7 @@ window.LANTERNS = {
      "paras": [
       "Di tikungan, Bun Bun berjongkok di pinggir selokan, memperhatikan barisan semut. Celana seragamnya sudah berdebu padahal sekolah belum mulai.",
       "“Tolong antar dia sampai ujung jalan,” seru Mama dari pintu. “Baru kamu berangkat.”",
-      "Kuantar ia sampai gerbang sekolahnya, lalu bergegas kembali ke jalan besar, tas memukul-mukul pinggulku. Ada tiga cara untuk sampai ke sekolah, dan uang di sakuku hanya cukup untuk satu."
+      "Kuantar ia sampai gerbang sekolahnya, lalu bergegas kembali ke jalan besar, tas memukul-mukul pinggulku. Ada tiga cara untuk sampai ke sekolah, dan uang di sakuku hanya cukup untuk sekali naik."
      ]
     },
     {
@@ -157,6 +157,9 @@ window.LANTERNS = {
          "Memang pelan. Tapi di persimpangan berikutnya ia membelok dari Jalan Ahmad Yani ke Jalan Gudang Utara, lewat jalan yang tidak biasa dilalui bemo, lalu menyusuri Jalan Jawa, dan tiba-tiba keramaian lenyap. “Bemo mah harus muter jauh,” katanya, bangga. “Becak bisa lewat mana saja.”"
         ],
         [
+         "“Tapi lewat sini mah tidak ketemu Gedung Merdeka, Neng,” tambahnya. Kalau naik bemo, aku selalu menoleh ke gedung itu. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku bahkan belum lahir."
+        ],
+        [
          "Di sepanjang Jalan Jawa berdiri rumah-rumah Belanda tua: tembok putih, beranda yang dalam, atap genteng merah, jendela-jendela tinggi dengan daun jendela setengah tertutup. Ada yang papan nama di pagarnya sudah berganti. Ada yang seperti tidak berpenghuni sama sekali.",
          "Aku bertanya-tanya siapa yang dulu tinggal di sana. Pasti orang-orang kaya: pejabat Belanda, tuan-tuan kebun, keluarga yang punya koki, tukang kebun, dan sopir sendiri. Anak-anak siapa yang dulu bermain di halaman itu? Apakah mereka masih teringat Bandung, di mana pun mereka sekarang? Engkong membeli timbangan toko kami dari orang seperti itu."
         ],
@@ -184,6 +187,10 @@ window.LANTERNS = {
         [
          "“Jalan sama aku, yuk,” kata Yenny. “Daripada dempet-dempetan di bemo.”",
          "Kami berjalan ke barat menyusuri Jalan Ahmad Yani sambil mengayun-ayunkan tas, melewati warung nasi dan tukang jahit yang baru membuka pintu tokonya. Seperti biasa, Yenny bicara sepanjang jalan."
+        ],
+        [
+         "Aku selalu berhenti untuk melihat Gedung Merdeka. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku bahkan belum lahir.",
+         "“Ayo,” kata Yenny sambil menarik lengan bajuku."
         ],
         [
          "“Aku mau jadi dokter,” katanya, seolah-olah sedang memberi tahu jam berapa sekarang. “Kayak omku di Jakarta. Mudah-mudahan banyak anak di kelas kita yang jadi dokter juga. Nanti kita bikin rumah sakit sama-sama, di Bandung sini. Semua orang pasti datang.”",
@@ -316,13 +323,13 @@ window.LANTERNS = {
        "echo": "Kata-kata itu keluar sebelum sempat kutahan, dan seluruh meja menoleh kepadaku.",
        "branch": [
         [
-         "Bun Bun berhenti bercerita tentang semut. Senyum Cici goyah.",
+         "Bun Bun berhenti bersorak. Senyum Cici goyah.",
          "“Ada Koko, ada Ci Hwa,” kata Mama pelan. “Kita semua bantu.” Di seberang meja, Ci Hwa hanya mengangguk, seperti caranya mengangguk pada daftar, seolah-olah semua itu sudah ia catat. Koko, sepertinya aku lihat dia mengedipkan mata kepadaku. Sebuah peristiwa langka. Mungkin dia simpan sinyal-sinyal seperti ini untuk menenangkanku, saat aku betul-betul perlu. Seperti superhero di komik-komik."
         ],
         [
          "Mukaku panas. Kukumpulkan mangkuk-mangkuk kosong lalu aku kabur ke dapur, langsung masuk semua ke wastafel dapur. Aku gosok panci nasi lebih keras daripada biasanya, seakan-akan semua ini salah dia.",
-         "Tidak lama kemudian Koko masuk, mengambil lap dari gantungan, dan mulai mengeringkan piring di sebelahku.", "“Jangan khawatir,” dia bilang. “Cici itu hebat.”",
-         "Itu kalimat terpanjang yang ia ucapkan kepadaku minggu itu."
+         "Tidak lama kemudian Koko masuk, mengambil lap dari gantungan, dan mulai mengeringkan piring di sebelahku.", "“Jangan khawatir,” dia bilang. “Ci Maggie itu hebat.”",
+         "Ia tidak berkata apa-apa lagi, tapi ia menemaniku sampai mangkuk terakhir kering."
         ]
        ],
        "swap": [

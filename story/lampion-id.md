@@ -22,7 +22,7 @@ Aku tertegun. Disamakan dengan Cici adalah pujian tertinggi.
 
 Timbangan itu lebih tua daripada aku. Konon Engkong membelinya dari pedagang yang sudah pulang ke Negeri Belanda. Dia tukar dengan tiga karung gula dan sebuah janji yang tidak pernah ditagih. Papa tidak pernah membenarkan cerita itu, tapi juga tidak pernah membantahnya, dan di keluarga kami begitulah sebuah cerita menjadi benar.
 
-Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang ujung kirinya, menutup aksara Tionghoa yang dulu ada di situ, sehingga yang tersisa hanya TOKO HALIM dengan huruf yang dicat rapi. Tapi cat itu tidak pernah benar-benar menang. Kalau kamu berdiri di tempat yang tepat dan matahari datang dari sudut tertentu, huruf-huruf lama itu masih samar terlihat, seperti bekas telapak tangan di kaca jendela. Aku suka mencarinya. Di rumah tidak ada yang membicarakannya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” katanya.
+Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang ujung kirinya, menutup aksara Tionghoa yang dulu ada di situ, sehingga yang tersisa hanya TOKO HALIM dengan huruf yang dicat rapi. Tapi cat itu tidak pernah benar-benar menang. Kalau kamu berdiri di tempat yang tepat dan matahari datang dari sudut tertentu, huruf-huruf lama itu masih samar terlihat, seperti bekas telapak tangan di kaca jendela. Aku suka mencarinya. Di rumah tidak ada yang membicarakannya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” kata Mama.
 
 Ada hal-hal yang di rumah yang tidak kami bicarakan. Bukan karena tidak penting, tapi karena terlalu penting.
 
@@ -38,7 +38,7 @@ Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok, se
 
 Minyak ikan itu rasanya unik, dan sepertinya tidak semua anak di Bandung suka. Tapi aku suka memegang sendoknya. Menolong orang-orang untuk hidup sehat rasanya menenangkan, seperti panggilan hidup.
 
-Lalu Cici berkata, “*Ayo*, semua. Telat,” dan semua orang bergerak sekaligus. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah semestinya sedari dulu.
+Lalu Cici berseru dari bawah tangga, “*Ayo*, semua. Telat,” dan semua orang bergerak sekaligus. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah semestinya sedari dulu.
 
 Sebelum sarapan, Cici sudah naik ke atap datar di atas toko untuk menyiram bunga-bunganya: melati, dua pohon mawar, sederet krisan di kaleng-kaleng biskuit bekas, dan sebatang anggrek pemberian Mama bertahun-tahun lalu. Mama sudah menanam bunga di belakang toko sejak sebelum kami lahir, dan Cici mewarisi *bakat berkebun*-nya. Apa saja yang ia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin dia. Diam-diam pula aku ragu.
 
@@ -48,7 +48,7 @@ Di tikungan, Bun Bun berjongkok di pinggir selokan, memperhatikan barisan semut.
 
 “Tolong antar dia sampai ujung jalan,” seru Mama dari pintu. “Baru kamu berangkat.”
 
-Kuantar ia sampai gerbang sekolahnya, lalu bergegas kembali ke jalan besar, tas memukul-mukul pinggulku. Ada tiga cara untuk sampai ke sekolah, dan uang di sakuku hanya cukup untuk satu.
+Kuantar ia sampai gerbang sekolahnya, lalu bergegas kembali ke jalan besar, tas memukul-mukul pinggulku. Ada tiga cara untuk sampai ke sekolah, dan uang di sakuku hanya cukup untuk sekali naik.
 
 **◆ Pilihan 1: Bagaimana Alin pergi ke sekolah hari ini?**
 
@@ -154,6 +154,10 @@ Memang pelan. Tapi di persimpangan berikutnya ia membelok dari Jalan Ahmad Yani 
 
 * * *
 
+“Tapi lewat sini mah tidak ketemu Gedung Merdeka, Neng,” tambahnya. Kalau naik bemo, aku selalu menoleh ke gedung itu. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku bahkan belum lahir.
+
+* * *
+
 Di sepanjang Jalan Jawa berdiri rumah-rumah Belanda tua: tembok putih, beranda yang dalam, atap genteng merah, jendela-jendela tinggi dengan daun jendela setengah tertutup. Ada yang papan nama di pagarnya sudah berganti. Ada yang seperti tidak berpenghuni sama sekali.
 
 Aku bertanya-tanya siapa yang dulu tinggal di sana. Pasti orang-orang kaya: pejabat Belanda, tuan-tuan kebun, keluarga yang punya koki, tukang kebun, dan sopir sendiri. Anak-anak siapa yang dulu bermain di halaman itu? Apakah mereka masih teringat Bandung, di mana pun mereka sekarang? Engkong membeli timbangan toko kami dari orang seperti itu.
@@ -175,6 +179,12 @@ Aku berlari menghampirinya, dan Yenny langsung menggandeng tanganku.
 “Jalan sama aku, yuk,” kata Yenny. “Daripada dempet-dempetan di bemo.”
 
 Kami berjalan ke barat menyusuri Jalan Ahmad Yani sambil mengayun-ayunkan tas, melewati warung nasi dan tukang jahit yang baru membuka pintu tokonya. Seperti biasa, Yenny bicara sepanjang jalan.
+
+* * *
+
+Aku selalu berhenti untuk melihat Gedung Merdeka. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku bahkan belum lahir.
+
+“Ayo,” kata Yenny sambil menarik lengan bajuku.
 
 * * *
 
@@ -200,7 +210,7 @@ Kembali ke *3. Santa Angela*.
 
 Kata-kata itu keluar sebelum sempat kutahan, dan seluruh meja menoleh kepadaku.
 
-Bun Bun berhenti bercerita tentang semut. Senyum Cici goyah.
+Bun Bun berhenti bersorak. Senyum Cici goyah.
 
 “Ada Koko, ada Ci Hwa,” kata Mama pelan. “Kita semua bantu.” Di seberang meja, Ci Hwa hanya mengangguk, seperti caranya mengangguk pada daftar, seolah-olah semua itu sudah ia catat. Koko, sepertinya aku lihat dia mengedipkan mata kepadaku. Sebuah peristiwa langka. Mungkin dia simpan sinyal-sinyal seperti ini untuk menenangkanku, saat aku betul-betul perlu. Seperti *superhero* di komik-komik.
 
@@ -210,9 +220,9 @@ Mukaku panas. Kukumpulkan mangkuk-mangkuk kosong lalu aku kabur ke dapur, langsu
 
 Tidak lama kemudian Koko masuk, mengambil lap dari gantungan, dan mulai mengeringkan piring di sebelahku.
 
-“Jangan khawatir,” dia bilang. “Cici itu hebat.”
+“Jangan khawatir,” dia bilang. “Ci Maggie itu hebat.”
 
-Itu kalimat terpanjang yang ia ucapkan kepadaku minggu itu.
+Ia tidak berkata apa-apa lagi, tapi ia menemaniku sampai mangkuk terakhir kering.
 
 Kembali ke *5. Lampu Padam*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-Lin,” bisik Cici. “Kamu keras sekali tadi.”
 
@@ -258,7 +268,7 @@ Ada saat-saat ketika kamu sudah tahu sesuatu sebelum sempat memikirkannya. Sore 
 
 ### 7. Kesepakatan dengan Papa
 
-Kuhitung tabunganku di atas kasur, dua kali. Tidak cukup. Separuhnya pun belum. Kuhitung sekali lagi, siapa tahu. Tetap tidak cukup.
+Selagi Cici pergi, kuhitung tabunganku di atas kasur, dua kali. Tidak cukup. Separuhnya pun belum. Kuhitung sekali lagi, siapa tahu. Tetap tidak cukup.
 
 Papa kutemukan di gudang belakang toko, sedang menumpuk karung gula. Waktu kecil, gudang itu ruangan yang paling kusukai sekaligus paling kutakuti: gelap, sejuk, berbau manis gula dan apak karung, dan menurut Koko dihuni tikus sebesar kucing. (Koko bohong. Tikusnya cuma sebesar anak kucing.) Papa mendengarkan dengan kacamata baca terdorong ke dahi.
 
@@ -284,10 +294,10 @@ Perasaan itu datang lagi, sunyi seperti toko yang pintunya sudah ditutup. Di bem
 
 Aneh. Aku tidak ingat kapan terakhir kali aku menggambar sesuatu yang tidak disuruh guru.
 
-**◆ Pilihan 3, pilihan besar: Keluar dari Pasar Baru, apa yang menarik perhatian Alin?**
+**◆ Pilihan 3, pilihan besar: Apa dari Pasar Baru yang terus teringat oleh Alin?**
 
 - **Gambarnya sendiri, gambar Mang Ujang. Ia terus menggambar dan terus menabung untuk pena itu (jalur utama, Cerita A)**
-- Etalase studio foto yang penuh potret keluarga (Cerita B)
+- Bungkusan kedua dari Mang Ujang, untuk toko roti di sebelah studio foto (Cerita B)
 - Mobil antaran toko kue Rasa yang sedang dimuati rempah di gerbang pasar (Cerita C)
 - Suara anak-anak bermain angklung di depan sebuah lapak bambu (Cerita D)
 - Apotek di sebelah pasar, tempat seorang apoteker dengan sabar menjelaskan resep kepada seorang nenek (Cerita E)
@@ -357,6 +367,32 @@ Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu 
 
 “Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti. Bun Bun kelihatan puas sekali, seakan urusan itu sudah beres dan tinggal menunggu pemerintah.
 
+Aku menoleh ke Koko. “Koko bisa bikin roket seperti itu,” kataku.
+
+“Pesawat, mungkin. Di ITB ada kuliahnya.”
+
+“Atau yang bisa kita pakai. Mobil.”
+
+“Itu juga di ITB. Teknik mesin.”
+
+“Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.”
+
+“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.”
+
+“Jadi yang mana?”
+
+“Hm,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”
+
+“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.
+
+Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah.
+
+**◆ Waktu makan malam: Apa kata Alin kepada Ci Hwa?**
+
+- “Ci Hwa pasti jadi ibu rumah tangga yang hebat.” “Nanti orang sejalan datang semua, mau pinjam daftar Ci Hwa,” tambahku. Ci Hwa tertawa, dan telinganya memerah.
+- “Suatu hari nanti perempuan juga akan memimpin perusahaan besar.” “Rumah ini saja sudah Ci Hwa yang pimpin,” tambahku. Papa tersedak tehnya. Ci Hwa tidak bilang ya, tapi juga tidak bilang tidak.
+- “Ci Hwa bisa kuliah terus. Bisa jadi profesor.” “Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama.
+
 Gambar aula itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu. Halaman pertama memang jarang tahu dirinya halaman pertama.
 
 ### 12. Celengan Bun Bun
@@ -371,7 +407,7 @@ Aku tidak tahu jawabannya. Aku hanya tahu, bukan di sini.
 
 Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun.
 
-Setiap malam kutumpahkan uang receh di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali.
+Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutumpahkan uang receh di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali.
 
 “Engkong-mu dulu punya cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”
 
@@ -379,17 +415,17 @@ Aku memandangi uangku.
 
 “Yang mau tumbuh tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu ia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam.
 
-Rahasia itu tidak lama jadi rahasia. Di rumah kami tidak ada rahasia yang berumur panjang: dindingnya terlalu tipis dan penghuninya terlalu banyak. Koko menebaknya dari buku antaran, seperti caranya menebak segala hal, lalu memberi tahu Bun Bun. Aku marah besar. Aku dan Koko bertengkar di tangga sambil berbisik-bisik, supaya Cici tidak dengar. Bertengkar sambil berbisik itu melelahkan sekali. Semua kemarahan harus dijejalkan ke dalam suara yang kecil.
+Rahasia itu tidak lama jadi rahasia. Di rumah kami tidak ada rahasia yang berumur panjang: dindingnya terlalu tipis dan penghuninya terlalu banyak. Koko menebaknya dari buku antaran, seperti caranya menebak segala hal, lalu memberi tahu Bun Bun soal uang itu. Aku marah besar. Aku dan Koko bertengkar di tangga sambil berbisik-bisik, supaya Cici tidak dengar. Bertengkar sambil berbisik itu melelahkan sekali. Semua kemarahan harus dijejalkan ke dalam suara yang kecil.
 
 Ci Hwa yang melerai. Ia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya ia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu.
 
-Malam itu, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa ingin jadi apa. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska.
+Malam berikutnya, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah ia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska.
 
 Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Ia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”
 
 Ia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat dalam diam, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta.
 
-Suatu malam Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. Akhir-akhir ini ia suka memanggilku “Teh Alin”, seperti anak-anak Sunda di ujung jalan, karena ia tahu itu membuatku jengkel. Malam ini ia memanggilku “Ci Alin”. Berarti ia sungguh-sungguh. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai.
+Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. Akhir-akhir ini ia suka memanggilku “Teh Alin”, seperti anak-anak Sunda di ujung jalan, karena ia tahu itu membuatku jengkel. Malam ini ia memanggilku “Ci Alin”. Berarti ia sungguh-sungguh. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai.
 
 Tiga puluh tujuh rupiah dan sebutir kancing.
 
@@ -421,31 +457,45 @@ Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, ber
 
 Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir. Tidak ada di antara kami yang membahasnya lagi.
 
-Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa. “Roket?” tanya Koko. “Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti.
+Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa.
 
-Malamnya, di halaman belakang buku sketsa Oma Lies, aku menggambar toko kami pagi itu: radio di atas meja, Bu Imas dan bayinya, caping tukang becak di tangannya, Papa yang mencondongkan badan untuk mendengar. Di bawahnya kutulis: *21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan. Semua orang ada, kecuali Cici.*
+“Roket?” tanya Koko.
+
+“Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti.
+
+Aku menoleh ke Koko. “Koko bisa bikin roket seperti itu,” kataku.
+
+*Lalu sama dengan jalur utama, dari “Pesawat, mungkin” sampai jawabanku kepada Ci Hwa.*
+
+Malamnya, di halaman belakang buku sketsa Oma Lies, aku menggambar toko kami pagi itu: radio di atas meja, Bu Imas dan bayinya, caping tukang becak di tangannya, Papa yang mencondongkan badan untuk mendengar. Di bawahnya kutulis: *21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan. Separuh tetangga ada di sini. Cuma Cici yang tidak ada.*
 
 Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu.
+
+Di alur B sampai E, akhir bagian teh jahe berbeda. “Tidak ada di antara kami yang membahasnya lagi” menjadi:
+
+Setengah empat aku sudah mengikat tali sepatu. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon.
+
+Di alur D, Mama bilang “Sembuhnya pas waktu ke Padasuka, ya.” Di alur B, aku memotret sebelum minum teh.
 
 Kembali ke *12. Celengan Bun Bun*.
 
 ### Cerita B: Potret (Hadiah)
 
-*Etalase studio foto yang penuh potret keluarga*
+*Bungkusan kedua dari Mang Ujang, untuk toko roti di sebelah studio foto*
 
 Adegan 8 sama. Adegan 9 dan 10 menggantikan Sepeda Koko dan Oma Lies, yang muncul belakangan di alur ini. Toko Potret Seni Abadi di Jalan Merdeka adalah studio sungguhan, yang buka sampai tahun 2024. Pak Harun, juru fotonya di sini, adalah tokoh rekaan.
 
 #### 9. Seni Abadi
 
-Sebelum aku pergi, Mang Ujang menyelipkan bungkusan kedua yang lebih kecil ke tanganku. “Lada putih buat toko roti di Jalan Merdeka, sebelah studio foto. Neng lewat situ kalau ke sekolah, kan? Kasihan kaki orang tua ini.”
+Sebelum aku pergi, Mang Ujang sudah menyelipkan bungkusan kedua yang lebih kecil ke tanganku. “Lada putih buat toko roti di Jalan Merdeka, sebelah studio foto. Neng lewat situ kalau ke sekolah, kan? Kasihan kaki orang tua ini.”
 
-Jadi, bukannya langsung pulang, aku naik bemo ke Jalan Merdeka. Toko rotinya gampang dicari. Studionya juga: sebuah gedung putih di sudut jalan, dengan tulisan *TOKO POTRET SENI ABADI* di dinding atasnya, hurufnya setinggi Bun Bun, dan papan nama yang memanjang ke bawah di sudut gedung supaya tak ada orang yang terlewat.
+Jadi besoknya sepulang sekolah, bukannya langsung pulang, aku menyusuri Jalan Merdeka membawa bungkusan itu. Toko rotinya gampang dicari. Studionya juga: sebuah gedung putih di sudut jalan, dengan tulisan *TOKO POTRET SENI ABADI* di dinding atasnya, hurufnya setinggi Bun Bun, dan papan nama yang memanjang ke bawah di sudut gedung supaya tak ada orang yang terlewat.
 
 * * *
 
 Tadinya aku mau lewat saja. Ternyata aku berhenti di depan etalasenya. Etalase itu penuh foto: pengantin yang kaku dalam renda putih, tentara bertopi, bayi yang didudukkan di atas bantal, pasangan tua yang duduk begitu diam sampai kelihatan seperti ukiran. Dan satu keluarga, ibu, ayah, dan lima anak, berdesakan di satu bangku, semuanya menahan tawa karena sesuatu di luar bingkai. Anak yang paling kecil sudah kalah. Ia tertawa begitu keras sampai matanya hilang.
 
-Lama aku memandangi mereka. Cici akan membawa kopernya, buku-bukunya, dan mantel musim dinginnya ke Leiden. Tapi belum ada yang memikirkan bagaimana Cici akan membawa kami semua.
+Lama aku memandangi mereka. Cici akan membawa kopernya, buku-bukunya, dan mantel musim dinginnya ke Leiden. Tapi belum ada yang memikirkan bagaimana Cici akan membawa kami semua. Pena itu boleh tetap di etalasenya.
 
 * * *
 
@@ -471,7 +521,7 @@ Ia menyelipkan selembar kertas kosong ke baki pertama dan menggoyangnya pelan-pe
 
 “Kimia,” kata Pak Harun. “Tapi sudah empat puluh tahun aku mengerjakannya, dan aku masih bilang sihir.” Ia mengangkat pengantin itu dengan jepitan bambu dan menggantungnya supaya kering di samping selusin foto lain.
 
-Ia mengajariku urutan bakinya: pengembang, penghenti, penetap, air. Ia mengajariku untuk tidak pernah membuka pintu selama lampu merah menyala, bahwa bau cuka itu datang dari cairan penghenti, dan bahwa foto belum selesai sebelum kering.
+Ia mengajariku urutan bakinya: pengembang, penghenti, penetap, air. Ia mengajariku untuk tidak pernah membuka tirai selama lampu merah menyala, bahwa bau cuka itu datang dari cairan penghenti, dan bahwa foto belum selesai sebelum kering.
 
 * * *
 
@@ -491,9 +541,15 @@ Hari itu kamera kotak itu ada di tasku; sudah seminggu aku membawanya ke mana-ma
 
 Jam empat sore aku sudah di kamar gelap Seni Abadi. Pak Harun berdiri di sampingku sementara aku menggoyang baki, dan kami melihat wajah-wajah itu muncul dari kertas satu per satu, masih mendengarkan.
 
-“Foto pertamamu yang sungguhan,” kata Pak Harun.
+“Ini fotomu yang paling bagus,” kata Pak Harun.
 
 Di baliknya, dengan pensil, kutulis: *21 Juli 1969. Ci, ini semua orang yang sedang mendengarkan bulan.*
+
+* * *
+
+Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.
+
+*Lalu sama dengan jalur utama, dari “Pesawat, mungkin” sampai jawabanku kepada Ci Hwa.*
 
 #### 12. Delapan Jepretan
 
@@ -501,7 +557,7 @@ Bulan Agustus aku memotret semua yang tidak rela kubiarkan Cici lupakan. Daftar 
 
 * * *
 
-Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih, dan aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Begitu barisan bubar, aku berlari kembali menyusuri pinggir jalan dengan kamera kotakku, dan kudapati Bun Bun masih menghormat setiap barisan, khidmat seperti seorang jenderal, dengan Cici di sebelahnya memegang bendera kertas kecil yang dibelikannya. Di balik foto itu kutulis: *Di mana Cici tujuh belasan tahun depan?*
+Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih, dan aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Begitu barisan bubar, aku berlari kembali menyusuri pinggir jalan dengan kamera kotakku, dan kudapati Bun Bun masih memberi hormat, khidmat seperti seorang jenderal, padahal barisan terakhir sudah lewat, dengan Cici di sebelahnya memegang bendera kertas kecil yang dibelikannya. Di balik foto itu kutulis: *Di mana Cici tujuh belasan tahun depan?*
 
 Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan, dan waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, Cici tertawa begitu keras sampai harus berpegangan pada Koko. Kuangkat kameraku dan kutekan tuasnya. Dua hari kemudian, di kamar gelap, foto itu muncul hampir hitam semua, kecuali sebuah bola lampu dan lengkung putih samar sebuah senyum. Tetap kusimpan. Aku tahu senyum siapa itu.
 
@@ -515,7 +571,7 @@ Adegan 8 sama. Adegan 9 dan 10 menggantikan Sepeda Koko dan Oma Lies, yang muncu
 
 #### 9. Rasa
 
-Di gerbang pasar ada mobil antaran yang sedang dimuati, mobil boks persegi berwarna krem dengan tulisan *RASA* berhuruf merah meliuk-liuk di sampingnya. Dua orang lelaki mengangkat karung-karung gula ke bagian belakangnya, dan di atasnya ditaruh sepeti pala dan kayu manis Mang Ujang, terbungkus kertas cokelat dan tali khasnya. Seorang anak perempuan yang tidak jauh lebih tua dariku berdiri di sebelahnya memakai celemek putih, mencentang daftar di papan jepit sambil berdebat dengan sopirnya soal kayu manis.
+Di gerbang pasar, sebelum bemoku datang, ada mobil antaran yang sedang dimuati, mobil boks persegi berwarna krem dengan tulisan *RASA* berhuruf merah meliuk-liuk di sampingnya. Dua orang lelaki mengangkat karung-karung gula ke bagian belakangnya, dan di atasnya ditaruh sepeti pala dan kayu manis Mang Ujang, terbungkus kertas cokelat dan tali khasnya. Seorang anak perempuan yang tidak jauh lebih tua dariku berdiri di sebelahnya memakai celemek putih, mencentang daftar di papan jepit sambil berdebat dengan sopirnya soal kayu manis.
 
 “Rasa,” kata ibu di lapak sebelah, melihatku menatap. “Toko kue di Jalan Tamblong. Mereka bikin cokelat sendiri. Apalagi es krimnya, Neng! Setahun sekali, kalau kamu anak baik.”
 
@@ -549,7 +605,7 @@ Kotak-kotak kue datang dalam keadaan rata, bertumpuk lebih tinggi dari Bun Bun. 
 
 * * *
 
-Minggu kedua Bu Wati membolehkanku berdiri di balik meja selama satu jam menjelang tutup. Aku menghafal harga-harga, lalu para langganan. Dua nyonya Belanda, yang tetap tinggal waktu semua orang pulang, dan setiap hari jam empat memesan *koffie* dan sepotong kue masing-masing. Mahasiswa-mahasiswa ITB, yang makan satu *sundae* dengan empat sendok sambil berdebat soal The Beatles. Seorang kakek Sunda yang setiap Jumat membeli enam butir cokelat untuk enam cucunya dan tidak pernah sekali pun memakannya sendiri.
+Minggu kedua Bu Wati membolehkanku berdiri di balik meja selama satu jam menjelang tutup, dan mengantar nampan ke meja-meja tamu. Aku menghafal harga-harga, lalu para langganan. Dua nyonya Belanda, yang tetap tinggal waktu semua orang pulang, dan setiap hari jam empat memesan *koffie* dan sepotong kue masing-masing. Mahasiswa-mahasiswa ITB, yang makan satu *sundae* dengan empat sendok sambil berdebat soal The Beatles. Seorang kakek Sunda yang setiap Jumat membeli enam butir cokelat untuk enam cucunya dan tidak pernah sekali pun memakannya sendiri.
 
 * * *
 
@@ -569,6 +625,12 @@ Sesudah selesai, Bu Wati mengambil sendok es krim dan mengisi sepiring kecil unt
 
 Malam itu, di buku kecil di bawah meja, kutulis: *21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membagikan tiga puluh satu sendok es krim. Aku menghitungnya.*
 
+* * *
+
+Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.
+
+*Lalu sama dengan jalur utama, dari “Pesawat, mungkin” sampai jawabanku kepada Ci Hwa.*
+
 #### 12. Bu Bos
 
 Awal Agustus Papa harus ke Jakarta dua hari untuk menemui pemasok, dan Mama sedang demam. Hari Sabtu itu Koko yang seharusnya menjaga toko. Menjelang jam sepuluh ia sudah memberi Bu Imas harga terlalu murah, memberi tukang becak harga terlalu mahal, dan memberikan kacang yang salah kepada seorang pembeli, dan aku, yang seharusnya mengantar pesanan, mengambil sekop dari tangannya tanpa berkata apa-apa.
@@ -581,7 +643,7 @@ Seminggu penuh Bun Bun memanggilku *Bu Bos*. Aku kesal setengah mati, dan justru
 
 Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih, dan aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Bun Bun menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil, dan aku membelikan mereka berdua kue kecil bersalut gula merah putih dari Rasa dengan upahku sendiri, lalu kucatat di buku. Malamnya, di halaman belakang buku penjualanku, kutulis: *Di mana Cici tujuh belasan tahun depan?*
 
-Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, ia menawar harga sebutir telur dengan seorang pedagang pasar, dan kalah. “Dia lebih payah daripada Koko,” bisik Bun Bun, cukup keras sampai Koko mendengar, dan Koko mendorongnya jatuh dari tikar.
+Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, ia menawar harga sebutir telur dengan seorang pedagang pasar, dan kalah. “Dia lebih payah daripada Ko Awan,” bisik Bun Bun, cukup keras sampai Koko mendengar, dan Koko mendorongnya jatuh dari tikar.
 
 Lalu sama dengan jalur utama, dari “Kucatat setiap antaran di buku, seperti pesan Papa” sampai akhir adegan 12.
 
@@ -593,7 +655,7 @@ Adegan 8 sama. Adegan 9 dan 10 menggantikan Sepeda Koko dan Oma Lies, yang muncu
 
 #### 9. Kartu Bambu
 
-Bunyi itu datang dari sebuah lapak di luar gerbang pasar, tempat bambu ditumpuk seperti kayu bakar. Tiga anak, tak satu pun lebih besar dari Bun Bun, berdiri berjajar tak rapi sambil menggoyang angklung. Masing-masing memegang sebingkai tabung bambu, dan setiap bingkai, kalau digoyang, hanya mengeluarkan satu nada yang bergetar dan bergema, seperti hujan di atas genteng yang belajar bernyanyi. Bersama-sama mereka memainkan *Burung Kakatua*, kira-kira begitulah.
+Aku mendengarnya waktu menunggu bemo. Bunyi itu datang dari sebuah lapak di luar gerbang pasar, tempat bambu ditumpuk seperti kayu bakar. Tiga anak, tak satu pun lebih besar dari Bun Bun, berdiri berjajar tak rapi sambil menggoyang angklung. Masing-masing memegang sebingkai tabung bambu, dan setiap bingkai, kalau digoyang, hanya mengeluarkan satu nada yang bergetar dan bergema, seperti hujan di atas genteng yang belajar bernyanyi. Bersama-sama mereka memainkan *Burung Kakatua*, kira-kira begitulah.
 
 Seorang bapak kurus berpeci hitam menyandarkan sepedanya ke lapak itu untuk mendengarkan. Waktu lagunya berantakan, ia tertawa, lalu berjongkok dan menepuk bahu anak yang paling kecil. “Kamu terlalu terburu-buru. Tunggu temanmu. Nadamu sesudah nadanya. Dengarkan dulu, baru goyang.” Mereka mencoba lagi. Kali ini jadi lagu.
 
@@ -607,7 +669,7 @@ Penjaga lapak memberitahuku siapa dia. Mang Udjo, guru sekolah dari Padasuka, ya
 
 * * *
 
-Malam itu kubolak-balik kartu bambu itu di tanganku. Cici akan pergi ke tempat yang dingin dan kelabu, tempat tak seorang pun tahu seperti apa bunyi Bandung. Bunyi tidak bisa dimasukkan ke dalam koper. Tapi mungkin ada cara lain untuk membawanya.
+Malam itu kubolak-balik kartu bambu itu di tanganku. Cici akan pergi ke tempat yang dingin dan kelabu, tempat tak seorang pun tahu seperti apa bunyi Bandung. Bunyi tidak bisa dimasukkan ke dalam koper. Tapi mungkin ada cara lain untuk membawanya. Untuk pertama kalinya sejak dari Braga, aku tidak memikirkan pena itu.
 
 Padasuka tidak jauh: naik bemo sampai Cicaheum, lalu jalan kaki menyusuri gang di antara sawah. Hari Minggu, sepulang misa, aku minta izin kepada Mama. Mama melihat kartu itu, lalu melihat Bun Bun, yang sedang mencoba memanjat lemari. “Bawa dia sekalian,” katanya. “Tolong.”
 
@@ -648,6 +710,12 @@ Sore itu aku membawa Bun Bun ke Padasuka. Rasanya semua orang pasti ada di sana,
 Sesudah selesai, tak ada yang mau pulang. Salah seorang anak menggoyang satu nada, pelan, seperti orang berbisik di gereja. Anak lain menjawabnya. Mang Udjo tertawa dan berdiri dengan tangan terangkat, dan tak lama kemudian seisi halaman sudah mengarang lagu untuk bulan, pelan dan tinggi, dengan angklung mungil Bun Bun di puncaknya seperti bintang. Lagu itu tidak ada kata-katanya. Memang tidak perlu.
 
 Malam itu, di balik kartu bambu, kutulis dengan pensil: *21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu.*
+
+* * *
+
+Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.
+
+*Lalu sama dengan jalur utama, dari “Pesawat, mungkin” sampai jawabanku kepada Ci Hwa.*
 
 #### 12. Manuk Dadali
 
@@ -719,7 +787,7 @@ Minggu berikutnya ia menyuruhku ke Jalan Asia Afrika membawa sepucuk surat, untu
 
 * * *
 
-Hari ketiga ia melihatku pulang dari mengantar obat dan langsung ke bak cuci di belakang untuk menggosok tangan sebelum menyentuh meja. Ia tidak berkata apa-apa. Tapi sore berikutnya ada handuk bersih di gantungan, dengan label kertas yang disematkan, ditulis dengan huruf kapitalnya yang kecil dan rapi: ALIN.
+Beberapa hari kemudian ia melihatku pulang dari mengantar obat dan langsung ke bak cuci di belakang untuk menggosok tangan sebelum menyentuh meja. Ia tidak berkata apa-apa. Tapi sore berikutnya ada handuk bersih di gantungan, dengan label kertas yang disematkan, ditulis dengan huruf kapitalnya yang kecil dan rapi: ALIN.
 
 Itu barang pertama yang diberi label namaku, selain buku sekolah.
 
@@ -732,6 +800,12 @@ Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi:
 Waktu siarannya selesai, ia berdeham. “Bayangkan lemari obat di roket itu,” katanya. “Setiap takaran dihitung dua kali.”
 
 Malamnya, di buku catatan kecil tempat aku menulis nama-nama obat dan kegunaannya, aku menulis: *21 Juli 1969. Ci, hari ini ada orang berjalan di bulan, dan aku melipat enam puluh puyer tanpa ada yang bocor satu pun.*
+
+* * *
+
+Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.
+
+*Lalu sama dengan jalur utama, dari “Pesawat, mungkin” sampai jawabanku kepada Ci Hwa.*
 
 #### 12. Dokter Alin
 
@@ -897,7 +971,7 @@ Di bagian bawah kertas kugambar toko: pintu-pintu lipat yang terbuka, ember-embe
 
 Cici menepati janjinya. Hampir tiga tahun lamanya, amplop pos udara biru muda datang ke toko hampir setiap minggu, dan Bun Bun selalu berlari paling dulu untuk menerimanya dari pak pos. Tapi surat yang paling kuingat tiba pada suatu pagi bulan April yang basah, tahun 1972. Perangkonya perangko Belanda, dan alamatnya ditulis dengan tulisan tangan Cici yang cepat dan miring: *Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia*.
 
-Aku sudah tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada map berisi gambar-gambarku, siap untuk ujian masuk jurusan arsitektur ITB. Koko sudah kuliah di sana, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam *Dheg Dheg Plas* milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.
+Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada map berisi gambar-gambarku, siap untuk ujian masuk jurusan arsitektur ITB. Koko sudah kuliah di sana, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam *Dheg Dheg Plas* milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.
 
 Kami membaca surat itu bersama-sama, semuanya, di meja di atas toko. Aku yang membacakannya keras-keras, karena kata Mama suaraku paling mirip suara Cici. Itu tidak benar, tapi kubacakan juga.
 
@@ -911,7 +985,7 @@ Seminggu penuh Bun Bun tidak tertahankan sombongnya.
 
 Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah janji akan membalas lebih cepat.
 
-*Ci, sekarang aku sudah tujuh belas tahun. Kadang aku masih merasa empat belas, tapi tidak sesering dulu. Akhir-akhir ini aku sering teringat tahun 1969.*
+*Ci, sekarang umurku hampir tujuh belas tahun. Kadang aku masih merasa empat belas, tapi tidak sesering dulu. Akhir-akhir ini aku sering teringat tahun 1969.*
 
 **◆ Suratku berlanjut dengan satu bagian untuk setiap pilihan yang dibuat pembaca:**
 
@@ -939,6 +1013,12 @@ Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah
 
 - Aula sekolah: *Aku mendengar pendaratan di bulan di aula sekolah, terjepit di antara Yenny dan jendela. Seorang manusia nun jauh di sana, dan kami semua menahan napas bersama-sama. Sampai sekarang aku masih memikirkannya.*
 - Di rumah: *Aku masih agak malu karena pura-pura sakit waktu pendaratan di bulan. Tapi aku mendengarnya bersama separuh tetangga di depan radio toko, dan Mama pura-pura tidak tahu. Ada rahasia yang jadi milik semua orang.*
+
+*Apa yang kukatakan kepada Ci Hwa waktu makan malam*
+
+- Ibu rumah tangga yang hebat: *Kata Ci Hwa aku tidak boleh heboh, tapi sekarang ada seseorang. Orangnya baik, tidak pernah terlambat, dan daftar-daftar Ci Hwa disimpannya di dompet seperti surat cinta. Dulu Ci Hwa pernah bilang akan bahagia jadi ibu rumah tangga. Kalau melihat cara orang itu memandangnya, kurasa memang begitu nanti.*
+- Perempuan memimpin perusahaan: *Ci Hwa sekarang kuliah di Parahyangan, kampus Cici dulu, belajar mengelola perusahaan. Baru sebulan, ia sudah menemukan tiga kesalahan di buku Papa. Padahal aku cuma pernah bilang waktu makan malam, suatu hari nanti perempuan juga akan memimpin perusahaan besar. Rasanya itu langsung ia masukkan ke daftar.*
+- Profesor: *Ci Hwa sekarang kuliah di ITB, dan sepulang kuliah ia membantu seorang peneliti perempuan di sana mengerjakan penelitian doktornya. Seluruh laboratorium berjalan menurut daftar Ci Hwa. Kurasa beberapa tahun lagi ia mulai mengerjakan gelar doktornya sendiri.*
 
 *Pilihan 5: Apa yang kulakukan dengan uang dan gagasanku*
 

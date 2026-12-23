@@ -93,6 +93,7 @@ h2{font-size:20px;line-height:1.25;margin:0}
 @keyframes toast{0%{opacity:0;transform:translate(-50%,-8px)}10%,80%{opacity:1;transform:translate(-50%,0)}100%{opacity:0}}
 /* scale */
 .dial{position:relative;width:250px;height:144px;margin:0 auto}
+.card.one{max-height:72%}
 .card.scale{max-height:80%;gap:8px}.card.scale h2{font-size:17px}
 .wts{display:flex;align-items:flex-end;gap:6px;justify-content:center;background:linear-gradient(#d9b36a,#b98a3e);border:2px solid #8a6324;border-radius:8px;padding:10px 10px 12px;box-shadow:inset 0 -6px 0 rgba(0,0,0,.12)}
 .bw{position:relative;border:0;background:none;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:36px;height:64px;font:700 10px Inter,sans-serif;color:#3b2a08}
@@ -191,7 +192,7 @@ function meta(sc){return `<div class="meta"><span>${esc(sc.eyebrow)}</span><span
 // Long pages are split here, at paragraph breaks, so the text card stays at about the lower 45% of a phone screen and the faces in the picture stay visible. The story files keep their paragraphs as written.
 const PAGE_BUDGET=360,PARA_COST=40,_split=new Map();
 function cost(p){return p.length+PARA_COST}
-function splitPage(pg){if(pg.kind!=='text'||!pg.paras)return [pg];const c=pg.paras.map(cost),tot=c.reduce((a,b)=>a+b,0);if(tot<=PAGE_BUDGET*1.1&&!(pg.paras.length===1&&pg.paras[0].length>LONG_PARA))return [pg];
+function splitPage(pg){if(pg.kind!=='text'||!pg.paras||pg.one)return [pg];const c=pg.paras.map(cost),tot=c.reduce((a,b)=>a+b,0);if(tot<=PAGE_BUDGET*1.1&&!(pg.paras.length===1&&pg.paras[0].length>LONG_PARA))return [pg];
   const k=Math.min(pg.paras.length,Math.ceil(tot/PAGE_BUDGET)),target=tot/k,out=[];let cur=[],acc=0,done=0;
   pg.paras.forEach((p,i)=>{const left=pg.paras.length-i;if(cur.length&&out.length<k-1&&(acc+c[i]/2>target||left<=k-1-out.length)){out.push(cur);done+=acc;cur=[];acc=0}cur.push(p);acc+=c[i]});out.push(cur);
   return out.flatMap(paras=>paras.length===1&&paras[0].length>LONG_PARA?splitPara(paras[0]).map(p=>[p]):[paras]).map(paras=>Object.assign({},pg,{paras}))}
@@ -202,7 +203,7 @@ function splitPara(t){const cuts=[];const re=/[.!?…][”’"')]*\s+(?=[“"‘
   for(let i=1;i<k;i++){const goal=t.length*i/k;let best=null;for(const c of cuts)if(c>from+120&&t.length-c>120&&(best===null||Math.abs(c-goal)<Math.abs(best-goal)))best=c;if(best===null)break;out.push(t.slice(from,best).trim());from=best}
   out.push(t.slice(from).trim());return out}
 function P(s){const base=P0(s),key=S.lang+'|'+s+'|'+JSON.stringify(S.pid||{});const hit=_split.get(key);if(hit&&hit.base===base)return hit.pages;const pages=base.flatMap(splitPage);_split.set(key,{base,pages});return pages}
-function P0(s){const sc=D().scenes[s],st=(S.pid||{}).bp3,base=(sc.alt&&sc.alt[st])||sc.pages,bp=BP[s],id=bp&&(S.pid||{})[bp],B=bp&&BRANCHES[S.lang][bp],br=id&&B&&B[id];if(!br)return base;const c=base.findIndex(p=>p.opts);return base.slice(0,c+1).concat(((br.alt&&br.alt[st])||br.pages).map((paras,i)=>{const b=br.bg&&br.bg[st];return Object.assign({kind:'text',paras,br:id},b&&i>=b[0]?{bg:b[1]}:{})}))}
+function P0(s){const sc=D().scenes[s],st=(S.pid||{}).bp3,base=(sc.alt&&sc.alt[st])||sc.pages,bp=BP[s],id=bp&&(S.pid||{})[bp],B=bp&&BRANCHES[S.lang][bp],br=id&&B&&B[id];if(!br)return base;const c=base.findIndex(p=>p.opts);return base.slice(0,c+1).concat(((br.alt&&br.alt[st])||br.pages).map((paras,i)=>{if(!Array.isArray(paras))return Object.assign({br:id},paras);const b=br.bg&&br.bg[st];return Object.assign({kind:'text',paras,br:id},b&&i>=b[0]?{bg:b[1]}:{})}))}
 // A branch can change one line later on, such as Cici's first whisper in scene 5.
 function swap(t){const B=BRANCHES[S.lang];for(const bp in B){const b=B[bp][(S.pid||{})[bp]];if(b&&b.swap&&b.swap[0]===t)return b.swap[1]}return t}
 
@@ -229,7 +230,7 @@ function render(){
     h+=top()+`<section class="card"><div class="meta"><span>${esc(sc.eyebrow)}</span></div><h1 style="font-size:30px;margin:0">${esc(sc.title.replace(/^[^:]+:\s*/,''))}</h1>${nav(D().ui.next,canBack)}</section>`;
   }else if(pg.kind==='text'){
     const txt=pg.paras.map(swap).join(' ');
-    h+=top()+cast(txt)+`<section class="card">${meta(sc)}<div class="body">${pg.paras.map(p=>`<p>${marked(swap(p))}</p>`).join('')}</div>${nav(nextLabel,canBack)}</section>`;
+    h+=top()+cast(txt)+`<section class="card${pg.one?' one':''}">${meta(sc)}<div class="body">${pg.paras.map(p=>`<p>${marked(swap(p))}</p>`).join('')}</div>${nav(nextLabel,canBack)}</section>`;
   }else if(pg.kind==='pins'){
     h+=pg.opts.map(o=>{const [x,y,len,c]=PINS[o.id];return `<button class="pin pulse ${c}" data-o="${o.id}" style="left:${x}%;top:${y}%;--h:${len}cqh"><span><b class="key">${o.key}</b>${esc(o.label)}</span><i></i></button>`}).join('');
     h+=top()+`<section class="card up">${meta(sc)}<h2>${esc(pg.q)}</h2><div class="row" style="align-items:center"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span class="meta"><span>${esc(D().ui.tap)}</span></span></div></section>`;
@@ -313,9 +314,10 @@ function advance(){if(S.p<P(S.s).length-1)S.p++;else if(S.s<D().scenes.length-1)
 function prev(){if(S.echo)return;if(S.p>0)S.p--;else if(S.s>0){S.s--;S.p=P(S.s).length-1}go()}
 // Acts One and Two hold the first four of the story's six choices: bp1 (getting to school), bp2 (at the table),
 // bp3 (what catches Alin's eye at Pasar Baru, which picks the storyline) and bp4 (where she hears the moon landing).
+// A page can also carry its own choice ("bp"), such as what Alin tells Ci Hwa at dinner in scene 11; it changes only the letter.
 const BP={1:'bp1',3:'bp2',7:'bp3',10:'bp4'};
-function choose(id){const pg=P(S.s)[S.p],o=pg.opts.find(x=>x.id===id);fadeFrom=pickBg()||SC(S.s).bg;if(BP[S.s]){S.pid=S.pid||{};S.pid[BP[S.s]]=id}
-  S.picks['s'+S.s]=o.label+(o.hint&&S.s===1?' · '+o.hint:'');S.echo={text:o.echo,main:o.main||o.written||!!(BP[S.s]&&BRANCHES[S.lang][BP[S.s]]&&BRANCHES[S.lang][BP[S.s]][id])};go();fadeFrom=null}
+function choose(id){const pg=P(S.s)[S.p],o=pg.opts.find(x=>x.id===id),bp=pg.bp||BP[S.s];fadeFrom=pg.bg||pickBg()||SC(S.s).bg;if(bp){S.pid=S.pid||{};S.pid[bp]=id}
+  S.picks['s'+S.s+(pg.bp||'')]=o.label+(o.hint&&S.s===1?' · '+o.hint:'');S.echo={text:o.echo,main:o.main||o.written||!!(bp&&BRANCHES[S.lang][bp]&&BRANCHES[S.lang][bp][id])};go();fadeFrom=null}
 function weigh(kind){if(S.scaleDone||!S.scaleStep)return;const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
   if(kind==='scoop')S.grams+=r(85,130);else if(kind==='more')S.grams+=r(4,14);else S.grams=Math.max(0,S.grams-r(4,14));go()}
 function pas(){S.tries++;if(Math.abs(S.grams-500)<=5){S.scaleDone=1;go();toast('Pas!')}else{go();document.getElementById('sp').textContent=U().scaleTry+' '+scaleLine()}}
