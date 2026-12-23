@@ -28,5 +28,6 @@ Other helpers:
 
 - `tests/tact3.js` plays Act Three on storyline E with every gift and every last word, in both languages.
 - `tests/tfull.js` plays the whole game on every route, storyline and moon-landing branch, and checks that all six keepsakes can be found.
+- `tests/tchoices.js` opens every choice list in both languages at eight window sizes and checks that no option is cut off.
 
 These were working scripts, so some print debugging output. Text changes still have to go into the story files, `content.py` and the doc by hand, in both languages.

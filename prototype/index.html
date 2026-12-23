@@ -72,10 +72,13 @@ h2{font-size:20px;line-height:1.25;margin:0}
 .note.got{background:linear-gradient(transparent 55%,rgba(47,93,80,.25) 55%)}
 .note::after{content:" ✦";font-size:.75em;color:#B8860B}
 .note.got::after{content:" ✓";color:var(--green)}
-.opts{display:flex;flex-direction:column;gap:8px}
-.opt{display:flex;gap:10px;align-items:center;text-align:left;border:2px solid var(--green);background:var(--cream);border-radius:14px;padding:10px 12px;font-size:15px;line-height:1.35}
+.opts{display:flex;flex-direction:column;gap:8px;overflow-y:auto}
+.opt{flex:none;display:flex;gap:10px;align-items:center;text-align:left;border:2px solid var(--green);background:var(--cream);border-radius:14px;padding:10px 12px;font-size:15px;line-height:1.35}
 .opt:hover{background:#fff}
 .key{flex:none;width:28px;height:28px;border-radius:14px;background:var(--green);color:#fff;font:700 14px Inter,sans-serif;display:flex;align-items:center;justify-content:center}
+/* A choice card may grow up to the top bar so every option shows; short windows get tighter options, and if they still don't fit the options scroll. */
+.card.ask{max-height:calc(100% - 78px)}.card.ask .row{flex:none}
+@container (max-height:780px){.card.ask{gap:8px;padding:12px 14px 10px}.card.ask h2{font-size:17px}.card.ask .opts{gap:6px}.card.ask .opt{font-size:14px;line-height:1.3;padding:7px 10px}}
 .hint{display:block;font:600 12px Inter,sans-serif;color:var(--muted);margin-top:2px}
 .pin{position:absolute;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;border:0;background:none;padding:0;z-index:2}
 .pin span{display:flex;align-items:center;gap:6px;background:var(--cream);border:2px solid var(--green);border-radius:20px;padding:6px 12px 6px 6px;font:600 14px Inter,sans-serif;box-shadow:0 3px 10px rgba(0,0,0,.35);white-space:nowrap}
@@ -242,7 +245,7 @@ function render(){
     h+=pg.opts.map(o=>{const [x,y,len,c]=PINS[o.id];return `<button class="pin pulse ${c}" data-o="${o.id}" style="left:${x}%;top:${y}%;--h:${len}cqh"><span><b class="key">${o.key}</b>${esc(o.label)}</span><i></i></button>`}).join('');
     h+=top()+`<section class="card up">${meta(sc)}<h2>${esc(pg.q)}</h2><div class="row" style="align-items:center"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span class="meta"><span>${esc(D().ui.tap)}</span></span></div></section>`;
   }else if(pg.kind==='list'){
-    h+=top()+`<section class="card">${meta(sc)}<h2>${esc(pg.q)}</h2><div class="opts">${pg.opts.map(o=>`<button class="opt" data-o="${o.id}"><span class="key">${o.key}</span><span>${esc(o.label)}${o.hint&&!/^(main path|jalur utama)$/i.test(o.hint)?`<span class="hint">${esc(o.hint)}</span>`:''}</span></button>`).join('')}</div><div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div></section>`;
+    h+=top()+`<section class="card ask">${meta(sc)}<h2>${esc(pg.q)}</h2><div class="opts">${pg.opts.map(o=>`<button class="opt" data-o="${o.id}"><span class="key">${o.key}</span><span>${esc(o.label)}${o.hint&&!/^(main path|jalur utama)$/i.test(o.hint)?`<span class="hint">${esc(o.hint)}</span>`:''}</span></button>`).join('')}</div><div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div></section>`;
   }else if(pg.kind==='scale'){
     const u=U(),w=wsum(),step2=w===500;
     const ctl=S.scaleDone?nav(D().ui.next,true)
