@@ -689,7 +689,7 @@ Same two steps as the cover: make the scene in Midjourney, then put the faces in
 
 **First pictures in, 23 December:** Arnold made all six; saved in `references/` as scene13-empty-window, scene14-alun-alun, scene15-drawing, scene16-station, scene17-roof-lantern and epilogue-letter, and in `prototype/img/` as scene13 to scene17 and epilogue, ready for when Act Three joins the game.
 
-**In the game since 24 December, on the apotek path (the only one with Act Three so far):** scene 13, scene 14, scene 16, the rooftop lantern at the end of scene 17, and the epilogue. Scene 15 waits for the drawing path, because on the apotek path Alin fills a tin instead of drawing; that scene still needs its own picture.
+**In the game since 24 December, on the apotek path (the only one with Act Three so far):** scene 13, scene 14, scene 16, the rooftop lantern at the end of scene 17, and the epilogue. Scene 15 waits for the drawing path, because on the apotek path Alin fills a tin instead of drawing; its prompts are below, under Enam Puluh Bungkus.
 
 Portraits used below: Alin https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png · Cici https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png · Koko https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png · Bun Bun https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png · Papa https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png · Mama https://cdn.midjourney.com/53c1772b-58e1-4251-9599-111eef8e7183/0_0.png · Ci Hwa https://cdn.midjourney.com/5e355a96-4cba-4de5-b3f3-1582a92e0073/0_0.png
 
@@ -729,6 +729,40 @@ Gemini pass: upload the Midjourney picture first, then Alin’s portrait, then C
 
 ```
 Edit the first image only. Make the girl drawing at the table look like the girl in the second image, aged fourteen, small and slight, looking up from her drawing with a startled, tender expression. Make the young woman sitting by the suitcase look like the woman in the third image, with straight shoulder-length black hair, crying without a sound over the family photograph. Keep the kerosene lamp as the only light. Keep the sketchbook and pencils on the table, the suitcase and the camera angle.
+```
+
+**Scene 15 on the apotek path, Enam Puluh Bungkus.** Asked for on 24 December. Picture 1 is the one the game is missing. Pictures 2 and 3 are extras: the game has a picture on those pages, but it doesn’t match the words.
+
+**Picture 1, the sixty packets.** Wednesday night at the table above the shop. Alin folds the last packet of ginger sweets; the windmill tin from Oma Lies stands open beside her. Save as `references/e15-sixty-packets.jpg`.
+
+```
+a wooden family table in the room above a small shop in Bandung, 1969, late at night, one warm hanging lamp, a dark window behind, photographed from across the table, a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair tucked behind her ears, a faded cotton house dress with short sleeves, close to the camera, looking down with quiet concentration as she folds a small square of white paper into a flat medicine packet, an old round Dutch biscuit tin standing open beside her, its lid with a painted windmill propped against it, framed so that her face and the tin sit in the upper half of the picture and the lower half is calm, filled with the worn wooden tabletop and neat rows of small folded white paper packets, a pencil, a bowl of ginger sweets, colour photograph, 1969, Kodachrome, warm lamplight and soft shadow, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, plastic, pills, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then the puyer picture (`references/e10-puyer-gemini.jpg`), and write:
+
+```
+Edit the first image only. Make the girl look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair tucked behind her ears, looking down at the packet in her fingers with a small, tired, satisfied smile. Make the paper packets on the table look like the small flat folded packets in the third image, in neat rows. On half of the packets draw a tiny simple sun in pencil, and on the other half a tiny simple crescent moon, like a schoolgirl’s drawings. No writing on the packets. Make sure the lid of the biscuit tin shows a painted Dutch windmill. Keep the table, the lamp light, the window and the camera angle.
+```
+
+**Picture 2, Cici by the suitcase (extra).** Alin wakes in the night and pretends to be asleep. The game shows the Act One bedroom here, where Cici is smiling. All three choices share this page. Save as `references/e15-cici-suitcase.jpg`.
+
+```
+a small bedroom above a shop in Bandung, 1969, deep in the night, lit only by one small oil lamp on the floor, a young Chinese-Indonesian woman of twenty-two with straight shoulder-length black hair, a cotton blouse and long batik skirt, sitting on the floor beside a half-packed brown suitcase, holding a small framed black-and-white family photograph in both hands, head bowed, crying silently, folded clothes and a winter coat in the suitcase, a wooden wardrobe and a shuttered window behind her, framed so that her face sits in the upper half of the picture and the lower half is calm, filled with the tiled floor in shadow and the edge of a faded cotton blanket close to the camera, colour photograph, 1969, Kodachrome, warm lamplight and deep shadow, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, electric light, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Cici’s portrait (https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png), and write:
+
+```
+Edit the first image only. Make the young woman look like the woman in the second image, aged twenty-two, with straight shoulder-length black hair, crying without a sound, her eyes on the photograph in her hands. Make the framed photograph a small black-and-white family portrait from the 1960s: a mother, a father and five children. Keep the oil lamp as the only light. Keep the suitcase, the room, the blanket in front and the camera angle.
+```
+
+**Picture 3, the labels with Oma Lies (extra).** The game shows the scene 10 veranda here, where Alin is holding the sketchbook. Save as `references/e15-veranda-tin.jpg`.
+
+Gemini, no new Midjourney picture needed. Upload `references/scene10-veranda.jpg` first, then Oma Lies’s portrait (https://cdn.midjourney.com/68c3ccb1-aeca-42bb-80d5-99b12e145491/0_1.png), and write:
+
+```
+Edit the first image only. Replace the sketchbook in the girl’s hands with an old round Dutch biscuit tin, a little scratched, with a windmill painted on its lid. On the small table beside the glasses of tea put a few small blank paper labels, a pen and a bottle of ink. Make the old woman look like the woman in the second image, wearing reading glasses, laughing. Remove the black camera at the bottom of the picture and leave the wooden stool with the glass of tea. Keep everything else exactly the same: the girl’s face, her hair and her school uniform, the cane chairs, the flowers, the garden, the light and the camera angle.
 ```
 
 **Scene 16, Stasiun Bandung.** The second whistle. Cici leans from the carriage window with the sketchbook held to her chest; Alin on the platform holds the small pen box.
