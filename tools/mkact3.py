@@ -31,7 +31,7 @@ for L,c in CFG.items():
         md+=[c['sub'][ST],'']
         for i,sc in enumerate(A[L]):
             n,t=sc['n'],sc['t']; epi=n==18
-            o={'eyebrow':(c['epi']+' · '+t) if epi else c['eb'].format(n=n,t=t),'title':(c['epi']+': '+t) if epi else c['ti'].format(n=n,t=t),'bg':sc['bg'],'slot':c['ti'].format(n=n,t=t) if n==15 and ST=='E' else None,'pages':[]}
+            o={'eyebrow':(c['epi']+' · '+t) if epi else c['eb'].format(n=n,t=t),'title':(c['epi']+': '+t) if epi else c['ti'].format(n=n,t=t),'bg':sc['bg'],'pages':[]}
             full=md; md=[] if sc.get('md') is False else full
             md+=['#### '+(c['epi']+': '+t if epi else f'{n}. {t}'),'']
             for p in sc['parts']:

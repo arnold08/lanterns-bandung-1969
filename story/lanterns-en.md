@@ -1304,7 +1304,9 @@ In the tin there was something for coughs, for blisters and for colds. There was
 
 Pak Hendra stopped grinding. “*Heimwee*,” he said, as if he were reading it off a very old label. He looked along the shelves, all the way to the end and back. “I have nothing for it here. Nobody has.” He picked up the pestle again. “Something sweet helps. And a letter.”
 
-So Alin bought a bag of ginger sweets and cut a stack of papers. Corner to corner, fold the top down twice, tuck the ends under, press with your thumbnail. On half the packets she drew a little sun, and on the other half a little moon. By Wednesday night there were sixty of them, and not one had come undone. On the label she wrote: *For missing home. One in the morning, one at night. Enough for one month. When they run out, write.*
+So Alin bought a bag of ginger sweets and cut a stack of papers. Corner to corner, fold the top down twice, tuck the ends under, press with your thumbnail. On half the packets she drew a little sun, and on the other half a little moon. By Wednesday night there were sixty of them, and not one had come undone.
+
+On the label she wrote: *For missing home. One in the morning, one at night. Enough for one month. When they run out, write.*
 
 Keeping a secret in that house had never been easy. When she opened the tin to count everything one last time, there were two things in it that she hadn’t put there.
 

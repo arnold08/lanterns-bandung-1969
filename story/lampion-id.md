@@ -1350,7 +1350,9 @@ Di dalam kaleng itu ada obat untuk batuk, untuk kaki lecet, untuk masuk angin. U
 
 Pak Hendra berhenti menggerus. “*Heimwee*,” katanya, seperti membaca label yang sudah tua sekali. Ia menyusuri rak-raknya dengan mata, sampai ke ujung, lalu kembali lagi. “Di sini tidak ada. Di mana-mana juga tidak ada.” Ia mengambil alunya lagi. “Yang manis-manis menolong. Dan surat.”
 
-Jadi kubeli sebungkus permen jahe dan kupotong setumpuk kertas. Sudut ke sudut, lipat bagian atas dua kali, selipkan ujung-ujungnya, tekan dengan kuku jempol. Di separuh bungkus kugambar matahari kecil, di separuhnya lagi bulan kecil. Rabu malam jumlahnya sudah enam puluh, dan tidak ada yang terbuka satu pun. Di labelnya kutulis: *Untuk rindu rumah. Satu pagi, satu malam. Cukup untuk sebulan. Kalau habis, tulis surat.*
+Jadi kubeli sebungkus permen jahe dan kupotong setumpuk kertas. Sudut ke sudut, lipat bagian atas dua kali, selipkan ujung-ujungnya, tekan dengan kuku jempol. Di separuh bungkus kugambar matahari kecil, di separuhnya lagi bulan kecil. Rabu malam jumlahnya sudah enam puluh, dan tidak ada yang terbuka satu pun.
+
+Di labelnya kutulis: *Untuk rindu rumah. Satu pagi, satu malam. Cukup untuk sebulan. Kalau habis, tulis surat.*
 
 Di rumah kami menyimpan rahasia memang tidak pernah gampang. Waktu kubuka kaleng itu untuk menghitung semuanya sekali lagi, ada dua barang di dalamnya yang bukan aku yang menaruh.
 

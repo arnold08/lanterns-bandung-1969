@@ -2373,7 +2373,6 @@ window.STORY = {
     "eyebrow": "Scene 13 of 17 · The empty window",
     "title": "Scene 13: The empty window",
     "bg": "window",
-    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -2416,8 +2415,7 @@ window.STORY = {
      "E": {
       "eyebrow": "Scene 13 of 17 · The empty window",
       "title": "Scene 13: The empty window",
-      "bg": "window",
-      "slot": null
+      "bg": "window"
      }
     }
    },
@@ -2425,7 +2423,6 @@ window.STORY = {
     "eyebrow": "Scene 14 of 17 · The Alun-alun at night",
     "title": "Scene 14: The Alun-alun at night",
     "bg": "alun",
-    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -2562,8 +2559,7 @@ window.STORY = {
      "E": {
       "eyebrow": "Scene 14 of 17 · The Alun-alun at night",
       "title": "Scene 14: The Alun-alun at night",
-      "bg": "alun",
-      "slot": null
+      "bg": "alun"
      }
     }
    },
@@ -2571,7 +2567,6 @@ window.STORY = {
     "eyebrow": "Scene 15 of 17 · Bandung untuk Cici",
     "title": "Scene 15: Bandung untuk Cici",
     "bg": "lamp",
-    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -2821,11 +2816,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "So Alin bought a bag of ginger sweets and cut a stack of papers. Corner to corner, fold the top down twice, tuck the ends under, press with your thumbnail. On half the packets she drew a little sun, and on the other half a little moon. By Wednesday night there were sixty of them, and not one had come undone. On the label she wrote: For missing home. One in the morning, one at night. Enough for one month. When they run out, write."
+        "So Alin bought a bag of ginger sweets and cut a stack of papers. Corner to corner, fold the top down twice, tuck the ends under, press with your thumbnail. On half the packets she drew a little sun, and on the other half a little moon. By Wednesday night there were sixty of them, and not one had come undone."
        ],
        "when": {
         "bp5": "tin"
-       }
+       },
+       "bg": "packets"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "On the label she wrote: For missing home. One in the morning, one at night. Enough for one month. When they run out, write."
+       ],
+       "when": {
+        "bp5": "tin"
+       },
+       "bg": "packets"
       },
       {
        "kind": "text",
@@ -2835,7 +2841,8 @@ window.STORY = {
        ],
        "when": {
         "bp5": "tin"
-       }
+       },
+       "bg": "packets"
       },
       {
        "kind": "text",
@@ -2844,7 +2851,8 @@ window.STORY = {
        ],
        "when": {
         "bp5": "tin"
-       }
+       },
+       "bg": "packets"
       },
       {
        "kind": "text",
@@ -2853,7 +2861,8 @@ window.STORY = {
        ],
        "when": {
         "bp5": "tin"
-       }
+       },
+       "bg": "packets"
       },
       {
        "kind": "text",
@@ -2931,8 +2940,7 @@ window.STORY = {
      "E": {
       "eyebrow": "Scene 15 of 17 · Sixty packets",
       "title": "Scene 15: Sixty packets",
-      "bg": "e10",
-      "slot": "Scene 15: Sixty packets"
+      "bg": "e10"
      }
     }
    },
@@ -2940,7 +2948,6 @@ window.STORY = {
     "eyebrow": "Scene 16 of 17 · Stasiun Bandung",
     "title": "Scene 16: Stasiun Bandung",
     "bg": "station",
-    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -3451,8 +3458,7 @@ window.STORY = {
      "E": {
       "eyebrow": "Scene 16 of 17 · Stasiun Bandung",
       "title": "Scene 16: Stasiun Bandung",
-      "bg": "station",
-      "slot": null
+      "bg": "station"
      }
     }
    },
@@ -3460,7 +3466,6 @@ window.STORY = {
     "eyebrow": "Scene 17 of 17 · Cita-citaku",
     "title": "Scene 17: Cita-citaku",
     "bg": "shop",
-    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -3794,8 +3799,7 @@ window.STORY = {
      "E": {
       "eyebrow": "Scene 17 of 17 · Cita-citaku",
       "title": "Scene 17: Cita-citaku",
-      "bg": "shop",
-      "slot": null
+      "bg": "shop"
      }
     }
    },
@@ -3803,7 +3807,6 @@ window.STORY = {
     "eyebrow": "Epilogue · April 1972",
     "title": "Epilogue: April 1972",
     "bg": "letter72",
-    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -3999,8 +4002,7 @@ window.STORY = {
      "E": {
       "eyebrow": "Epilogue · April 1972",
       "title": "Epilogue: April 1972",
-      "bg": "letter72",
-      "slot": null
+      "bg": "letter72"
      }
     }
    }
@@ -6544,7 +6546,6 @@ window.STORY = {
     "eyebrow": "Adegan 13 dari 17 · Etalase yang Kosong",
     "title": "Adegan 13: Etalase yang Kosong",
     "bg": "window",
-    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -6611,8 +6612,7 @@ window.STORY = {
      "E": {
       "eyebrow": "Adegan 13 dari 17 · Etalase yang Kosong",
       "title": "Adegan 13: Etalase yang Kosong",
-      "bg": "window",
-      "slot": null
+      "bg": "window"
      }
     }
    },
@@ -6620,7 +6620,6 @@ window.STORY = {
     "eyebrow": "Adegan 14 dari 17 · Alun-alun di Malam Hari",
     "title": "Adegan 14: Alun-alun di Malam Hari",
     "bg": "alun",
-    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -6772,8 +6771,7 @@ window.STORY = {
      "E": {
       "eyebrow": "Adegan 14 dari 17 · Alun-alun di Malam Hari",
       "title": "Adegan 14: Alun-alun di Malam Hari",
-      "bg": "alun",
-      "slot": null
+      "bg": "alun"
      }
     }
    },
@@ -6781,7 +6779,6 @@ window.STORY = {
     "eyebrow": "Adegan 15 dari 17 · Bandung untuk Cici",
     "title": "Adegan 15: Bandung untuk Cici",
     "bg": "lamp",
-    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -7088,11 +7085,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Jadi kubeli sebungkus permen jahe dan kupotong setumpuk kertas. Sudut ke sudut, lipat bagian atas dua kali, selipkan ujung-ujungnya, tekan dengan kuku jempol. Di separuh bungkus kugambar matahari kecil, di separuhnya lagi bulan kecil. Rabu malam jumlahnya sudah enam puluh, dan tidak ada yang terbuka satu pun. Di labelnya kutulis: Untuk rindu rumah. Satu pagi, satu malam. Cukup untuk sebulan. Kalau habis, tulis surat."
+        "Jadi kubeli sebungkus permen jahe dan kupotong setumpuk kertas. Sudut ke sudut, lipat bagian atas dua kali, selipkan ujung-ujungnya, tekan dengan kuku jempol. Di separuh bungkus kugambar matahari kecil, di separuhnya lagi bulan kecil. Rabu malam jumlahnya sudah enam puluh, dan tidak ada yang terbuka satu pun.",
+        "Di labelnya kutulis: Untuk rindu rumah. Satu pagi, satu malam. Cukup untuk sebulan. Kalau habis, tulis surat."
        ],
        "when": {
         "bp5": "tin"
-       }
+       },
+       "bg": "packets"
       },
       {
        "kind": "text",
@@ -7102,7 +7101,8 @@ window.STORY = {
        ],
        "when": {
         "bp5": "tin"
-       }
+       },
+       "bg": "packets"
       },
       {
        "kind": "text",
@@ -7111,7 +7111,8 @@ window.STORY = {
        ],
        "when": {
         "bp5": "tin"
-       }
+       },
+       "bg": "packets"
       },
       {
        "kind": "text",
@@ -7120,7 +7121,8 @@ window.STORY = {
        ],
        "when": {
         "bp5": "tin"
-       }
+       },
+       "bg": "packets"
       },
       {
        "kind": "text",
@@ -7227,8 +7229,7 @@ window.STORY = {
      "E": {
       "eyebrow": "Adegan 15 dari 17 · Enam Puluh Bungkus",
       "title": "Adegan 15: Enam Puluh Bungkus",
-      "bg": "e10",
-      "slot": "Adegan 15: Enam Puluh Bungkus"
+      "bg": "e10"
      }
     }
    },
@@ -7236,7 +7237,6 @@ window.STORY = {
     "eyebrow": "Adegan 16 dari 17 · Stasiun Bandung",
     "title": "Adegan 16: Stasiun Bandung",
     "bg": "station",
-    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -7759,8 +7759,7 @@ window.STORY = {
      "E": {
       "eyebrow": "Adegan 16 dari 17 · Stasiun Bandung",
       "title": "Adegan 16: Stasiun Bandung",
-      "bg": "station",
-      "slot": null
+      "bg": "station"
      }
     }
    },
@@ -7768,7 +7767,6 @@ window.STORY = {
     "eyebrow": "Adegan 17 dari 17 · Cita-citaku",
     "title": "Adegan 17: Cita-citaku",
     "bg": "shop",
-    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -8116,8 +8114,7 @@ window.STORY = {
      "E": {
       "eyebrow": "Adegan 17 dari 17 · Cita-citaku",
       "title": "Adegan 17: Cita-citaku",
-      "bg": "shop",
-      "slot": null
+      "bg": "shop"
      }
     }
    },
@@ -8125,7 +8122,6 @@ window.STORY = {
     "eyebrow": "Epilog · April 1972",
     "title": "Epilog: April 1972",
     "bg": "letter72",
-    "slot": null,
     "pages": [
      {
       "kind": "text",
@@ -8356,8 +8352,7 @@ window.STORY = {
      "E": {
       "eyebrow": "Epilog · April 1972",
       "title": "Epilog: April 1972",
-      "bg": "letter72",
-      "slot": null
+      "bg": "letter72"
      }
     }
    }
