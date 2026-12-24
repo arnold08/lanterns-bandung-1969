@@ -185,14 +185,16 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Alin always looked at Gedung Merdeka. Two historic things had happened in 1955: first, Alin was born, and second, the Asia-Africa Conference was held in Bandung, the city she was born in. The leaders of twenty-nine nations from Asia and Africa had come to Bandung and met inside this very building."
-      ]
+      ],
+      "bg": "merdeka"
      },
      {
       "kind": "text",
       "paras": [
        "Papa said the whole city had been cleaned and painted for them. He had stood on Jalan Asia Afrika with Cici on his shoulders, waving a little paper flag as the delegates walked by.",
        "Cici had been eight already. Alin had only just been born. Sometimes it felt as though Cici had been everywhere first, and done everything first."
-      ]
+      ],
+      "bg": "merdeka"
      }
     ]
    },
@@ -4383,14 +4385,16 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Aku selalu menoleh ke Gedung Merdeka. Tahun 1955, ada dua peristiwa bersejarah: pertama, aku lahir, dan kedua, Konferensi Asia-Afrika diadakan di Bandung, kota kelahiranku. Pemimpin dua puluh sembilan negara dari Asia dan Afrika datang ke Bandung dan bertemu di dalam gedung ini."
-      ]
+      ],
+      "bg": "merdeka"
      },
      {
       "kind": "text",
       "paras": [
        "Kata Papa, seluruh kota dibersihkan dan dicat untuk menyambut mereka. Papa berdiri di tepi Jalan Asia Afrika dengan Cici di pundaknya, melambai-lambaikan bendera kertas ketika para delegasi lewat. Cici waktu itu sudah umur delapan tahun. Aku baru lahir.",
        "Kadang-kadang rasanya Cici sudah lebih dulu berada di mana-mana, mengalami segala sesuatu. Aku selalu datang sesudahnya, seperti tamu yang datang ke pesta waktu setengah makanannya sudah habis."
-      ]
+      ],
+      "bg": "merdeka"
      }
     ]
    },
