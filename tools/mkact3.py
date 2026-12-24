@@ -1,14 +1,14 @@
-# Builds Act Three for Storyline E from act3e.py and the main path in ../story/.
+# Builds Act Three for Storylines A and E from act3a.py, act3e.py and the main path in ../story/.
 #   python3 mkact3.py          writes act3proto.json for merge.js (not committed)
 #   python3 mkact3.py --story  also writes the "Act Three branches" section into both story files
 import re,json,runpy,sys
-A=runpy.run_path('act3e.py')['ACT3E']; E=runpy.run_path('epi.py')['EPILOGUE_REFLECTIONS']
+ALL={'A':runpy.run_path('act3a.py')['ACT3A'],'E':runpy.run_path('act3e.py')['ACT3E']}; E=runpy.run_path('epi.py')['EPILOGUE_REFLECTIONS']
 CFG={'en':dict(f='../story/lanterns-en.md',start='## Act Three: The Departure',end='## Branch points to develop later',eb='Scene {n} of 17 · {t}',ti='Scene {n}: {t}',epi='Epilogue',
-      head='## Act Three branches',sub='### Storyline E: The apotek (Act Three)',intro='Storylines B to D still need their Act Three. Any option not shown here is as on the main path.',
-      one='*As the main path: the paragraph beginning “{a}”.*',many='*As the main path, from “{a}” to the paragraph beginning “{b}”.*',chg='*As the main path, the paragraph beginning “{a}”, but if she filled the tin, “{o}” becomes:*'),
+      head='## Act Three branches',sub={'A':'### Storyline A: The sketchbook (Act Three)','E':'### Storyline E: The apotek (Act Three)'},intro='Storylines B to D still need their Act Three. Storyline A is the main path; here are its other presents and last words. Any option not shown here is as on the main path.',
+      one='*As the main path: the paragraph beginning “{a}”.*',many='*As the main path, from “{a}” to the paragraph beginning “{b}”.*',chg='*As the main path, the paragraph beginning “{a}”, but {w}, “{o}” becomes:*'),
      'id':dict(f='../story/lampion-id.md',start='## Panah\n',end=None,eb='Adegan {n} dari 17 · {t}',ti='Adegan {n}: {t}',epi='Epilog',
-      head='## Cabang Panah',sub='### Cerita E: Apotek (Panah)',intro='Cerita B sampai D belum punya bagian Panah. Pilihan yang tidak ditulis di sini sama dengan jalur utama.',
-      one='*Sama dengan jalur utama: paragraf yang dimulai dengan “{a}”.*',many='*Sama dengan jalur utama, dari “{a}” sampai paragraf yang dimulai dengan “{b}”.*',chg='*Sama dengan jalur utama, paragraf yang dimulai dengan “{a}”, tapi kalau aku mengisi kaleng, “{o}” menjadi:*')}
+      head='## Cabang Panah',sub={'A':'### Cerita A: Buku sketsa (Panah)','E':'### Cerita E: Apotek (Panah)'},intro='Cerita B sampai D belum punya bagian Panah. Cerita A adalah jalur utama; di sini ada hadiah-hadiah dan kata-kata terakhir yang lain. Pilihan yang tidak ditulis di sini sama dengan jalur utama.',
+      one='*Sama dengan jalur utama: paragraf yang dimulai dengan “{a}”.*',many='*Sama dengan jalur utama, dari “{a}” sampai paragraf yang dimulai dengan “{b}”.*',chg='*Sama dengan jalur utama, paragraf yang dimulai dengan “{a}”, tapi {w}, “{o}” menjadi:*')}
 strip=lambda t:t.replace('*','').strip()
 def chunk(paras,maxc=430):  # the same page size as mkproto2.py
     pages=[];cur=[]
@@ -26,35 +26,42 @@ for L,c in CFG.items():
     def find(first,after=0):
         h=[k for k,x in enumerate(main) if k>=after and x.startswith(first)]
         assert h,(L,first); return h[0]
-    out=[];md=[c['head'],'',c['intro'],'',c['sub'],'']
-    for sc in A[L]:
-        n,t=sc['n'],sc['t']; epi=n==18
-        o={'eyebrow':(c['epi']+' · '+t) if epi else c['eb'].format(n=n,t=t),'title':(c['epi']+': '+t) if epi else c['ti'].format(n=n,t=t),'bg':sc['bg'],'slot':c['ti'].format(n=n,t=t) if n==15 else None,'only':['E'],'pages':[]}
-        md+=['#### '+(c['epi']+': '+t if epi else f'{n}. {t}'),'']
-        for p in sc['parts']:
-            ex={k:p[k] for k in ('when','bg') if p.get(k)}
-            add=lambda ps:o['pages'].extend(dict({'kind':'text','paras':[strip(x) for x in g]},**ex) for g in chunk(ps))
-            k=p['k']
-            if k=='head': md+=['**'+p['t']+'**','']
-            elif k=='text':
+    md=[c['head'],'',c['intro'],'']; out=[]
+    for ST,A in ALL.items():
+        md+=[c['sub'][ST],'']
+        for i,sc in enumerate(A[L]):
+            n,t=sc['n'],sc['t']; epi=n==18
+            o={'eyebrow':(c['epi']+' · '+t) if epi else c['eb'].format(n=n,t=t),'title':(c['epi']+': '+t) if epi else c['ti'].format(n=n,t=t),'bg':sc['bg'],'slot':c['ti'].format(n=n,t=t) if n==15 and ST=='E' else None,'pages':[]}
+            full=md; md=[] if sc.get('md') is False else full
+            md+=['#### '+(c['epi']+': '+t if epi else f'{n}. {t}'),'']
+            for p in sc['parts']:
+                ex={k:p[k] for k in ('when','bg') if p.get(k)}
+                add=lambda ps:o['pages'].extend(dict({'kind':'text','paras':[strip(x) for x in g]},**ex) for g in chunk(ps))
                 # essay: in the game Alin's sheet of lined paper shows part of the text, so the card has its own shorter words, after a first page in the classroom; the story files keep the paragraph whole
-                if p.get('essay'): o['pages']+=[dict({'kind':'text','paras':[strip(x)]},**({'essay':i} if i else {}),**ex) for i,x in enumerate(p['essay'])]
-                else: add(p['paras'])
-                for x in p['paras']: md+=[x,'']
-            elif k=='main':
-                a=find(p['first']); b=find(p['last'],a); ps=main[a:b+1]
-                assert not any(x.startswith(('**◆','- ','#')) for x in ps),(L,p['first'])
-                add(ps)
-                if not p.get('when'): md+=[c['one' if a==b else 'many'].format(a=quote(ps[0]),b=quote(ps[-1])),'']
-            elif k=='sub':
-                x=main[find(p['first'])]; assert x.count(p['old'])==1
-                add([x.replace(p['old'],p['new'])]); md+=[c['chg'].format(a=quote(x),o=p['old']),'','*'+p['new']+'*','']
-            elif k=='choice':
-                o['pages'].append({'kind':'list','bp':p['bp'],'q':p['q'],'opts':[{'id':i,'key':key,'label':l,'hint':'','main':False,'written':True,'echo':e} for key,(i,l,e) in zip('ABC',p['opts'])]})
-                md+=[p['md'],'']+['- '+l for _,l,_ in p['opts']]+['']
-            elif k=='letter':
-                o['pages'].append({'kind':'letter','bg':'night'}); md+=[p['md'].format(**E[L]['choices']['bp5']),'']
-        out.append(o)
+                game=lambda ps:o['pages'].extend(dict({'kind':'text','paras':[strip(x)]},**({'essay':j} if j else {}),**ex) for j,x in enumerate(p['essay'])) if p.get('essay') else add(ps)
+                k=p['k']
+                if k=='head': md+=['**'+p['t']+'**','']
+                elif k=='text':
+                    game(p['paras'])
+                    if p['md']:
+                        for x in p['paras']: md+=[x,'']
+                elif k=='main':
+                    a=find(p['first']); b=find(p['last'],a); ps=main[a:b+1]
+                    assert not any(x.startswith(('**◆','- ','#')) for x in ps),(L,p['first'])
+                    game(ps)
+                    if not p.get('when'): md+=[c['one' if a==b else 'many'].format(a=quote(ps[0]),b=quote(ps[-1])),'']
+                elif k=='sub':
+                    x=main[find(p['first'])]; assert x.count(p['old'])==1
+                    add([x.replace(p['old'],p['new'])]); md+=[c['chg'].format(a=quote(x),o=p['old'],w=p['cond']),'','*'+p['new']+'*','']
+                elif k=='choice':
+                    o['pages'].append({'kind':'list','bp':p['bp'],'q':p['q'],'opts':[{'id':i,'key':key,'label':l,'hint':'','main':False,'written':True,'echo':e} for key,(i,l,e) in zip('ABC',p['opts'])]})
+                    md+=[] if p['md'] is None else [p['md'],'']+['- '+l for _,l,_ in p['opts']]+['']
+                elif k=='letter':
+                    o['pages'].append({'kind':'letter','bg':'night'}); md+=[p['md'].format(**E[L]['choices']['bp5']),'']
+            md=full
+            # A's scenes are the scene itself; the other storylines hang on them as "alt", with their own name and picture ("altInfo")
+            if ST=='A': out.append(dict(o,only=['A'],alt={},altInfo={}))
+            else: out[i]['only'].append(ST); out[i]['alt'][ST]=o.pop('pages'); out[i]['altInfo'][ST]=o
     SCN[L]=out
     if '--story' in sys.argv:
         text=re.sub(r'\n{3,}','\n\n','\n'.join(md)).strip()+'\n'
@@ -64,4 +71,4 @@ for L,c in CFG.items():
         open(c['f'],'w',encoding='utf-8').write(s)
 json.dump(SCN,open('act3proto.json','w'),ensure_ascii=False,indent=1)
 for L in SCN:
-    for o in SCN[L]: print(L,o['title'],len(o['pages']))
+    for o in SCN[L]: print(L,o['title'],len(o['pages']),{k:len(v) for k,v in o['alt'].items()})

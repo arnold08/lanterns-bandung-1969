@@ -893,6 +893,20 @@ Alin looked at the sketchbook for a long time.
 
 ### 15. Bandung untuk Cici
 
+On Sunday evening Cici was supposed to be packing. Instead she was behind the shop counter, frowning at the bill that had come with the white pepper.
+
+“Papa, Mang Ujang is charging you too much.”
+
+“He has charged me that since you started university,” said Papa.
+
+“Then he’s been winning since I started university.” She put the bill down. “I was twelve when you first sent me to him. It took me the whole morning to bring the price down. Halfway through he poured me a glass of tea, so I’d have the strength to go on.” She laughed, and then she stopped. “Who am I going to argue with about pepper in Leiden?”
+
+“Professors,” said Papa.
+
+“They won’t pour me tea.”
+
+Alin went on sorting red beans and said nothing. But she thought of the back of her school timetable, where Mang Ujang sat among his sacks with his scale beside him, as if he were waiting for Cici to name her price.
+
 She drew for three nights by the light of the lamp, while Cici slept and packed and slept again.
 
 On the second night she woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep. The next night she drew the photograph, because now she knew exactly what Cici would miss.
@@ -909,9 +923,27 @@ With the money she bought a stack of pale-blue airmail letter sheets from the po
 
 The whole family went to the station: Papa in his good shirt, Mama with a tiffin carrier of food for the journey, Ci Hwa checking her list of what was in each suitcase for the third time, Koko carrying the heaviest suitcase without being asked, and Bun Bun carrying nothing and pretending it was very heavy. Cici would take the train to Jakarta, and from there fly to Holland.
 
-The platform smelled of coal smoke and *kue* and rain. When the guard blew the first whistle, Alin pushed the sketchbook into Cici’s hands.
+The platform smelled of coal smoke and *kue* and rain. Mang Ujang came along it with his cap pushed back, out of breath, holding a twist of brown paper.
 
-Cici opened it. She turned the pages slowly: the shop, the scale, the ants, Mang Ujang, the moon. When she reached Gedung Merdeka and the little girl on the man’s shoulders, she put her hand over her mouth and looked at Papa, and Papa looked at the roof of the station again.
+“Cloves,” he told Cici. “For the journey, Neng.”
+
+“How much?” said Cici.
+
+“For you, nothing.”
+
+“Nothing?” Cici narrowed her eyes. “What’s wrong with them?”
+
+Mang Ujang laughed so loudly that a porter turned round. “Very good arguer,” he told Papa, and wiped his eyes with his cap. “Who will argue with me now?”
+
+When the guard blew the first whistle, Alin pushed the sketchbook into Cici’s hands.
+
+Cici opened it. She turned the pages slowly: the shop, the scale, the ants. At Mang Ujang she stopped. She looked at the page, and she looked up at the man himself, standing there under the very same cap.
+
+“Is my nose that big?” said Mang Ujang, leaning over her arm.
+
+“Exactly that big,” said Cici.
+
+Then came the moon. When she reached Gedung Merdeka and the little girl on the man’s shoulders, she put her hand over her mouth and looked at Papa, and Papa looked at the roof of the station again.
 
 “Lin-Lin,” she said. “Lin-Lin.”
 
@@ -961,7 +993,17 @@ Every morning now, before school, Alin and Ci Hwa climbed to the roof to water C
 
 “See,” said Ci Hwa, with a small smile Alin hadn’t seen before. “Somebody has to stay and keep things growing.” It didn’t sound like giving something up. It sounded like an answer.
 
-That week Suster Fransiska returned the essays. At the top of Alin’s two pages, under the title *Cita-citaku*, she had written: *Saya ingin menjadi arsitek*. I want to be an architect. I want to draw the buildings of Bandung, and one day build new ones, so that other people’s sisters have something beautiful to remember. In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
+One evening Alin pinned her old school timetable to the wall above the table, with the lessons to the wall and Mang Ujang facing the room. It was only pencil, and his left ear was wrong. But it was where everything had started.
+
+“He’s watching me eat,” said Bun Bun.
+
+“Good,” said Ci Hwa. “Sit up straight.”
+
+On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had read. Alin was secretly proud that she had filled two whole pages.
+
+Under the title she had written: *Saya ingin menjadi arsitek*. I want to be an architect. I want to draw the buildings of Bandung, and one day build new ones. Near the bottom she had also written: I want other people’s sisters to have something beautiful to remember, too.
+
+In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
 
 At the end of the month came the Mid-Autumn moon. Once, Papa said, the whole street used to hang lanterns for it, and children carried them up and down the road at night. Now nobody did. Not outside.
 
@@ -1068,7 +1110,151 @@ And one day, when you’ve almost stopped watching, it opens all at once, and th
 
 ## Act Three branches
 
-Storylines B to D still need their Act Three. Any option not shown here is as on the main path.
+Storylines B to D still need their Act Three. Storyline A is the main path; here are its other presents and last words. Any option not shown here is as on the main path.
+
+### Storyline A: The sketchbook (Act Three)
+
+#### 15. Bandung untuk Cici
+
+*As the main path, from “On Sunday evening Cici was supposed” to the paragraph beginning “Alin went on sorting red beans”.*
+
+**If she finishes the sketchbook**
+
+*As the main path, the paragraph beginning “She drew the shop: the buckets”, but if she stayed at home for the moon landing, “the hall at Santa Angela on the morning of the moon” becomes:*
+
+*the shop on the morning of the moon, with half the street inside it*
+
+**If she buys the tulip diary**
+
+On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
+
+There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
+
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+
+In the morning she took her school timetable out of her satchel. It had gone soft along the folds. On one side were her lessons, in squares, Monday to Saturday. On the other sat Mang Ujang with his cap and his sacks and his scale. She could copy the lessons from Yenny. She folded the timetable once more and slipped it inside the cover of the diary, and only then did it feel like a present from her.
+
+**If she gives Mama the money**
+
+First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handkerchief on the shop counter, in front of Mama, and pushed all the rest across.
+
+“It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
+
+Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+
+In the morning she took her school timetable out of her satchel, with her lessons on one side and Mang Ujang on the other. She looked at it for a while. Then she folded it very small and put it in her pocket, and kept it for the station.
+
+#### 16. Stasiun Bandung
+
+*As the main path, from “The whole family went to the” to the paragraph beginning “Mang Ujang laughed so loudly that”.*
+
+**The present: the tulip diary**
+
+When the guard blew the first whistle, Alin pushed the diary into Cici’s hands. Bun Bun held out his button. “For emergencies,” he said.
+
+Cici stroked the tulip on the cover. “It’s lovely,” she said, and opened it, and there was the timetable. She unfolded it. She looked at the page, and she looked up at the man himself, standing there under the very same cap.
+
+“Is my nose that big?” said Mang Ujang, leaning over her arm.
+
+“Exactly that big,” said Cici. “Lin-Lin, did you draw this?”
+
+Alin nodded. Cici turned the paper over and ran her finger along the squares: Monday, eight o’clock, arithmetic. Tuesday, ten o’clock, singing.
+
+“So I’ll know where you are,” she said slowly. “Every hour of the day.”
+
+Alin hadn’t thought of that. She wished she had.
+
+“Lin-Lin,” said Cici. “Lin-Lin.”
+
+**The present: a hug**
+
+When the guard blew the first whistle, Bun Bun held out his button. “For emergencies,” he said. Then everyone looked at Alin, and Alin had nothing in her hands.
+
+So she put them round Cici instead. She held on until she could feel Cici’s heart going, and while she held on she slipped the timetable into the pocket of the winter coat over Cici’s arm. Cici felt it. She took it out and unfolded it.
+
+She looked at the page, and she looked up at the man himself, standing there under the very same cap.
+
+“Is my nose that big?” said Mang Ujang, leaning over her arm.
+
+“Exactly that big,” said Cici. “Lin-Lin, did you draw this?”
+
+Alin nodded. Cici turned the paper over and ran her finger along the squares: Monday, eight o’clock, arithmetic. Tuesday, ten o’clock, singing.
+
+“So I’ll know where you are,” she said slowly. “Every hour of the day.”
+
+Alin hadn’t thought of that. She wished she had.
+
+“Lin-Lin,” said Cici. “Lin-Lin.”
+
+**In every version**
+
+*As the main path, from “Then she reached into her handbag” to the paragraph beginning “And water my flowers, Cici whispered”.*
+
+**“Write first. I’ll write back faster.” (the diary, then the hug)**
+
+“Write first,” Alin said into her shoulder. “I’ll write back faster.”
+
+The train pulled out. Cici leaned from the window, with the diary held against her chest, waving, until she was only a hand, and then only the train, and then only the sound of it.
+
+“Write first,” Alin said into her shoulder. “I’ll write back faster.”
+
+The train pulled out. Cici leaned from the window, waving with both hands, until she was only a hand, and then only the train, and then only the sound of it.
+
+**“Don’t forget the canals freeze. Don’t fall in.”**
+
+“Don’t forget the canals freeze,” Alin said into her shoulder. “Don’t fall in.”
+
+Cici laughed so suddenly that she hiccupped. She was still laughing when the train pulled out, leaning from the window and pretending to skate with two fingers along the sill, until she was only a hand, and then only the train, and then only the sound of it.
+
+**She says nothing and runs**
+
+The train began to move, and Alin found that she had no words left at all. So she ran. She ran beside the window with Cici’s hand stretched out above her, past the porters and the baskets and the last lamp, until the platform stopped and she had to. She stood there with her chest burning until the train was only a sound. Then she walked back to the others, and nobody asked her anything.
+
+**In every version**
+
+*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Bun Bun asked if he could”.*
+
+#### 17. Cita-citaku
+
+*As the main path, from “In September the rains came early” to the paragraph beginning “No, said Mama from the corner”.*
+
+*As the main path, from “Every morning now, before school, Alin” to the paragraph beginning “See, said Ci Hwa, with a”.*
+
+**If Cici has the timetable, the passage about pinning it to the wall becomes**
+
+Oma Lies’s sketchbook still lay in Alin’s satchel, with more than half its pages blank. One evening she sharpened her pencil and drew the station: the lamp, the wet track, the place where the platform stopped. The next evening she drew the roof, and the evening after that she drew the shop. Nobody had asked her to. It wasn’t for anyone’s suitcase. She drew them because she wanted to see how they were made.
+
+**In every version**
+
+*As the main path, from “On Monday morning Suster Fransiska handed” to the paragraph beginning “In the margin, in Suster Fransiska’s”.*
+
+*As the main path, from “At the end of the month” to the paragraph beginning “They stayed up there until the”.*
+
+*As the main path, from “Later that night, back at the” to the paragraph beginning “At the bottom of the page”.*
+
+#### Epilogue: April 1972
+
+*As the main path, from “The envelope arrived nearly three years” to the paragraph beginning “They read the letter together, all”.*
+
+*As the main path: the paragraph beginning “Lin-Lin, it began. Today I went”.*
+
+*As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she bought the tulip diary, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
+
+*Under her arm was a diary with a tulip on the cover, so full that it no longer shut, with the corner of an old school timetable sticking out.*
+
+*As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she gave Mama the money, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
+
+*She had both arms wrapped round herself, as if somebody were hugging her, and from her coat pocket stuck the corner of an old school timetable.*
+
+*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Bun Bun was unbearable for a”.*
+
+*Then her reply and the closing words, as the main path. If she gave Mama the money, the line for choice 5 is:*
+
+- Money to Mama: *I gave the money to Mama for the shop and gave you only a hug and an old school timetable. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you.*
+
+*As the main path, from “And now, before you close this” to the paragraph beginning “And one day, when you’ve almost”.*
 
 ### Storyline E: The apotek (Act Three)
 

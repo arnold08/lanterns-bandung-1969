@@ -4,11 +4,11 @@
 #   M(first, last)          main-path paragraphs, from the one starting with `first` to the one starting with `last`
 #   T(paras, when, bg)      this storyline's own paragraphs; `when` limits them to a choice, `bg` names a picture;
 #                           `essay` is the shorter card text for the game: first the classroom, then the pages that show Alin’s essay sheet
-#   SUB(first, old, new, when)  one main-path paragraph with a change in it
+#   SUB(first, old, new, when)  one main-path paragraph with a change in it; `cond` says when, for the story files
 #   Q(...)                  a choice; H(text) a heading that only the story files show
-def M(first, last=None, bg=None, when=None): return dict(k='main', first=first, last=last or first, bg=bg, when=when)
-def T(paras, when=None, bg=None, essay=None): return dict(k='text', paras=paras, when=when, bg=bg, essay=essay)
-def SUB(first, old, new, when=None, bg=None): return dict(k='sub', first=first, old=old, new=new, when=when, bg=bg)
+def M(first, last=None, bg=None, when=None, essay=None): return dict(k='main', first=first, last=last or first, bg=bg, when=when, essay=essay)
+def T(paras, when=None, bg=None, essay=None, md=True): return dict(k='text', paras=paras, when=when, bg=bg, essay=essay, md=md)
+def SUB(first, old, new, when=None, bg=None, cond=None): return dict(k='sub', first=first, old=old, new=new, when=when, bg=bg, cond=cond)
 def Q(bp, md, q, opts): return dict(k='choice', bp=bp, md=md, q=q, opts=opts)
 def H(t): return dict(k='head', t=t)
 TIN, DIARY, HUG = {'bp5': 'tin'}, {'bp5': 'diary'}, {'bp5': 'hug'}
@@ -127,7 +127,7 @@ ACT3E['en'] = [
      "“*Pas*,” he said."], bg='e10'),
   M("At the end of the month", "They stayed up there", 'lantern'),
   M("Later that night, back at the table", bg='night'),
-  SUB("*Dear Cici,*", "I have decided what I want to be.", "By my count you have only a few suns and moons left. Write and tell me how many you need, and I will fold them. I have decided what I want to be.", TIN, 'night'),
+  SUB("*Dear Cici,*", "I have decided what I want to be.", "By my count you have only a few suns and moons left. Write and tell me how many you need, and I will fold them. I have decided what I want to be.", TIN, 'night', "if she filled the tin"),
   M("*Dear Cici,*", bg='night', when=DIARY), M("*Dear Cici,*", bg='night', when=HUG),
   M("At the bottom of the page", bg='night'),
  ]),
@@ -262,7 +262,7 @@ ACT3E['id'] = [
      "“*Pas*,” katanya."], bg='e10'),
   M("Akhir bulan itu tiba malam", "Kami tinggal di atas sana", 'lantern'),
   M("Malamnya, kembali di meja", bg='night'),
-  SUB("*Ci tersayang,*", "Aku sudah tahu aku mau jadi apa.", "Menurut hitunganku, matahari dan bulan Cici tinggal beberapa. Tulis saja perlu berapa, nanti kulipatkan. Aku sudah tahu aku mau jadi apa.", TIN, 'night'),
+  SUB("*Ci tersayang,*", "Aku sudah tahu aku mau jadi apa.", "Menurut hitunganku, matahari dan bulan Cici tinggal beberapa. Tulis saja perlu berapa, nanti kulipatkan. Aku sudah tahu aku mau jadi apa.", TIN, 'night', "kalau aku mengisi kaleng"),
   M("*Ci tersayang,*", bg='night', when=DIARY), M("*Ci tersayang,*", bg='night', when=HUG),
   M("Di bagian bawah kertas", bg='night'),
  ]),

@@ -9,7 +9,7 @@ for(const L of ['en','id']){const sc=w.STORY[L].scenes;
   sc[5+i]=ns;});
  w.BRANCHES[L].bp4=N.branches[L].bp4;}
 w.EPILOGUE=N.epilogue;
-// Act Three so far exists only for Storyline E; its scenes carry "only" and follow scene 12.
+// Act Three so far exists for Storylines A and E; its scenes carry "only", with E's version as "alt", and follow scene 12.
 if(fs.existsSync('act3proto.json')){const T3=JSON.parse(fs.readFileSync('act3proto.json','utf8'));for(const L of ['en','id'])w.STORY[L].scenes=w.STORY[L].scenes.slice(0,12).concat(T3[L])}
 let out=src.slice(0,src.indexOf('window.STORY'));
 out=out.replace('(B, D and E are written so far)','(all five are written)');
