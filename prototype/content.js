@@ -2796,8 +2796,7 @@ window.STORY = {
        ],
        "when": {
         "bp5": "tin"
-       },
-       "bg": "veranda"
+       }
       },
       {
        "kind": "text",
@@ -7111,8 +7110,7 @@ window.STORY = {
        ],
        "when": {
         "bp5": "tin"
-       },
-       "bg": "veranda"
+       }
       },
       {
        "kind": "text",
