@@ -775,7 +775,7 @@ Gemini pass: upload the Midjourney picture first, then Alin’s portrait, then C
 Edit the first image only. Make the girl drawing at the table look like the girl in the second image, aged fourteen, small and slight, looking up from her drawing with a startled, tender expression. Make the young woman sitting by the suitcase look like the woman in the third image, with straight shoulder-length black hair, crying without a sound over the family photograph. Keep the kerosene lamp as the only light. Keep the sketchbook and pencils on the table, the suitcase and the camera angle.
 ```
 
-**Scene 15 on the apotek path, Enam Puluh Bungkus.** Asked for on 24 December. Pictures 1 and 3 are in the game (24 December). Picture 2 is an extra: the game has a picture on that page, but it doesn’t match the words.
+**Scene 15 on the apotek path, Enam Puluh Bungkus.** Asked for on 24 December. All three pictures are in the game (24 December); Picture 2 is also on the drawing path’s night page.
 
 **Picture 1, the sixty packets.** Wednesday night at the table above the shop. Alin folds the last packet of ginger sweets; the windmill tin from Oma Lies stands open beside her. Save as `references/e15-sixty-packets.jpg`.
 
@@ -789,7 +789,7 @@ Gemini pass: upload the Midjourney picture first, then Alin’s portrait (https:
 Edit the first image only. Make the girl look like the girl in the second image, aged fourteen, small and slight, with shoulder-length black hair tucked behind her ears, looking down at the packet in her fingers with a small, tired, satisfied smile. Make the paper packets on the table look like the small flat folded packets in the third image, in neat rows. On half of the packets draw a tiny simple sun in pencil, and on the other half a tiny simple crescent moon, like a schoolgirl’s drawings. No writing on the packets. Make sure the lid of the biscuit tin shows a painted Dutch windmill. Keep the table, the lamp light, the window and the camera angle.
 ```
 
-**Picture 2, Cici by the suitcase (extra).** Alin wakes in the night and pretends to be asleep. The game shows the Act One bedroom here, where Cici is smiling. All three choices share this page. Save as `references/e15-cici-suitcase.jpg`.
+**Picture 2, Cici by the suitcase (extra).** Alin wakes in the night and pretends to be asleep. All three choices share this page, and so does the drawing path. Save as `references/e15-cici-suitcase.jpg`.
 
 ```
 a small bedroom above a shop in Bandung, 1969, deep in the night, lit only by one small oil lamp on the floor, a young Chinese-Indonesian woman of twenty-two with straight shoulder-length black hair, a cotton blouse and long batik skirt, sitting on the floor beside a half-packed brown suitcase, holding a small framed black-and-white family photograph in both hands, head bowed, crying silently, folded clothes and a winter coat in the suitcase, a wooden wardrobe and a shuttered window behind her, framed so that her face sits in the upper half of the picture and the lower half is calm, filled with the tiled floor in shadow and the edge of a faded cotton blanket close to the camera, colour photograph, 1969, Kodachrome, warm lamplight and deep shadow, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, electric light, borders, frame

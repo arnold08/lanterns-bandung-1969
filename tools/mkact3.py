@@ -17,6 +17,16 @@ def chunk(paras,maxc=430):  # the same page size as mkproto2.py
         cur.append(p)
     if cur: pages.append(cur)
     return pages
+# Places where the game turns the page inside or between paragraphs, so the picture stays in view. The story files keep the paragraphs whole.
+TURN=('In the daytime, Cici was','Di siang hari, Cici-lah','Aku pura-pura tidur. Kadang-kadang')
+def turns(paras):
+    parts=[[]]
+    for p in paras:
+        for piece in re.split('(?='+'|'.join(map(re.escape,TURN))+')',p):
+            if not piece.strip(): continue
+            if piece.startswith(TURN) and parts[-1]: parts.append([])
+            parts[-1].append(piece.strip())
+    return parts
 def quote(p): return re.sub('[“”]','',' '.join(strip(p).split()[:6])).rstrip(',.;:')
 SCN={}
 for L,c in CFG.items():
@@ -36,7 +46,7 @@ for L,c in CFG.items():
             md+=['#### '+(c['epi']+': '+t if epi else f'{n}. {t}'),'']
             for p in sc['parts']:
                 ex={k:p[k] for k in ('when','bg') if p.get(k)}
-                add=lambda ps:o['pages'].extend(dict({'kind':'text','paras':[strip(x) for x in g]},**ex) for g in chunk(ps))
+                add=lambda ps:o['pages'].extend(dict({'kind':'text','paras':[strip(x) for x in g]},**ex) for part in turns(ps) for g in chunk(part))
                 # essay: in the game Alin's sheet of lined paper shows part of the text, so the card has its own shorter words, after a first page in the classroom; the story files keep the paragraph whole
                 game=lambda ps:o['pages'].extend(dict({'kind':'text','paras':[strip(x)]},**({'essay':j} if j else {}),**ex) for j,x in enumerate(p['essay'])) if p.get('essay') else add(ps)
                 k=p['k']

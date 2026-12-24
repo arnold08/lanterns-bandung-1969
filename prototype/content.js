@@ -2646,11 +2646,22 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "On the second night she woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep. The next night she drew the photograph, because now she knew exactly what Cici would miss."
+       "On the second night she woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound."
       ],
       "when": {
        "bp5": "sketchbook"
-      }
+      },
+      "bg": "suitcase"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep. The next night she drew the photograph, because now she knew exactly what Cici would miss."
+      ],
+      "when": {
+       "bp5": "sketchbook"
+      },
+      "bg": "suitcase"
      },
      {
       "kind": "text",
@@ -2705,12 +2716,22 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
+       "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound."
       ],
       "when": {
        "bp5": "diary"
       },
-      "bg": "night"
+      "bg": "suitcase"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "suitcase"
      },
      {
       "kind": "text",
@@ -2746,12 +2767,22 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
+       "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound."
       ],
       "when": {
        "bp5": "hug"
       },
-      "bg": "night"
+      "bg": "suitcase"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "suitcase"
      },
      {
       "kind": "text",
@@ -2842,12 +2873,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
+        "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound."
        ],
        "when": {
         "bp5": "tin"
        },
-       "bg": "night"
+       "bg": "suitcase"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
+       ],
+       "when": {
+        "bp5": "tin"
+       },
+       "bg": "suitcase"
       },
       {
        "kind": "text",
@@ -2933,12 +2974,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
+        "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound."
        ],
        "when": {
         "bp5": "diary"
        },
-       "bg": "night"
+       "bg": "suitcase"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
+       ],
+       "when": {
+        "bp5": "diary"
+       },
+       "bg": "suitcase"
       },
       {
        "kind": "text",
@@ -2973,12 +3024,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
+        "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound."
        ],
        "when": {
         "bp5": "hug"
        },
-       "bg": "night"
+       "bg": "suitcase"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
+       ],
+       "when": {
+        "bp5": "hug"
+       },
+       "bg": "suitcase"
       },
       {
        "kind": "text",
@@ -6913,16 +6974,36 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Pada malam kedua aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+       "Pada malam kedua aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
       ],
       "when": {
        "bp5": "sketchbook"
-      }
+      },
+      "bg": "suitcase"
      },
      {
       "kind": "text",
       "paras": [
-       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat.",
+       "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+      ],
+      "when": {
+       "bp5": "sketchbook"
+      },
+      "bg": "suitcase"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+      ],
+      "when": {
+       "bp5": "sketchbook"
+      },
+      "bg": "suitcase"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "Malam berikutnya aku menggambar foto itu, karena sekarang aku tahu persis apa yang akan dirindukan Cici."
       ],
       "when": {
@@ -6999,12 +7080,22 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+       "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
       ],
       "when": {
        "bp5": "diary"
       },
-      "bg": "night"
+      "bg": "suitcase"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "suitcase"
      },
      {
       "kind": "text",
@@ -7014,7 +7105,7 @@ window.STORY = {
       "when": {
        "bp5": "diary"
       },
-      "bg": "night"
+      "bg": "suitcase"
      },
      {
       "kind": "text",
@@ -7050,12 +7141,22 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+       "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
       ],
       "when": {
        "bp5": "hug"
       },
-      "bg": "night"
+      "bg": "suitcase"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "suitcase"
      },
      {
       "kind": "text",
@@ -7065,7 +7166,7 @@ window.STORY = {
       "when": {
        "bp5": "hug"
       },
-      "bg": "night"
+      "bg": "suitcase"
      },
      {
       "kind": "text",
@@ -7156,12 +7257,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "tin"
        },
-       "bg": "night"
+       "bg": "suitcase"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+       ],
+       "when": {
+        "bp5": "tin"
+       },
+       "bg": "suitcase"
       },
       {
        "kind": "text",
@@ -7171,7 +7282,7 @@ window.STORY = {
        "when": {
         "bp5": "tin"
        },
-       "bg": "night"
+       "bg": "suitcase"
       },
       {
        "kind": "text",
@@ -7257,12 +7368,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "diary"
        },
-       "bg": "night"
+       "bg": "suitcase"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+       ],
+       "when": {
+        "bp5": "diary"
+       },
+       "bg": "suitcase"
       },
       {
        "kind": "text",
@@ -7272,7 +7393,7 @@ window.STORY = {
        "when": {
         "bp5": "diary"
        },
-       "bg": "night"
+       "bg": "suitcase"
       },
       {
        "kind": "text",
@@ -7307,12 +7428,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "hug"
        },
-       "bg": "night"
+       "bg": "suitcase"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+       ],
+       "when": {
+        "bp5": "hug"
+       },
+       "bg": "suitcase"
       },
       {
        "kind": "text",
@@ -7322,7 +7453,7 @@ window.STORY = {
        "when": {
         "bp5": "hug"
        },
-       "bg": "night"
+       "bg": "suitcase"
       },
       {
        "kind": "text",
