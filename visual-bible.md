@@ -592,7 +592,9 @@ Leave out everything modern or added in image 1: the caption, the news logo, the
 Colour photograph, 1969, Kodachrome, rich but slightly muted colours, warm skin tones, clean and sharp, very fine grain, candid.
 ```
 
-If this one is chosen, only one line changes; “They both looked up” and the rooftops stay as they are:
+**Chosen and done (24 December):** Arnold’s Gemini courtyard picture is in the game on every storyline (`img/scene11-courtyard.jpg`; original in the project files as `references/scene11-courtyard-gemini.jpg`). The game zooms in on the girls while text shows and draws back to the whole courtyard when the text is hidden. The corridor prompt above was not used.
+
+The one line that changed with it; “They both looked up” and the rooftops stay as they are:
 
 - EN: “By the time they walked out of the gate, it was settled.” becomes “By the time they were crossing the courtyard on their way home, it was settled.”
 - ID: “Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat.” becomes “Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat.”

@@ -375,8 +375,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                              '“Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while.']]},
         'moon_hall_lead': 'Just before ten, Suster Fransiska wheeled a radio into the school hall on a trolley. The whole school sat on the floor in rows, girls in white blouses, sisters along the '
                           'walls.',
-        # the school option's own moment: Yenny at the gate, with a job on the moon for Alin on each storyline
-        'gate': {'open': 'Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. '
+        # the school option's own moment: Yenny in the courtyard, with a job on the moon for Alin on each storyline
+        'gate': {'open': 'Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled. '
                          '“I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”',
                  'ask': '“And me?” said Alin.',
                  'jobs': {'A': 'Yenny didn’t even have to think. “You can draw the hospital, so they know what to build.”',
@@ -673,8 +673,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                              '“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama.']]},
         'moon_hall_lead': 'Sebentar sebelum jam sepuluh, Suster Fransiska mendorong sebuah radio di atas troli ke aula sekolah. Seluruh murid duduk di lantai, berbaris rapi dalam blus putih, dan '
                           'para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga.',
-        # the school option's own moment: Yenny at the gate, with a job on the moon for Alin on each storyline
-        'gate': {'open': 'Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. '
+        # the school option's own moment: Yenny in the courtyard, with a job on the moon for Alin on each storyline
+        'gate': {'open': 'Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat. '
                          '“Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”',
                  'ask': '“Terus, aku?” tanyaku.',
                  'jobs': {'A': 'Yenny tidak perlu berpikir lagi. “Kamu yang menggambar rumah sakitnya, supaya mereka tahu apa yang harus dibangun.”',

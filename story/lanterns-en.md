@@ -339,7 +339,7 @@ The broadcast hissed and crackled. Far away, across the whole black sky, a man w
 
 Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever.
 
-Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
+Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
 
 “And me?” said Alin.
 
@@ -521,7 +521,7 @@ Alin had the box camera with her that day; she had carried it everywhere for a w
 
 *If Alin was at school (at home, Mama brings the ginger tea instead):*
 
-Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
+Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
 
 “And me?” said Alin.
 
@@ -613,7 +613,7 @@ As the main path, including branch point 4 (school hall or home), up to “Nobod
 
 *If Alin was at school (at home, Mama brings the ginger tea instead):*
 
-Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
+Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
 
 “And me?” said Alin.
 
@@ -711,7 +711,7 @@ As the main path, including branch point 4 (school hall or home), up to “Nobod
 
 *If Alin was at school (at home, Mama brings the ginger tea instead):*
 
-Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
+Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
 
 “And me?” said Alin.
 
@@ -813,7 +813,7 @@ As the main path, including branch point 4 (school hall or home), up to “Nobod
 
 *If Alin was at school (at home, Mama brings the ginger tea instead):*
 
-Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
+Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
 
 “And me?” said Alin.
 

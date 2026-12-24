@@ -365,7 +365,7 @@ Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, ber
 
 Pagi itu aku memercayainya dengan sepenuh hati. Kurasa memang ada pagi-pagi yang diciptakan untuk dipercaya.
 
-Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
+Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
 
 “Terus, aku?” tanyaku.
 
@@ -549,7 +549,7 @@ Hari itu kamera kotak itu ada di tasku; sudah seminggu aku membawanya ke mana-ma
 
 *Kalau Alin di sekolah (kalau di rumah, Mama yang membawakan teh jahe):*
 
-Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
+Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
 
 “Terus, aku?” tanyaku.
 
@@ -641,7 +641,7 @@ Sama dengan jalur utama, termasuk Pilihan 4 (aula sekolah atau di rumah), sampai
 
 *Kalau Alin di sekolah (kalau di rumah, Mama yang membawakan teh jahe):*
 
-Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
+Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
 
 “Terus, aku?” tanyaku.
 
@@ -739,7 +739,7 @@ Sama dengan jalur utama, termasuk Pilihan 4 (aula sekolah atau di rumah), sampai
 
 *Kalau Alin di sekolah (kalau di rumah, Mama yang membawakan teh jahe):*
 
-Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
+Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
 
 “Terus, aku?” tanyaku.
 
@@ -841,7 +841,7 @@ Sama dengan jalur utama, termasuk Pilihan 4 (aula sekolah atau di rumah), sampai
 
 *Kalau Alin di sekolah (kalau di rumah, Mama yang membawakan teh jahe):*
 
-Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
+Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
 
 “Terus, aku?” tanyaku.
 

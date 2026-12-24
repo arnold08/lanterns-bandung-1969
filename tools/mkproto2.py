@@ -60,9 +60,10 @@ def withdinner(paras,L,a):  # pages from the dinner on; the paragraphs after the
     m=end[0] if end else k+1; rest=[x for x in paras[m:] if not end]
     if end: n=[i for i,x in enumerate(paras) if x.startswith('- ')][-1]; rest=paras[n+1:]
     return k,[dict(p,bg='dusk') for p in tp(chunk(paras[k:m]))]+dinner(a)+tp(chunk(rest))
-GATE='walk'  # Yenny at the school gate (scene 11, school option) borrows Act One's walk with Yenny
-def gate(a,S): g=a['gate']; return [{"kind":"text","paras":[strip(x) for x in ps],"bg":GATE} for ps in ([g['open']],[g['ask'],g['jobs'][S],g['end']])]
-def withgate(paras,a):  # the main path's pages after the choice, with the gate on its own picture
+GATE='court'  # Yenny in the school courtyard (scene 11, school option)
+def gate(a,S):  # three short pages, split before Yenny speaks, so the text fits a short window without scrolling
+    g=a['gate']; k=g['open'].index(' “'); return [{"kind":"text","paras":[strip(x) for x in ps],"bg":GATE} for ps in ([g['open'][:k]],[g['open'][k:],g['ask']],[g['jobs'][S],g['end']])]
+def withgate(paras,a):  # the main path's pages after the choice, with the courtyard on its own picture
     g=a['gate']; full=[g['open'],g['ask'],g['jobs']['A'],g['end']]; k=paras.index(full[0]); assert paras[k:k+4]==full
     return tp(chunk(paras[:k]))+gate(a,'A')+tp(chunk(paras[k+4:]))
 NEW={};BR={}
@@ -104,7 +105,7 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
                     idx=[j for j,x in enumerate(pgo['paras']) if cut11 in x][0]
                     alt.append({"kind":"text","paras":pgo['paras'][:idx+1]}); done=True
                 else: alt.append(pgo)
-            # Yenny at the gate comes before the coda; in B the photograph is taken in the hall first
+            # Yenny in the courtyard comes before the coda; in B the photograph is taken in the hall first
             sc['alt']={}
             for S in 'BCDE': c=tp(rc(a[S+'11_coda'])); m=1 if S=='B' else 0; sc['alt'][S]=alt+c[:m]+gate(a,S)+c[m:]
             for S,k in CODAPIC.items():  # the coda gets its own picture from its first page on (or from CODAFROM)

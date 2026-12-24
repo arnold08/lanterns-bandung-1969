@@ -1020,18 +1020,25 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”"
+       "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled."
       ],
-      "bg": "walk"
+      "bg": "court"
      },
      {
       "kind": "text",
       "paras": [
-       "“And me?” said Alin.",
+       "“I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”",
+       "“And me?” said Alin."
+      ],
+      "bg": "court"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "Yenny didn’t even have to think. “You can draw the hospital, so they know what to build.”",
        "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
       ],
-      "bg": "walk"
+      "bg": "court"
      },
      {
       "kind": "text",
@@ -1200,18 +1207,25 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”"
+        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled."
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
        "paras": [
-        "“And me?” said Alin.",
+        "“I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”",
+        "“And me?” said Alin."
+       ],
+       "bg": "court"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Yenny didn’t even have to think. “You can take my picture. Get the Earth in.”",
         "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
@@ -1361,18 +1375,25 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”"
+        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled."
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
        "paras": [
-        "“And me?” said Alin.",
+        "“I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”",
+        "“And me?” said Alin."
+       ],
+       "bg": "court"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Yenny didn’t even have to think. “You bring the ice cream. It won’t melt up there.”",
         "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
@@ -1522,18 +1543,25 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”"
+        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled."
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
        "paras": [
-        "“And me?” said Alin.",
+        "“I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”",
+        "“And me?” said Alin."
+       ],
+       "bg": "court"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Yenny didn’t even have to think. “You bring the music. It’ll be very quiet up there.”",
         "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
@@ -1689,18 +1717,25 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”"
+        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled."
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
        "paras": [
-        "“And me?” said Alin.",
+        "“I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”",
+        "“And me?” said Alin."
+       ],
+       "bg": "court"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Yenny didn’t even have to think. “You’ll run the apotek. Somebody has to count the pills.”",
         "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
@@ -5138,18 +5173,25 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”"
+       "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat."
       ],
-      "bg": "walk"
+      "bg": "court"
      },
      {
       "kind": "text",
       "paras": [
-       "“Terus, aku?” tanyaku.",
+       "“Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”",
+       "“Terus, aku?” tanyaku."
+      ],
+      "bg": "court"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "Yenny tidak perlu berpikir lagi. “Kamu yang menggambar rumah sakitnya, supaya mereka tahu apa yang harus dibangun.”",
        "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
       ],
-      "bg": "walk"
+      "bg": "court"
      },
      {
       "kind": "text",
@@ -5323,18 +5365,25 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”"
+        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat."
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
        "paras": [
-        "“Terus, aku?” tanyaku.",
+        "“Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”",
+        "“Terus, aku?” tanyaku."
+       ],
+       "bg": "court"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Yenny tidak perlu berpikir lagi. “Kamu yang memotret aku. Buminya harus kelihatan.”",
         "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
@@ -5489,18 +5538,25 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”"
+        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat."
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
        "paras": [
-        "“Terus, aku?” tanyaku.",
+        "“Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”",
+        "“Terus, aku?” tanyaku."
+       ],
+       "bg": "court"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Yenny tidak perlu berpikir lagi. “Kamu yang bawa es krim. Di sana tidak bakal meleleh.”",
         "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
@@ -5655,18 +5711,25 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”"
+        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat."
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
        "paras": [
-        "“Terus, aku?” tanyaku.",
+        "“Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”",
+        "“Terus, aku?” tanyaku."
+       ],
+       "bg": "court"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Yenny tidak perlu berpikir lagi. “Kamu yang bawa musik. Di sana pasti sepi sekali.”",
         "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
@@ -5827,18 +5890,25 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”"
+        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat."
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
        "paras": [
-        "“Terus, aku?” tanyaku.",
+        "“Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”",
+        "“Terus, aku?” tanyaku."
+       ],
+       "bg": "court"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Yenny tidak perlu berpikir lagi. “Kamu yang mengurus apoteknya. Harus ada yang menghitung pilnya.”",
         "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
        ],
-       "bg": "walk"
+       "bg": "court"
       },
       {
        "kind": "text",
