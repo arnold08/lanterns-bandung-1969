@@ -21,6 +21,7 @@ The scripts that turn the story text into the game data. Run them from this fold
 Other helpers:
 - `mkact2.py` writes Act Two into `../story/lanterns-en.md` and `../story/lampion-id.md`.
 - `mkbr.py` builds the Act One branch text for the reader.
+- `mkthumbs.py` rebuilds the game's `thumbs.js` (tiny stand-ins shown while pictures load). Run it after adding or replacing a picture.
 - `mkmd.py` writes the epilogue lines out as Markdown.
 
 ## Tests
@@ -33,6 +34,7 @@ Other helpers:
 - `tests/tchoices.js` opens every choice list in both languages at eight window sizes and checks that no option is cut off.
 - `tests/tfold.js` plays the puyer folding game (storyline E, scene 10) by mouse, touch and keyboard: a neat packet, a loose one that spills, and the fit at four window sizes.
 - `tests/tang.js` plays the angklung game (storyline D, scene 10) by mouse, touch and keyboard: on time, too early, too long, too short and silent, and the fit at four window sizes.
+- `tests/tpictures.js` plays on a slow, failing and hanging connection: stand-ins show, pictures come back by themselves, and every picture named in the game exists.
 - `tests/tnotebook.js` checks that Alin introduces her notebook once, at the first marked word.
 
 These were working scripts, so some print debugging output. Text changes still have to go into the story files, `content.py` and the doc by hand, in both languages.

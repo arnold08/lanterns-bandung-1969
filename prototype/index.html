@@ -232,6 +232,7 @@ h2{font-size:20px;line-height:1.25;margin:0}
 <script src="content.js"></script>
 <script src="people.js"></script>
 <script src="ui-text.js"></script>
+<script src="thumbs.js"></script>
 <script>
 {
 // Who appears on a page, found by any of the names people call them.
@@ -265,11 +266,41 @@ let S;
 const fresh=lang=>({lang:lang||'en',view:'title',s:0,p:0,echo:null,notes:[],met:[],seen:['alin'],picks:{},grams:0,tries:0,scaleDone:0,scaleStep:0,wts:[],big:false});
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const D=()=>STORY[S.lang], U=()=>T[S.lang];
-function bg(k,full){const [src,cls]=BG[k];return `<img class="bg ${full&&/^lift/.test(cls)?'':cls}" src="${src}" alt="">`}
+// Pictures. Each one is fetched in the background, and tried again when it fails or stalls; until it arrives its tiny blurred copy (thumbs.js) holds its place.
+// Fetched pictures are kept, so turning the page never has to ask for them twice.
+const PICS={},THUMB=window.THUMBS||{},BLANK='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
+const onScreen=src=>[...document.querySelectorAll('img[data-pic]')].filter(i=>!src||i.dataset.pic===src);
+function pic(src){return `data-pic="${src}" src="${fetchPic(src).ok?src:THUMB[src]||BLANK}"`}
+function fetchPic(src){let e=PICS[src];if(!e){e=PICS[src]={tries:0,ok:false,wait:0};tryPic(src,e)}else if(e.wait)tryPic(src,e);return e}
+function tryPic(src,e){clearTimeout(e.wait);e.wait=0;const im=e.im=new Image();
+  const done=ok=>{clearTimeout(limit);im.onload=im.onerror=null;
+    if(ok){e.ok=true;onScreen(src).forEach(i=>{i.src=src})}
+    else{im.src=BLANK;e.tries++;if(e.tries>=3&&!onScreen(src).length)delete PICS[src];else e.wait=setTimeout(()=>tryPic(src,e),Math.min(30000,1000*2**(e.tries-1)))}
+    nextPic()};
+  const limit=setTimeout(()=>done(false),Math.min(120000,20000*2**e.tries));
+  im.onload=()=>done(true);im.onerror=()=>done(false);im.src=src}
+// Once the pictures on screen are in, the ones coming up are fetched one at a time: the faces, this scene's choices and next pages, then the next scene.
+let queue=[],ahead=null;
+function warm(){const l=Object.keys(PEOPLE).map(k=>`img/p-${k}.jpg`),add=k=>{if(k&&BG[k])l.push(BG[k][0])};
+  if(S.view!=='end'){const here=P(S.s),first=S.view==='title'?S.p:S.p+1;
+    if(S.view==='title')add(SC(S.s).bg);
+    here.slice(first,first+8).forEach(p=>add(p.bg||SC(S.s).bg));
+    if(here.findIndex(p=>p.opts)>=S.p)Object.values(PICK[S.s]||{}).filter(k=>HAVE.has(k)).forEach(add);
+    if(S.s<LAST()){add(SC(S.s+1).bg);P(S.s+1).slice(0,4).forEach(p=>add(p.bg))}else add('leiden')}
+  queue=[...new Set(l)].filter(s=>!PICS[s]);nextPic()}
+function nextPic(){if(ahead&&PICS[ahead]&&!PICS[ahead].ok)return;ahead=null;
+  if(onScreen().some(i=>{const e=PICS[i.dataset.pic];return e&&!e.ok&&e.tries<2}))return;
+  while(queue.length){const s=queue.shift();if(!PICS[s]){ahead=s;fetchPic(s);return}}}
+// Back online, or back in the app: try what is still missing straight away.
+const retryPics=()=>{if(!document.hidden)onScreen().forEach(i=>fetchPic(i.dataset.pic))};
+addEventListener('online',retryPics);document.addEventListener('visibilitychange',retryPics);
+// Should a picture that was fetched still fail to draw, go back to the stand-in and fetch it afresh.
+document.addEventListener('error',ev=>{const i=ev.target,s=i.dataset&&i.dataset.pic;if(!s||i.src.startsWith('data:'))return;i.src=THUMB[s]||BLANK;if(PICS[s]&&PICS[s].ok)delete PICS[s];const e=PICS[s]||(PICS[s]={tries:1,ok:false,wait:0});if(!e.im)e.wait=setTimeout(()=>tryPic(s,e),2000)},true);
+function bg(k,full){const [src,cls]=BG[k];return `<img class="bg ${full&&/^lift/.test(cls)?'':cls}" ${pic(src)} alt="">`}
 function top(extra){return `<div class="top"><button class="chip" id="home" aria-label="Title screen">⌂</button><span class="sp"></span>${extra||''}<button class="chip" id="peek" aria-label="${esc(U().hideText)}" title="${esc(U().hideText)}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15l5-5 4 4 3-3 6 6"/></svg></button><button class="chip" id="nb">${esc(U().notebook)} <b>${S.notes.length}/${noteTotal()}</b></button><button class="chip" id="size" aria-label="${esc(D().ui.size)}">${S.big?'A−':'A+'}</button></div>`}
 const present=text=>Object.keys(CAST).filter(k=>CAST[k].test(text));
 function cast(text){const ks=present(text).slice(0,4);
-  return ks.length?`<div class="cast" style="top:66px">${ks.map(k=>`<button class="fig${S.met.includes(k)?'':' new'}" data-p="${k}" aria-label="${esc(who(k).name)}"><img src="img/p-${k}.jpg" alt=""><span>${esc(who(k).name)}</span></button>`).join('')}</div>`:''}
+  return ks.length?`<div class="cast" style="top:66px">${ks.map(k=>`<button class="fig${S.met.includes(k)?'':' new'}" data-p="${k}" aria-label="${esc(who(k).name)}"><img ${pic(`img/p-${k}.jpg`)} alt=""><span>${esc(who(k).name)}</span></button>`).join('')}</div>`:''}
 // Keepsakes come act by act: the first six in Act One, then three more in each act, so the count grows as the story does.
 // The gift is made in scene 15, so the ones from scene 16 on are memories Alin keeps for herself, under their own line in the notebook.
 const sceneNo=()=>+(/^(?:Scene|Adegan) (\d+)/.exec(D().scenes[S.s].eyebrow)||[0,18])[1];
@@ -335,7 +366,8 @@ addEventListener('resize',()=>{const pg=S&&S.view==='play'&&!S.echo&&P(S.s)[S.p]
 function essaySheet(n){const E=Object.assign({},ESSAY,ESSAY[(S.pid||{}).bp3]||ESSAY.E);return `<div class="essay${E.sketch?' drawn':''}" lang="id">${E.sketch||''}<p class="nm">${esc(E.name)}</p><p class="tt">${esc(E.title)}</p><p><span class="hi">${esc(E.read)}</span></p><p class="rest" aria-hidden="true">${esc(E.rest)}</p>${n>1?`<div class="red">${E.red.map((t,i)=>`<p${i?'':' lang="nl"'}>${esc(t)}</p>`).join('')}</div>`:''}</div>`}
 // A scene as played: a storyline can give it its own name ("altInfo").
 function SC(s){const sc=D().scenes[s],st=(S.pid||{}).bp3;return sc.altInfo&&sc.altInfo[st]?Object.assign({},sc,sc.altInfo[st]):sc}
-function render(){
+function render(){draw();warm()}
+function draw(){
   document.documentElement.lang=S.lang;
   app.style.setProperty('--fs',S.big?'20px':'17px');
   if(S.view==='title')return renderTitle();
@@ -369,7 +401,7 @@ function render(){
     const ctl=S.scaleDone?nav(D().ui.next,true)
       :!S.scaleStep?`<div class="wts">${WTS.map((g,i)=>`<button class="bw${S.wts.includes(i)?' on':''}" data-w="${i}" aria-pressed="${S.wts.includes(i)}" aria-label="${g>=1000?'1 kg':g+' g'}" style="--w:${[30,24,24,20,17,14,12][i]}px;--h:${[34,28,28,23,19,15,12][i]}px"><b></b><i></i><span>${g>=1000?'1 kg':g+' g'}</span></button>`).join('')}</div><div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="btn" id="wdone" ${step2?'':'disabled'}>${esc(u.wNext)}</button></div>`
       :`<div class="grid3"><button class="btn alt" id="less">${esc(u.less)}</button><button class="btn alt" id="scoop">${esc(u.scoop)}</button><button class="btn alt" id="more">${esc(u.more)}</button></div><div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="btn" id="pas">${esc(u.done)}</button></div>`;
-    h+=top()+cast('Bu Imas')+`<section class="card scale">${meta(sc)}<h2>${esc(S.scaleStep||S.scaleDone?u.w2:u.w1)}</h2>${balance()}<div class="row" style="align-items:center;justify-content:center"><img src="img/p-imas.jpg" alt="Bu Imas" style="width:44px;height:44px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)"><div class="speech" id="sp" style="text-align:left">${esc(scaleLine())}</div></div>${ctl}</section>`;
+    h+=top()+cast('Bu Imas')+`<section class="card scale">${meta(sc)}<h2>${esc(S.scaleStep||S.scaleDone?u.w2:u.w1)}</h2>${balance()}<div class="row" style="align-items:center;justify-content:center"><img ${pic('img/p-imas.jpg')} alt="Bu Imas" style="width:44px;height:44px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)"><div class="speech" id="sp" style="text-align:left">${esc(scaleLine())}</div></div>${ctl}</section>`;
   }
   else if(pg.kind==='fold')h+=top()+cast('Pak Hendra')+foldCard(sc);
   else if(pg.kind==='ang')h+=top()+angCard(sc);
@@ -437,7 +469,7 @@ function foldPic(q,spill){const f=fo(),k=f.m.length,F=FOLDS[k],ls=foldLayers(f.m
   else if(!spill&&!S.foldDone)o+=`<g class="hd" id="fh" tabindex="0" role="button" aria-label="${esc(U().fold[5])}"><circle cx="150" cy="82" r="24" fill="transparent"/><circle class="ring" cx="150" cy="82" r="11" fill="rgba(242,193,78,.55)" stroke="#fff" stroke-width="1.6"/><circle id="fp" cx="150" cy="82" r="14" fill="none" stroke="#2F5D50" stroke-width="3" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 150 82)"/></g>`;
   return `<svg viewBox="${view.join(' ')}">${o}</svg>`}
 function foldCard(sc){const u=U(),f=fo(),k=f.m.length,done=S.foldDone;
-  return `<section class="card scale folding">${meta(sc)}<h2>${esc(done?u.foldDone:u.fold[k])}</h2><div class="fold" id="fold">${foldPic()}</div><div class="row" style="align-items:center"><img src="img/p-hendra.jpg" alt="Pak Hendra" style="width:44px;height:44px;flex:none;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)"><div class="speech" id="sp" style="text-align:left">${esc(done?u.foldGood:typeof f.msg==='number'?u.foldSpill(u.foldAt[f.msg]):f.msg?u[f.msg]:u.foldHi)}</div></div>${done?nav(D().ui.next,true):`<div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="btn alt" id="unfold" ${k?'':'disabled'}>${esc(u.unfold)}</button></div>`}</section>`}
+  return `<section class="card scale folding">${meta(sc)}<h2>${esc(done?u.foldDone:u.fold[k])}</h2><div class="fold" id="fold">${foldPic()}</div><div class="row" style="align-items:center"><img ${pic('img/p-hendra.jpg')} alt="Pak Hendra" style="width:44px;height:44px;flex:none;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)"><div class="speech" id="sp" style="text-align:left">${esc(done?u.foldGood:typeof f.msg==='number'?u.foldSpill(u.foldAt[f.msg]):f.msg?u[f.msg]:u.foldHi)}</div></div>${done?nav(D().ui.next,true):`<div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="btn alt" id="unfold" ${k?'':'disabled'}>${esc(u.unfold)}</button></div>`}</section>`}
 let drag=null;
 const onFold=()=>S&&S.view==='play'&&!S.echo&&!S.foldDone&&document.getElementById('fold');
 function foldTo(q){const f=fo(),k=f.m.length,F=FOLDS[k],d=Math.hypot(q[0]-F.to[0],q[1]-F.to[1]),ok=F.ok*(1+.5*(f.tries-1));
@@ -533,7 +565,7 @@ const STATION=`<svg class="pic" viewBox="0 0 300 200" preserveAspectRatio="xMidY
 <g><path d="M226 200V160Q226 137 236 134H251Q261 137 261 160V200Z" fill="#f1f1f1"/><path d="M227 180H260V200H227Z" fill="#3a3a3a"/><rect x="239" y="124" width="8" height="11" fill="#8a8a8a"/><ellipse cx="243" cy="117" rx="9" ry="11.5"/></g>
 <g><path d="M88 200V184Q89 172 95 170H106Q112 172 112 184V200Z" fill="#dcdcdc"/><path d="M92 174L82 154" stroke="#8a8a8a" stroke-width="4.5" stroke-linecap="round"/><circle cx="81.5" cy="152" r="3.2" fill="#8a8a8a"/><ellipse cx="100.5" cy="160" rx="8.5" ry="9.5"/></g></g></svg>`;
 function devLook(l){const d=Math.max(0,l-1);return [`opacity:${Math.min(1,Math.pow(l,1.15)).toFixed(3)};filter:contrast(${(1.5-Math.min(1,l)*.4).toFixed(2)}) brightness(${(1.12-Math.min(1,l)*.1-d*.45).toFixed(2)})`,`opacity:${Math.min(.93,d*1.15).toFixed(3)}`]}
-function devPaper(r,l){const [a,b]=devLook(l);return `<div class="paper" style="aspect-ratio:${PRINTS[r].ratio}">${r?STATION.replace('class="pic"',`class="pic" style="${a}"`):`<img class="pic" src="img/b17-kerb-print.jpg" alt="" draggable="false" style="${a}">`}<i style="${b}"></i></div>`}
+function devPaper(r,l){const [a,b]=devLook(l);return `<div class="paper" style="aspect-ratio:${PRINTS[r].ratio}">${r?STATION.replace('class="pic"',`class="pic" style="${a}"`):`<img class="pic" ${pic('img/b17-kerb-print.jpg')} alt="" draggable="false" style="${a}">`}<i style="${b}"></i></div>`}
 function devCard(sc){const u=U(),a=dv(),done=S.devDone;
   return `<section class="card scale printing">${meta(sc)}<h2>${esc(done?u.devDone:u.dev[a.round])}</h2><div class="dev${done?' lit up':a.msg&&a.lvl?' up':''}" id="dev"><div class="tray">${devPaper(done?1:a.round,done?1:a.msg&&a.msg!=='devNext'?a.lvl:0)}</div></div><div class="speech" id="sp" aria-live="polite">${esc(done?u.devGood:a.msg?u[a.msg]:u.devHi)}</div>${done?nav(D().ui.next,true):`<div class="row">${backBtn()}${skipBtn('dev',a.fails)}<button class="btn" id="rock">${esc(u.devHold)}</button></div>`}</section>`}
 let bath=null;
@@ -608,13 +640,13 @@ function renderEnd(){
 }
 function notebook(){
   const u=U(),d=document.createElement('div');d.className='sheet';
-  d.innerHTML=`<div role="dialog" aria-label="${esc(u.nbTitle)}"><div class="row" style="align-items:center"><img src="img/p-alin.jpg" alt="" style="width:48px;height:48px;border-radius:50%;object-fit:cover"><h2 style="flex:1">${esc(u.nbTitle)}</h2><button class="chip" id="nbx">${esc(u.close)}</button></div><p style="margin:12px 0 0;font-size:15px;line-height:1.45">${esc(u.nbHelp)}</p><ul class="nl">${noteList()}</ul><div class="sub">${esc(u.family)} · ${S.seen.length}/${PEOPLE_LIST().length}</div><div class="fam">${PEOPLE_LIST().map(k=>S.seen.includes(k)?`<button data-p="${k}"><img src="img/p-${k}.jpg" alt=""><span>${esc(who(k).name)}</span></button>`:`<div class="unmet"><i>?</i><span>${esc(u.notMet)}</span></div>`).join('')}</div></div>`;
+  d.innerHTML=`<div role="dialog" aria-label="${esc(u.nbTitle)}"><div class="row" style="align-items:center"><img ${pic('img/p-alin.jpg')} alt="" style="width:48px;height:48px;border-radius:50%;object-fit:cover"><h2 style="flex:1">${esc(u.nbTitle)}</h2><button class="chip" id="nbx">${esc(u.close)}</button></div><p style="margin:12px 0 0;font-size:15px;line-height:1.45">${esc(u.nbHelp)}</p><ul class="nl">${noteList()}</ul><div class="sub">${esc(u.family)} · ${S.seen.length}/${PEOPLE_LIST().length}</div><div class="fam">${PEOPLE_LIST().map(k=>S.seen.includes(k)?`<button data-p="${k}"><img ${pic(`img/p-${k}.jpg`)} alt=""><span>${esc(who(k).name)}</span></button>`:`<div class="unmet"><i>?</i><span>${esc(u.notMet)}</span></div>`).join('')}</div></div>`;
   app.appendChild(d);d.querySelector('#nbx').focus({preventScroll:true});
   d.addEventListener('click',e=>{const p=e.target.closest('[data-p]');if(p){d.remove();meet(p.dataset.p);return}if(e.target===d||e.target.id==='nbx')d.remove()});
 }
 function notebookIntro(){
   const u=U(),d=document.createElement('div');d.className='sheet';
-  d.innerHTML=`<div role="dialog" aria-label="${esc(u.nbTitle)}" class="intro nb"><img src="img/p-alin.jpg" alt=""><h1>${esc(u.nbTitle)}</h1>${u.nbIntro.map(t=>`<p class="voice">${esc(t)}</p>`).join('')}<button class="btn" id="ni">${esc(u.nbOk)}</button></div>`;
+  d.innerHTML=`<div role="dialog" aria-label="${esc(u.nbTitle)}" class="intro nb"><img ${pic('img/p-alin.jpg')} alt=""><h1>${esc(u.nbTitle)}</h1>${u.nbIntro.map(t=>`<p class="voice">${esc(t)}</p>`).join('')}<button class="btn" id="ni">${esc(u.nbOk)}</button></div>`;
   app.appendChild(d);d.querySelector('#ni').focus({preventScroll:true});
   d.addEventListener('click',e=>{if(e.target===d||e.target.id==='ni')d.remove()});
 }
@@ -622,7 +654,7 @@ function meet(k){if(!S.met.includes(k)){S.met.push(k);save()}intro([k],0)}
 function intro(list,i){
   const u=U(),k=list[i],c=who(k),d=document.createElement('div');d.className='sheet';
   const more=i<list.length-1;
-  d.innerHTML=`<div role="dialog" aria-label="${esc(c.name)}" class="intro"><img src="img/p-${k}.jpg" alt=""><div class="sub" style="margin:0">${esc(i===0&&list.length>1?u.meet(list.length):u.meet1)}${list.length>1?` · ${i+1}/${list.length}`:''}</div><h1>${esc(c.name)}</h1><p class="who">${esc(c.who)}</p><p class="voice">${esc(c.voice)}</p>${c.aka.length?`<div class="sub">${esc(u.aka)}</div><ul class="aka">${c.aka.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>`:''}<button class="btn" id="ix">${esc(more?u.nextP+' →':u.close)}</button></div>`;
+  d.innerHTML=`<div role="dialog" aria-label="${esc(c.name)}" class="intro"><img ${pic(`img/p-${k}.jpg`)} alt=""><div class="sub" style="margin:0">${esc(i===0&&list.length>1?u.meet(list.length):u.meet1)}${list.length>1?` · ${i+1}/${list.length}`:''}</div><h1>${esc(c.name)}</h1><p class="who">${esc(c.who)}</p><p class="voice">${esc(c.voice)}</p>${c.aka.length?`<div class="sub">${esc(u.aka)}</div><ul class="aka">${c.aka.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>`:''}<button class="btn" id="ix">${esc(more?u.nextP+' →':u.close)}</button></div>`;
   app.appendChild(d);d.querySelector('#ix').focus({preventScroll:true});
   d.addEventListener('click',e=>{if(e.target===d||e.target.id==='ix'){d.remove();if(more)intro(list,i+1)}});
 }

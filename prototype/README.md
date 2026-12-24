@@ -14,4 +14,4 @@ To edit on GitHub, open a file, click the pencil icon, change only the text betw
 
 ## Pictures
 
-`img/` holds the scene pictures (`scene1.jpg`, `street.jpg`, `scene3.jpg`, `scene4.jpg`, `scene5.jpg`, `roof.jpg`, `title.jpg`, `leiden.jpg`) and the round portraits (`p-<name>.jpg`). A new picture with the same name replaces the old one.
+`img/` holds the scene pictures (`scene1.jpg`, `street.jpg`, `scene3.jpg`, `scene4.jpg`, `scene5.jpg`, `roof.jpg`, `title.jpg`, `leiden.jpg`) and the round portraits (`p-<name>.jpg`). A new picture with the same name replaces the old one. `thumbs.js` holds a tiny blurred copy of each one, shown while the real picture loads; run `tools/mkthumbs.py` after adding or replacing a picture.
