@@ -11,7 +11,8 @@ a { color: #2F5D50; }
   font-family: 'Literata', Georgia, serif;
   border-radius: 28px; box-shadow: 0 20px 60px rgba(0,0,0,0.5);
 }
-@media (max-width: 430px), (max-height: 860px) {
+/* Only phones fill the screen (upright, or on their side). On a computer the page keeps its phone width, even in a short window. */
+@media (max-width: 430px), (max-height: 500px) and (pointer: coarse) {
   .phone { width: 100vw; height: 100dvh; border-radius: 0; box-shadow: none; }
 }
 
