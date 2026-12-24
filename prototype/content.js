@@ -2807,7 +2807,7 @@ window.STORY = {
        "when": {
         "bp5": "tin"
        },
-       "bg": "veranda"
+       "bg": "veranda15"
       },
       {
        "kind": "text",
@@ -2817,7 +2817,7 @@ window.STORY = {
        "when": {
         "bp5": "tin"
        },
-       "bg": "veranda"
+       "bg": "veranda15"
       },
       {
        "kind": "text",
@@ -7101,7 +7101,7 @@ window.STORY = {
        "when": {
         "bp5": "tin"
        },
-       "bg": "veranda"
+       "bg": "veranda15"
       },
       {
        "kind": "text",
@@ -7111,7 +7111,7 @@ window.STORY = {
        "when": {
         "bp5": "tin"
        },
-       "bg": "veranda"
+       "bg": "veranda15"
       },
       {
        "kind": "text",

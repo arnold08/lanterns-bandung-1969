@@ -775,7 +775,7 @@ Gemini pass: upload the Midjourney picture first, then Alin’s portrait, then C
 Edit the first image only. Make the girl drawing at the table look like the girl in the second image, aged fourteen, small and slight, looking up from her drawing with a startled, tender expression. Make the young woman sitting by the suitcase look like the woman in the third image, with straight shoulder-length black hair, crying without a sound over the family photograph. Keep the kerosene lamp as the only light. Keep the sketchbook and pencils on the table, the suitcase and the camera angle.
 ```
 
-**Scene 15 on the apotek path, Enam Puluh Bungkus.** Asked for on 24 December. Picture 1 is in the game (24 December). Pictures 2 and 3 are extras: the game has a picture on those pages, but it doesn’t match the words.
+**Scene 15 on the apotek path, Enam Puluh Bungkus.** Asked for on 24 December. Pictures 1 and 3 are in the game (24 December). Picture 2 is an extra: the game has a picture on that page, but it doesn’t match the words.
 
 **Picture 1, the sixty packets.** Wednesday night at the table above the shop. Alin folds the last packet of ginger sweets; the windmill tin from Oma Lies stands open beside her. Save as `references/e15-sixty-packets.jpg`.
 
