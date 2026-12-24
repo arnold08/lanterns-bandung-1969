@@ -31,12 +31,17 @@ window.STORY = {
       ]
      },
      {
+      "kind": "text",
+      "paras": [
+       "Alin stood behind the counter, already in her school blouse, with an apron over the top to keep it clean. Bu Imas, one of their most loyal customers, lived only two doors down, and she wanted mung beans for her cooking. Alin weighed them out. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled."
+      ]
+     },
+     {
       "kind": "scale"
      },
      {
       "kind": "text",
       "paras": [
-       "Alin stood behind the counter, already in her school blouse, with an apron over the top to keep it clean. Bu Imas, one of their most loyal customers, lived only two doors down, and she wanted mung beans for her cooking. Alin weighed them out. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.",
        "“Pas,” she said. Exact.",
        "“Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Imas said in Sundanese. Alin stopped short. Being compared to Cici was the highest praise there was. “Thank you,” was all she said."
       ]
@@ -4191,14 +4196,14 @@ window.STORY = {
       ]
      },
      {
-      "kind": "scale"
-     },
-     {
       "kind": "text",
       "paras": [
        "Kalau ada yang bertanya aroma masa kecilku, jawabannya bukan masakan Mama. Aroma masa kecilku adalah karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang.",
        "Pagi itu aku berdiri di belakang meja, sudah lengkap dengan blus seragam sekolah, tertutup celemek supaya tidak kotor. Ibu Imas, langganan setia kami, mau beli kacang hijau untuk masak. Dia tinggal hanya dua rumah dari kami. Aku timbang kacang hijau pesanannya. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang."
       ]
+     },
+     {
+      "kind": "scale"
      },
      {
       "kind": "text",
