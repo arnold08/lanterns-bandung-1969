@@ -288,7 +288,11 @@ Tugas pertamaku mengambil pesanan di Pasar Baru: cengkih, pala, dan lada putih d
 
 Pasar Baru adalah dunia tersendiri di bawah satu atap. Orang berteriak, orang menawar, ayam-ayam menggerutu di dalam keranjang. Bau ikan asin bertumpuk dengan bau melati, bau melati bertumpuk dengan bau solar, dan di atas semuanya ada satu bau yang tidak bisa kunamai, yang barangkali memang bau pasar itu sendiri. Mang Ujang duduk bersila di antara karung-karungnya seperti raja di atas singgasana. Ia membungkus pesananku dengan kertas cokelat dan tali rami, lalu menyuruhku mencicipi sebutir cengkih sampai lidahku kebas.
 
-“Neng Maggie juga dulu sering ke sini,” katanya. “Nawar harga lada sama Mamang. Pintar *pisan* nawarnya. Sekarang mau jadi tukang debat beneran, *nya*?”
+“Neng Maggie juga dulu sering ke sini,” katanya. “Umur dua belas, nawar harga lada sama Mamang sampai Mamang nggak sempat makan siang. Mamang nyerah. Mau gimana lagi? Habis itu dia ke tukang bayam di seberang. Mamang duduk di sini, nonton. Sepuluh menit, tukang bayamnya nyerah juga.
+
+“Besok paginya dia datang lagi. Mamang pikir, *aduh*, apa lagi ini? Ternyata di rumah dia hitung ulang, dan harga dari Mamang kemurahan. Uang kurangnya dia taruh di tangan Mamang. ‘Sekarang baru adil,’ katanya.”
+
+Ia menggeleng-geleng. “Pintar *pisan* nawarnya. Sekarang mau jadi tukang debat beneran, *nya*?”
 
 Semua orang kenal Cici. Bahkan cengkih-cengkih ini rasanya mengenal Cici lebih dulu daripada mengenalku.
 

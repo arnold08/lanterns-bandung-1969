@@ -388,7 +388,9 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“Neng Maggie used to come here too,” he said. “She argued with me about the price of pepper. Very good arguer. Now she will argue for a living, eh?”"
+       "“Neng Maggie used to come here too,” he said. “Twelve years old, and she argued with me about the price of pepper until I missed my lunch. I gave in. What else could I do? Then she went across to the bayam seller, and I sat here and watched. Ten minutes, and he gave in too.",
+       "“The next morning she was back. I thought, aduh, what now? But she had done the sum again at home, and I had charged her too little. She put the money in my hand and said, ‘Now it’s fair.’”",
+       "He shook his head. “Very good arguer. Now she will argue for a living, eh?”"
       ]
      },
      {
@@ -3637,7 +3639,9 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“Neng Maggie juga dulu sering ke sini,” katanya. “Nawar harga lada sama Mamang. Pintar pisan nawarnya. Sekarang mau jadi tukang debat beneran, nya?”",
+       "“Neng Maggie juga dulu sering ke sini,” katanya. “Umur dua belas, nawar harga lada sama Mamang sampai Mamang nggak sempat makan siang. Mamang nyerah. Mau gimana lagi? Habis itu dia ke tukang bayam di seberang. Mamang duduk di sini, nonton. Sepuluh menit, tukang bayamnya nyerah juga.",
+       "“Besok paginya dia datang lagi. Mamang pikir, aduh, apa lagi ini? Ternyata di rumah dia hitung ulang, dan harga dari Mamang kemurahan. Uang kurangnya dia taruh di tangan Mamang. ‘Sekarang baru adil,’ katanya.”",
+       "Ia menggeleng-geleng. “Pintar pisan nawarnya. Sekarang mau jadi tukang debat beneran, nya?”",
        "Semua orang kenal Cici. Bahkan cengkih-cengkih ini rasanya mengenal Cici lebih dulu daripada mengenalku."
       ]
      },

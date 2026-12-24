@@ -278,7 +278,11 @@ Her first job was to collect an order from Pasar Baru: cloves, nutmeg and white 
 
 Pasar Baru was a whole world under one roof: shouting, bargaining, the smell of dried fish and jasmine and diesel, and chickens complaining in baskets. Mang Ujang sat cross-legged among his sacks like a king. He tied up the order in brown paper and string, then made her taste a clove until her tongue went numb.
 
-“Neng Maggie used to come here too,” he said. “She argued with me about the price of pepper. Very good arguer. Now she will argue for a living, eh?”
+“Neng Maggie used to come here too,” he said. “Twelve years old, and she argued with me about the price of pepper until I missed my lunch. I gave in. What else could I do? Then she went across to the bayam seller, and I sat here and watched. Ten minutes, and he gave in too.
+
+“The next morning she was back. I thought, *aduh*, what now? But she had done the sum again at home, and I had charged her too little. She put the money in my hand and said, ‘Now it’s fair.’”
+
+He shook his head. “Very good arguer. Now she will argue for a living, eh?”
 
 Everyone knew Cici. Alin felt it again: the quiet, closed-shutter feeling. On the bemo home she took a pencil from her satchel and, without really thinking about it, drew Mang Ujang on the back of her school timetable. His cap, his sacks, the scale beside him. It was not bad. It actually looked like him.
 
