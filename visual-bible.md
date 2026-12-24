@@ -576,6 +576,27 @@ When the picture is in, the words change to match (first and last paragraphs onl
 - EN: “By the time they walked out of the gate, it was settled.” becomes “By the time they were walking down the long corridor with their satchels, it was settled.” “They both looked up.” becomes “They both stopped at an open window and looked up.”
 - ID: “Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat.” becomes “Waktu kami berjalan pulang menyusuri lorong yang panjang, keputusannya sudah bulat.” “Kami sama-sama mendongak.” becomes “Kami sama-sama berhenti di jendela yang terbuka dan mendongak.”
 
+**Scene 11, Yenny’s moment, second option: the courtyard.** The same moment, set in the school courtyard instead of the corridor, under open sky. Arnold is choosing between the two. Setting: a still from what looks like the same video (project files, `references/school-courtyard-video-still.png`; not in this repo).
+
+In Gemini, upload the courtyard still first, then Yenny (https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png), then Alin (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
+
+```
+Make a new tall vertical 9:16 photograph set in the school courtyard of image 1, as it would have looked in Bandung in July 1969. Keep the architecture: the white two-storey school building around the garden, its steep red-tiled roofs with small pointed finials, the open upper gallery with white balustrades and dark window frames, the small white domed pavilion with its white statue on the right, the trees with orange-red blossom on the left, and the stone path curving across the lawn. It is the dry season, so the path is dry.
+
+Two schoolgirls, both aged fourteen, small and slight, have just stopped on the path on their way home, a few steps from the camera, seen from the knees up. The girl in front is image 2 (Yenny): two loose plaits tied with white ribbon bows, white short-sleeved school blouse, dark green skirt, a canvas satchel on her shoulder. She is in the middle of a sentence, delighted with her own idea, pointing up at the sky. Just beside her is image 3 (Alin): shoulder-length black hair worn loose, the same school uniform and a satchel, her face lifted to the sky with a small, wondering smile. Match both faces closely to their portraits. Far behind them, a few other girls in white blouses are walking home, small and out of focus.
+
+Bright midday sun, a clean blue sky with a few soft clouds above the roofs. Place both girls near the centre of the picture, with both faces in the upper half and some open sky above them. The lower half is calm: their skirts, their satchels, the stone path and the grass. The moon itself is not in the picture.
+
+Leave out everything modern or added in image 1: the caption, the news logo, the play button and the other video buttons, the woman in jeans, the dark lamp post, and any cables, cameras or air conditioners on the walls. No text or lettering anywhere.
+
+Colour photograph, 1969, Kodachrome, rich but slightly muted colours, warm skin tones, clean and sharp, very fine grain, candid.
+```
+
+If this one is chosen, only one line changes; “They both looked up” and the rooftops stay as they are:
+
+- EN: “By the time they walked out of the gate, it was settled.” becomes “By the time they were crossing the courtyard on their way home, it was settled.”
+- ID: “Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat.” becomes “Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat.”
+
 **Scene 11, at home (branch).** The shop full of neighbours round the radio; Alin on the stairs in her nightdress.
 
 ```
