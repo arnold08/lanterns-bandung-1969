@@ -3505,7 +3505,7 @@ window.STORY = {
       "when": {
        "bp5": "sketchbook"
       },
-      "bg": "dusk"
+      "bg": "dusk69"
      },
      {
       "kind": "text",
@@ -3515,7 +3515,7 @@ window.STORY = {
       "when": {
        "bp5": "sketchbook"
       },
-      "bg": "dusk"
+      "bg": "dusk69"
      },
      {
       "kind": "text",
@@ -3592,23 +3592,23 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Later that night, back at the table above the shop, with Alin’s lamp lit and Bun Bun asleep with his head on his arms, she unfolded the first pale-blue airmail sheet and uncapped the pen."
+       "Later that night, in the bedroom, Ci Hwa was already asleep, and Cici’s mattress lay neat and empty beside Alin’s. She lit the lamp, unfolded the first pale-blue airmail sheet and uncapped the pen."
       ],
-      "bg": "night"
+      "bg": "night69"
      },
      {
       "kind": "text",
       "paras": [
        "Dear Cici, she wrote. Tonight we hung a lantern on the roof for the moon. We saved you a piece of mooncake, but Bun Bun ate it. Everyone is well. Koko took the radio apart to see how it works, and Ci Hwa made him put it back. Bun Bun says to tell you the button is still for emergencies. Your jasmine has flowered. Ci Hwa says that’s because of her list. I have decided what I want to be."
       ],
-      "bg": "night"
+      "bg": "night69"
      },
      {
       "kind": "text",
       "paras": [
        "At the bottom of the page she drew the shop: the folded shutters, the buckets, and the sign above the door, TOKO HALIM. Very faintly, just where the light caught them, she drew the shapes underneath."
       ],
-      "bg": "night"
+      "bg": "night69"
      }
     ],
     "only": [
@@ -3657,7 +3657,7 @@ window.STORY = {
         "The hand-washing chart was still on the wall beside the week’s list. One evening Alin noticed that the row marked Ci Maggie was full. Every box had a tick in it, large and slightly crooked, right up to that day.",
         "“She isn’t here,” she told Bun Bun."
        ],
-       "bg": "dusk"
+       "bg": "dusk69"
       },
       {
        "kind": "text",
@@ -3665,7 +3665,7 @@ window.STORY = {
         "“She still has to wash her hands,” said Bun Bun. “I’m only looking after her place.”",
         "Alin drew a new chart for October, and she put in seven rows."
        ],
-       "bg": "dusk"
+       "bg": "dusk69"
       },
       {
        "kind": "text",
@@ -3747,9 +3747,9 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Later that night, back at the table above the shop, with Alin’s lamp lit and Bun Bun asleep with his head on his arms, she unfolded the first pale-blue airmail sheet and uncapped the pen."
+        "Later that night, in the bedroom, Ci Hwa was already asleep, and Cici’s mattress lay neat and empty beside Alin’s. She lit the lamp, unfolded the first pale-blue airmail sheet and uncapped the pen."
        ],
-       "bg": "night"
+       "bg": "night69"
       },
       {
        "kind": "text",
@@ -3759,7 +3759,7 @@ window.STORY = {
        "when": {
         "bp5": "tin"
        },
-       "bg": "night"
+       "bg": "night69"
       },
       {
        "kind": "text",
@@ -3769,7 +3769,7 @@ window.STORY = {
        "when": {
         "bp5": "diary"
        },
-       "bg": "night"
+       "bg": "night69"
       },
       {
        "kind": "text",
@@ -3779,14 +3779,14 @@ window.STORY = {
        "when": {
         "bp5": "hug"
        },
-       "bg": "night"
+       "bg": "night69"
       },
       {
        "kind": "text",
        "paras": [
         "At the bottom of the page she drew the shop: the folded shutters, the buckets, and the sign above the door, TOKO HALIM. Very faintly, just where the light caught them, she drew the shapes underneath."
        ],
-       "bg": "night"
+       "bg": "night69"
       }
      ]
     },
@@ -7814,7 +7814,7 @@ window.STORY = {
       "when": {
        "bp5": "sketchbook"
       },
-      "bg": "dusk"
+      "bg": "dusk69"
      },
      {
       "kind": "text",
@@ -7824,7 +7824,7 @@ window.STORY = {
       "when": {
        "bp5": "sketchbook"
       },
-      "bg": "dusk"
+      "bg": "dusk69"
      },
      {
       "kind": "text",
@@ -7907,23 +7907,23 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Malamnya, kembali di meja di atas toko, dengan lampu belajarku menyala dan Bun Bun tertidur berbantal lengan, aku membuka lembar pertama kertas surat biru muda itu dan membuka tutup penaku."
+       "Malamnya, di kamar, Ci Hwa sudah tertidur dan kasur Cici di sebelahku masih rapi. Kunyalakan lampu, kubuka lembar pertama kertas surat biru muda itu, lalu kubuka tutup penaku."
       ],
-      "bg": "night"
+      "bg": "night69"
      },
      {
       "kind": "text",
       "paras": [
        "Ci tersayang, tulisku. Malam ini kami menggantung lampion di atap untuk bulan. Kami sisakan sepotong kue bulan untuk Cici, tapi dimakan Bun Bun. Semua baik-baik saja. Koko membongkar radio untuk melihat cara kerjanya, dan Ci Hwa menyuruhnya memasang lagi. Kata Bun Bun, kancingnya masih untuk keadaan darurat. Melati Cici sudah berbunga. Kata Ci Hwa, itu berkat daftarnya. Aku sudah tahu aku mau jadi apa."
       ],
-      "bg": "night"
+      "bg": "night69"
      },
      {
       "kind": "text",
       "paras": [
        "Di bagian bawah kertas kugambar toko: pintu-pintu lipat yang terbuka, ember-ember, dan papan nama di atas pintu, TOKO HALIM. Samar-samar sekali, tepat di tempat cahaya jatuh, kugambar juga bentuk-bentuk yang ada di bawahnya."
       ],
-      "bg": "night"
+      "bg": "night69"
      }
     ],
     "only": [
@@ -7973,7 +7973,7 @@ window.STORY = {
         "Tabel cuci tangan itu masih menempel di dinding, di sebelah daftar minggu itu. Suatu malam kulihat baris bertulisan Ci Maggie sudah penuh. Setiap kotaknya dicentang, besar-besar dan agak miring, sampai hari itu juga.",
         "“Ci Maggie kan tidak ada di sini,” kataku kepada Bun Bun."
        ],
-       "bg": "dusk"
+       "bg": "dusk69"
       },
       {
        "kind": "text",
@@ -7981,7 +7981,7 @@ window.STORY = {
         "“Dia tetap harus cuci tangan,” kata Bun Bun. “Aku cuma menjagakan tempatnya.”",
         "Untuk bulan Oktober kubuat tabel yang baru, dan barisnya tetap tujuh."
        ],
-       "bg": "dusk"
+       "bg": "dusk69"
       },
       {
        "kind": "text",
@@ -8069,9 +8069,9 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malamnya, kembali di meja di atas toko, dengan lampu belajarku menyala dan Bun Bun tertidur berbantal lengan, aku membuka lembar pertama kertas surat biru muda itu dan membuka tutup penaku."
+        "Malamnya, di kamar, Ci Hwa sudah tertidur dan kasur Cici di sebelahku masih rapi. Kunyalakan lampu, kubuka lembar pertama kertas surat biru muda itu, lalu kubuka tutup penaku."
        ],
-       "bg": "night"
+       "bg": "night69"
       },
       {
        "kind": "text",
@@ -8081,7 +8081,7 @@ window.STORY = {
        "when": {
         "bp5": "tin"
        },
-       "bg": "night"
+       "bg": "night69"
       },
       {
        "kind": "text",
@@ -8091,7 +8091,7 @@ window.STORY = {
        "when": {
         "bp5": "diary"
        },
-       "bg": "night"
+       "bg": "night69"
       },
       {
        "kind": "text",
@@ -8101,14 +8101,14 @@ window.STORY = {
        "when": {
         "bp5": "hug"
        },
-       "bg": "night"
+       "bg": "night69"
       },
       {
        "kind": "text",
        "paras": [
         "Di bagian bawah kertas kugambar toko: pintu-pintu lipat yang terbuka, ember-ember, dan papan nama di atas pintu, TOKO HALIM. Samar-samar sekali, tepat di tempat cahaya jatuh, kugambar juga bentuk-bentuk yang ada di bawahnya."
        ],
-       "bg": "night"
+       "bg": "night69"
       }
      ]
     },
@@ -8407,6 +8407,7 @@ window.EPILOGUE = {
     "diary": "In the end I bought you the tulip diary from Braga. I used to wonder if that was the easy way out. Now I hope you write in it every day, because then it was the right gift after all.",
     "hug": "I gave the money to Mama for the shop and gave you only a hug. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you.",
     "tin": "Three winters and not one cold! I’d like to say it was the tin. But Pak Hendra says never guess, so I’ll only say I’m glad you kept asking for more suns and moons.",
+    "hug_A": "I gave the money to Mama for the shop and gave you only a hug and an old school timetable. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you.",
     "hug_E": "I gave the money to Mama for the shop and gave you only a hug and one ginger sweet. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you."
    },
    "bp6": {
@@ -8459,6 +8460,7 @@ window.EPILOGUE = {
     "diary": "Akhirnya aku membelikan Cici buku harian bergambar tulip dari Braga itu. Dulu aku sempat ragu, jangan-jangan itu jalan pintas. Sekarang aku berharap Cici menulis di dalamnya setiap hari, karena kalau begitu, hadiah itu memang tepat.",
     "hug": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.",
     "tin": "Tiga musim dingin, dan tidak pilek sekali pun! Inginnya aku bilang itu berkat kaleng itu. Tapi kata Pak Hendra tidak boleh menebak, jadi aku cuma mau bilang, aku senang Cici terus minta matahari dan bulan lagi.",
+    "hug_A": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan dan selembar jadwal pelajaran lama. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.",
     "hug_E": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan dan sebutir permen jahe. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri."
    },
    "bp6": {

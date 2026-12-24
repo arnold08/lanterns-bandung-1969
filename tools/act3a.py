@@ -79,7 +79,7 @@ ACT3A['en'] = [
  dict(n=17, t="Cita-citaku", bg='shop', parts=[
   M("In September the rains", "“No,” said Mama"),
   M("Every morning now", "“See,” said Ci Hwa", 'roof'),
-  M("One evening Alin pinned", "“Good,” said Ci Hwa", 'dusk', SK),
+  M("One evening Alin pinned", "“Good,” said Ci Hwa", 'dusk69', SK),
   H("If Cici has the timetable, the passage about pinning it to the wall becomes"),
   T([draw_en], DIARY), T([draw_en], HUG, md=False),
   H("In every version"),
@@ -88,7 +88,7 @@ ACT3A['en'] = [
      "*I want to be an architect. I want to draw the buildings of Bandung, and one day build new ones.* Near the bottom she had also written: *I want other people’s sisters to have something beautiful to remember, too.*",
      "In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*"]),
   M("At the end of the month", "They stayed up there", 'lantern'),
-  M("Later that night, back at the table", "At the bottom of the page", 'night'),
+  M("Later that night, in the bedroom", "At the bottom of the page", 'night69'),
  ]),
  dict(n=18, t="April 1972", bg='letter72', parts=[
   M("The envelope arrived", "They read the letter together"), M("*Lin-Lin,* it began", bg='leiden'),
@@ -170,7 +170,7 @@ ACT3A['id'] = [
  dict(n=17, t="Cita-citaku", bg='shop', parts=[
   M("Bulan September hujan", "Dua kata."),
   M("Sekarang setiap pagi", "“Tuh,” kata Ci Hwa", 'roof'),
-  M("Suatu malam kutempelkan", "“Bagus,” kata Ci Hwa", 'dusk', SK),
+  M("Suatu malam kutempelkan", "“Bagus,” kata Ci Hwa", 'dusk69', SK),
   H("Kalau jadwal pelajaranku ada pada Cici, bagian tentang menempelkannya di dinding menjadi"),
   T([draw_id], DIARY), T([draw_id], HUG, md=False),
   H("Di semua versi"),
@@ -179,7 +179,7 @@ ACT3A['id'] = [
      "Di bagian bawah karanganku, kutulis juga: *Saya ingin kakak-kakak orang lain juga punya sesuatu yang indah untuk dikenang.*",
      "Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*"]),
   M("Akhir bulan itu tiba malam", "Kami tinggal di atas sana", 'lantern'),
-  M("Malamnya, kembali di meja", "Di bagian bawah kertas", 'night'),
+  M("Malamnya, di kamar", "Di bagian bawah kertas", 'night69'),
  ]),
  dict(n=18, t="April 1972", bg='letter72', parts=[
   M("Cici menepati janjinya", "Kami membaca surat itu"), M("*Lin-Lin,* begitu surat", bg='leiden'),

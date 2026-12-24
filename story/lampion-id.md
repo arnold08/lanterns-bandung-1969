@@ -1059,7 +1059,7 @@ Papa menghitungnya keras-keras. Di Belanda masih siang, jadi belum. “Tapi sebe
 
 Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup.
 
-Malamnya, kembali di meja di atas toko, dengan lampu belajarku menyala dan Bun Bun tertidur berbantal lengan, aku membuka lembar pertama kertas surat biru muda itu dan membuka tutup penaku.
+Malamnya, di kamar, Ci Hwa sudah tertidur dan kasur Cici di sebelahku masih rapi. Kunyalakan lampu, kubuka lembar pertama kertas surat biru muda itu, lalu kubuka tutup penaku.
 
 *Ci tersayang,* tulisku. *Malam ini kami menggantung lampion di atap untuk bulan. Kami sisakan sepotong kue bulan untuk Cici, tapi dimakan Bun Bun. Semua baik-baik saja. Koko membongkar radio untuk melihat cara kerjanya, dan Ci Hwa menyuruhnya memasang lagi. Kata Bun Bun, kancingnya masih untuk keadaan darurat. Melati Cici sudah berbunga. Kata Ci Hwa, itu berkat daftarnya. Aku sudah tahu aku mau jadi apa.*
 
@@ -1276,7 +1276,7 @@ Buku sketsa Oma Lies masih ada di dalam tasku, lebih dari separuh halamannya mas
 
 *Sama dengan jalur utama, dari “Akhir bulan itu tiba malam Tiong” sampai paragraf yang dimulai dengan “Kami tinggal di atas sana sampai”.*
 
-*Sama dengan jalur utama, dari “Malamnya, kembali di meja di atas” sampai paragraf yang dimulai dengan “Di bagian bawah kertas kugambar toko”.*
+*Sama dengan jalur utama, dari “Malamnya, di kamar, Ci Hwa sudah” sampai paragraf yang dimulai dengan “Di bagian bawah kertas kugambar toko”.*
 
 #### Epilog: April 1972
 
@@ -1512,7 +1512,7 @@ Pak Hendra membungkuk dan memandanginya lama sekali.
 
 *Sama dengan jalur utama, dari “Akhir bulan itu tiba malam Tiong” sampai paragraf yang dimulai dengan “Kami tinggal di atas sana sampai”.*
 
-*Sama dengan jalur utama: paragraf yang dimulai dengan “Malamnya, kembali di meja di atas”.*
+*Sama dengan jalur utama: paragraf yang dimulai dengan “Malamnya, di kamar, Ci Hwa sudah”.*
 
 *Sama dengan jalur utama, paragraf yang dimulai dengan “Ci tersayang, tulisku. Malam ini kami”, tapi kalau aku mengisi kaleng, “Aku sudah tahu aku mau jadi apa.” menjadi:*
 

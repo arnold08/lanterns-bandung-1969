@@ -1019,7 +1019,7 @@ Papa worked it out aloud. It would still be afternoon in Holland, so not yet. �
 
 They stayed up there until the candle in the lantern burned low, the jasmine sweet in the dark, and nobody said very much at all. Alin looked at the little red light swaying among the pots and thought that one lantern, if you hung it in the right place, was enough.
 
-Later that night, back at the table above the shop, with Alin’s lamp lit and Bun Bun asleep with his head on his arms, she unfolded the first pale-blue airmail sheet and uncapped the pen.
+Later that night, in the bedroom, Ci Hwa was already asleep, and Cici’s mattress lay neat and empty beside Alin’s. She lit the lamp, unfolded the first pale-blue airmail sheet and uncapped the pen.
 
 *Dear Cici,* she wrote. *Tonight we hung a lantern on the roof for the moon. We saved you a piece of mooncake, but Bun Bun ate it. Everyone is well. Koko took the radio apart to see how it works, and Ci Hwa made him put it back. Bun Bun says to tell you the button is still for emergencies. Your jasmine has flowered. Ci Hwa says that’s because of her list. I have decided what I want to be.*
 
@@ -1232,7 +1232,7 @@ Oma Lies’s sketchbook still lay in Alin’s satchel, with more than half its p
 
 *As the main path, from “At the end of the month” to the paragraph beginning “They stayed up there until the”.*
 
-*As the main path, from “Later that night, back at the” to the paragraph beginning “At the bottom of the page”.*
+*As the main path, from “Later that night, in the bedroom” to the paragraph beginning “At the bottom of the page”.*
 
 #### Epilogue: April 1972
 
@@ -1460,7 +1460,7 @@ Pak Hendra bent down and looked at it for a long moment.
 
 *As the main path, from “At the end of the month” to the paragraph beginning “They stayed up there until the”.*
 
-*As the main path: the paragraph beginning “Later that night, back at the”.*
+*As the main path: the paragraph beginning “Later that night, in the bedroom”.*
 
 *As the main path, the paragraph beginning “Dear Cici, she wrote. Tonight we”, but if she filled the tin, “I have decided what I want to be.” becomes:*
 
