@@ -555,6 +555,27 @@ Gemini pass: upload `references/scene11-hall.jpg` first, then Yenny’s portrait
 Edit the first image only. Turn the head of the girl with two long plaits and white ribbon bows, seated just left of centre, a little to the left so that her face shows in profile, eyes on the radio at the front, and make her face look like the girl in the second image, aged fourteen. Leave the girl with shoulder-length black hair looking at the camera exactly as she is. Remove the bare foot in the bottom-left corner and fill it with polished dark wooden floor. Keep everything else the same: the nuns, the radio, the green shutters, the seated schoolgirls, the light and the camera angle.
 ```
 
+**Scene 11, Yenny’s moment in the corridor (school option, every storyline).** Yenny announces she’ll be the first doctor on the moon; the two of them stop at an open window and look up. Setting: a still of a long school corridor that Arnold found in a video (project files, `references/school-corridor-video-still.png`; not in this repo). Taken to be Santa Angela, not confirmed. It fits the “long white corridors” in scene 3. Until this picture is in, the pages borrow `img/pick-walk.jpg`.
+
+In Gemini, upload the corridor still first, then Yenny (https://cdn.midjourney.com/47155d81-a8ca-4c23-9581-922fadf086aa/0_1.png), then Alin (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
+
+```
+Make a new tall vertical 9:16 photograph set in the corridor of image 1, as it would have looked in Bandung in July 1969. Keep the corridor’s architecture and its deep straight view: high white ceiling, tall white walls painted soft green up to shoulder height, the long runner of patterned terracotta-and-cream floor tiles, pale green double doors with panes of amber ribbed glass on the right, tall windows on the left, round white globe lamps hanging on thin rods.
+
+Two schoolgirls, both aged fourteen, small and slight, have just stopped beside an open window on the left, a few steps from the camera, seen from the knees up. The girl in front is image 2 (Yenny): two loose plaits tied with white ribbon bows, white short-sleeved school blouse, dark green skirt, a canvas satchel on her shoulder. She is in the middle of a sentence, delighted with her own idea, pointing up and out of the window. Just beside her is image 3 (Alin): shoulder-length black hair worn loose, the same school uniform and a satchel, her face lifted towards the window with a small, wondering smile. Match both faces closely to their portraits. Far behind them, a few other girls in white blouses are walking home, small and out of focus.
+
+Bright midday light comes in through the window onto their faces. Place both girls near the centre of the picture, with both faces in the upper half. The lower half is calm: their skirts, their satchels and the patterned floor tiles. The moon itself is not in the picture.
+
+Leave out everything modern or added in image 1: the caption, the news logo, the video buttons, the plastic bins, the metal chairs, the wall speaker, the hand-gel dispenser, the metal cable trays under the ceiling and the door signs. No text or lettering anywhere.
+
+Colour photograph, 1969, Kodachrome, rich but slightly muted colours, warm skin tones, clean and sharp, very fine grain, candid.
+```
+
+When the picture is in, the words change to match (first and last paragraphs only):
+
+- EN: “By the time they walked out of the gate, it was settled.” becomes “By the time they were walking down the long corridor with their satchels, it was settled.” “They both looked up.” becomes “They both stopped at an open window and looked up.”
+- ID: “Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat.” becomes “Waktu kami berjalan pulang menyusuri lorong yang panjang, keputusannya sudah bulat.” “Kami sama-sama mendongak.” becomes “Kami sama-sama berhenti di jendela yang terbuka dan mendongak.”
+
 **Scene 11, at home (branch).** The shop full of neighbours round the radio; Alin on the stairs in her nightdress.
 
 ```
