@@ -1,4 +1,4 @@
-# Draws Alin's pencil sketch of Gedung Sate as an SVG, for the essay sheet in ../prototype/index.html (ESSAY.A.sketch): python3 sketch.py
+# Draws Gedung Sate as a pencil sketch SVG (a spare: the essay sheet uses sketch_driekleur.py): python3 sketch.py
 import random
 random.seed(7)
 P=[]
