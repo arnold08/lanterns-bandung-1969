@@ -13,7 +13,7 @@ window.LANTERNS = {
   "endnote": "Akhir bagian Kabar",
   "offpath": "Jalur ini belum ditulis, jadi contoh ini berlanjut lewat jalur utama.",
   "pins_h2": "Aku naik apa ke sekolah?",
-  "pins_text": "Uang sakuku cuma cukup untuk sekali naik. Bemo yang lewat sudah penuh sesak sampai ke pintu. Naik becak memang enak, tapi lama, dan ongkosnya lebih mahal. Lalu ada Yenny. “Selamat pagi,” katanya. Dia mau jalan kaki ke sekolah."
+  "pins_text": "Biasanya aku naik bemo. Tapi bemo yang lewat sudah penuh sesak sampai ke pintu. Ada becak kosong di belakangnya. Naik becak memang enak, tapi lama, dan ongkosnya lebih mahal. Di pinggir jalan aku lihat ada Yenny. “Halo Alin, selamat pagi,” katanya. Dia mau jalan kaki ke sekolah."
  },
  "scenes": [
   {
@@ -119,7 +119,7 @@ window.LANTERNS = {
     },
     {
      "kind": "pins",
-     "text": "Uang sakuku cuma cukup untuk sekali naik. Bemo yang lewat sudah penuh sesak sampai ke pintu. Naik becak memang enak, tapi lama, dan ongkosnya lebih mahal. Lalu ada Yenny. “Selamat pagi,” katanya. Dia mau jalan kaki ke sekolah.",
+     "text": "Biasanya aku naik bemo. Tapi bemo yang lewat sudah penuh sesak sampai ke pintu. Ada becak kosong di belakangnya. Naik becak memang enak, tapi lama, dan ongkosnya lebih mahal. Di pinggir jalan aku lihat ada Yenny. “Halo Alin, selamat pagi,” katanya. Dia mau jalan kaki ke sekolah.",
      "q": "Aku naik apa ke sekolah?",
      "opts": [
       {

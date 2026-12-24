@@ -68,6 +68,8 @@ At the corner near the house, Bun Bun was crouched by the gutter, where a column
 
 Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip. There were three ways she could get to school, and only enough coins in her pocket for one.
 
+Alin usually took the bemo. But the one coming was already packed to the door. Behind it was an empty becak. A becak was comfortable, but slow, and it cost more. At the side of the road she spotted Yenny. “Hi Alin, good morning,” she said. She was walking to school.
+
 **◆ Branch point 1: How does Alin get to school today?**
 
 - **Take the bemo, and probably get squashed**

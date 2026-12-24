@@ -15,7 +15,7 @@ window.STORY = {
    "endnote": "End of Act Two",
    "offpath": "This storyline isn’t written yet, so the prototype carries on along the main path.",
    "pins_h2": "How will Alin get to school?",
-   "pins_text": "Three ways to get to school, and coins for only one ride. The bemo was packed to the door. A becak would be slow and dear, but comfortable. And there was Yenny. “Morning,” she said. She was walking to school."
+   "pins_text": "Alin usually took the bemo. But the one coming was already packed to the door. Behind it was an empty becak. A becak was comfortable, but slow, and it cost more. At the side of the road she spotted Yenny. “Hi Alin, good morning,” she said. She was walking to school."
   },
   "scenes": [
    {
@@ -134,7 +134,7 @@ window.STORY = {
      },
      {
       "kind": "pins",
-      "text": "Three ways to get to school, and coins for only one ride. The bemo was packed to the door. A becak would be slow and dear, but comfortable. And there was Yenny. “Morning,” she said. She was walking to school.",
+      "text": "Alin usually took the bemo. But the one coming was already packed to the door. Behind it was an empty becak. A becak was comfortable, but slow, and it cost more. At the side of the road she spotted Yenny. “Hi Alin, good morning,” she said. She was walking to school.",
       "q": "How will Alin get to school?",
       "opts": [
        {
@@ -4172,7 +4172,7 @@ window.STORY = {
    "endnote": "Akhir Bab II: Hadiah",
    "offpath": "Jalur ini belum ditulis, jadi contoh ini berlanjut lewat jalur utama.",
    "pins_h2": "Aku naik apa ke sekolah?",
-   "pins_text": "Uang sakuku cuma cukup untuk sekali naik. Bemo yang lewat sudah penuh sesak sampai ke pintu. Naik becak memang enak, tapi lama, dan ongkosnya lebih mahal. Lalu ada Yenny. “Selamat pagi,” katanya. Dia mau jalan kaki ke sekolah."
+   "pins_text": "Biasanya aku naik bemo. Tapi bemo yang lewat sudah penuh sesak sampai ke pintu. Ada becak kosong di belakangnya. Naik becak memang enak, tapi lama, dan ongkosnya lebih mahal. Di pinggir jalan aku lihat ada Yenny. “Halo Alin, selamat pagi,” katanya. Dia mau jalan kaki ke sekolah."
   },
   "scenes": [
    {
@@ -4332,7 +4332,7 @@ window.STORY = {
      },
      {
       "kind": "pins",
-      "text": "Uang sakuku cuma cukup untuk sekali naik. Bemo yang lewat sudah penuh sesak sampai ke pintu. Naik becak memang enak, tapi lama, dan ongkosnya lebih mahal. Lalu ada Yenny. “Selamat pagi,” katanya. Dia mau jalan kaki ke sekolah.",
+      "text": "Biasanya aku naik bemo. Tapi bemo yang lewat sudah penuh sesak sampai ke pintu. Ada becak kosong di belakangnya. Naik becak memang enak, tapi lama, dan ongkosnya lebih mahal. Di pinggir jalan aku lihat ada Yenny. “Halo Alin, selamat pagi,” katanya. Dia mau jalan kaki ke sekolah.",
       "q": "Aku naik apa ke sekolah?",
       "opts": [
        {

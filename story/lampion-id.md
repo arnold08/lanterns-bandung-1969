@@ -50,6 +50,8 @@ Di tikungan dekat rumah kita, Bun Bun sedang jongkok di pinggir selokan, ada bar
 
 Kuantar ia sampai gerbang sekolahnya, lalu bergegas kembali ke jalan besar, tas memukul-mukul pinggulku. Ada tiga cara aku bisa pergi ke sekolah, dan uang di sakuku hanya cukup untuk satu.
 
+Biasanya aku naik bemo. Tapi bemo yang lewat sudah penuh sesak sampai ke pintu. Ada becak kosong di belakangnya. Naik becak memang enak, tapi lama, dan ongkosnya lebih mahal. Di pinggir jalan aku lihat ada Yenny. “Halo Alin, selamat pagi,” katanya. Dia mau jalan kaki ke sekolah.
+
 **◆ Pilihan 1: Bagaimana Alin pergi ke sekolah hari ini?**
 
 - **Naik bemo, mungkin berdesakan**

@@ -13,7 +13,7 @@ window.LANTERNS = {
   "endnote": "End of Act One",
   "offpath": "This path isn’t written yet, so the mockup carries on along the main path.",
   "pins_h2": "How will Alin get to school?",
-  "pins_text": "Three ways to get to school, and coins for only one ride. The bemo was packed to the door. A becak would be slow and dear, but comfortable. And there was Yenny. “Morning,” she said. She was walking to school."
+  "pins_text": "Alin usually took the bemo. But the one coming was already packed to the door. Behind it was an empty becak. A becak was comfortable, but slow, and it cost more. At the side of the road she spotted Yenny. “Hi Alin, good morning,” she said. She was walking to school."
  },
  "scenes": [
   {
@@ -93,7 +93,7 @@ window.LANTERNS = {
     },
     {
      "kind": "pins",
-     "text": "Three ways to get to school, and coins for only one ride. The bemo was packed to the door. A becak would be slow and dear, but comfortable. And there was Yenny. “Morning,” she said. She was walking to school.",
+     "text": "Alin usually took the bemo. But the one coming was already packed to the door. Behind it was an empty becak. A becak was comfortable, but slow, and it cost more. At the side of the road she spotted Yenny. “Hi Alin, good morning,” she said. She was walking to school.",
      "q": "How will Alin get to school?",
      "opts": [
       {
