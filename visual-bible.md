@@ -854,7 +854,7 @@ Same two steps as the cover: make the scene in Midjourney, then put the faces in
 
 **First pictures in, 23 December:** Arnold made all six; saved in `references/` as scene13-empty-window, scene14-alun-alun, scene15-drawing, scene16-station, scene17-roof-lantern and epilogue-letter, and in `prototype/img/` as scene13 to scene17 and epilogue, ready for when Act Three joins the game.
 
-**In the game since 24 December, on the apotek path (the only one with Act Three so far):** scene 13, scene 14, scene 16, the rooftop lantern at the end of scene 17, and the epilogue. Scene 15 waits for the drawing path, because on the apotek path Alin fills a tin instead of drawing; its prompts are below, under Enam Puluh Bungkus.
+**In the game since 24 December:** scene 13, scene 14, scene 16, the rooftop lantern at the end of scene 17, and the epilogue. Scene 15 is on the drawing path only; the apotek path has its own, below, under Enam Puluh Bungkus, and the other three storylines have theirs under Act 3 storylines B, C and D.
 
 Portraits used below: Alin https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png · Cici https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png · Koko https://cdn.midjourney.com/3b374b3e-4d0f-49ca-8161-ad3e775179b6/0_1.png · Bun Bun https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png · Papa https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png · Mama https://cdn.midjourney.com/53c1772b-58e1-4251-9599-111eef8e7183/0_0.png · Ci Hwa https://cdn.midjourney.com/5e355a96-4cba-4de5-b3f3-1582a92e0073/0_0.png
 
@@ -982,6 +982,82 @@ Gemini pass: upload the Midjourney picture first, then Alin’s portrait, then B
 
 ```
 Edit the first image only. Make the girl holding the photograph look like the girl in the second image, but three years older, aged seventeen, taller, with her hair cut in a short bob. Make the grinning boy look like the boy in the third image, now aged eleven and a little taller. Make the small photograph in her hand show the fourth image. Keep the family leaning in, the airmail letter, the folder of drawings, the rain on the window and the camera angle.
+```
+
+### Act 3 storylines B, C and D
+
+These three storylines have been playable to the end since 24 December. Every new scene borrows an existing picture for now, so nothing is blocked. The six pictures below are the moments that have no picture of their own, two for each storyline, most useful first. Same two steps as before: Midjourney for the scene, Gemini for the faces. Alin is fourteen in all of them. If she is in school clothes, the skirt is dark green.
+
+**Storyline B, scene 15, Seven on one bench.** Wednesday, five past four, at Seni Abadi: the family portrait, with everyone laughing and Cici in tears. The game shows the shop window from scene 9. Save as `references/b15-seven-on-one-bench.jpg`.
+
+```
+inside a small photo studio in Bandung, 1969, a Chinese-Indonesian family of seven squeezed together on one wooden bench in front of a painted canvas backdrop of clouds, all of them laughing helplessly except the young woman of twenty-two in the middle, who is crying and smiling at once; a father in a pressed white shirt, a mother in an embroidered kebaya and batik cloth, a lean young man of eighteen, a girl of sixteen holding a folded paper list, a small slight girl of fourteen with shoulder-length black hair in a cotton dress, a round-faced boy of eight laughing so hard his eyes have disappeared, two old studio lamps at the edges, photographed from beside the camera, framed so that the faces sit in the upper half of the picture and the lower half is calm, filled with their laps, their shoes and the bare tiled floor, warm studio light, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, digital camera, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then the portraits of Alin (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), Cici (https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png) and Bun Bun (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png). Do Papa, Mama, Koko and Ci Hwa in a second pass with their own portraits, and write:
+
+```
+Edit the first image only. Make the small girl of fourteen look like the girl in the second image. Make the young woman in the middle of the bench look like the woman in the third image, tears on her cheeks, laughing at the same time. Make the boy look like the boy in the fourth image, laughing so hard that his eyes are shut. There must be exactly seven people on the bench. Keep the painted backdrop, the lamps, the floor and the camera angle.
+```
+
+**Storyline B, scene 17, the picture she took at the station.** The last picture in the box camera, coming up in the tray: the family from behind, looking down the empty track. The game draws this one as a simple sketch in the darkroom game, then shows the red darkroom from scene 11. This is a black-and-white print, and nobody faces the camera, so the Gemini pass is only for the clothes and the platform. Save as `references/b17-empty-track.jpg`.
+
+```
+a black-and-white photograph taken with a simple box camera, Bandung railway station, 1969, seen from behind, a Chinese-Indonesian family of five standing close together on the edge of the platform, a father, a mother in a kebaya, a lean young man, a girl of sixteen and a small boy of eight, all looking away from us down the long empty railway track, a last trace of steam in the distance, one hand still half raised, iron pillars and the platform roof, slightly tilted, soft at the edges, the family in the upper half of the picture and the lower half calm, filled with the bare platform, black and white, silver gelatin print, 1969 snapshot --ar 6:13 --raw --no text, letters, watermark, modern clothing, colour, train, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then the station picture (`references/scene16-station.jpg`), and write:
+
+```
+Edit the first image only. Make the platform, the roof and the clothes of the family match the station in the second image, but keep the picture black and white. The girl with shoulder-length hair who holds the pen box in the second image is not in this picture: she is the one taking it. There must be exactly five people, all seen from behind, and no train. Keep the camera angle.
+```
+
+**Storyline C, scene 15, How much is enough?** Mama scoops up flour by the handful, and Alin puts every handful on the brass scale. The game shows Toko Halim from scene 1. Save as `references/c15-weighing-flour.jpg`.
+
+```
+a small kitchen behind a shop in Bandung, 1969, late afternoon light through a shuttered window, a Chinese-Indonesian mother in her forties in a plain blouse and apron letting a handful of white flour fall into the pan of a small brass balance scale, amused; beside her a small slight girl of fourteen, shoulder-length black hair tucked behind her ears, a faded cotton house dress, bending close to read the scale very seriously, a pencil in her hand, flour on her cheek, framed so that the faces sit in the upper half of the picture and the lower half is calm, filled with a worn wooden table, an enamel bowl, a dusting of flour and a few small blank cards, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, plastic, digital scale, modern kitchen, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Mama’s (https://cdn.midjourney.com/53c1772b-58e1-4251-9599-111eef8e7183/0_0.png), then the shop picture (`references/scene1-gemini.jpg`), and write:
+
+```
+Edit the first image only. Make the girl look like the girl in the second image, aged fourteen, small and slight, frowning with concentration. Make the mother look like the woman in the third image, trying not to laugh. Make the brass scale match the one in the fourth image. The cards on the table are blank. Keep the flour, the window light and the camera angle.
+```
+
+**Storyline C, scene 17, two ice creams.** Alin takes Papa and Mama to Rasa with her own wages. They share the first ice cream from one glass, as they did when they were young, while the second one melts. The game shows Rasa from scene 9. Save as `references/c17-two-ice-creams.jpg`.
+
+```
+an old-fashioned ice cream parlour in Bandung, 1969, early evening, a round marble table by a tall window, a Chinese-Indonesian couple in their late forties sitting side by side, shoulders touching, sharing one tall glass of tutti frutti ice cream with two spoons, shy and happy like a young couple; the father in a clean short-sleeved shirt, the mother in a simple kebaya; on the empty side of the table a second glass of ice cream, melting; in the soft background a small slight girl of fourteen with shoulder-length black hair watching from the counter, smiling, framed so that the faces sit in the upper half of the picture and the lower half is calm, filled with the marble table top and the melting glass, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, plastic cups, neon, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Papa’s portrait (https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png), then Mama’s (https://cdn.midjourney.com/53c1772b-58e1-4251-9599-111eef8e7183/0_0.png), then the Rasa picture (`references/c9-rasa-gemini.jpg`), and write:
+
+```
+Edit the first image only. Make the man look like the man in the second image and the woman look like the woman in the third image, both looking down at the glass they share, smiling. Make the room match the ice cream parlour in the fourth image. There are two glasses on the table: one between them with two spoons in it, and one opposite, untouched and melting. Keep the evening light and the camera angle.
+```
+
+**Storyline D, scene 16, twelve angklung on the platform.** The neighbourhood children play *Manuk Dadali* before the train leaves. Mang Udjo isn’t there: nobody conducts. The game shows the station picture. Save as `references/d16-platform-song.jpg`.
+
+```
+the platform of Bandung railway station, 1969, a cool grey morning, a ragged row of a dozen Sundanese children of seven to thirteen in simple patched cotton clothes and sandals, each shaking one small bamboo angklung, listening hard to one another, one gap in the row filled by a small slight Chinese-Indonesian girl of fourteen with shoulder-length black hair, white blouse and cream skirt, shaking her own angklung; beside them a round-faced boy of eight standing on a big suitcase with one arm flung out; two porters have put down their loads to listen, dark green railway carriages behind, a little steam, framed so that the faces sit in the upper half of the picture and the lower half is calm, filled with the platform tiles, baskets and folded towels, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, conductor, stage, matching costumes, microphones, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Bun Bun’s (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), then the station picture (`references/scene16-station.jpg`), and write:
+
+```
+Edit the first image only. Make the girl in the gap look like the girl in the second image, aged fourteen, wearing the same clothes as in the fourth image. Make the boy on the suitcase look like the boy in the third image, mouth wide open, announcing. Make the train and the platform match the fourth image. Each child holds one small bamboo angklung and there is no adult leading them. Keep the light and the camera angle.
+```
+
+**Storyline D, scene 17, the newest boy.** A Sunday after the rain: Alin crouches beside the boy who shakes his angklung as if there were ants in it. She is in her own clothes. Mang Udjo stays out of the picture. The game shows the yard from scene 10. Save as `references/d17-newest-boy.jpg`.
+
+```
+a swept earth yard with bamboo trees and a thatched open shelter near Bandung, 1969, just after rain, a small slight Chinese-Indonesian girl of fourteen with shoulder-length black hair, a simple cotton dress, crouching with one hand on the shoulder of a Sundanese boy of six who grips a small bamboo angklung in both fists, she is explaining something patiently, he is frowning with effort, a few other children with angklung waiting in the shelter behind, framed so that the faces sit in the upper half of the picture and the lower half is calm, filled with wet earth, puddles and bamboo leaves, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, stage, costumes, plastic, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then the yard picture (`references/d10-one-note-gemini.jpg`), and write:
+
+```
+Edit the first image only. Make the girl look like the girl in the second image, aged fourteen, kind and a little strict. Make the yard, the shelter and the bamboo match the third image, but just after rain. No adults in the picture. Keep the boy, his angklung, the light and the camera angle.
 ```
 
 ### Act 2 storylines B, C and D

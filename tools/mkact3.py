@@ -1,13 +1,13 @@
-# Builds Act Three for Storylines A and E from act3a.py, act3e.py and the main path in ../story/.
+# Builds Act Three for all five storylines from act3a.py to act3e.py (B, C and D share act3shared.py) and the main path in ../story/.
 #   python3 mkact3.py          writes act3proto.json for merge.js (not committed)
 #   python3 mkact3.py --story  also writes the "Act Three branches" section into both story files
 import re,json,runpy,sys
-ALL={'A':runpy.run_path('act3a.py')['ACT3A'],'E':runpy.run_path('act3e.py')['ACT3E']}; E=runpy.run_path('epi.py')['EPILOGUE_REFLECTIONS']
+ALL={k:runpy.run_path(f'act3{k.lower()}.py')['ACT3'+k] for k in 'ABCDE'}; E=runpy.run_path('epi.py')['EPILOGUE_REFLECTIONS']
 CFG={'en':dict(f='../story/lanterns-en.md',start='## Act Three: The Departure',end='## Branch points to develop later',eb='Scene {n} of 17 · {t}',ti='Scene {n}: {t}',epi='Epilogue',
-      head='## Act Three branches',sub={'A':'### Storyline A: The sketchbook (Act Three)','E':'### Storyline E: The apotek (Act Three)'},intro='Storylines B to D still need their Act Three. Storyline A is the main path; here are its other presents and last words. Any option not shown here is as on the main path.',
+      head='## Act Three branches',sub={'A':'### Storyline A: The sketchbook (Act Three)','B':'### Storyline B: The portrait (Act Three)','C':'### Storyline C: The bakery (Act Three)','D':'### Storyline D: The angklung (Act Three)','E':'### Storyline E: The apotek (Act Three)'},intro='Storyline A is the main path; here are its other presents and last words. Any option not shown here is as on the main path.',
       one='*As the main path: the paragraph beginning “{a}”.*',many='*As the main path, from “{a}” to the paragraph beginning “{b}”.*',chg='*As the main path, the paragraph beginning “{a}”, but {w}, “{o}” becomes:*'),
      'id':dict(f='../story/lampion-id.md',start='## Panah\n',end=None,eb='Adegan {n} dari 17 · {t}',ti='Adegan {n}: {t}',epi='Epilog',
-      head='## Cabang Panah',sub={'A':'### Cerita A: Buku sketsa (Panah)','E':'### Cerita E: Apotek (Panah)'},intro='Cerita B sampai D belum punya bagian Panah. Cerita A adalah jalur utama; di sini ada hadiah-hadiah dan kata-kata terakhir yang lain. Pilihan yang tidak ditulis di sini sama dengan jalur utama.',
+      head='## Cabang Panah',sub={'A':'### Cerita A: Buku sketsa (Panah)','B':'### Cerita B: Potret (Panah)','C':'### Cerita C: Toko Kue (Panah)','D':'### Cerita D: Angklung (Panah)','E':'### Cerita E: Apotek (Panah)'},intro='Cerita A adalah jalur utama; di sini ada hadiah-hadiah dan kata-kata terakhir yang lain. Pilihan yang tidak ditulis di sini sama dengan jalur utama.',
       one='*Sama dengan jalur utama: paragraf yang dimulai dengan “{a}”.*',many='*Sama dengan jalur utama, dari “{a}” sampai paragraf yang dimulai dengan “{b}”.*',chg='*Sama dengan jalur utama, paragraf yang dimulai dengan “{a}”, tapi {w}, “{o}” menjadi:*')}
 strip=lambda t:t.replace('*','').strip()
 def chunk(paras,maxc=430):  # the same page size as mkproto2.py
@@ -64,8 +64,9 @@ for L,c in CFG.items():
                     x=main[find(p['first'])]; assert x.count(p['old'])==1
                     add([x.replace(p['old'],p['new'])]); md+=[c['chg'].format(a=quote(x),o=p['old'],w=p['cond']),'','*'+p['new']+'*','']
                 elif k=='choice':
-                    o['pages'].append({'kind':'list','bp':p['bp'],'q':p['q'],'opts':[{'id':i,'key':key,'label':l,'hint':'','main':False,'written':True,'echo':e} for key,(i,l,e) in zip('ABC',p['opts'])]})
+                    o['pages'].append({'kind':'list','bp':p['bp'],'q':p['q'],'opts':[{'id':i,'key':key,'label':strip(l),'hint':'','main':False,'written':True,'echo':strip(e)} for key,(i,l,e) in zip('ABC',p['opts'])]})
                     md+=[] if p['md'] is None else [p['md'],'']+['- '+l for _,l,_ in p['opts']]+['']
+                elif k=='game': o['pages'].append({'kind':p['kind'],'bg':p['bg']})  # a small game; not in the story files
                 elif k=='letter':
                     o['pages'].append({'kind':'letter','bg':'night'}); md+=[p['md'].format(**E[L]['choices']['bp5']),'']
             md=full

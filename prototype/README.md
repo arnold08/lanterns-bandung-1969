@@ -1,6 +1,6 @@
 # Playable prototype · Acts One and Two
 
-The game version of Acts One and Two (scenes 1 to 12): the scale game, the street pins, the side paths, the character cards, the notebook and the epilogue letter. At Pasar Baru the player picks a storyline: A (the sketchbook) is the main path, and B (the portrait), C (the bakery), D (the angklung) and E (the apotek) are all written up to there. A and E also have Act Three (scenes 13 to 17 and the epilogue). Act Two scenes reuse Act One pictures, marked “Picture to come”, until their own are made. Open `index.html` in a browser to play it. It needs no build step.
+The game version of all three acts (scenes 1 to 17 and the epilogue): the scale game, the street pins, the side paths, the character cards, the notebook and the epilogue letter. At Pasar Baru the player picks a storyline: A (the sketchbook) is the main path, and B (the portrait), C (the bakery), D (the angklung) and E (the apotek) are all written to the end. Each of B to E has small games of its own: the darkroom (B), change at Rasa's counter (C), the angklung and the moon song (D), and folding medicine packets (E). Act Two scenes reuse Act One pictures, marked “Picture to come”, until their own are made. Open `index.html` in a browser to play it. It needs no build step.
 
 ## Where the words live
 

@@ -1112,7 +1112,7 @@ And one day, when you’ve almost stopped watching, it opens all at once, and th
 
 ## Act Three branches
 
-Storylines B to D still need their Act Three. Storyline A is the main path; here are its other presents and last words. Any option not shown here is as on the main path.
+Storyline A is the main path; here are its other presents and last words. Any option not shown here is as on the main path.
 
 ### Storyline A: The sketchbook (Act Three)
 
@@ -1255,6 +1255,844 @@ Oma Lies’s sketchbook still lay in Alin’s satchel, with more than half its p
 *Then her reply and the closing words, as the main path. If she gave Mama the money, the line for choice 5 is:*
 
 - Money to Mama: *I gave the money to Mama for the shop and gave you only a hug and an old school timetable. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you.*
+
+*As the main path, from “And now, before you close this” to the paragraph beginning “And one day, when you’ve almost”.*
+
+### Storyline B: The portrait (Act Three)
+
+#### 13. The empty window
+
+*As the main path, from “On the last Saturday before Cici” to the paragraph beginning “She cried quietly all the way”.*
+
+#### 14. The Alun-alun at night
+
+*As the main path, from “Koko found her on the back” to the paragraph beginning “She told him everything: the pen”.*
+
+Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of a photograph stuck out of it.
+
+Alin pulled it out and held it under the lamp. Bun Bun, saluting an empty street, and Cici beside him with the little paper flag.
+
+“All this time you’ve been sweeping that man’s darkroom,” said Koko, “and you were going to give her a *pen*?” He finished his *bandrek*. “Nobody else in the world can give her *that*.”
+
+Alin looked at the photograph for a long time. There were two people in it. There ought to be seven.
+
+**◆ Branch point 5: What does Alin do with her money and her idea?**
+
+- Get all seven of them to Seni Abadi for a family portrait, and spend the rest on something for the family
+- Rush back to Braga and buy the tulip diary after all
+- Hand the money to Mama for the shop, and give Cici nothing but a hug
+
+#### 15. Seven on one bench
+
+**If she has the portrait taken**
+
+“Seven people,” said Alin on Monday, across the counter at Seni Abadi. She untied the handkerchief. “This week, Pak. Before she goes.”
+
+Pak Harun looked at the money, and then he looked at her. “At cost,” he said. “I haven’t forgotten. Wednesday at four, while the light is good. And bring me the judge.”
+
+Getting seven Halims to one place at one time was hard enough on an ordinary Sunday. Doing it in secret was impossible. So Ci Hwa took charge.
+
+By that evening there was a list, written on the back of the ordinary one. *Papa: close the shop at half past three. Say it’s for stocktaking. Mama: best kebaya, apron on top. Koko: fetch Ci Maggie. Bun Bun: say nothing.* The last line was underlined twice.
+
+“I’ve got badminton on Wednesday,” Koko told Cici at dinner. “I can drop you at Seni Abadi on the way. You still need a photo for your student card.”
+
+“Since when do you play on Wednesdays?”
+
+“Since now,” said Koko, and looked into his soup.
+
+“What shall I wear?” asked Bun Bun.
+
+Nobody breathed.
+
+“Wear for what?” said Cici.
+
+Bun Bun looked at Ci Hwa. He looked at his rice. “For when I’m a general,” he said, and saluted so hard with his spoon that a grain of rice stuck to his forehead. Cici laughed. Under the table, Ci Hwa started breathing again.
+
+On Tuesday there was a delivery for Dago, for the old Dutch lady with the hydrangeas. Oma Lies kept her photographs in a biscuit tin with a windmill on the lid, and when she heard what Wednesday was for, she had it open on her lap before Alin had put down the parcel.
+
+One photograph wasn’t in the tin. It hung by the door in a wooden frame: a tall man in front of a new house, looking up at the roof instead of the camera.
+
+Oma Lies took it out of its frame and laid it in the tin with all the others. “My husband never liked to be alone on a wall,” she said, and pushed the empty frame across the table. “This one ought to travel.”
+
+“He drew houses all his life, and never once looked at the camera. So I have forty pictures of a man who is happy.” She closed the lid. “Do what you love, Lientje. It shows in the photographs.”
+
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+
+*Bun Bun: say nothing*, said Ci Hwa’s list. It should have said *Alin*, too. One more day, she told herself in the dark. Only one.
+
+On Wednesday, at five past four, Cici came through the door of Seni Abadi with her hair pinned up for a student card, and stopped.
+
+There was a bench in front of the painted curtain, and her whole family was on it. Papa in his good shirt, sitting as if he were being weighed. Mama in her best kebaya. Ci Hwa, with the list still in her hand. Bun Bun, his hair wetted flat. And Alin, keeping her hand on an empty place.
+
+“It’s for your card,” said Koko behind her. “They needed more people.”
+
+Cici opened her mouth to laugh, and burst into tears.
+
+She cried all the way to the bench. She cried while Mama dabbed at her with a handkerchief and Pak Harun moved his lamps.
+
+“Ci Maggie,” said Bun Bun sternly, “the camera only likes serious people.”
+
+Papa went first. Papa never went first. His shoulders began to shake, and then Mama’s, and then the whole bench was shaking, and in the middle of it sat Cici with the tears running down her face. And Pak Harun pressed the bulb.
+
+“I can take another one,” he said afterwards, in the red light.
+
+The faces came up out of the paper one by one. Six people laughing and one person crying, squeezed onto one bench. The smallest had lost the battle completely. He was laughing so hard his eyes had disappeared.
+
+Alin knew that picture. She had stood in front of one just like it, on the very first day.
+
+“No, Pak,” she said. “That one.”
+
+**If she buys the tulip diary**
+
+On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
+
+There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
+
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+
+In the morning she took the photograph out of her satchel: Bun Bun saluting an empty street, and Cici beside him with the paper flag. On the back it still said, in pencil, *Where will you be next seventeenth, Ci?*
+
+She thought about making a clean print, without the writing. Then she slipped this one between the first two pages of the diary, just as it was.
+
+**If she gives Mama the money**
+
+First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handkerchief on the shop counter, in front of Mama, and pushed all the rest across.
+
+“It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
+
+Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+
+In the morning she took the photograph out of her satchel: Bun Bun saluting an empty street, and Cici beside him with the paper flag. On the back it still said, in pencil, *Where will you be next seventeenth, Ci?*
+
+She looked at it for a while. Then she put it in her pocket, and kept it for the station.
+
+#### 16. Stasiun Bandung
+
+*As the main path: the paragraph beginning “The whole family went to the”.*
+
+The platform smelled of coal smoke and *kue* and rain. Round Alin’s neck hung the old box camera. Pak Harun had lent it to her for the day, with one picture left on the roll. “Eight to a roll,” he had said, “and you’ve used seven. So you must choose.”
+
+“Take me with the suitcase,” said Bun Bun, pulling a face like a man lifting a house. “Now. Take it now. Are you taking it?”
+
+“No,” said Alin. She had already looked down into the little window four times. Every time, it was too soon.
+
+**The present: the portrait**
+
+When the guard blew the first whistle, Alin pushed the parcel into Cici’s hands.
+
+Cici undid the string. There they all were on one bench, shaking with laughter, and there she was in the middle, crying. She laughed so much that she nearly did it again.
+
+“I look terrible,” she said.
+
+“Yes,” said Bun Bun proudly. He held out his button. “For emergencies.”
+
+She went along the bench slowly, one face at a time, as if she were counting. At Papa she stopped. In all their photographs, nobody had ever caught Papa laughing. She put her hand over her mouth and looked at him, and Papa looked very hard at the roof of the station.
+
+“Seven,” she said. “That’s everyone.”
+
+“You can stand us on your desk,” said Alin. “We’ll watch you study.”
+
+“Lin-Lin,” said Cici. “Lin-Lin.”
+
+**The present: the tulip diary**
+
+When the guard blew the first whistle, Alin pushed the diary into Cici’s hands. Bun Bun held out his button. “For emergencies,” he said.
+
+Cici stroked the tulip on the cover. “It’s lovely,” she said, and opened it, and the photograph slid out into her palm: a boy saluting an empty street, and herself beside him, laughing.
+
+**The present: a hug**
+
+When the guard blew the first whistle, Bun Bun held out his button. “For emergencies,” he said. Then everyone looked at Alin, and Alin had nothing in her hands.
+
+So she put them round Cici instead. She held on until she could feel Cici’s heart going, and while she held on she slipped the photograph into the pocket of the winter coat over Cici’s arm. Cici felt it. She took it out: a boy saluting an empty street, and herself beside him, laughing.
+
+**With the diary, and with the hug**
+
+“I didn’t know you’d taken this.” She turned it over and read the back. *Where will you be next seventeenth, Ci?*
+
+It was a moment before she answered. “Somewhere with no parade,” she said. “I’ll have to salute by myself.”
+
+Bun Bun put his heels together and saluted. Cici saluted back.
+
+“Lin-Lin,” she said. “Lin-Lin.”
+
+**The pen**
+
+*As the main path, from “Then she reached into her handbag” to the paragraph beginning “Inside, on a square of cotton”.*
+
+“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, *Dik*. You need one for your letters. And for labelling your photographs.”
+
+“Only on the back,” said Alin, crying.
+
+“Only on the back,” Cici promised.
+
+After that Alin couldn’t say anything at all. So she hugged her sister, hard, the box squashed between them, until the guard blew the second whistle.
+
+*As the main path: the paragraph beginning “And water my flowers, Cici whispered”.*
+
+**◆ Branch point 6: What are Alin’s last words to Cici?**
+
+- “Write first. I’ll write back faster.”
+- “Don’t forget the canals freeze. Don’t fall in.”
+- She says nothing and runs alongside the train as far as the platform goes
+
+**“Write first. I’ll write back faster.”**
+
+“Write first,” Alin said into her shoulder. “I’ll write back faster.”
+
+The train pulled out. Cici leaned from the window, waving, until she was only a hand, and then only the train, and then only the sound of it.
+
+**“Don’t forget the canals freeze. Don’t fall in.”**
+
+“Don’t forget the canals freeze,” Alin said into her shoulder. “Don’t fall in.”
+
+Cici laughed so suddenly that she hiccupped. She was still laughing when the train pulled out, leaning from the window and pretending to skate with two fingers along the sill, until she was only a hand, and then only the train, and then only the sound of it.
+
+**She says nothing and runs**
+
+The train began to move, and Alin found that she had no words left at all. So she ran. She ran beside the window with Cici’s hand stretched out above her, past the porters and the baskets and the last lamp, until the platform stopped and she had to. She stood there with her chest burning until the train was only a sound. Then she walked back to the others, and nobody asked her anything.
+
+**In every version**
+
+The camera was still hanging round her neck, with its one picture. She had lifted it once, when Cici leaned out of the window, and then she had let it go again. She had wanted to see that with her own eyes.
+
+Now she stepped back until she had them all in the little window: Papa, Mama, Ci Hwa, Koko, and Bun Bun with his hand still up. None of them had moved. They were all looking the same way, down the empty track.
+
+She held her breath and pressed the lever.
+
+*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Bun Bun asked if he could”.*
+
+#### 17. Cita-citaku
+
+*As the main path, from “In September the rains came early” to the paragraph beginning “No, said Mama from the corner”.*
+
+*As the main path, from “Every morning now, before school, Alin” to the paragraph beginning “See, said Ci Hwa, with a”.*
+
+One evening Alin pinned a photograph to the wall above the table. It was the one from the night of the *wayang*, almost completely black, with one light bulb and the faint white curve of somebody’s smile.
+
+“That one’s broken,” said Bun Bun.
+
+“Look longer,” said Alin.
+
+Bun Bun climbed onto his chair and looked. It took him until his rice was cold. “Oh,” he said. “It’s Ci Maggie.”
+
+On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had read. Alin was secretly proud that she had filled two whole pages.
+
+Under the title she had written: *Saya ingin menjadi juru potret*. I want to be a photographer, so that nobody forgets what Bandung looked like. Near the bottom she had also written: I want to photograph people when they are looking at someone they love, and not at the camera.
+
+In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
+
+She took it to Seni Abadi in her satchel. Pak Harun read both pages under the red bulb, holding them close to his nose.
+
+“So that nobody forgets,” he said. He took the bamboo tongs down from their nail, put them in her hand, and went to stand in the corner, the very corner where she had stood on the first afternoon.
+
+“I won’t touch anything,” he said.
+
+There was one picture she hadn’t dared to print. She had been carrying it about since the station.
+
+Five people came up out of the paper, seen from behind: Papa, Mama, Ci Hwa, Koko, and Bun Bun with his hand still up. You couldn’t see a single face. You didn’t need to.
+
+Pak Harun came out of his corner and bent over the tray. He was quiet for so long that the tap dripped eleven times.
+
+“That one,” he said, “goes in the window.”
+
+So on Saturday it hung on Jalan Merdeka, between a bride and a general.
+
+Alin made a second print, for the first letter to Leiden. On the back, with the new pen, she wrote: *This is what you couldn’t see from the train.*
+
+*As the main path, from “At the end of the month” to the paragraph beginning “They stayed up there until the”.*
+
+*As the main path: the paragraph beginning “Later that night, in the bedroom”.*
+
+*As the main path, the paragraph beginning “Dear Cici, she wrote. Tonight we”, but on this path, “I have decided what I want to be.” becomes:*
+
+*I am sending you a photograph. It hasn’t got a single face in it, and it’s all of us. I have decided what I want to be.*
+
+*As the main path: the paragraph beginning “At the bottom of the page”.*
+
+#### Epilogue: April 1972
+
+*As the main path: the paragraph beginning “The envelope arrived nearly three years”.*
+
+Alin was nearly seventeen now, in her last year at Santa Angela. A box of prints sat on the table, the best of three years, ready for the entrance exam of the art school at ITB. Pak Harun had said that anyone who wanted to catch light had better learn to draw it first. Koko was already at ITB, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
+
+*As the main path: the paragraph beginning “They read the letter together, all”.*
+
+*As the main path: the paragraph beginning “Lin-Lin, it began. Today I went”.*
+
+*As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she had the portrait taken, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
+
+*In both hands, held up among the flowers, was a photograph in a wooden frame. If you looked closely you could find them all, seven tiny people on one bench. So the whole family had been to the Floriade after all.*
+
+*As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she bought the tulip diary, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
+
+*Under her arm was a diary with a tulip on the cover, so full that it no longer shut, with the corner of a photograph sticking out.*
+
+*As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she gave Mama the money, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
+
+*She had both arms wrapped round herself, as if somebody were hugging her, and from her coat pocket stuck the corner of a photograph.*
+
+*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Bun Bun was unbearable for a”.*
+
+*Then her reply, with one passage for each choice, and the closing words, as the main path. On this path the lines for choice 5 are:*
+
+- The portrait: *Whenever I look at our portrait, I find your face first. You were crying, and all of us were laughing at you. I’m glad I waited until there were seven of us.*
+- Money to Mama: *I gave the money to Mama for the shop and gave you only a hug and one photograph. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you.*
+- The tulip diary: *as the main path*
+
+*As the main path, from “And now, before you close this” to the paragraph beginning “And one day, when you’ve almost”.*
+
+### Storyline C: The bakery (Act Three)
+
+#### 13. The empty window
+
+*As the main path, from “On the last Saturday before Cici” to the paragraph beginning “She cried quietly all the way”.*
+
+#### 14. The Alun-alun at night
+
+*As the main path, from “Koko found her on the back” to the paragraph beginning “She told him everything: the pen”.*
+
+Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her little sales book stuck out of it.
+
+He pulled it out and turned the pages under the lamp: what sold and what didn’t, on which days, and when it rained. “You write everything down so that nobody forgets it,” he said. Then he stopped. “Can Ci Maggie cook?”
+
+They looked at each other.
+
+“She burned an egg once,” said Alin. “She was boiling it.”
+
+Koko finished his *bandrek*. At the back of the book there were still twenty blank pages. He tapped the first one. “Nobody else in the world can give her *that*,” he said.
+
+Alin looked at the blank page for a long time.
+
+**◆ Branch point 5: What does Alin do with her money and her idea?**
+
+- Copy out all of Mama’s recipes and fill a tin with them, and spend the money on something for the family
+- Rush back to Braga and buy the tulip diary after all
+- Hand the money to Mama for the shop, and give Cici nothing but a hug
+
+#### 15. How much is enough?
+
+**If she copies out the recipes**
+
+Mama had never written down a recipe in her life.
+
+“How much flour?” asked Alin on Monday, with her pencil ready.
+
+“Enough,” said Mama.
+
+“How much is enough?”
+
+“Until it stops sticking to your fingers.”
+
+Alin looked at her pencil. Then she went and fetched the brass scale from the shop.
+
+From then on, nothing was allowed into the bowl until it had been on the scale. Mama scooped up a handful of flour, and Alin weighed the handful. Mama took a pinch of salt, and Alin weighed the pinch. “Your Papa never made me do this,” said Mama.
+
+But the odd thing was that it never changed. On Monday, on Tuesday and on Wednesday, Mama’s handful came out the same, down to the last gram.
+
+“*Pas*,” said Alin.
+
+“Of course it’s *pas*,” said Mama. “I told you. Enough.”
+
+It had to be done before Cici came home. According to Ci Hwa’s list, Koko was to take her to say goodbye to every badminton hall in Bandung. She came back each evening looking puzzled.
+
+Bu Wati let Alin have the cake boxes that had been cut wrong. Every box made four cards, and at night, when Cici was asleep, Alin copied them out by the lamp. Vegetables in coconut milk. Chicken in soy sauce. Rice porridge, for when you have a cold and nobody is there.
+
+Last of all came the sticky cake for New Year.
+
+“For this one you close the shutters first,” said Mama.
+
+Alin wrote that down too.
+
+“In Leiden nobody will know what *tepung beras* is,” said Oma Lies on Tuesday. There had been a delivery for Dago, and Alin had brought the cards. “She must ask for *rijstebloem*. Give me your pencil, Lientje.”
+
+She fetched a tin with a windmill on the lid to put them in. “My sister sent me biscuits in this, before the war. It came from there. It may as well go back, with something better inside.”
+
+So they sat on the veranda and wrote Dutch on the back of every card. Coconut milk took three lines, because you had to explain the coconut first.
+
+At *secukupnya* Oma Lies stopped. As much as it needs. “We have no word for that,” she said. She thought about it for a whole glass of tea. Then she wrote: *Vraag het je moeder.* Ask your mother.
+
+“I cooked badly for forty years, and my husband ate it all, because I was singing,” said Oma Lies, and blew the crumbs out of the tin. “Do what you love, Lientje. People can taste it.”
+
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+
+By Wednesday night there were forty-one cards. When Alin opened the tin to count them one last time, there was something in it that she hadn’t put there: a button, wrapped in a page from an arithmetic book. *FOR EMERGENCIES*, said the label, in Bun Bun’s enormous capitals. *NOT AN INGREDIENT.*
+
+**If she buys the tulip diary**
+
+On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
+
+There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
+
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+
+In the morning Alin asked Mama how to make *bolu kukus*, the little steamed cakes that split open like flowers. She weighed Mama’s handful of flour, and wrote it all down on a card cut from a Rasa cake box. At the bottom she put: *Don’t lift the lid. Wait.*
+
+Then she slipped the card between the first two pages of the diary.
+
+**If she gives Mama the money**
+
+First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handkerchief on the shop counter, in front of Mama, and pushed all the rest across.
+
+“It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
+
+Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+
+In the morning Alin asked Mama how to make *bolu kukus*, the little steamed cakes that split open like flowers. She weighed Mama’s handful of flour, and wrote it all down on a card cut from a Rasa cake box. At the bottom she put: *Don’t lift the lid. Wait.*
+
+She didn’t give it to anyone. She put it in her pocket and kept it for the station.
+
+#### 16. Stasiun Bandung
+
+*As the main path: the paragraph beginning “The whole family went to the”.*
+
+The platform smelled of coal smoke and *kue* and rain. A boy in a white apron came running down it, holding a cake box flat in front of him with both hands. “Halim?” he panted. “From Rasa.”
+
+Alin knew the folds. They were hers. On the lid, in pencil, somebody had written: *On the house. Don’t get used to it.*
+
+“Who is it from?” asked Cici.
+
+“From my boss,” said Alin.
+
+“I thought *you* were the *Bu Bos*,” said Bun Bun.
+
+Inside were seven chocolates, one for each of them. Nobody said anything while they ate. Papa made his last the longest.
+
+**The present: the recipes**
+
+When the guard blew the first whistle, Alin pushed the tin into Cici’s hands.
+
+Cici looked at the windmill, and then she lifted the lid. She took out a card and turned it over. “*Vraag het je moeder*,” she read, and looked at Mama.
+
+“I don’t measure,” said Mama.
+
+“And I can’t cook,” said Cici. Her voice wobbled.
+
+“I know,” said Alin. “That’s why it says how long.”
+
+Cici found the button and laughed. She found the *bolu kukus*: *Don’t lift the lid. Wait.* Then she came to the card for the New Year’s cake, and read the first line, and put her hand over her mouth.
+
+Papa leaned over to see. “You can leave them open over there,” he said, very quietly. “The shutters.” And he looked hard at the roof of the station.
+
+“Lin-Lin,” said Cici. “Lin-Lin.”
+
+**The present: the tulip diary**
+
+When the guard blew the first whistle, Alin pushed the diary into Cici’s hands. Bun Bun held out his button. “For emergencies,” he said.
+
+Cici stroked the tulip on the cover. “It’s lovely,” she said, and opened it, and the card slid out into her palm. She knew that brown card. She read it from top to bottom, all the way to *Wait*.
+
+**The present: a hug**
+
+When the guard blew the first whistle, Bun Bun held out his button. “For emergencies,” he said. Then everyone looked at Alin, and Alin had nothing in her hands.
+
+So she put them round Cici instead. She held on until she could feel Cici’s heart going, and while she held on she slipped the card into the pocket of the winter coat over Cici’s arm. Cici felt it. She took it out, and read it from top to bottom, all the way to *Wait*.
+
+**With the diary, and with the hug**
+
+“I can’t cook,” said Cici.
+
+“I know,” said Alin. “It’s only one. When they open, write and tell me, and I’ll send you the next.”
+
+“And if they don’t open?”
+
+“Then you lifted the lid.”
+
+Cici laughed, and wiped her eyes on her sleeve. “Lin-Lin,” she said. “Lin-Lin.”
+
+**The pen**
+
+*As the main path, from “Then she reached into her handbag” to the paragraph beginning “Inside, on a square of cotton”.*
+
+“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, *Dik*. You need one for your letters. And for your accounts, *Bu Bos*.”
+
+“Not you as well,” said Alin, crying.
+
+Bun Bun had never looked so pleased in his life.
+
+After that Alin couldn’t say anything at all. So she hugged her sister, hard, the box squashed between them, until the guard blew the second whistle.
+
+*As the main path: the paragraph beginning “And water my flowers, Cici whispered”.*
+
+**◆ Branch point 6: What are Alin’s last words to Cici?**
+
+- “Write first. I’ll write back faster.”
+- “Don’t forget the canals freeze. Don’t fall in.”
+- She says nothing and runs alongside the train as far as the platform goes
+
+**“Write first. I’ll write back faster.”**
+
+“Write first,” Alin said into her shoulder. “I’ll write back faster.”
+
+The train pulled out. Cici leaned from the window, waving, until she was only a hand, and then only the train, and then only the sound of it.
+
+**“Don’t forget the canals freeze. Don’t fall in.”**
+
+“Don’t forget the canals freeze,” Alin said into her shoulder. “Don’t fall in.”
+
+Cici laughed so suddenly that she hiccupped. She was still laughing when the train pulled out, leaning from the window and pretending to skate with two fingers along the sill, until she was only a hand, and then only the train, and then only the sound of it.
+
+**She says nothing and runs**
+
+The train began to move, and Alin found that she had no words left at all. So she ran. She ran beside the window with Cici’s hand stretched out above her, past the porters and the baskets and the last lamp, until the platform stopped and she had to. She stood there with her chest burning until the train was only a sound. Then she walked back to the others, and nobody asked her anything.
+
+**In every version**
+
+*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Bun Bun asked if he could”.*
+
+#### 17. Cita-citaku
+
+*As the main path, from “In September the rains came early” to the paragraph beginning “No, said Mama from the corner”.*
+
+*As the main path, from “Every morning now, before school, Alin” to the paragraph beginning “See, said Ci Hwa, with a”.*
+
+On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had read. Alin was secretly proud that she had filled two whole pages.
+
+Under the title she had written: *Saya ingin punya toko sendiri*. I want to have my own shop one day, with my name on the sign. Near the bottom she had also written: I want it to be a shop where nobody minds if two people share one ice cream.
+
+In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
+
+She read it out at dinner.
+
+“Which name?” asked Bun Bun.
+
+Theresia. Yuliana. Alin. *Bu Bos*. A few old aunts would have said Ah Lian. “I haven’t decided,” said Alin.
+
+Papa put down his chopsticks. He looked at her, and then he looked towards the front of the house, where the sign was. “Take your time,” he said.
+
+Bu Wati read the essay standing up, between two customers. She took the pencil from behind her ear, put in one comma, and gave it back.
+
+“A sign is only paint,” she said. She pulled out the drawer under the counter, the one with the money in it, which nobody but Bu Wati ever touched. “*This* is a shop. One hour. I’ll be in the back.”
+
+When Bu Wati came back, she counted the drawer. Then she counted it again, more slowly, the way Papa had read the book.
+
+“Tomorrow,” she said, “two hours.”
+
+On Saturday evening Alin took Papa and Mama to Jalan Tamblong. She sat them down at the marble table by the window and ordered two ice creams.
+
+“Two?” said Papa.
+
+“Two,” said Alin, and she put her own wages in the drawer.
+
+Papa looked at his glass, and he looked at Mama’s, and for a moment he wasn’t anybody’s Papa at all. Then Mama picked up her spoon, and moved her chair round to his side of the table.
+
+They shared the first one, slowly, all the way down to the bottom of the glass. The second one melted, and nobody minded.
+
+In her little book Alin wrote: *2 tutti frutti. Eaten: 1.*
+
+*As the main path, from “At the end of the month” to the paragraph beginning “They stayed up there until the”.*
+
+*As the main path: the paragraph beginning “Later that night, in the bedroom”.*
+
+*As the main path, the paragraph beginning “Dear Cici, she wrote. Tonight we”, but on this path, “I have decided what I want to be.” becomes:*
+
+*Have you lit the stove yet? Mama says you mustn’t be afraid of it. I have decided what I want to be.*
+
+*As the main path: the paragraph beginning “At the bottom of the page”.*
+
+#### Epilogue: April 1972
+
+*As the main path: the paragraph beginning “The envelope arrived nearly three years”.*
+
+Alin was nearly seventeen now, in her last year at Santa Angela. Her fourth sales book lay on the table, open at the page where she and Bu Wati had worked out the price of an oven, the rent of a small shop, and how long it would take her to save for them. *Four years*, it said at the bottom. *Three, if it rains.* Koko was at ITB, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
+
+*As the main path: the paragraph beginning “They read the letter together, all”.*
+
+*As the main path: the paragraph beginning “Lin-Lin, it began. Today I went”.*
+
+*As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she copied out the recipes, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
+
+*Three Dutch friends were squeezed in beside her with their mouths full, and in her hands, held out to the camera like a prize, was a plate of *bolu kukus*, every one of them open like a flower.*
+
+*They asked me for the recipe,* the letter said. *I told them to ask my mother.*
+
+*As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she bought the tulip diary, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
+
+*Under her arm was a diary with a tulip on the cover, so full that it no longer shut, with a brown card sticking out, spotted all over with butter.*
+
+*As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she gave Mama the money, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
+
+*She had both arms wrapped round herself, as if somebody were hugging her, and from her coat pocket stuck a brown card, spotted all over with butter.*
+
+*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Bun Bun was unbearable for a”.*
+
+*Then her reply, with one passage for each choice, and the closing words, as the main path. On this path the lines for choice 5 are:*
+
+- The recipes: *I’m glad I copied out Mama’s recipes instead of buying you something. If the bolu kukus comes out flat, read the card again, Ci. It says wait.*
+- Money to Mama: *I gave the money to Mama for the shop and gave you only a hug and one recipe. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you.*
+- The tulip diary: *as the main path*
+
+*As the main path, from “And now, before you close this” to the paragraph beginning “And one day, when you’ve almost”.*
+
+### Storyline D: The angklung (Act Three)
+
+#### 13. The empty window
+
+*As the main path, from “On the last Saturday before Cici” to the paragraph beginning “She cried quietly all the way”.*
+
+#### 14. The Alun-alun at night
+
+*As the main path, from “Koko found her on the back” to the paragraph beginning “She told him everything: the pen”.*
+
+Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The bamboo card was sticking out of it.
+
+“Bun Bun says you’re all going to play for her at the station,” said Koko. “He’s told me four times. Three times as Cepot. Is it true?”
+
+“Maybe,” said Alin. “I wanted to give her something, too. Something she could hold.”
+
+Koko finished his *bandrek*. “A whole song,” he said. “Nobody else in the world can give her *that*.”
+
+Alin turned the card over. *My note was sol. I came in on time.* She looked at it for a long time.
+
+**◆ Branch point 5: What does Alin do with her money and her idea?**
+
+- Buy the angklung that plays her own note, for Cici to keep, and spend the rest on something for the family
+- Rush back to Braga and buy the tulip diary after all
+- Hand the money to Mama for the shop, and give Cici nothing but a hug
+
+#### 15. Twelve children and a list
+
+On Sunday Alin took Ci Hwa to Padasuka. Ci Hwa stood in the middle of the yard and counted. Twelve children. Twelve angklung. Two bemos, if nobody breathed out.
+
+“It can’t be done,” she said, and took out her pencil.
+
+By the time the tea came round, it was a list. *Who holds whose hand. Who has to go before we leave. Nobody shakes anything until I say so.*
+
+Mang Udjo read it twice, with great respect. He had guests that day and couldn’t come himself. “But they can,” he said, and patted the nearest rack, as if the angklung were children too. “Bring them home when the song is finished.”
+
+**If she buys the angklung**
+
+Then Alin untied her handkerchief. “This time I’m not sweeping for it, Pak,” she said. “I’d like to buy one. The *sol*.”
+
+He took one down from the rack, shook it, listened, and hung it back. He did the same with a second. The third he shook twice.
+
+“This one,” he said. He counted the money, and gave two of the notes back. “For the bemo.”
+
+She couldn’t leave it at home, where anyone might knock against it. So on Tuesday it went with her to Dago, together with a parcel for Oma Lies, who had already put the biscuits on the table, in a tin with a windmill on the lid.
+
+“Well?” said Oma Lies. “Play me something.”
+
+Alin shook it. *Sol.*
+
+Oma Lies waited. “And then?”
+
+“That’s all, Oma. It only has one note. The others have the rest.”
+
+The old lady laughed until the biscuits rattled in the tin. Then she held out her hand for the angklung and shook it herself, very softly, with her head on one side.
+
+“I played the piano for forty years, all alone, with all the notes,” she said. “It was never as nice as that.” She gave it back. “Do what you love, Lientje. And do it with other people. That’s the part I found out too late.”
+
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+
+The angklung lay under Alin’s own mattress, wrapped in two towels. She kept as still as she could, so that neither of them would wake it.
+
+In the morning something was dangling from the bamboo frame on a piece of string. It was a button. *FOR EMERGENCIES*, said the label, in Bun Bun’s enormous capitals. *DO NOT SHAKE TOO HARD.*
+
+**If she buys the tulip diary**
+
+On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
+
+There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
+
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+
+In the morning she took the bamboo card out of her satchel. On one side, burnt into it in neat letters: *Angklung · Padasuka*. On the other, in pencil: *21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time.*
+
+She had written it to Cici, after all. She slipped it between the first two pages of the diary.
+
+**If she gives Mama the money**
+
+First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handkerchief on the shop counter, in front of Mama, and pushed all the rest across.
+
+“It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
+
+Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+
+In the morning she took the bamboo card out of her satchel. On one side, burnt into it in neat letters: *Angklung · Padasuka*. On the other, in pencil: *21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time.*
+
+She had written it to Cici, after all. She put it in her pocket and kept it for the station.
+
+#### 16. Stasiun Bandung
+
+*As the main path: the paragraph beginning “The whole family went to the”.*
+
+The platform smelled of coal smoke and *kue* and rain. At the far end, behind a mountain of baskets, stood twelve children with twelve towels wrapped round twelve things that mustn’t rattle. Ci Hwa walked past them with her list and didn’t look at them once. That was how Alin knew that everything was in order.
+
+Something rattled.
+
+“What was that?” said Cici.
+
+“What was what?” said Koko, and coughed for quite a long time.
+
+When the guard blew the first whistle, Bun Bun climbed onto the biggest suitcase.
+
+“Ladies and gentlemen!” he shouted. “And people from Jakarta!” It was Cepot’s voice, so quick and so rude that two porters put down their loads to listen. “For my sister, who is going to a country with no fried cassava!”
+
+Cici stared at him. “So *that’s* where you were,” she said slowly. “All those Sundays.”
+
+The children came out from behind the baskets in a ragged row, and Alin stepped into the gap they had left for her. There was no Mang Udjo in front, with his hands up. Nobody pointed to anybody. They only listened, each of them, for the note before their own.
+
+And *Manuk Dadali* went up under the station roof, as if a bird had got in and decided to stay.
+
+The porters stood still. A woman selling *kue* began to hum. Cici was singing at the top of her voice, laughing and crying and getting the words wrong, and when *sol* came round, Alin was ready for it.
+
+Papa, for once, wasn’t looking at the roof. “In fifty-five they played bamboo for the guests, too,” he said to nobody in particular. “Maggie was on my shoulders. She asked me who was making it rain.”
+
+**The present: the angklung**
+
+The last note was still up there somewhere when Alin held out her angklung to Cici, with the button dangling from it.
+
+“It’s mine,” she said. “It’s my note. It doesn’t play a song on its own.”
+
+Cici shook it once: *sol*, hollow and rattling, all alone.
+
+“You have to think the rest of us,” said Alin.
+
+“Lin-Lin,” said Cici. “Lin-Lin.”
+
+**The present: the tulip diary**
+
+The last note was still up there somewhere when Alin pushed the diary into Cici’s hands. Bun Bun, himself again, held out his button. “For emergencies,” he said.
+
+Cici stroked the tulip on the cover. “It’s lovely,” she said, and opened it, and a slip of bamboo slid out into her palm. She turned it over and read the back.
+
+**The present: a hug**
+
+The last note was still up there somewhere when Bun Bun, himself again, held out his button. “For emergencies,” he said. Then everyone looked at Alin, and Alin had nothing in her hands.
+
+So she put them round Cici instead. She held on until she could feel Cici’s heart going, and while she held on she slipped the bamboo card into the pocket of the winter coat over Cici’s arm. Cici felt it. She took it out, turned it over and read the back.
+
+**With the diary, and with the hug**
+
+“*My note was sol*,” she read. “Which one was that, just now?”
+
+“The one after *fa*,” said Alin.
+
+“I heard it,” said Cici. “I heard it every time.” She held the card tightly. “Lin-Lin,” she said. “Lin-Lin.”
+
+**The pen**
+
+*As the main path, from “Then she reached into her handbag” to the paragraph beginning “Inside, on a square of cotton”.*
+
+“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, *Dik*. You need one for your letters. And write the notes down for me. All your songs. I want to know how they go.”
+
+“They’re only numbers,” said Alin, crying. “One to six.”
+
+“Then the ink will last,” said Cici.
+
+After that Alin couldn’t say anything at all. So she hugged her sister, hard, the box squashed between them, until the guard blew the second whistle.
+
+*As the main path: the paragraph beginning “And water my flowers, Cici whispered”.*
+
+**◆ Branch point 6: What are Alin’s last words to Cici?**
+
+- “Write first. I’ll write back faster.”
+- “Don’t forget the canals freeze. Don’t fall in.”
+- She says nothing and runs alongside the train as far as the platform goes
+
+**“Write first. I’ll write back faster.”**
+
+“Write first,” Alin said into her shoulder. “I’ll write back faster.”
+
+The train pulled out. Cici leaned from the window, waving, until she was only a hand, and then only the train, and then only the sound of it.
+
+**“Don’t forget the canals freeze. Don’t fall in.”**
+
+“Don’t forget the canals freeze,” Alin said into her shoulder. “Don’t fall in.”
+
+Cici laughed so suddenly that she hiccupped. She was still laughing when the train pulled out, leaning from the window and pretending to skate with two fingers along the sill, until she was only a hand, and then only the train, and then only the sound of it.
+
+**She says nothing and runs**
+
+The train began to move, and Alin found that she had no words left at all. So she ran. She ran beside the window with Cici’s hand stretched out above her, past the porters and the baskets and the last lamp, until the platform stopped and she had to. She stood there with her chest burning until the train was only a sound. Then she walked back to the others, and nobody asked her anything.
+
+**In every version**
+
+Behind them the children had started the song again. Nobody had told them to. There was a small hole in it now, wherever Alin’s note used to be, and they went carefully round it. They played until the train was quite gone.
+
+Behind them the children had started the song again. Nobody had told them to. They played until the train was quite gone.
+
+*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Bun Bun asked if he could”.*
+
+#### 17. Cita-citaku
+
+*As the main path, from “In September the rains came early” to the paragraph beginning “No, said Mama from the corner”.*
+
+*As the main path, from “Every morning now, before school, Alin” to the paragraph beginning “See, said Ci Hwa, with a”.*
+
+On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had read. Alin was secretly proud that she had filled two whole pages.
+
+Under the title she had written: *Saya ingin menjadi guru musik*. I want to be a music teacher, so that everyone learns that one note alone is not a song. Near the bottom she had also written: I will give the highest note to the smallest child, because he will shake it with his whole body.
+
+In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
+
+The next Sunday the rain held up the bemo, and by the time Alin came down the lane to the yard, they had started without her. She stopped at the gate to listen.
+
+*Do, mi, fa*, and then nothing. One beat of silence, exactly as wide as she was. Then the song went on.
+
+“We always leave it open for you,” said the girl who played *fa*, as if that went without saying. Somebody put a *sol* into Alin’s hands, and the next time round she came in on time.
+
+Mang Udjo read her essay sitting on the edge of the shelter, both pages. He didn’t say anything about it. He only brought her the newest boy in the yard, who shook his angklung as if there were ants in it.
+
+Alin crouched down and put a hand on his shoulder. “You’re in too much of a hurry,” she said. “Wait for your friend. Your note comes after hers. Listen first, then shake.”
+
+Mang Udjo had to go and look for something in the workshop.
+
+*Write the notes down for me*, Cici had said. *Manuk Dadali* was easy. It was in Alin’s exercise book already. But nobody had ever written down the song for the moon.
+
+So when the rain stopped, the children played it for her slowly, a few notes at a time, and Alin took the cap off her pen.
+
+There it was: three short rows of numbers. It looked like a sum. Alin blew on the ink until it was dry.
+
+Then she hummed it from the page, to see if it was true. The girl with *fa* joined in, and then the boy with the ants, and then all of them.
+
+*As the main path, from “At the end of the month” to the paragraph beginning “They stayed up there until the”.*
+
+*As the main path: the paragraph beginning “Later that night, in the bedroom”.*
+
+*As the main path, the paragraph beginning “Dear Cici, she wrote. Tonight we”, but on this path, “I have decided what I want to be.” becomes:*
+
+*On the other sheet is the song for the moon. It looks like a sum, but you can sing it. I have decided what I want to be.*
+
+*As the main path: the paragraph beginning “At the bottom of the page”.*
+
+#### Epilogue: April 1972
+
+*As the main path: the paragraph beginning “The envelope arrived nearly three years”.*
+
+Alin was nearly seventeen now, in her last year at Santa Angela. Her fifth exercise book of songs lay on the table, all in numbers, on top of the forms for the teachers’ college. On Sundays she had eleven pupils of her own, and one brother who thought he was the teacher. Koko was at ITB, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
+
+*As the main path: the paragraph beginning “They read the letter together, all”.*
+
+*As the main path: the paragraph beginning “Lin-Lin, it began. Today I went”.*
+
+*As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she bought the angklung, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
+
+*In her hands was a small angklung, a little blurred, because she was shaking it, and round her stood a ring of Dutch children with their mouths open.*
+
+*They want to know what it plays,* the letter said. *I tell them: the middle of something.*
+
+*As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she bought the tulip diary, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
+
+*Under her arm was a diary with a tulip on the cover, so full that it no longer shut, with a slip of bamboo to mark the page.*
+
+*As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she gave Mama the money, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
+
+*She had both arms wrapped round herself, as if somebody were hugging her, and from her coat pocket stuck a slip of bamboo.*
+
+*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Bun Bun was unbearable for a”.*
+
+*Then her reply, with one passage for each choice, and the closing words, as the main path. On this path the lines for choice 5 are:*
+
+- The angklung: *I gave you my note, so for a while our song had a hole in it. I didn’t mind. It was exactly your shape.*
+- Money to Mama: *I gave the money to Mama for the shop and gave you only a hug and a bamboo card. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you.*
+- The tulip diary: *as the main path*
 
 *As the main path, from “And now, before you close this” to the paragraph beginning “And one day, when you’ve almost”.*
 
@@ -1560,7 +2398,7 @@ Splits at branch point 3, when a second parcel from Mang Ujang takes her to a ph
 6. **Farewell (bottleneck 16).** Alin gives the framed print. Cici gives the pen: “For labelling your photographs.”
 7. **Ending.** Alin’s essay: *I want to be a photographer, so nobody forgets what Bandung looked like.*
 
-Act Two is written: see Act Two branches.
+Acts Two and Three are written: see Act Two branches and Act Three branches.
 
 ### Storyline C: The bakery
 
@@ -1574,7 +2412,7 @@ Splits at branch point 3, when she sees a Rasa delivery van loading Mang Ujang�
 6. **Farewell (bottleneck 16).** The recipe tin, and the pen: “For your accounts, *Bu Bos*.”
 7. **Ending.** Alin’s essay: *I want to have my own shop one day, with my name on the sign.*
 
-Act Two is written: see Act Two branches.
+Acts Two and Three are written: see Act Two branches and Act Three branches.
 
 ### Storyline D: The angklung
 
@@ -1588,7 +2426,7 @@ Splits at branch point 3, when she hears children playing angklung and decides o
 6. **Farewell (bottleneck 16).** As the whistle blows, the neighbourhood children play *Manuk Dadali* on the platform, a Sundanese song about the eagle (Garuda), which is easy for children to learn. Cici leans out of the window and sings along. She takes one small angklung with her. Cici gives the pen: “Write the notes down for me.”
 7. **Ending.** Alin’s essay: *I want to be a music teacher, so that everyone learns that one note alone is not a song.*
 
-Act Two is written: see Act Two branches.
+Acts Two and Three are written: see Act Two branches and Act Three branches.
 
 ### Storyline E: The apotek
 
