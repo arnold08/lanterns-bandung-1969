@@ -1013,6 +1013,22 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
+       "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”"
+      ],
+      "bg": "walk"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“And me?” said Alin.",
+       "Yenny didn’t even have to think. “You can draw the hospital, so they know what to build.”",
+       "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
+      ],
+      "bg": "walk"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "After school, in the back of Oma Lies’s sketchbook, she drew the hall: rows of girls, the radio on its trolley, Suster Fransiska with her hands pressed together. Under it she wrote: 21 Juli 1969. Cici, this is where I was when they walked on the moon."
       ]
      },
@@ -1177,6 +1193,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”"
+       ],
+       "bg": "walk"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“And me?” said Alin.",
+        "Yenny didn’t even have to think. “You can take my picture. Get the Earth in.”",
+        "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
+       ],
+       "bg": "walk"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "At four o’clock she was in the darkroom at Seni Abadi. Pak Harun stood beside her while she rocked the tray, and they watched the faces come up out of the paper one by one, still listening.",
         "“Your best one yet,” said Pak Harun."
        ],
@@ -1322,6 +1354,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”"
+       ],
+       "bg": "walk"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“And me?” said Alin.",
+        "Yenny didn’t even have to think. “You bring the ice cream. It won’t melt up there.”",
+        "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
+       ],
+       "bg": "walk"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "At four o’clock Alin was behind the counter at Rasa when the radio on the shelf played it all again: the crackle, the long silence, the voice. The two Dutch ladies put down their forks. The students stopped arguing. Nobody touched their ice cream. It melted slowly in the tall glasses, and nobody minded."
        ],
        "bg": "c11"
@@ -1463,6 +1511,22 @@ window.STORY = {
        "paras": [
         "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever."
        ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”"
+       ],
+       "bg": "walk"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“And me?” said Alin.",
+        "Yenny didn’t even have to think. “You bring the music. It’ll be very quiet up there.”",
+        "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
+       ],
+       "bg": "walk"
       },
       {
        "kind": "text",
@@ -1614,6 +1678,22 @@ window.STORY = {
        "paras": [
         "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever."
        ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”"
+       ],
+       "bg": "walk"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“And me?” said Alin.",
+        "Yenny didn’t even have to think. “You’ll run the apotek. Somebody has to count the pills.”",
+        "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
+       ],
+       "bg": "walk"
       },
       {
        "kind": "text",
@@ -4215,6 +4295,22 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
+       "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”"
+      ],
+      "bg": "walk"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Terus, aku?” tanyaku.",
+       "Yenny tidak perlu berpikir lagi. “Kamu yang menggambar rumah sakitnya, supaya mereka tahu apa yang harus dibangun.”",
+       "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
+      ],
+      "bg": "walk"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "Sepulang sekolah, di halaman belakang buku sketsa Oma Lies, aku menggambar aula itu: barisan anak perempuan, radio di atas troli, Suster Fransiska dengan kedua tangan tertangkup. Di bawahnya kutulis: 21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan."
       ]
      },
@@ -4384,6 +4480,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”"
+       ],
+       "bg": "walk"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Terus, aku?” tanyaku.",
+        "Yenny tidak perlu berpikir lagi. “Kamu yang memotret aku. Buminya harus kelihatan.”",
+        "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
+       ],
+       "bg": "walk"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Jam empat sore aku sudah di kamar gelap Seni Abadi. Pak Harun berdiri di sampingku sementara aku menggoyang baki, dan kami melihat wajah-wajah itu muncul dari kertas satu per satu, masih mendengarkan.",
         "“Ini fotomu yang paling bagus,” kata Pak Harun."
        ],
@@ -4534,6 +4646,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”"
+       ],
+       "bg": "walk"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Terus, aku?” tanyaku.",
+        "Yenny tidak perlu berpikir lagi. “Kamu yang bawa es krim. Di sana tidak bakal meleleh.”",
+        "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
+       ],
+       "bg": "walk"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Jam empat sore aku sedang di balik meja Rasa ketika radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Dua nyonya Belanda meletakkan garpu mereka. Para mahasiswa berhenti berdebat. Tak ada yang menyentuh es krimnya. Es krim itu meleleh pelan-pelan di gelas-gelas tinggi, dan tak ada yang keberatan."
        ],
        "bg": "c11"
@@ -4680,6 +4808,22 @@ window.STORY = {
        "paras": [
         "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya."
        ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”"
+       ],
+       "bg": "walk"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Terus, aku?” tanyaku.",
+        "Yenny tidak perlu berpikir lagi. “Kamu yang bawa musik. Di sana pasti sepi sekali.”",
+        "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
+       ],
+       "bg": "walk"
       },
       {
        "kind": "text",
@@ -4836,6 +4980,22 @@ window.STORY = {
        "paras": [
         "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya."
        ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”"
+       ],
+       "bg": "walk"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Terus, aku?” tanyaku.",
+        "Yenny tidak perlu berpikir lagi. “Kamu yang mengurus apoteknya. Harus ada yang menghitung pilnya.”",
+        "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
+       ],
+       "bg": "walk"
       },
       {
        "kind": "text",

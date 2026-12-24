@@ -60,6 +60,11 @@ def withdinner(paras,L,a):  # pages from the dinner on; the paragraphs after the
     m=end[0] if end else k+1; rest=[x for x in paras[m:] if not end]
     if end: n=[i for i,x in enumerate(paras) if x.startswith('- ')][-1]; rest=paras[n+1:]
     return k,[dict(p,bg='dusk') for p in tp(chunk(paras[k:m]))]+dinner(a)+tp(chunk(rest))
+GATE='walk'  # Yenny at the school gate (scene 11, school option) borrows Act One's walk with Yenny
+def gate(a,S): g=a['gate']; return [{"kind":"text","paras":[strip(x) for x in ps],"bg":GATE} for ps in ([g['open']],[g['ask'],g['jobs'][S],g['end']])]
+def withgate(paras,a):  # the main path's pages after the choice, with the gate on its own picture
+    g=a['gate']; full=[g['open'],g['ask'],g['jobs']['A'],g['end']]; k=paras.index(full[0]); assert paras[k:k+4]==full
+    return tp(chunk(paras[:k]))+gate(a,'A')+tp(chunk(paras[k+4:]))
 NEW={};BR={}
 for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
     a=A[L]; out=[]
@@ -81,7 +86,7 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
             (after if choice else before).append(p); i+=1
         pages=tp(chunk(before))
         if choice: pages.append(CH[L][choice])
-        pages+=tp(chunk(after))
+        pages+=withgate(after,a) if n==11 else tp(chunk(after))
         sc['pages']=pages
         if n in (9,10):
             sc['alt']={}; sc['altInfo']={}
@@ -99,12 +104,14 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
                     idx=[j for j,x in enumerate(pgo['paras']) if cut11 in x][0]
                     alt.append({"kind":"text","paras":pgo['paras'][:idx+1]}); done=True
                 else: alt.append(pgo)
-            sc['alt']={S:alt+tp(rc(a[S+'11_coda'])) for S in 'BCDE'}
+            # Yenny at the gate comes before the coda; in B the photograph is taken in the hall first
+            sc['alt']={}
+            for S in 'BCDE': c=tp(rc(a[S+'11_coda'])); m=1 if S=='B' else 0; sc['alt'][S]=alt+c[:m]+gate(a,S)+c[m:]
             for S,k in CODAPIC.items():  # the coda gets its own picture from its first page on (or from CODAFROM)
                 on=S not in CODAFROM
                 for pgo in sc['alt'][S][len(alt):]:
                     on=on or any(CODAFROM[S][L] in x for x in pgo.get('paras',[]))
-                    if on: pgo['bg']=k
+                    if on and pgo.get('bg')!=GATE: pgo['bg']=k
             pages+=tail
             for v in sc['alt'].values(): v+=dinner(a,True)
         if n==12:

@@ -335,6 +335,14 @@ The broadcast hissed and crackled. Far away, across the whole black sky, a man w
 
 Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever.
 
+Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
+
+“And me?” said Alin.
+
+Yenny didn’t even have to think. “You can draw the hospital, so they know what to build.”
+
+They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”
+
 After school, in the back of Oma Lies’s sketchbook, she drew the hall: rows of girls, the radio on its trolley, Suster Fransiska with her hands pressed together. Under it she wrote: *21 Juli 1969. Cici, this is where I was when they walked on the moon.*
 
 At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space.
@@ -507,6 +515,18 @@ As the main path, including branch point 4 (school hall or home), up to “Nobod
 
 Alin had the box camera with her that day; she had carried it everywhere for a week. When the broadcast ended, nobody moved at first, as if the moon might hear them get up. She lifted the camera, looked down into the little window, and found them all there: the radio, and every face turned towards it. She held her breath and pressed the lever.
 
+*If Alin was at school (at home, Mama brings the ginger tea instead):*
+
+Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
+
+“And me?” said Alin.
+
+Yenny didn’t even have to think. “You can take my picture. Get the Earth in.”
+
+They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”
+
+* * *
+
 At four o’clock she was in the darkroom at Seni Abadi. Pak Harun stood beside her while she rocked the tray, and they watched the faces come up out of the paper one by one, still listening.
 
 “Your best one yet,” said Pak Harun.
@@ -586,6 +606,18 @@ Bu Wati closed the book and gave it back. “From now on,” she said, “you te
 #### 11. The moon
 
 As the main path, including branch point 4 (school hall or home), up to “Nobody was really leaving forever.” The rest of the scene becomes:
+
+*If Alin was at school (at home, Mama brings the ginger tea instead):*
+
+Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
+
+“And me?” said Alin.
+
+Yenny didn’t even have to think. “You bring the ice cream. It won’t melt up there.”
+
+They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”
+
+* * *
 
 At four o’clock Alin was behind the counter at Rasa when the radio on the shelf played it all again: the crackle, the long silence, the voice. The two Dutch ladies put down their forks. The students stopped arguing. Nobody touched their ice cream. It melted slowly in the tall glasses, and nobody minded.
 
@@ -672,6 +704,18 @@ At the next rehearsal Bun Bun did Cepot’s voice between every song, and Mang U
 #### 11. The moon
 
 As the main path, including branch point 4 (school hall or home), up to “Nobody was really leaving forever.” The rest of the scene becomes:
+
+*If Alin was at school (at home, Mama brings the ginger tea instead):*
+
+Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
+
+“And me?” said Alin.
+
+Yenny didn’t even have to think. “You bring the music. It’ll be very quiet up there.”
+
+They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”
+
+* * *
 
 Late that afternoon Alin took Bun Bun to Padasuka. She had a feeling everyone would be there, and they were. Mang Udjo had put a radio on the bench in the shelter, and at four o’clock it played the whole broadcast again: the crackle, the long silence, the voice.
 
@@ -762,6 +806,18 @@ It was the first thing anyone had labelled with her name that wasn’t a school 
 #### 11. The moon
 
 As the main path, including branch point 4 (school hall or home), up to “Nobody was really leaving forever.” The rest of the scene becomes:
+
+*If Alin was at school (at home, Mama brings the ginger tea instead):*
+
+Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
+
+“And me?” said Alin.
+
+Yenny didn’t even have to think. “You’ll run the apotek. Somebody has to count the pills.”
+
+They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”
+
+* * *
 
 At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter. “*Ongelooflijk*,” he murmured, to no one in particular. Alin didn’t ask.
 

@@ -361,6 +361,14 @@ Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, ber
 
 Pagi itu aku memercayainya dengan sepenuh hati. Kurasa memang ada pagi-pagi yang diciptakan untuk dipercaya.
 
+Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
+
+“Terus, aku?” tanyaku.
+
+Yenny tidak perlu berpikir lagi. “Kamu yang menggambar rumah sakitnya, supaya mereka tahu apa yang harus dibangun.”
+
+Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”
+
 Sepulang sekolah, di halaman belakang buku sketsa Oma Lies, aku menggambar aula itu: barisan anak perempuan, radio di atas troli, Suster Fransiska dengan kedua tangan tertangkup. Di bawahnya kutulis: *21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan.*
 
 Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa.
@@ -535,6 +543,18 @@ Sama dengan jalur utama, termasuk Pilihan 4 (aula sekolah atau di rumah), sampai
 
 Hari itu kamera kotak itu ada di tasku; sudah seminggu aku membawanya ke mana-mana. Waktu siarannya selesai, mula-mula tak ada yang bergerak, seolah-olah bulan bisa mendengar kalau kami berdiri. Kuangkat kamera itu, kulihat ke jendela kecilnya, dan semua ada di sana: radio itu, dan setiap wajah yang menghadap ke arahnya. Kutahan napas dan kutekan tuasnya.
 
+*Kalau Alin di sekolah (kalau di rumah, Mama yang membawakan teh jahe):*
+
+Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
+
+“Terus, aku?” tanyaku.
+
+Yenny tidak perlu berpikir lagi. “Kamu yang memotret aku. Buminya harus kelihatan.”
+
+Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”
+
+* * *
+
 Jam empat sore aku sudah di kamar gelap Seni Abadi. Pak Harun berdiri di sampingku sementara aku menggoyang baki, dan kami melihat wajah-wajah itu muncul dari kertas satu per satu, masih mendengarkan.
 
 “Ini fotomu yang paling bagus,” kata Pak Harun.
@@ -614,6 +634,18 @@ Bu Wati menutup buku itu dan mengembalikannya. “Mulai sekarang,” katanya, �
 #### 11. Bulan
 
 Sama dengan jalur utama, termasuk Pilihan 4 (aula sekolah atau di rumah), sampai “Tidak ada yang benar-benar pergi untuk selamanya.” Sisa adegannya menjadi:
+
+*Kalau Alin di sekolah (kalau di rumah, Mama yang membawakan teh jahe):*
+
+Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
+
+“Terus, aku?” tanyaku.
+
+Yenny tidak perlu berpikir lagi. “Kamu yang bawa es krim. Di sana tidak bakal meleleh.”
+
+Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”
+
+* * *
 
 Jam empat sore aku sedang di balik meja Rasa ketika radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Dua nyonya Belanda meletakkan garpu mereka. Para mahasiswa berhenti berdebat. Tak ada yang menyentuh es krimnya. Es krim itu meleleh pelan-pelan di gelas-gelas tinggi, dan tak ada yang keberatan.
 
@@ -700,6 +732,18 @@ Di latihan berikutnya Bun Bun menirukan suara Cepot di sela setiap lagu, dan Man
 #### 11. Bulan
 
 Sama dengan jalur utama, termasuk Pilihan 4 (aula sekolah atau di rumah), sampai “Tidak ada yang benar-benar pergi untuk selamanya.” Sisa adegannya menjadi:
+
+*Kalau Alin di sekolah (kalau di rumah, Mama yang membawakan teh jahe):*
+
+Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
+
+“Terus, aku?” tanyaku.
+
+Yenny tidak perlu berpikir lagi. “Kamu yang bawa musik. Di sana pasti sepi sekali.”
+
+Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”
+
+* * *
 
 Sore itu aku membawa Bun Bun ke Padasuka. Rasanya semua orang pasti ada di sana, dan memang benar. Mang Udjo menaruh radio di bangku di dalam saung, dan jam empat radio itu memutar seluruh siaran sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu.
 
@@ -790,6 +834,18 @@ Itu barang pertama yang diberi label namaku, selain buku sekolah.
 #### 11. Bulan
 
 Sama dengan jalur utama, termasuk Pilihan 4 (aula sekolah atau di rumah), sampai “Tidak ada yang benar-benar pergi untuk selamanya.” Sisa adegannya menjadi:
+
+*Kalau Alin di sekolah (kalau di rumah, Mama yang membawakan teh jahe):*
+
+Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. “Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”
+
+“Terus, aku?” tanyaku.
+
+Yenny tidak perlu berpikir lagi. “Kamu yang mengurus apoteknya. Harus ada yang menghitung pilnya.”
+
+Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”
+
+* * *
 
 Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang laki-laki berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja. “*Ongelooflijk*,” gumamnya, entah kepada siapa. Aku tidak bertanya.
 

@@ -18,6 +18,16 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                              '“Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while.']]},
         'moon_hall_lead': 'Just before ten, Suster Fransiska wheeled a radio into the school hall on a trolley. The whole school sat on the floor in rows, girls in white blouses, sisters along the '
                           'walls.',
+        # the school option's own moment: Yenny at the gate, with a job on the moon for Alin on each storyline
+        'gate': {'open': 'Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they walked out of the gate, it was settled. '
+                         '“I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”',
+                 'ask': '“And me?” said Alin.',
+                 'jobs': {'A': 'Yenny didn’t even have to think. “You can draw the hospital, so they know what to build.”',
+                          'B': 'Yenny didn’t even have to think. “You can take my picture. Get the Earth in.”',
+                          'C': 'Yenny didn’t even have to think. “You bring the ice cream. It won’t melt up there.”',
+                          'D': 'Yenny didn’t even have to think. “You bring the music. It’ll be very quiet up there.”',
+                          'E': 'Yenny didn’t even have to think. “You’ll run the apotek. Somebody has to count the pills.”'},
+                 'end': 'They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”'},
         'home': [['Alin woke up with a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the '
                   'calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else.',
                   'By half past nine the shop was full, and nobody was buying anything. Papa had set the radio on the counter between the rice and the red beans and turned it up as far as it would '
@@ -306,6 +316,16 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                              '“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama.']]},
         'moon_hall_lead': 'Sebentar sebelum jam sepuluh, Suster Fransiska mendorong sebuah radio di atas troli ke aula sekolah. Seluruh murid duduk di lantai, berbaris rapi dalam blus putih, dan '
                           'para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga.',
+        # the school option's own moment: Yenny at the gate, with a job on the moon for Alin on each storyline
+        'gate': {'open': 'Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami keluar dari gerbang sekolah, keputusannya sudah bulat. '
+                         '“Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”',
+                 'ask': '“Terus, aku?” tanyaku.',
+                 'jobs': {'A': 'Yenny tidak perlu berpikir lagi. “Kamu yang menggambar rumah sakitnya, supaya mereka tahu apa yang harus dibangun.”',
+                          'B': 'Yenny tidak perlu berpikir lagi. “Kamu yang memotret aku. Buminya harus kelihatan.”',
+                          'C': 'Yenny tidak perlu berpikir lagi. “Kamu yang bawa es krim. Di sana tidak bakal meleleh.”',
+                          'D': 'Yenny tidak perlu berpikir lagi. “Kamu yang bawa musik. Di sana pasti sepi sekali.”',
+                          'E': 'Yenny tidak perlu berpikir lagi. “Kamu yang mengurus apoteknya. Harus ada yang menghitung pilnya.”'},
+                 'end': 'Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”'},
         'home': [['Pagi itu aku bangun dengan sakit perut. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu '
                   'memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi.',
                   'Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa menaruh radio di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. '
