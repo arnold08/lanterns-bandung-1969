@@ -1430,4 +1430,4 @@ Character references keep faces close, not identical, especially for teenagers a
 
 **Scene 2, leaving the shop.** **Done:** Arnold’s picture (24 December, `references/scene2-shopfront.jpg`) is in the game on the cover and the opening pages. The street picture stays from the transport choice on, because the pins sit on it.
 
-**Scene 2, Gedung Merdeka from the bemo.** **In the game** on the bemo route (24 December, `references/scene2-merdeka-bemo.jpg`). Still to fix: the view has the bemo leaving the building eastwards, but the story goes west. Arnold will redo it later; don’t mirror it.
+**Scene 2, Gedung Merdeka from the bemo.** **In the game** on the bemo route (24 December, `references/scene2-merdeka-bemo.jpg`). This is Arnold’s second version: we look out of the back of the bemo as it heads west, with Gedung Merdeka on the left, the north side of Jalan Asia Afrika. The schoolboy with the comic sits beside Alin. It replaces the first version, where the bemo was going east.
