@@ -1336,9 +1336,15 @@ Sore itu ada antaran ke Dago, permen batuk untuk Oma Lies. Oma Lies ingin tahu s
 
 “Kalengnya belum ada, Oma,” kataku.
 
-Oma Lies membuka lemari dan kembali membawa sebuah kaleng bergambar kincir angin di tutupnya. “Dulu adik Oma mengirim biskuit pakai ini, sebelum perang. Datangnya dari sana. Biar saja sekarang pulang ke sana.” Ia memakai kacamatanya, dan kami duduk di beranda mengerjakan labelnya berdua, bahasa Indonesia tulisanku di atas, bahasa Belanda Oma Lies di bawahnya. Sampai di *minyak kayu putih*, Oma Lies tertawa. “*Kajapoetolie*. Yang ini mereka sudah punya, Lientje. Saking sukanya, katanya pun mereka bawa pulang.”
+Oma Lies membuka lemari dan kembali membawa sebuah kaleng bergambar kincir angin di tutupnya. “Dulu adik Oma mengirim biskuit pakai ini, sebelum perang. Datangnya dari sana. Biar saja sekarang pulang ke sana.”
 
-Waktu label terakhir sudah kering, ia memegang tanganku sebentar dan memandangi bekas tinta di jari-jariku. “Suami Oma menggambar rumah, dan orang bilang, wah, seniman. Padahal dia cuma ingin semua orang tidak kehujanan. Kerjakan apa yang kamu cintai, Lientje. Hampir selalu ada orangnya di ujung sana.”
+Ia memakai kacamatanya, dan kami duduk di beranda mengerjakan labelnya berdua, bahasa Indonesia tulisanku di atas, bahasa Belanda Oma Lies di bawahnya.
+
+Sampai di *minyak kayu putih*, Oma Lies tertawa. “*Kajapoetolie*. Yang ini mereka sudah punya, Lientje. Saking sukanya, katanya pun mereka bawa pulang.”
+
+Waktu label terakhir sudah kering, ia memegang tanganku sebentar dan memandangi bekas tinta di jari-jariku.
+
+“Suami Oma menggambar rumah, dan orang bilang, wah, seniman. Padahal dia cuma ingin semua orang tidak kehujanan. Kerjakan apa yang kamu cintai, Lientje. Hampir selalu ada orangnya di ujung sana.”
 
 Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis.
 

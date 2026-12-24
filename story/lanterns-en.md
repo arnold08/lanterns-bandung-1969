@@ -1292,9 +1292,15 @@ There was a delivery for Dago that afternoon, cough drops for Oma Lies. Oma Lies
 
 “I haven’t got a tin yet,” said Alin.
 
-Oma Lies went to a cupboard and came back with one that had a windmill on the lid. “My sister sent me biscuits in this, before the war. It came from there. It may as well go back.” She put on her glasses, and they sat on the veranda and did the labels together, Alin’s Indonesian on top and Oma Lies’s Dutch underneath. At *minyak kayu putih* the old lady began to laugh. “*Kajapoetolie*. This one they have already, Lientje. They liked it so much they took the word home with them.”
+Oma Lies went to a cupboard and came back with one that had a windmill on the lid. “My sister sent me biscuits in this, before the war. It came from there. It may as well go back.”
 
-When the last label was dry, she held Alin’s hand for a moment and looked at the ink on it. “My husband drew houses, and people said, what an artist. But he only wanted everyone to be dry when it rained. Do what you love. It’s nearly always for somebody.”
+She put on her glasses, and they sat on the veranda and did the labels together, Alin’s Indonesian on top and Oma Lies’s Dutch underneath.
+
+At *minyak kayu putih* the old lady began to laugh. “*Kajapoetolie*. This one they have already, Lientje. They liked it so much they took the word home with them.”
+
+When the last label was dry, she held Alin’s hand for a moment and looked at the ink on it.
+
+“My husband drew houses, and people said, what an artist. But he only wanted everyone to be dry when it rained. Do what you love. It’s nearly always for somebody.”
 
 That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
 

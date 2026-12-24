@@ -2802,7 +2802,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Oma Lies went to a cupboard and came back with one that had a windmill on the lid. “My sister sent me biscuits in this, before the war. It came from there. It may as well go back.” She put on her glasses, and they sat on the veranda and did the labels together, Alin’s Indonesian on top and Oma Lies’s Dutch underneath. At minyak kayu putih the old lady began to laugh. “Kajapoetolie. This one they have already, Lientje. They liked it so much they took the word home with them.”"
+        "Oma Lies went to a cupboard and came back with one that had a windmill on the lid. “My sister sent me biscuits in this, before the war. It came from there. It may as well go back.”"
        ],
        "when": {
         "bp5": "tin"
@@ -2812,7 +2812,28 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "When the last label was dry, she held Alin’s hand for a moment and looked at the ink on it. “My husband drew houses, and people said, what an artist. But he only wanted everyone to be dry when it rained. Do what you love. It’s nearly always for somebody.”"
+        "She put on her glasses, and they sat on the veranda and did the labels together, Alin’s Indonesian on top and Oma Lies’s Dutch underneath."
+       ],
+       "when": {
+        "bp5": "tin"
+       },
+       "bg": "veranda15"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "At minyak kayu putih the old lady began to laugh. “Kajapoetolie. This one they have already, Lientje. They liked it so much they took the word home with them.”",
+        "When the last label was dry, she held Alin’s hand for a moment and looked at the ink on it."
+       ],
+       "when": {
+        "bp5": "tin"
+       },
+       "bg": "veranda15"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“My husband drew houses, and people said, what an artist. But he only wanted everyone to be dry when it rained. Do what you love. It’s nearly always for somebody.”"
        ],
        "when": {
         "bp5": "tin"
@@ -7096,7 +7117,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Oma Lies membuka lemari dan kembali membawa sebuah kaleng bergambar kincir angin di tutupnya. “Dulu adik Oma mengirim biskuit pakai ini, sebelum perang. Datangnya dari sana. Biar saja sekarang pulang ke sana.” Ia memakai kacamatanya, dan kami duduk di beranda mengerjakan labelnya berdua, bahasa Indonesia tulisanku di atas, bahasa Belanda Oma Lies di bawahnya. Sampai di minyak kayu putih, Oma Lies tertawa. “Kajapoetolie. Yang ini mereka sudah punya, Lientje. Saking sukanya, katanya pun mereka bawa pulang.”"
+        "Oma Lies membuka lemari dan kembali membawa sebuah kaleng bergambar kincir angin di tutupnya. “Dulu adik Oma mengirim biskuit pakai ini, sebelum perang. Datangnya dari sana. Biar saja sekarang pulang ke sana.”"
        ],
        "when": {
         "bp5": "tin"
@@ -7106,7 +7127,28 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Waktu label terakhir sudah kering, ia memegang tanganku sebentar dan memandangi bekas tinta di jari-jariku. “Suami Oma menggambar rumah, dan orang bilang, wah, seniman. Padahal dia cuma ingin semua orang tidak kehujanan. Kerjakan apa yang kamu cintai, Lientje. Hampir selalu ada orangnya di ujung sana.”"
+        "Ia memakai kacamatanya, dan kami duduk di beranda mengerjakan labelnya berdua, bahasa Indonesia tulisanku di atas, bahasa Belanda Oma Lies di bawahnya."
+       ],
+       "when": {
+        "bp5": "tin"
+       },
+       "bg": "veranda15"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sampai di minyak kayu putih, Oma Lies tertawa. “Kajapoetolie. Yang ini mereka sudah punya, Lientje. Saking sukanya, katanya pun mereka bawa pulang.”",
+        "Waktu label terakhir sudah kering, ia memegang tanganku sebentar dan memandangi bekas tinta di jari-jariku."
+       ],
+       "when": {
+        "bp5": "tin"
+       },
+       "bg": "veranda15"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Suami Oma menggambar rumah, dan orang bilang, wah, seniman. Padahal dia cuma ingin semua orang tidak kehujanan. Kerjakan apa yang kamu cintai, Lientje. Hampir selalu ada orangnya di ujung sana.”"
        ],
        "when": {
         "bp5": "tin"
