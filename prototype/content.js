@@ -122,9 +122,15 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip. There were three ways she could get to school, and only enough coins in her pocket for one."
+       "Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip."
       ],
       "bg": "shopfront"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "There were three ways she could get to school, and only enough coins in her pocket for one."
+      ]
      },
      {
       "kind": "pins",
@@ -4314,9 +4320,15 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Kuantar ia sampai gerbang sekolahnya, lalu bergegas kembali ke jalan besar, tas memukul-mukul pinggulku. Ada tiga cara aku bisa pergi ke sekolah, dan uang di sakuku hanya cukup untuk satu."
+       "Kuantar ia sampai gerbang sekolahnya, lalu bergegas kembali ke jalan besar, tas memukul-mukul pinggulku."
       ],
       "bg": "shopfront"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Ada tiga cara aku bisa pergi ke sekolah, dan uang di sakuku hanya cukup untuk satu."
+      ]
      },
      {
       "kind": "pins",
