@@ -114,6 +114,15 @@ Edit the first image only. Put all the marching schoolgirls in the same school u
 Edit the first image only. Change the girl’s black skirt to the same dark green as the skirt in the second image, a pleated school skirt to the knee. The green of the skirt is a little darker than the green of the shop’s shutters. Do not change any face, hair or pose. Keep everything else the same: her white blouse, the shop, the TOKO HALIM sign, the shutters, the becak, the sacks and buckets, the light and the camera angle.
 ```
 
+**13. Scene 10, Oma Lies’s veranda.** Not the uniform: Alin comes here straight from Koko’s bicycle, so she should still be in the cream dress and sandals from scene 9. The scene 15 veranda with the windmill tin is another day, so her pink blouse stays there.
+
+1. `uniform-fixes/13-scene10-veranda.jpg` (the picture to edit)
+2. `uniform-fixes/13-dress-reference.jpg` (Alin on the bicycle in scene 9)
+
+```
+Edit the first image only. The girl in the cane chair is wearing a pink blouse and skirt, white socks and shoes. Dress her in the clothes the girl on the bicycle wears in the second image: the same plain cream cotton dress with short sleeves, a small collar and a gathered skirt to the knee, and the same flat brown sandals on bare feet, with no socks. Remove the black camera at the bottom of the picture and leave the stool with the glass of tea. Do not change any face, hair or pose. Keep everything else the same: the sketchbook in her hands, the old woman beside her, the boy kneeling at the garden gate, the table and glasses, the flowers, the garden, the light and the camera angle.
+```
+
 ## Act Two Gemini to-do list
 
 Work down this list once the Gemini limit resets. All 16 came back on 23 December and are in the game. For each picture: upload the files in the order given (the first is the picture to edit, from the project files’ `references/` folder), paste the prompt, then send me the result and I’ll swap it into the game. Every prompt gives Alin as fourteen, small and slight. The same prompts sit under each scene further down; this list is the one to work from.
