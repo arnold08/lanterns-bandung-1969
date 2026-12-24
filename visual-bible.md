@@ -2,6 +2,118 @@
 
 Every image in the book follows the style card and the references below, so people, places and props look the same in every scene and every storyline.
 
+## Green uniform to-do list
+
+Arnold’s choice, 24 December 2026: the Santa Angela uniform has the dark green skirt Alin wears in scene 2, when she takes Bun Bun to school, and Yenny’s matches. These 12 pictures show another colour. For each one, start a new Gemini chat, upload the two files in the order given, and paste the prompt.
+
+**1. Scene 2, Yenny waving at the roadside.** Skirt now: black.
+
+1. `uniform-fixes/01-scene2-street-yenny.jpg` (the picture to edit)
+2. `uniform-fixes/00-uniform-reference.jpg` (Alin’s uniform from scene 2)
+
+```
+Edit the first image only. Change the colour of the waving girl’s black skirt to the same dark green as the skirt in the second image, a pleated school skirt to the knee. Do not change any face, hair or pose. Keep everything else the same: her white blouse, plaits and ribbons, her canvas bag, socks and shoes, the bemo, the becak, the street, the light and the camera angle.
+```
+
+**2. Scene 2, Gedung Merdeka from the bemo.** Skirt now: grey.
+
+1. `uniform-fixes/02-scene2-merdeka.jpg` (the picture to edit)
+2. `uniform-fixes/00-uniform-reference.jpg` (Alin’s uniform from scene 2)
+
+```
+Edit the first image only. Change the grey skirt of the girl on the right to the same dark green as the skirt in the second image, a pleated school skirt to the knee. Do not change any face, hair or pose. Keep everything else the same: her white blouse, the bag on her lap, the other passengers and their clothes, the bemo, Gedung Merdeka and the street outside, the light and the camera angle.
+```
+
+**3. Scene 2, squashed in the bemo.** Skirt now: black.
+
+1. `uniform-fixes/03-scene2-choice-bemo.jpg` (the picture to edit)
+2. `uniform-fixes/00-uniform-reference.jpg` (Alin’s uniform from scene 2)
+
+```
+Edit the first image only. Change the black skirt of the girl in the middle to the same dark green as the skirt in the second image, a pleated school skirt to the knee, dark in the shade but clearly green. Do not change any face, hair or pose. Keep everything else the same: her white blouse, the bag on her lap, the other passengers and their clothes, the basket, the bemo, the light and the camera angle.
+```
+
+**4. Scene 2, the becak.** Skirt now: cream, like a dress.
+
+1. `uniform-fixes/04-scene2-choice-becak.jpg` (the picture to edit)
+2. `uniform-fixes/00-uniform-reference.jpg` (Alin’s uniform from scene 2)
+
+```
+Edit the first image only. The girl in the becak is wearing a cream dress. Make it a school uniform instead: a white short-sleeved blouse with a collar, and the same dark green as the skirt in the second image, a pleated school skirt to the knee, showing on both sides of the brown bag on her lap. Do not change any face, hair or pose. Keep everything else the same: the bag, the driver, the becak and its red curtains, the houses, the light and the camera angle.
+```
+
+**5. Scene 2, walking with Yenny.** Skirt now: black on Yenny, brownish on Alin.
+
+1. `uniform-fixes/05-scene2-choice-walk.jpg` (the picture to edit)
+2. `uniform-fixes/00-uniform-reference.jpg` (Alin’s uniform from scene 2)
+
+```
+Edit the first image only. Change the skirts of both girls, the one with plaits in front and the one with loose hair behind her, to the same dark green as the skirt in the second image, a pleated school skirt to the knee. Both skirts must be the same green. Do not change any face, hair or pose. Keep everything else the same: their white blouses, the plaits and ribbons, the canvas bag, the street, the light and the camera angle.
+```
+
+**6. Scene 1, cod liver oil at breakfast.** Skirt now: white, like a dress.
+
+1. `uniform-fixes/06-scene1-breakfast.jpg` (the picture to edit)
+2. `uniform-fixes/00-uniform-reference.jpg` (Alin’s uniform from scene 2)
+
+```
+Edit the first image only. The girl holding the spoon and the brown bottle is wearing a white dress. Make it a school uniform instead: keep the top as a white short-sleeved blouse with a collar, and make the part below her waist the same dark green as the skirt in the second image, a pleated school skirt to the knee. Do not change any face, hair or pose. Keep everything else the same: the spoon and bottle, the little boy, the young man, the woman at the wall, the table, the light and the camera angle.
+```
+
+**7. Scene 8, Pasar Baru.** Skirt now: navy.
+
+1. `uniform-fixes/07-scene8-pasar-baru.jpg` (the picture to edit)
+2. `uniform-fixes/00-uniform-reference.jpg` (Alin’s uniform from scene 2)
+
+```
+Edit the first image only. Change the dark blue skirt of the girl on the left to the same dark green as the skirt in the second image, a pleated school skirt to the knee. Only a little of it shows, behind the paper bag. Do not change any face, hair or pose. Keep everything else the same: her white blouse, the paper bag, the old man, the sacks of spices, the market, the light and the camera angle.
+```
+
+**8. Scene 11, the moon landing in the school hall.** Skirt now: cream on every girl.
+
+1. `uniform-fixes/08-scene11-hall.jpg` (the picture to edit)
+2. `uniform-fixes/00-uniform-reference.jpg` (Alin’s uniform from scene 2)
+
+```
+Edit the first image only. Change the long cream skirts of all the seated schoolgirls to the same dark green as the skirt in the second image, a pleated school skirt to the knee: the girl with loose hair looking at the camera, the girl with two plaits, the girl whose hands and knee show at the right edge, and every girl in the rows behind. Keep their blouses white. Leave the nuns in white. Do not change any face, hair or pose. Keep everything else the same: the plaits and ribbons, the nuns, the radio, the green shutters, the wooden floor, the light and the camera angle.
+```
+
+**9. Portrait storyline, scene 9, the studio window.** Skirt now: blue-grey.
+
+1. `uniform-fixes/09-b9-seni-abadi.jpg` (the picture to edit)
+2. `uniform-fixes/00-uniform-reference.jpg` (Alin’s uniform from scene 2)
+
+```
+Edit the first image only. Change the blue-grey skirt of the girl at the window to the same dark green as the skirt in the second image, a pleated school skirt to the knee. Only a little of it shows, below her blouse. Do not change any face, hair or pose. Keep everything else the same: her white blouse, the framed photographs, the velvet cloth, the cream car, the building across the street, the light and the camera angle.
+```
+
+**10. Portrait storyline, scene 12, the box camera on 17 August.** Skirt now: navy.
+
+1. `uniform-fixes/10-b12-kerb.jpg` (the picture to edit)
+2. `uniform-fixes/00-uniform-reference.jpg` (Alin’s uniform from scene 2)
+
+```
+Edit the first image only. Change the navy skirt of the girl with the camera on the right to the same dark green as the skirt in the second image, a pleated school skirt to the knee. Do not change any face, hair or pose. Keep everything else the same: her white blouse, the black box camera, the saluting boy, the woman with the flag, the flags and bunting, Gedung Sate, the light and the camera angle.
+```
+
+**11. Angklung storyline, scene 12, the 17 August parade.** Skirt now: charcoal on Alin, and white dresses on the other girls.
+
+1. `uniform-fixes/11-d12-parade.jpg` (the picture to edit)
+2. `uniform-fixes/00-uniform-reference.jpg` (Alin’s uniform from scene 2)
+
+```
+Edit the first image only. Put all the marching schoolgirls in the same school uniform: a white short-sleeved blouse with a collar, and the same dark green as the skirt in the second image, a pleated school skirt to the knee. This includes the girl looking back over her shoulder, whose long-sleeved belted top becomes the plain white short-sleeved blouse, and every girl in the rows ahead, whose white dresses become the blouse and green skirt. Do not change any face, hair or pose. Keep everything else the same: the laughing young woman and the saluting boy on the right and their clothes, the flags and bunting, Gedung Sate, the light and the camera angle.
+```
+
+**12. The cover.** Skirt now: black.
+
+1. `uniform-fixes/12-cover-alin.jpg` (the picture to edit)
+2. `uniform-fixes/00-uniform-reference.jpg` (Alin’s uniform from scene 2)
+
+```
+Edit the first image only. Change the girl’s black skirt to the same dark green as the skirt in the second image, a pleated school skirt to the knee. The green of the skirt is a little darker than the green of the shop’s shutters. Do not change any face, hair or pose. Keep everything else the same: her white blouse, the shop, the TOKO HALIM sign, the shutters, the becak, the sacks and buckets, the light and the camera angle.
+```
+
 ## Act Two Gemini to-do list
 
 Work down this list once the Gemini limit resets. All 16 came back on 23 December and are in the game. For each picture: upload the files in the order given (the first is the picture to edit, from the project files’ `references/` folder), paste the prompt, then send me the result and I’ll swap it into the game. Every prompt gives Alin as fourteen, small and slight. The same prompts sit under each scene further down; this list is the one to work from.
@@ -82,7 +194,7 @@ Edit the first image only. Make the girl look like the girl in the second image,
 4. Bun Bun: https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png
 
 ```
-Edit the first image only. Make the girl in the right foreground look like the girl in the second image, aged fourteen, in a white school blouse and a dark pleated school skirt, looking down into an old black box camera held at her waist, an Agfa box camera, not a 35mm camera. Make the young woman with the paper flag look like the woman in the third image, with straight, shoulder-length black hair. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight, solemn as a general. Keep everything else the same: the kerb, the flags and bunting, Gedung Sate and the school procession behind, the morning light and the camera angle.
+Edit the first image only. Make the girl in the right foreground look like the girl in the second image, aged fourteen, in a white school blouse and a dark green pleated school skirt, looking down into an old black box camera held at her waist, an Agfa box camera, not a 35mm camera. Make the young woman with the paper flag look like the woman in the third image, with straight, shoulder-length black hair. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight, solemn as a general. Keep everything else the same: the kerb, the flags and bunting, Gedung Sate and the school procession behind, the morning light and the camera angle.
 ```
 
 **9. Rasa storyline, scene 9, Rasa.** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
@@ -950,7 +1062,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 Gemini pass: upload `references/b12-kerb.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), Cici’s (https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png) and Bun Bun’s (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), and write:
 
 ```
-Edit the first image only. Make the girl in the right foreground look like the girl in the second image, aged fourteen, in a white school blouse and a dark pleated school skirt, looking down into an old black box camera held at her waist, an Agfa box camera, not a 35mm camera. Make the young woman with the paper flag look like the woman in the third image, with straight, shoulder-length black hair. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight, solemn as a general. Keep everything else the same: the kerb, the flags and bunting, Gedung Sate and the school procession behind, the morning light and the camera angle.
+Edit the first image only. Make the girl in the right foreground look like the girl in the second image, aged fourteen, in a white school blouse and a dark green pleated school skirt, looking down into an old black box camera held at her waist, an Agfa box camera, not a 35mm camera. Make the young woman with the paper flag look like the woman in the third image, with straight, shoulder-length black hair. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight, solemn as a general. Keep everything else the same: the kerb, the flags and bunting, Gedung Sate and the school procession behind, the morning light and the camera angle.
 ```
 
 #### Storyline C: the bakery
@@ -1095,12 +1207,12 @@ Fourteen, slight, Chinese-Indonesian. Earnest and watchful: she notices things b
 | --- | --- |
 | Face | Round face, soft cheeks, dark eyes under straight brows, small mouth |
 | Hair | Black, shoulder length, worn loose and tucked behind her ears, with a plain clip on school days. No plaits |
-| School clothes | White short-sleeved blouse, navy pleated skirt below the knee, white socks, black strap shoes, canvas satchel |
+| School clothes | White short-sleeved blouse, dark green pleated skirt to the knee, white socks, black strap shoes, canvas satchel |
 | Home clothes | Faded cotton house dress, apron over it when working in the shop |
 | Carries | Pencil behind her ear or in her hand; from Act Two, Oma Lies’s marbled sketchbook |
 | 1972 (epilogue) | Seventeen, taller, hair cut to a short bob, a folder of drawings under her arm |
 
-The Santa Angela uniform here is an assumption; it should be checked against a photo from the late 1960s if one can be found.
+The dark green skirt is Arnold’s choice (24 December 2026). The picture to match is `references/scene2-shopfront.jpg`, Alin taking Bun Bun to school; Yenny wears the same uniform. The rest of the uniform is still an assumption, to be checked against a photo from the late 1960s if one can be found.
 
 **Prompt 1: the anchor portrait.** Generate this first and pick the face you like. That image becomes Alin’s character reference for everything else.
 
@@ -1117,10 +1229,10 @@ three head-and-shoulders photographs side by side of the person in the reference
 **Chosen:** [three angles](https://cdn.midjourney.com/efa85594-d540-4356-8d46-78b3d35f6d81/0_1.png). For scenes, put it after `--edit` together with her portrait, so Midjourney sees her from the side as well as the front.
 
 ```
-a 1960s Catholic school uniform laid out flat on a scrubbed wooden table, seen from directly above: a white short-sleeved cotton blouse with a soft collar, a long navy pleated skirt, white ankle socks, black strap shoes and a worn canvas satchel, Bandung, 1969, natural daylight, vibrant colour photograph, clean and sharp, saturated Kodachrome colours, very fine grain --ar 3:2 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, people, watermark, borders, frame
+a 1960s Catholic school uniform laid out flat on a scrubbed wooden table, seen from directly above: a white short-sleeved cotton blouse with a soft collar, a dark green pleated skirt to the knee, white ankle socks, black strap shoes and a worn canvas satchel, Bandung, 1969, natural daylight, vibrant colour photograph, clean and sharp, saturated Kodachrome colours, very fine grain --ar 3:2 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, people, watermark, borders, frame
 ```
 
-**Chosen:** [the uniform](https://cdn.midjourney.com/fecef84a-51c1-4d0e-a59c-928adb6ed5ac/0_2.png): a white blouse with a rounded collar, a long navy pleated skirt, white socks, black strap shoes and a canvas satchel. The street from the style reference crept into the right half, so crop to the left half before using it as a reference. In scene prompts, describe the uniform in those words rather than adding this image after `--edit`, which works best for faces.
+**Out of date (navy skirt), don’t use as a reference:** [the first uniform sheet](https://cdn.midjourney.com/fecef84a-51c1-4d0e-a59c-928adb6ed5ac/0_2.png): a white blouse with a rounded collar, a long navy pleated skirt, white socks, black strap shoes and a canvas satchel. The street from the style reference crept into the right half, so crop to the left half before using it as a reference. In scene prompts, describe the uniform as a white short-sleeved school blouse and a dark green pleated skirt to the knee, rather than adding this image after `--edit`, which works best for faces.
 
 **Prompt 3: expressions, one at a time.** Asking for four in one image doesn’t work: with the three-angles picture as a reference, Midjourney copies its three-across layout. Run this once per expression instead, swapping in each line from the list below, and use only the portrait as the reference.
 
@@ -1228,7 +1340,7 @@ The two inside views use the phone-screen shape (`--ar 6:13`) so they can go str
 Midjourney:
 
 ```
-a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair, white short-sleeved blouse and a dark skirt, standing on the pavement in front of the open corner doorway of a small two-storey dry-goods shop in Bandung, 1969, looking straight at the camera with a small, quiet smile, hands clasped in front of her, a cream painted sign board reading TOKO HALIM just above her head, folding wooden shutter doors fully open, weathered whitewashed plaster gone grey at the base, red clay tile roof, open sacks of rice and beans and enamel buckets on the step beside her, a becak passing in the background, late-afternoon golden light, photographed from slightly below at her eye level, framed so that the sign and her face sit in the upper half of the picture and the lower half is calm, filled with the pavement, the shop step and the sacks, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, motorbikes, borders, frame
+a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair, white short-sleeved blouse and a dark green pleated skirt, standing on the pavement in front of the open corner doorway of a small two-storey dry-goods shop in Bandung, 1969, looking straight at the camera with a small, quiet smile, hands clasped in front of her, a cream painted sign board reading TOKO HALIM just above her head, folding wooden shutter doors fully open, weathered whitewashed plaster gone grey at the base, red clay tile roof, open sacks of rice and beans and enamel buckets on the step beside her, a becak passing in the background, late-afternoon golden light, photographed from slightly below at her eye level, framed so that the sign and her face sit in the upper half of the picture and the lower half is calm, filled with the pavement, the shop step and the sacks, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, motorbikes, borders, frame
 ```
 
 Then: `--edit [cover link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/01a5b0d8-5895-4d9c-926b-0746047edd29/0_1.png`
