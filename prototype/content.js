@@ -58,22 +58,37 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Cici came down the stairs with her law-school books under one arm, kissed Mama, stole a peanut from the bucket and winked at Alin. “Don’t be late, Alin. Suster Fransiska will make you write lines.”",
-       "Upstairs, breakfast ran the way it always did. Ci Hwa had already pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school. She was checking the lunch tins against it, one by one."
+       "Cici came down the stairs with her law-school books under one arm, kissed Mama, stole a peanut from the bucket and winked at Alin. “Don’t be late, Alin. Suster Fransiska will make you write lines.”"
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Koko sat at the end of the table, saying nothing, eating rice with one hand and turning a broken padlock over in the other. He frowned at it as though it had just said something rude. Bun Bun put Papa’s reading glasses on the end of his nose, held up a newspaper upside down and said “Hmm. Hmm. Prices,” in Papa’s deepest voice. Even Koko snorted into his rice."
-      ]
+       "Upstairs, breakfast ran the way it always did. Ci Hwa had already pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school. She was checking the lunch tins against it, one by one."
+      ],
+      "bg": "breakfast"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Koko sat at the end of the table, saying nothing, eating rice with one hand and turning a broken padlock over in the other. He frowned at it as though it had just said something rude."
+      ],
+      "bg": "breakfast"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Bun Bun put Papa’s reading glasses on the end of his nose, held up a newspaper upside down and said “Hmm. Hmm. Prices,” in Papa’s deepest voice. Even Koko snorted into his rice."
+      ],
+      "bg": "breakfast"
      },
      {
       "kind": "text",
       "paras": [
        "Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. Koko swallowed his without looking up from the padlock. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Cod liver oil had an unusual taste, and not every child in Bandung liked it, but Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
        "Then Cici called up the stairs, “Ayo, everyone. Late,” and everybody moved at once. When Cici spoke, they all listened, as if it had been planted in them long ago."
-      ]
+      ],
+      "bg": "breakfast"
      },
      {
       "kind": "text",
@@ -4208,26 +4223,56 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Di lantai atas, sarapan berjalan seperti biasa, artinya seperti pasar kecil. Ci Hwa sudah menempelkan daftar minggu ini di dinding: siapa menyapu toko, siapa mengambil air, siapa mengantar Bun Bun ke sekolah. Ia mencocokkan rantang bekal dengan daftar itu satu per satu, bibirnya bergerak tanpa suara. Ci Hwa percaya pada daftar seperti Papa percaya pada timbangannya."
-      ]
+       "Di lantai atas, sarapan berjalan seperti biasa, artinya seperti pasar kecil. Ci Hwa sudah menempelkan daftar minggu ini di dinding: siapa menyapu toko, siapa mengambil air, siapa mengantar Bun Bun ke sekolah."
+      ],
+      "bg": "breakfast"
      },
      {
       "kind": "text",
       "paras": [
-       "Koko duduk di ujung meja, makan nasi dengan satu tangan sementara tangan satunya membolak-balik sebuah gembok rusak. Ia mengerutkan dahi ke arah gembok itu seolah-olah gembok itu baru bilang sesuatu yang kurang sopan. Bun Bun memasang kacamata baca Papa di ujung hidungnya, mengangkat koran terbalik, dan berkata “Hm. Hm. Harga-harga,” dengan suara Papa yang paling berat. Bahkan Koko pun mendengus ke dalam nasinya."
-      ]
+       "Ia mencocokkan rantang bekal dengan daftar itu satu per satu, bibirnya bergerak tanpa suara. Ci Hwa percaya pada daftar seperti Papa percaya pada timbangannya."
+      ],
+      "bg": "breakfast"
      },
      {
       "kind": "text",
       "paras": [
-       "Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok, seperti seorang suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura tersedak, lengkap dengan kaki menendang-nendang. Koko menelan bagiannya tanpa mengangkat mata dari gembok. “Cuci tangan,” tambahku. “Koko, gembok itu sudah diutak-atik dari subuh.”",
+       "Koko duduk di ujung meja, makan nasi dengan satu tangan sementara tangan satunya membolak-balik sebuah gembok rusak. Ia mengerutkan dahi ke arah gembok itu seolah-olah gembok itu baru bilang sesuatu yang kurang sopan."
+      ],
+      "bg": "breakfast"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Bun Bun memasang kacamata baca Papa di ujung hidungnya, mengangkat koran terbalik, dan berkata “Hm. Hm. Harga-harga,” dengan suara Papa yang paling berat. Bahkan Koko pun mendengus ke dalam nasinya."
+      ],
+      "bg": "breakfast"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok, seperti seorang suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura tersedak, lengkap dengan kaki menendang-nendang."
+      ],
+      "bg": "breakfast"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Koko menelan bagiannya tanpa mengangkat mata dari gembok. “Cuci tangan,” tambahku. “Koko, gembok itu sudah diutak-atik dari subuh.”",
        "Minyak ikan itu rasanya unik, dan sepertinya tidak semua anak di Bandung suka. Tapi aku suka memegang sendoknya dan menyuapi kakak-adikku. Menolong orang-orang untuk hidup sehat rasanya menenangkan, seperti sebuah panggilan hidup."
-      ]
+      ],
+      "bg": "breakfast"
      },
      {
       "kind": "text",
       "paras": [
-       "Lalu Cici berseru dari bawah tangga, “Ayo, semua. Telat,” dan semua serentak bergerak. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah tertanam sedari dulu.",
+       "Lalu Cici berseru dari bawah tangga, “Ayo, semua. Telat,” dan semua serentak bergerak. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah tertanam sedari dulu."
+      ],
+      "bg": "breakfast"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "Sebelum sarapan, Cici sudah naik ke atap atas toko untuk menyiram bunga-bunganya: ada melati, dua pohon mawar, sederet krisan di kaleng-kaleng biskuit bekas, dan sebatang anggrek pemberian Mama bertahun-tahun lalu. Mama sudah menanam bunga di belakang toko sejak sebelum kami lahir, dan Cici mewarisi bakat berkebunnya. Apa saja yang dia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin tangan dia. Diam-diam pula aku pikir, sepertinya tidak."
       ]
      }

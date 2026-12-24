@@ -1425,3 +1425,5 @@ Character references keep faces close, not identical, especially for teenagers a
 | Places | Reference images for each row of the Locations tables above |
 | Act 2 scenes | Scenes 6 to 12, the at-home branch and Storyline E: prompts drafted under Act 2 scenes, none generated yet |
 | Props | The pen on green velvet, the marbled sketchbook, Cici’s biscuit tin of postcards, the odd button, the chicken and cat piggy banks, the pale-blue airmail letter, the credit book |
+
+**Scene 1, breakfast.** **Done:** Arnold’s tall picture (24 December, `references/scene1-breakfast.jpg`) is in the game on the breakfast pages; it replaced his square one (`scene1-breakfast-square.jpg`).
