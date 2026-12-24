@@ -34,8 +34,12 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .liftC{transform:scale(1.2);transform-origin:70% 100%}@media(max-width:519px) and (min-aspect-ratio:1/2){.liftC{transform:none}}
 /* The breakfast picture: the faces sit halfway down, too wide apart to zoom, so it slides up under the card and its dark floor fades out. */
 .liftB{top:-67.5cqw;bottom:auto;height:250cqw;object-position:46% 0;-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent)}.phone:has(.liftB){background:#0d0805}
-.liftB~.cast{right:auto;left:8px;gap:3px}.liftB~.cast .fig{flex-direction:column;gap:0}
+:is(.liftB,.liftS)~.cast{right:auto;left:8px;gap:3px}:is(.liftB,.liftS)~.cast .fig{flex-direction:column;gap:0}
 .peek .liftB{top:0;height:100%;object-position:46% 50%;-webkit-mask-image:none;mask-image:none}
+/* Leaving the shop: the same slide, high enough for Bun Bun's face, low enough for the sign; higher on squat phones. */
+.liftS{top:-67.5cqw;bottom:auto;height:250cqw;object-position:60% 0;-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent)}.phone:has(.liftS){background:#17120d}
+@media(max-width:519px) and (min-aspect-ratio:1/2){.liftS{top:-80cqw}}
+.peek .liftS{top:0;height:100%;-webkit-mask-image:none;mask-image:none}
 #next{white-space:nowrap;padding-left:8px;padding-right:8px}
 .lift4R{transform:scale(1.15);transform-origin:100% 100%}
 .liftRR{transform:scale(1.2);transform-origin:100% 100%}
@@ -76,7 +80,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .card.up{bottom:auto;top:66px}.card.up .body{font-size:15px}.card.up h2{font-size:18px}
 .meta{display:flex;justify-content:space-between;gap:12px;font:600 12px Inter,sans-serif}
 .meta span:first-child{color:var(--green);letter-spacing:.06em;text-transform:uppercase}
-.meta span:last-child{color:var(--muted);white-space:nowrap}
+.meta span:last-child{color:var(--muted);white-space:nowrap}.row .meta span{white-space:normal}
 .body{overflow-y:auto;font-size:var(--fs);line-height:1.5}
 .body p{margin:0 0 10px}
 .body p:last-child{margin:0}
@@ -206,7 +210,7 @@ const ORDER=['alin','cici','hwa','koko','bun','mama','papa','imas','yenny','fran
 // People who appear in only one storyline join the notebook list once the reader has met them.
 const EXTRA=['ujang','lies','hendra','harun','wati'],PEOPLE_LIST=()=>ORDER.concat(EXTRA.filter(k=>S.seen.includes(k)));
 const who=k=>PEOPLE[k][S.lang];
-const BG={shop:['img/scene1.jpg','lift'],breakfast:['img/scene1-breakfast.jpg','liftB'],street:['img/street.jpg',''],hill:['img/scene3.jpg','lift'],dusk:['img/scene4.jpg','lift4'],night:['img/scene5.jpg','lift3'],roof:['img/roof.jpg','dusk'],bemo:['img/pick-bemo.jpg',''],becak:['img/pick-becak.jpg',''],walk:['img/pick-walk.jpg',''],court:['img/scene11-courtyard.jpg','liftY'],congrats:['img/pick-congrats.jpg',''],loud:['img/pick-loud.jpg',''],title:['img/title.jpg','lift2'],leiden:['img/leiden.jpg',''],braga:['img/scene6.jpg','lift'],store:['img/scene7.jpg','liftR'],pasar:['img/scene8.jpg',''],bike:['img/scene9.jpg',''],veranda:['img/scene10.jpg','liftR'],hall:['img/scene11.jpg',''],dinner:['img/scene11-dinner.jpg','lift2'],piggy:['img/scene12.jpg',''],b9:['img/b9-seni-abadi.jpg','lift'],b10:['img/b10-darkroom.jpg','lift'],b11:['img/b11-print.jpg',''],b12:['img/b12-kerb.jpg','liftRR'],c9:['img/c9-rasa.jpg','lift1'],c10:['img/c10-counter.jpg','lift1'],c11:['img/c11-four.jpg','lift1'],c12:['img/c12-bubos.jpg',''],d9:['img/d9-bamboo.jpg',''],d10:['img/d10-yard.jpg',''],d11:['img/d11-shelter.jpg','lift'],d12:['img/d12-parade.jpg','lift1'],e9:['img/e9-apotek.jpg','liftL'],e10:['img/e10-puyer.jpg','lift'],e11:['img/e11-four.jpg','liftR'],e11home:['img/e11-four-home.jpg','liftR'],e12:['img/e12-dokter.jpg','lift'],home:['img/pick-home.jpg',''],window:['img/scene13.jpg','lift3'],alun:['img/scene14.jpg','lift'],lamp:['img/scene15.jpg','lift1'],packets:['img/e15-packets.jpg','liftT'],suitcase:['img/scene15-night.jpg','liftC'],veranda15:['img/e15-veranda.jpg','liftT'],station:['img/scene16.jpg','lift'],lantern:['img/scene17.jpg','lift1'],dusk69:['img/scene17-dinner.jpg','lift4R'],night69:['img/scene17-night.jpg','liftL'],letter72:['img/epilogue.jpg','lift2']};
+const BG={shop:['img/scene1.jpg','lift'],breakfast:['img/scene1-breakfast.jpg','liftB'],shopfront:['img/scene2-shopfront.jpg','liftS'],street:['img/street.jpg',''],hill:['img/scene3.jpg','lift'],dusk:['img/scene4.jpg','lift4'],night:['img/scene5.jpg','lift3'],roof:['img/roof.jpg','dusk'],bemo:['img/pick-bemo.jpg',''],becak:['img/pick-becak.jpg',''],walk:['img/pick-walk.jpg',''],court:['img/scene11-courtyard.jpg','liftY'],congrats:['img/pick-congrats.jpg',''],loud:['img/pick-loud.jpg',''],title:['img/title.jpg','lift2'],leiden:['img/leiden.jpg',''],braga:['img/scene6.jpg','lift'],store:['img/scene7.jpg','liftR'],pasar:['img/scene8.jpg',''],bike:['img/scene9.jpg',''],veranda:['img/scene10.jpg','liftR'],hall:['img/scene11.jpg',''],dinner:['img/scene11-dinner.jpg','lift2'],piggy:['img/scene12.jpg',''],b9:['img/b9-seni-abadi.jpg','lift'],b10:['img/b10-darkroom.jpg','lift'],b11:['img/b11-print.jpg',''],b12:['img/b12-kerb.jpg','liftRR'],c9:['img/c9-rasa.jpg','lift1'],c10:['img/c10-counter.jpg','lift1'],c11:['img/c11-four.jpg','lift1'],c12:['img/c12-bubos.jpg',''],d9:['img/d9-bamboo.jpg',''],d10:['img/d10-yard.jpg',''],d11:['img/d11-shelter.jpg','lift'],d12:['img/d12-parade.jpg','lift1'],e9:['img/e9-apotek.jpg','liftL'],e10:['img/e10-puyer.jpg','lift'],e11:['img/e11-four.jpg','liftR'],e11home:['img/e11-four-home.jpg','liftR'],e12:['img/e12-dokter.jpg','lift'],home:['img/pick-home.jpg',''],window:['img/scene13.jpg','lift3'],alun:['img/scene14.jpg','lift'],lamp:['img/scene15.jpg','lift1'],packets:['img/e15-packets.jpg','liftT'],suitcase:['img/scene15-night.jpg','liftC'],veranda15:['img/e15-veranda.jpg','liftT'],station:['img/scene16.jpg','lift'],lantern:['img/scene17.jpg','lift1'],dusk69:['img/scene17-dinner.jpg','lift4R'],night69:['img/scene17-night.jpg','liftL'],letter72:['img/epilogue.jpg','lift2']};
 // Act One's choices each get their own picture once picked, which stays until the next scene.
 // PICK maps scene -> option -> picture; HAVE lists the pictures that exist so far (the rest keep the scene's own picture).
 const PICK={1:{bemo:'bemo',becak:'becak',walk:'walk'},3:{o0:'congrats',o1:'loud',o2:'roof'},10:{home:'home'}};
@@ -217,7 +221,7 @@ let fadeFrom=null;
 const PINS={bemo:[31,52,3.8,''],becak:[8,50,9.5,'l'],walk:[82,58,13,'r']};
 const KEY='lanterns-proto-v2';
 // Each scene opens on its picture alone; the pin question's narration gets its own page before the pins.
-for(const L in STORY)for(const sc of STORY[L].scenes){const i=sc.pages.findIndex(p=>p.kind==='pins');if(i>=0)sc.pages.splice(i,0,{kind:'text',paras:[sc.pages[i].text]});sc.pages.unshift({kind:'cover'});for(const k in sc.alt||{})sc.alt[k].unshift({kind:'cover'})}
+for(const L in STORY)for(const sc of STORY[L].scenes){const i=sc.pages.findIndex(p=>p.kind==='pins');if(i>=0)sc.pages.splice(i,0,{kind:'text',paras:[sc.pages[i].text]});sc.pages.unshift({kind:'cover',bg:i>=0?sc.pages[0].bg:undefined});for(const k in sc.alt||{})sc.alt[k].unshift({kind:'cover'})}
 // On the apotek path the reader folds a packet right after Pak Hendra has shown Alin how, before the sentence that says she can do it by Friday.
 for(const L in STORY){const a=STORY[L].scenes[9]&&STORY[L].scenes[9].alt,E=a&&a.E;if(!E)continue;const re=/(By Friday|Hari Jumat)/,i=E.findIndex(p=>p.paras&&p.paras.some(t=>re.test(t)));if(i<0)continue;
   const ps=E[i].paras,j=ps.findIndex(t=>re.test(t)),at=ps[j].search(re),pre=ps[j].slice(0,at).trim(),post=ps[j].slice(at);

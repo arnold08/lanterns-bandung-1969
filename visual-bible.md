@@ -1427,3 +1427,5 @@ Character references keep faces close, not identical, especially for teenagers a
 | Props | The pen on green velvet, the marbled sketchbook, Cici’s biscuit tin of postcards, the odd button, the chicken and cat piggy banks, the pale-blue airmail letter, the credit book |
 
 **Scene 1, breakfast.** **Done:** Arnold’s tall picture (24 December, `references/scene1-breakfast.jpg`) is in the game on the breakfast pages; it replaced his square one (`scene1-breakfast-square.jpg`).
+
+**Scene 2, leaving the shop.** **Done:** Arnold’s picture (24 December, `references/scene2-shopfront.jpg`) is in the game on the cover and the opening pages. The street picture stays from the transport choice on, because the pins sit on it.

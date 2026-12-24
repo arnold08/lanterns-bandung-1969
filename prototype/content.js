@@ -108,10 +108,23 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "At the corner near the house, Bun Bun was crouched by the gutter, where a column of ants had caught his eye. His school shorts were already dusty, and school hadn’t even started.",
-       "“Take your little brother to the end of the road, will you?” Mama called. “Then go.”",
+       "At the corner near the house, Bun Bun was crouched by the gutter, where a column of ants had caught his eye. His school shorts were already dusty, and school hadn’t even started."
+      ],
+      "bg": "shopfront"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Take your little brother to the end of the road, will you?” Mama called. “Then go.”"
+      ],
+      "bg": "shopfront"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip. There were three ways she could get to school, and only enough coins in her pocket for one."
-      ]
+      ],
+      "bg": "shopfront"
      },
      {
       "kind": "pins",
@@ -4287,10 +4300,23 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Di tikungan dekat rumah kita, Bun Bun sedang jongkok di pinggir selokan, ada barisan semut yang menarik perhatiannya. Celana seragamnya sudah berdebu, padahal sekolah belum mulai.",
-       "“Tolong antar dedemu sampai ujung jalan ya,” seru Mama dari pintu. “Baru kamu berangkat.”",
+       "Di tikungan dekat rumah kita, Bun Bun sedang jongkok di pinggir selokan, ada barisan semut yang menarik perhatiannya. Celana seragamnya sudah berdebu, padahal sekolah belum mulai."
+      ],
+      "bg": "shopfront"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Tolong antar dedemu sampai ujung jalan ya,” seru Mama dari pintu. “Baru kamu berangkat.”"
+      ],
+      "bg": "shopfront"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "Kuantar ia sampai gerbang sekolahnya, lalu bergegas kembali ke jalan besar, tas memukul-mukul pinggulku. Ada tiga cara aku bisa pergi ke sekolah, dan uang di sakuku hanya cukup untuk satu."
-      ]
+      ],
+      "bg": "shopfront"
      },
      {
       "kind": "pins",
