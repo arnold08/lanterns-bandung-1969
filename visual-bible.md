@@ -719,7 +719,7 @@ Gemini, no new Midjourney picture needed. Upload `references/scene12-piggy-bank-
 Edit the first image only. Remove every copper coin. In the place of the big pile of coins in front of the laughing girl, put a loose heap of small, worn Indonesian banknotes from 1968 like the notes in the other images, creased from being folded very small: mostly orange, blue, violet and brown, some flat, some still folded. Around the broken rooster piggy bank put a few tightly folded notes and three or four small, dull, silver-grey aluminium coins. No copper, gold or shiny coins anywhere, and no large or modern banknotes. Keep everything else exactly the same: the boy and the button on his palm, the laughing girl, their faces, the rooster, the tiled floor, the lamp light and the camera angle.
 ```
 
-**3. Scene 11, four o’clock at the apotek, for readers who stayed at home (storyline E).** The game shows the same four o’clock picture on both routes. In it Alin wears a white blouse that looks like her school uniform, which is wrong on the day she stayed home. Save as `references/e11-four-oclock-home.jpg`.
+**3. Scene 11, four o’clock at the apotek, for readers who stayed at home (storyline E).** **Done:** Arnold’s picture is in the game on the stay-at-home route only (24 December, `references/e11-four-home.jpg`). Before that: The game shows the same four o’clock picture on both routes. In it Alin wears a white blouse that looks like her school uniform, which is wrong on the day she stayed home. Save as `references/e11-four-oclock-home.jpg`.
 
 Gemini: upload `references/e11-four-oclock-gemini.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
 

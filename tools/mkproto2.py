@@ -42,6 +42,7 @@ CH={
 DONE={'braga','store','pasar','bike','veranda','hall','piggy'}
 ALTBG={9:'street',10:'title'}  # storylines B-E keep the old picture until theirs is made
 CODAPIC={'E':'e11','B':'b11','C':'c11','D':'d11'}  # scene 11 codas with their own picture
+CODAHOME={'E':'e11home'}  # and another one when Alin stayed at home (a cotton dress, not the school blouse)
 CODAFROM={'B':{'en':'At four o’clock she was in the darkroom','id':'Jam empat sore aku sudah di kamar gelap'}}  # picture starts at this page, not the coda's first
 OPEN12={'B':'b12','C':'c12','D':'d12','E':'e12'}
 WORK={'B':'Seni Abadi','C':'Rasa','E':'Sumber Waras'}  # where Alin goes at half past three on the stay-home branch
@@ -141,7 +142,7 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
     alts={S:homealt(S) for S in 'BCDE'}
     # a storyline's coda keeps its own picture on the stay-home branch too: [first coda page, picture]
     coda={S:rc(a[S+'11_coda']) for S in CODAPIC}
-    cbg={S:[len(hp)+next((j for j,pg in enumerate(coda[S]) if S not in CODAFROM or any(CODAFROM[S][L] in x for x in pg)),0),k] for S,k in CODAPIC.items()}
+    cbg={S:[len(hp)+next((j for j,pg in enumerate(coda[S]) if S not in CODAFROM or any(CODAFROM[S][L] in x for x in pg)),0),CODAHOME.get(S,k)] for S,k in CODAPIC.items()}
     for v in alts.values(): v+=dinner(a,True)
     BR[L]={'bp4':{'home':{'rejoin':'12','pages':home,'alt':alts,'bg':cbg}}}
 json.dump({'scenes':NEW,'branches':BR,'epilogue':runpy.run_path('epi.py')['EPILOGUE_REFLECTIONS']},open('act2proto.json','w'),ensure_ascii=False,indent=1)
