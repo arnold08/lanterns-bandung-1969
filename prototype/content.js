@@ -9034,7 +9034,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Sepanjang akhir Juli sampai Agustus, aku mengantar pesanan. Ke tukang jahit di Jalan Pasar Selatan, yang mulutnya selalu penuh jarum pentul tapi tetap bisa mengobrol. Ke rumah makan dekat Alun-alun, yang dapurnya berbau bawang goreng dari pagi sampai malam. Ke keluarga Sunda di tepi Sungai Cikapundung, yang membayar dengan uang receh terbungkus saputangan dan selalu menyelipkan sepotong ubi rebus ke tanganku sebelum aku pergi. Setiap tempat masuk ke buku sketsa: Masjid Agung di seberang alun-alun, etalase tukang jahit, sungai dengan ibu-ibu yang mencuci baju. Di bawah setiap gambar kutuliskan sebaris kalimat untuk Cici."
+       "Sepanjang akhir Juli sampai Agustus, aku mengantar pesanan. Ke tukang jahit di Jalan Pasar Selatan, yang mulutnya selalu penuh jarum pentul tapi tetap bisa mengobrol. Ke rumah makan dekat Alun-alun, yang dapurnya berbau bawang goreng dari pagi sampai malam. Ke keluarga Sunda di tepi Sungai Cikapundung, yang membayar dengan lembaran uang kecil yang terlipat dalam saputangan dan selalu menyelipkan sepotong ubi rebus ke tanganku sebelum aku pergi. Setiap tempat masuk ke buku sketsa: Masjid Agung di seberang alun-alun, etalase tukang jahit, sungai dengan ibu-ibu yang mencuci baju. Di bawah setiap gambar kutuliskan sebaris kalimat untuk Cici."
       ],
       "bg": "d12"
      },
@@ -9063,7 +9063,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutumpahkan uang receh di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
+       "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
       ],
       "bg": "d12"
      },
@@ -9168,7 +9168,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun.",
-        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutumpahkan uang receh di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
+        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
        ],
        "bg": "b12"
       },
@@ -9280,7 +9280,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun.",
-        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutumpahkan uang receh di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
+        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
        ],
        "bg": "c12"
       },
@@ -9398,7 +9398,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun.",
-        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutumpahkan uang receh di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
+        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
        ],
        "bg": "d12"
       },
@@ -9531,7 +9531,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun.",
-        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutumpahkan uang receh di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
+        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
        ],
        "bg": "e12"
       },
@@ -14806,7 +14806,7 @@ window.BRANCHES = {
       "Alin wondered who had lived there before. Rich people, surely: Dutch officials and plantation men, families with a cook and a gardener and a driver of their own. Which children had played in those gardens? Did they ever think about Bandung now, wherever they had gone? Engkong had bought the shop’s scale from someone like that."
      ],
      [
-      "She sat up high on the cushioned seat with the city sliding past, and one coin’s worth of comfort felt like a small kind of freedom. People who lived in houses like those never had to count their coins, she thought. One day, when I’m successful, I’ll ride a becak anywhere I like and never count them either. Maybe I’ll even live behind one of those verandas.",
+      "She sat up high on the cushioned seat with the city sliding past, and a few rupiah’s worth of comfort felt like a small kind of freedom. People who lived in houses like those never had to count their rupiah, she thought. One day, when I’m successful, I’ll ride a becak anywhere I like and never count them either. Maybe I’ll even live behind one of those verandas.",
       "The driver rang his bell at the gate of Santa Angela just as the first school bell sounded inside. Alin ran."
      ]
     ]
@@ -15535,7 +15535,7 @@ window.BRANCHES = {
       "Aku bertanya-tanya siapa yang dulu tinggal di sana. Pasti orang-orang kaya: pejabat Belanda, tuan-tuan kebun, keluarga yang punya koki, tukang kebun, dan sopir sendiri. Anak-anak siapa yang dulu bermain di halaman itu? Apakah mereka masih teringat Bandung, di mana pun mereka sekarang? Engkong membeli timbangan toko kami dari orang seperti itu."
      ],
      [
-      "Aku duduk tinggi di jok yang empuk, kota bergeser pelan di kiri-kananku, dan kenyamanan seharga sekeping uang itu terasa seperti kebebasan kecil. Orang yang tinggal di rumah seperti itu tidak pernah perlu menghitung uang receh, pikirku. Suatu hari nanti, kalau aku sudah berhasil, aku akan naik becak ke mana saja aku suka, tanpa menghitung uang receh juga. Siapa tahu aku malah tinggal di balik salah satu beranda itu.",
+      "Aku duduk tinggi di jok yang empuk, kota bergeser pelan di kiri-kananku, dan kenyamanan seharga beberapa rupiah itu terasa seperti kebebasan kecil. Orang yang tinggal di rumah seperti itu tidak pernah perlu menghitung uang receh, pikirku. Suatu hari nanti, kalau aku sudah berhasil, aku akan naik becak ke mana saja aku suka, tanpa menghitung uang receh juga. Siapa tahu aku malah tinggal di balik salah satu beranda itu.",
       "Bapak itu membunyikan belnya di depan gerbang Santa Angela tepat ketika lonceng sekolah pertama berbunyi. Aku berlari masuk."
      ]
     ]

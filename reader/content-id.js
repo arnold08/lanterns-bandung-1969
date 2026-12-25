@@ -164,7 +164,7 @@ window.LANTERNS = {
          "Aku bertanya-tanya siapa yang dulu tinggal di sana. Pasti orang-orang kaya: pejabat Belanda, tuan-tuan kebun, keluarga yang punya koki, tukang kebun, dan sopir sendiri. Anak-anak siapa yang dulu bermain di halaman itu? Apakah mereka masih teringat Bandung, di mana pun mereka sekarang? Engkong membeli timbangan toko kami dari orang seperti itu."
         ],
         [
-         "Aku duduk tinggi di jok yang empuk, kota bergeser pelan di kiri-kananku, dan kenyamanan seharga sekeping uang itu terasa seperti kebebasan kecil. Orang yang tinggal di rumah seperti itu tidak pernah perlu menghitung uang receh, pikirku. Suatu hari nanti, kalau aku sudah berhasil, aku akan naik becak ke mana saja aku suka, tanpa menghitung uang receh juga. Siapa tahu aku malah tinggal di balik salah satu beranda itu.",
+         "Aku duduk tinggi di jok yang empuk, kota bergeser pelan di kiri-kananku, dan kenyamanan seharga beberapa rupiah itu terasa seperti kebebasan kecil. Orang yang tinggal di rumah seperti itu tidak pernah perlu menghitung uang receh, pikirku. Suatu hari nanti, kalau aku sudah berhasil, aku akan naik becak ke mana saja aku suka, tanpa menghitung uang receh juga. Siapa tahu aku malah tinggal di balik salah satu beranda itu.",
          "Bapak itu membunyikan belnya di depan gerbang Santa Angela tepat ketika lonceng sekolah pertama berbunyi. Aku berlari masuk."
         ]
        ]

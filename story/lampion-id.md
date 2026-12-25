@@ -168,7 +168,7 @@ Aku bertanya-tanya siapa yang dulu tinggal di sana. Pasti orang-orang kaya: peja
 
 * * *
 
-Aku duduk tinggi di jok yang empuk, kota bergeser pelan di kiri-kananku, dan kenyamanan seharga sekeping uang itu terasa seperti kebebasan kecil. Orang yang tinggal di rumah seperti itu tidak pernah perlu menghitung uang receh, pikirku. Suatu hari nanti, kalau aku sudah berhasil, aku akan naik becak ke mana saja aku suka, tanpa menghitung uang receh juga. Siapa tahu aku malah tinggal di balik salah satu beranda itu.
+Aku duduk tinggi di jok yang empuk, kota bergeser pelan di kiri-kananku, dan kenyamanan seharga beberapa rupiah itu terasa seperti kebebasan kecil. Orang yang tinggal di rumah seperti itu tidak pernah perlu menghitung uang receh, pikirku. Suatu hari nanti, kalau aku sudah berhasil, aku akan naik becak ke mana saja aku suka, tanpa menghitung uang receh juga. Siapa tahu aku malah tinggal di balik salah satu beranda itu.
 
 Bapak itu membunyikan belnya di depan gerbang Santa Angela tepat ketika lonceng sekolah pertama berbunyi. Aku berlari masuk.
 
@@ -407,7 +407,7 @@ Gambar aula itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu. H
 
 ### 12. Celengan Bun Bun
 
-Sepanjang akhir Juli sampai Agustus, aku mengantar pesanan. Ke tukang jahit di Jalan Pasar Selatan, yang mulutnya selalu penuh jarum pentul tapi tetap bisa mengobrol. Ke rumah makan dekat Alun-alun, yang dapurnya berbau bawang goreng dari pagi sampai malam. Ke keluarga Sunda di tepi Sungai Cikapundung, yang membayar dengan uang receh terbungkus saputangan dan selalu menyelipkan sepotong ubi rebus ke tanganku sebelum aku pergi. Setiap tempat masuk ke buku sketsa: Masjid Agung di seberang alun-alun, etalase tukang jahit, sungai dengan ibu-ibu yang mencuci baju. Di bawah setiap gambar kutuliskan sebaris kalimat untuk Cici.
+Sepanjang akhir Juli sampai Agustus, aku mengantar pesanan. Ke tukang jahit di Jalan Pasar Selatan, yang mulutnya selalu penuh jarum pentul tapi tetap bisa mengobrol. Ke rumah makan dekat Alun-alun, yang dapurnya berbau bawang goreng dari pagi sampai malam. Ke keluarga Sunda di tepi Sungai Cikapundung, yang membayar dengan lembaran uang kecil yang terlipat dalam saputangan dan selalu menyelipkan sepotong ubi rebus ke tanganku sebelum aku pergi. Setiap tempat masuk ke buku sketsa: Masjid Agung di seberang alun-alun, etalase tukang jahit, sungai dengan ibu-ibu yang mencuci baju. Di bawah setiap gambar kutuliskan sebaris kalimat untuk Cici.
 
 Pertengahan Agustus, seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintang di atas jalan, dan pada tanggal tujuh belas barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus mereka yang paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Aku mendongak ke atap bertingkatnya dan teringat waktu melewatinya di boncengan sepeda Koko, memangku keranjang daun pandan. Ujungnya masih saja mirip tusuk sate. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: *Tujuh belasan tahun depan, Cici di mana?*
 
@@ -417,7 +417,7 @@ Aku tidak tahu jawabannya. Aku hanya tahu, bukan di sini.
 
 Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun.
 
-Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutumpahkan uang receh di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali.
+Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali.
 
 “Engkong-mu dulu punya cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”
 

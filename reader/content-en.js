@@ -138,7 +138,7 @@ window.LANTERNS = {
          "Alin wondered who had lived there before. Rich people, surely: Dutch officials and plantation men, families with a cook and a gardener and a driver of their own. Which children had played in those gardens? Did they ever think about Bandung now, wherever they had gone? Engkong had bought the shop’s scale from someone like that."
         ],
         [
-         "She sat up high on the cushioned seat with the city sliding past, and one coin’s worth of comfort felt like a small kind of freedom. People who lived in houses like those never had to count their coins, she thought. One day, when I’m successful, I’ll ride a becak anywhere I like and never count them either. Maybe I’ll even live behind one of those verandas.",
+         "She sat up high on the cushioned seat with the city sliding past, and a few rupiah’s worth of comfort felt like a small kind of freedom. People who lived in houses like those never had to count their rupiah, she thought. One day, when I’m successful, I’ll ride a becak anywhere I like and never count them either. Maybe I’ll even live behind one of those verandas.",
          "The driver rang his bell at the gate of Santa Angela just as the first school bell sounded inside. Alin ran."
         ]
        ]
