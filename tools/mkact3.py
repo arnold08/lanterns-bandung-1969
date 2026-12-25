@@ -28,7 +28,10 @@ def turns(paras):
             parts[-1].append(piece.strip())
     return parts
 def quote(p): return re.sub('[“”]','',' '.join(strip(p).split()[:6])).rstrip(',.;:')
-SCN={}
+# Koko goes to Ci Maggie's campus, not to ITB, if Alin told him to help build the country (the dinner in scene 11). The epilogue follows with a "swap".
+KOKO={'en':(r'Koko was (?:already there|already at ITB|at ITB), in his second year of engineering\.','Koko was at Parahyangan, Cici’s old campus, in his second year of civil engineering.'),
+      'id':(r'Koko sudah kuliah di (?:sana|ITB), tahun kedua di jurusan teknik\.','Koko kuliah di Parahyangan, kampus Cici dulu, tahun kedua di jurusan teknik sipil.')}
+SCN={'swaps':{}}
 for L,c in CFG.items():
     s=open(c['f'],encoding='utf-8').read()
     i=s.index(c['start']); own=s.find('\n'+c['head']+'\n'); j=min(x for x in (own,s.find('\n'+c['end']) if c['end'] else -1,len(s)) if x>0)
@@ -68,11 +71,14 @@ for L,c in CFG.items():
                     md+=[] if p['md'] is None else [p['md'],'']+['- '+l for _,l,_ in p['opts']]+['']
                 elif k=='game': o['pages'].append({'kind':p['kind'],'bg':p['bg']})  # a small game; not in the story files
                 elif k=='letter':
-                    o['pages'].append({'kind':'letter','bg':'night'}); md+=[p['md'].format(**E[L]['choices']['bp5']),'']
+                    o['pages'].append({'kind':'letter','bg':'letter72'}); md+=[p['md'].format(**E[L]['choices']['bp5']),'']
             md=full
             # A's scenes are the scene itself; the other storylines hang on them as "alt", with their own name and picture ("altInfo")
             if ST=='A': out.append(dict(o,only=['A'],alt={},altInfo={}))
             else: out[i]['only'].append(ST); out[i]['alt'][ST]=o.pop('pages'); out[i]['altInfo'][ST]=o
+    fam=dict.fromkeys(x for v in [out[-1]['pages'],*out[-1]['alt'].values()] for pg in v for x in pg.get('paras',[]) if re.search(KOKO[L][0],x))
+    assert len(fam)==5,(L,len(fam))
+    SCN['swaps'][L]={'koko':{'country':{'swap':[[x,re.sub(KOKO[L][0],KOKO[L][1],x)] for x in fam]}}}
     SCN[L]=out
     if '--story' in sys.argv:
         text=re.sub(r'\n{3,}','\n\n','\n'.join(md)).strip()+'\n'
@@ -81,5 +87,5 @@ for L,c in CFG.items():
         s=s[:own].rstrip('\n')+'\n\n'+text+('\n'+s[e:].lstrip('\n') if c['end'] else '')
         open(c['f'],'w',encoding='utf-8').write(s)
 json.dump(SCN,open('act3proto.json','w'),ensure_ascii=False,indent=1)
-for L in SCN:
+for L in CFG:
     for o in SCN[L]: print(L,o['title'],len(o['pages']),{k:len(v) for k,v in o['alt'].items()})

@@ -37,7 +37,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat white letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door.",
+      "Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door.",
       "Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said."
      ]
     },
@@ -157,6 +157,7 @@ window.LANTERNS = {
         4,
         false
        ],
+       "swap": ["Yenny sat at the next desk, and Alin was sure she already knew: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree and be a prosecutor or an advocate, or maybe a notary. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin.", "Yenny sat at the next desk, already writing. Alin knew what it said, because she had heard it that morning: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree and be a prosecutor or an advocate, or maybe a notary. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin."],
        "branch": [
         [
          "“Walk with me,” Yenny said. “Better than being squashed together in a bemo.”",
@@ -365,7 +366,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Under Cici’s bed was a biscuit tin that seemed to have been there since before Alin was born. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London double-decker, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Now one of those pictures was going to be real."
+      "Beside Cici’s mattress was a biscuit tin that seemed to have been there since before Alin was born. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London double-decker, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Now one of those pictures was going to be real."
      ]
     },
     {

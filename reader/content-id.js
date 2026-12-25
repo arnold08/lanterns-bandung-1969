@@ -183,6 +183,7 @@ window.LANTERNS = {
         4,
         false
        ],
+       "swap": ["Yenny duduk di bangku sebelah, aku yakin dia sudah tahu jawabannya: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Sementara aku menatap kertas kosong. Cici akan menjadi sarjana hukum, mungkin jaksa atau pengacara, atau mungkin notaris. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi… Alin.", "Yenny duduk di bangku sebelah, sudah mulai menulis. Aku tahu isinya, karena tadi pagi dia sudah bilang: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Sementara aku menatap kertas kosong. Cici akan menjadi sarjana hukum, mungkin jaksa atau pengacara, atau mungkin notaris. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi… Alin."],
        "branch": [
         [
          "“Jalan sama aku, yuk,” kata Yenny. “Daripada dempet-dempetan di bemo.”",
@@ -409,7 +410,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Di bawah ranjang Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus double decker di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang, salah satu gambar di dalam kaleng itu akan menjadi nyata."
+      "Di samping kasur Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus double decker di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang, salah satu gambar di dalam kaleng itu akan menjadi nyata."
      ]
     },
     {

@@ -7,8 +7,8 @@ ACT3C = {}
 ACT3C['en'] = [
  scene13('en'),
  dict(n=14, t="The Alun-alun at night", bg='alun', parts=[
-  M("Koko found her", "She told him everything"),
-  T(["Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her little sales book stuck out of it.",
+  M("Koko found her", "She told him about the pen"),
+  T(["Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her little sales book stuck out of it.",
      "He pulled it out and turned the pages under the lamp: what sold and what didn’t, on which days, and when it rained. “You write everything down so that nobody forgets it,” he said. Then he stopped. “Can Ci Maggie cook?”",
      "They looked at each other.",
      "“She burned an egg once,” said Alin. “She was boiling it.”"]),
@@ -117,7 +117,7 @@ ACT3C['en'] = [
      "They shared the first one, slowly, all the way down to the bottom of the glass. The second one melted, and nobody minded.",
      "In her little book Alin wrote: *2 tutti frutti. Eaten: 1.*"], bg='c9'),
   M("At the end of the month", "They stayed up there", 'lantern'),
-  M("Later that night, in the bedroom", bg='night69'),
+  *first_word("en"), M("Later that night, in the bedroom", bg='night69'),
   first_letter('en', "Have you lit the stove yet? Mama says you mustn’t be afraid of it.", "on this path"),
   M("At the bottom of the page", bg='night69'),
  ]),
@@ -138,8 +138,8 @@ ACT3C['en'] = [
 ACT3C['id'] = [
  scene13('id'),
  dict(n=14, t="Alun-alun di Malam Hari", bg='alun', parts=[
-  M("Selesai makan malam", "Kuceritakan semuanya"),
-  T(["Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku penjualanku menyembul dari dalamnya.",
+  M("Selesai makan malam", "Kuceritakan soal pena itu"),
+  T(["Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku penjualanku menyembul dari dalamnya.",
      "Ditariknya buku itu, lalu dibukanya halaman demi halaman di bawah lampu: apa yang laku dan apa yang tidak, pada hari apa, dan kapan hujan. “Kamu mencatat semuanya supaya tidak ada yang lupa,” katanya. Lalu ia berhenti. “Ci Maggie bisa masak?”",
      "Kami berpandangan.",
      "“Pernah masak telur, gosong,” kataku. “Padahal telur rebus.”"]),
@@ -249,7 +249,7 @@ ACT3C['id'] = [
      "Mereka makan yang pertama berdua, pelan-pelan, sampai ke dasar gelas. Yang kedua mencair, dan tidak ada yang keberatan.",
      "Di buku kecilku kutulis: *Tutti frutti 2. Dimakan: 1.*"], bg='c9'),
   M("Akhir bulan itu tiba malam", "Kami tinggal di atas sana", 'lantern'),
-  M("Malamnya, di kamar", bg='night69'),
+  *first_word("id"), M("Malamnya, di kamar", bg='night69'),
   first_letter('id', "Kompornya sudah pernah Cici nyalakan? Kata Mama, jangan takut sama kompor.", "di alur ini"),
   M("Di bagian bawah kertas", bg='night69'),
  ]),

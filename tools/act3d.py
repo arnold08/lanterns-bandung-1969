@@ -8,8 +8,8 @@ ACT3D = {}
 ACT3D['en'] = [
  scene13('en'),
  dict(n=14, t="The Alun-alun at night", bg='alun', parts=[
-  M("Koko found her", "She told him everything"),
-  T(["Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The bamboo card was sticking out of it.",
+  M("Koko found her", "She told him about the pen"),
+  T(["Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The bamboo card was sticking out of it.",
      "“Bun Bun says you’re all going to play for her at the station,” said Koko. “He’s told me four times. Three times as Cepot. Is it true?”",
      "“Maybe,” said Alin. “I wanted to give her something, too. Something she could hold.”",
      "Koko finished his *bandrek*. “A whole song,” he said. “Nobody else in the world can give her *that*.”"]),
@@ -111,7 +111,7 @@ ACT3D['en'] = [
   T(["There it was: three short rows of numbers. It looked like a sum. Alin blew on the ink until it was dry.",
      "Then she hummed it from the page, to see if it was true. The girl with *fa* joined in, and then the boy with the ants, and then all of them."], bg='d11'),
   M("At the end of the month", "They stayed up there", 'lantern'),
-  M("Later that night, in the bedroom", bg='night69'),
+  *first_word("en"), M("Later that night, in the bedroom", bg='night69'),
   first_letter('en', "On the other sheet is the song for the moon. It looks like a sum, but you can sing it.", "on this path"),
   M("At the bottom of the page", bg='night69'),
  ]),
@@ -132,8 +132,8 @@ ACT3D['en'] = [
 ACT3D['id'] = [
  scene13('id'),
  dict(n=14, t="Alun-alun di Malam Hari", bg='alun', parts=[
-  M("Selesai makan malam", "Kuceritakan semuanya"),
-  T(["Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Kartu bambu itu menyembul dari dalamnya.",
+  M("Selesai makan malam", "Kuceritakan soal pena itu"),
+  T(["Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Kartu bambu itu menyembul dari dalamnya.",
      "“Kata Bun Bun, kalian mau main buat Ci Maggie di stasiun,” kata Koko. “Sudah empat kali dia bilang. Yang tiga kali pakai suara Cepot. Betul?”",
      "“Mungkin,” kataku. “Tapi aku juga mau kasih sesuatu. Yang bisa dipegang.”",
      "Koko menghabiskan bandreknya. “Satu lagu utuh,” katanya. “Kalau yang *itu*, tidak ada orang lain di dunia yang bisa kasih.”"]),
@@ -236,7 +236,7 @@ ACT3D['id'] = [
   T(["Jadilah tiga baris angka pendek. Kelihatannya seperti soal berhitung. Kutiup tintanya sampai kering.",
      "Lalu kusenandungkan dari kertas itu, untuk memastikan sudah benar. Anak yang memegang *fa* ikut, lalu anak yang angklungnya bersemut, lalu semuanya."], bg='d11'),
   M("Akhir bulan itu tiba malam", "Kami tinggal di atas sana", 'lantern'),
-  M("Malamnya, di kamar", bg='night69'),
+  *first_word("id"), M("Malamnya, di kamar", bg='night69'),
   first_letter('id', "Di lembar satunya ada lagu untuk bulan. Kelihatannya seperti soal berhitung, tapi bisa dinyanyikan.", "di alur ini"),
   M("Di bagian bawah kertas", bg='night69'),
  ]),

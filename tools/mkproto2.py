@@ -58,9 +58,9 @@ def dinner(a,alt=False):  # the moon-night dinner in every version of scene 11: 
 STAR={'en':'At dinner that night, Bun Bun','id':'Waktu makan malam, Bun Bun'}  # the main dinner opens here
 def withdinner(paras,L,a):  # pages from the dinner on; the paragraphs after the talk go back to the scene's own picture
     k=[i for i,x in enumerate(paras) if x.startswith(STAR[L])][0]; end=[i for i,x in enumerate(paras) if x==a['dinner']['open']]
-    m=end[0] if end else k+1; rest=[x for x in paras[m:] if not end]
+    m=end[0] if end else k+3; rest=[x for x in paras[m:] if not end]
     if end: n=[i for i,x in enumerate(paras) if x.startswith('- ')][-1]; rest=paras[n+1:]
-    return k,[dict(p,bg='dusk') for p in tp(chunk(paras[k:m]))]+dinner(a)+tp(chunk(rest))
+    return k,[dict(p,bg='dinner') for p in tp(chunk(paras[k:m]))]+dinner(a)+tp(chunk(rest))
 GATE='court'  # Yenny in the school courtyard (scene 11, school option)
 def gate(a,S):  # three short pages, split before Yenny speaks, so the text fits a short window without scrolling
     g=a['gate']; k=g['open'].index(' “'); return [{"kind":"text","paras":[strip(x) for x in ps],"bg":GATE} for ps in ([g['open'][:k]],[g['open'][k:],g['ask']],[g['jobs'][S],g['end']])]
@@ -125,9 +125,9 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
                 for S in 'BCDE': sc['altInfo'][S]['slot']=None  # every storyline reaches the piggy bank
             # a storyline's own scene 12 picture, until Bun Bun comes in with the piggy bank
             # (its title page shows it too)
-            for S,k in OPEN12.items():
-                sc['altInfo'][S]['bg']=k; cur=k
-                for pgo in sc['alt'][S]:
+            for S,k in dict(OPEN12,A='d12').items():  # the drawing path borrows the parade from D
+                (sc if S=='A' else sc['altInfo'][S])['bg']=k; cur=k
+                for pgo in (pages if S=='A' else sc['alt'][S]):
                     if any(PIGGY[L] in x for x in pgo.get('paras',[])): cur=BGS[n]
                     pgo['bg']=cur
         out.append(sc)

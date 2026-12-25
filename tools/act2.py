@@ -190,8 +190,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                 ['She meant to walk straight past. Instead she stopped at the window. It was full of photographs: brides stiff in white lace, soldiers in caps, babies propped up on cushions, old '
                  'couples sitting so still they looked carved. And one family, a mother, a father and five children, all squeezed onto one bench, all trying not to laugh at something outside the '
                  'frame. The smallest boy had lost the battle. He was laughing so hard his eyes had disappeared.',
-                 'Alin looked at them for a long time. Cici would take her suitcase and her books and her winter coat to Leiden. But nobody had thought about how she would take the rest of them. The '
-                 'fountain pen could stay in its window.'],
+                 'Alin looked at them for a long time. Cici would take her suitcase and her books and her winter coat to Leiden. But nobody had thought about how she would take the rest of them. A '
+                 'fountain pen wouldn’t help with that.'],
                 ['Inside, it smelled of vinegar and dust. An old man in a grey shirt, his sleeves rolled up, came out from behind a curtain drying his hands. When she asked how much a family '
                  'portrait cost, he told her, and then laughed, not unkindly, at her face.',
                  '“Seven people?” said Pak Harun. “And you have how much?” She told him. He laughed again. Then he looked at her more carefully: her school blouse, her parcel, the way she was still '
@@ -500,7 +500,7 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                  'bantal, pasangan tua yang duduk begitu diam sampai kelihatan seperti ukiran. Dan satu keluarga, ibu, ayah, dan lima anak, berdesakan di satu bangku, semuanya menahan tawa karena '
                  'sesuatu di luar bingkai. Anak yang paling kecil sudah kalah. Ia tertawa begitu keras sampai matanya hilang.',
                  'Lama aku memandangi mereka. Cici akan membawa kopernya, buku-bukunya, dan mantel musim dinginnya ke Leiden. Tapi belum ada yang memikirkan bagaimana Cici akan membawa kami semua. '
-                 'Pena itu boleh tetap di etalasenya.'],
+                 'Sebatang pena tidak bisa membantu soal itu.'],
                 ['Di dalam, baunya seperti cuka dan debu. Seorang bapak tua berkemeja abu-abu dengan lengan tergulung keluar dari balik tirai sambil mengeringkan tangannya. Waktu aku bertanya berapa '
                  'harga potret keluarga, ia menyebutkannya, lalu tertawa melihat wajahku, tapi tidak dengan jahat.',
                  '“Tujuh orang?” kata Pak Harun. “Dan uangmu berapa?” Kusebutkan. Ia tertawa lagi. Lalu ia memandangku lebih teliti: blus sekolahku, bungkusanku, dan caraku yang tetap bertahan '

@@ -10,11 +10,11 @@ for(const L of ['en','id']){const sc=w.STORY[L].scenes;
  w.BRANCHES[L].bp4=N.branches[L].bp4;}
 w.EPILOGUE=N.epilogue;
 // Act Three's scenes carry "only" (all five storylines now), with the versions of B to E as "alt", and follow scene 12.
-if(fs.existsSync('act3proto.json')){const T3=JSON.parse(fs.readFileSync('act3proto.json','utf8'));for(const L of ['en','id'])w.STORY[L].scenes=w.STORY[L].scenes.slice(0,12).concat(T3[L])}
+if(fs.existsSync('act3proto.json')){const T3=JSON.parse(fs.readFileSync('act3proto.json','utf8'));for(const L of ['en','id'])w.STORY[L].scenes=w.STORY[L].scenes.slice(0,12).concat(T3[L]);for(const L in T3.swaps)Object.assign(w.BRANCHES[L],T3.swaps[L])}
 let out=src.slice(0,src.indexOf('window.STORY'));
 out=out.replace('(B, D and E are written so far)','(all five are written)');
 const body=src.slice(src.indexOf('window.STORY'));
 // rebuild each window.X in original order
 const names=[...body.matchAll(/^window\.(\w+) = /gm)].map(m=>m[1]);
-out+=names.map(n=>(n==='BRANCHES'?'// Off-path picks: pages that replace the rest of their scene, and a line they change later ("swap"). A branch\'s "alt" is its version for a storyline.\n':'')+`window.${n} = ${JSON.stringify(w[n],null,1)};`).join('\n')+'\n';
+out+=names.map(n=>(n==='BRANCHES'?'// Off-path picks: pages that replace the rest of their scene, and lines they change later ("swap": pairs of old and new paragraph). A branch\'s "alt" is its version for a storyline.\n':'')+`window.${n} = ${JSON.stringify(w[n],null,1)};`).join('\n')+'\n';
 fs.writeFileSync(f,out);console.log(names);

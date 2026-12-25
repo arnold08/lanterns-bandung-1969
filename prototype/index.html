@@ -330,13 +330,13 @@ function splitPara(t){const cuts=[];const re=/[.!?…][”’"')]*\s+(?=[“"‘
   out.push(t.slice(from).trim());return out}
 // A page can be limited to an earlier choice ("when"), such as the station with the tin, the diary or the hug.
 const _when=new Map();
-function PW(s){const base=P0(s),pid=S.pid||{};if(!base.some(p=>p.when))return base;const key=S.lang+'|'+s+'|'+JSON.stringify(pid);let r=_when.get(key);if(!r){r=base.filter(p=>!p.when||Object.keys(p.when).every(k=>pid[k]===p.when[k]));_when.set(key,r)}return r}
+function PW(s){const base=P0(s),pid=S.pid||{};if(!base.some(p=>p.when))return base;const key=S.lang+'|'+s+'|'+JSON.stringify(pid);let r=_when.get(key);if(!r){r=base.filter(p=>!p.when||Object.keys(p.when).every(k=>[].concat(p.when[k]).includes(pid[k])));_when.set(key,r)}return r}
 // Scenes with "only" belong to some storylines; in Act Three every storyline has its own version of each. They come after the shared ones.
 const LAST=()=>{const st=(S.pid||{}).bp3,sc=D().scenes;let i=sc.length-1;while(sc[i].only&&!sc[i].only.includes(st))i--;return i};
-function P(s){const base=PW(s),key=S.lang+'|'+s+'|'+JSON.stringify(S.pid||{});const hit=_split.get(key);if(hit&&hit.base===base)return hit.pages;const pages=base.flatMap(splitPage);_split.set(key,{base,pages});return pages}
+function P(s){const base=PW(s),key=S.lang+'|'+s+'|'+JSON.stringify(S.pid||{});const hit=_split.get(key);if(hit&&hit.base===base)return hit.pages;const pages=base.map(p=>p.paras?Object.assign({},p,{paras:p.paras.map(swap)}):p).flatMap(splitPage);_split.set(key,{base,pages});return pages}
 function P0(s){const sc=D().scenes[s],st=(S.pid||{}).bp3,base=(sc.alt&&sc.alt[st])||sc.pages,bp=BP[s],id=bp&&(S.pid||{})[bp],B=bp&&BRANCHES[S.lang][bp],br=id&&B&&B[id];if(!br)return base;const c=base.findIndex(p=>p.opts);return base.slice(0,c+1).concat(((br.alt&&br.alt[st])||br.pages).map((paras,i)=>{if(!Array.isArray(paras))return Object.assign({br:id},paras);const b=br.bg&&br.bg[st];return Object.assign({kind:'text',paras,br:id},b&&i>=b[0]?{bg:b[1]}:{})}))}
-// A branch can change one line later on, such as Cici's first whisper in scene 5.
-function swap(t){const B=BRANCHES[S.lang];for(const bp in B){const b=B[bp][(S.pid||{})[bp]];if(b&&b.swap&&b.swap[0]===t)return b.swap[1]}return t}
+// An earlier choice can change paragraphs later on, such as Cici's first whisper in scene 5 or Koko's campus in the epilogue. "swap" is one pair [old, new] or a list of pairs.
+function swap(t){const B=BRANCHES[S.lang];for(const bp in B){const b=B[bp][(S.pid||{})[bp]],sw=b&&b.swap;if(sw)for(const [a,z] of Array.isArray(sw[0])?sw:[sw])if(a===t)return z}return t}
 
 // Alin's school essay on lined paper, in Indonesian in both languages (the English card translates it). Suster Fransiska's red ink appears on the second page.
 // "read" is meant to be read; "rest" is the write-up going on, faded and blurred.
@@ -387,8 +387,8 @@ function draw(){
   }else if(pg.kind==='cover'){
     h+=top()+`<section class="card"><div class="meta"><span>${esc(sc.eyebrow)}</span></div><h1 style="font-size:30px;margin:0">${esc(sc.title.replace(/^[^:]+:\s*/,''))}</h1>${nav(D().ui.next,canBack)}</section>`;
   }else if(pg.kind==='text'){
-    const txt=pg.paras.map(swap).join(' ');
-    h+=top()+(pg.essay?essaySheet(pg.essay):cast(txt))+`<section class="card${pg.one?' one':''}">${meta(sc)}<div class="body">${pg.paras.map(p=>`<p>${marked(swap(p))}</p>`).join('')}</div>${nav(nextLabel,canBack)}</section>`;
+    const txt=pg.paras.join(' ');
+    h+=top()+(pg.essay?essaySheet(pg.essay):cast(txt))+`<section class="card${pg.one?' one':''}">${meta(sc)}<div class="body">${pg.paras.map(p=>`<p>${marked(p)}</p>`).join('')}</div>${nav(nextLabel,canBack)}</section>`;
   }else if(pg.kind==='letter'){
     h+=top()+`<section class="card">${meta(sc)}<div class="body" id="reply">${letter(true)}</div>${nav(nextLabel,canBack)}</section>`;
   }else if(pg.kind==='pins'){
@@ -628,7 +628,7 @@ function renderTitle(){
 // Older Alin's reply letter, built from the choices the player made.
 function pickIds(){const r=Object.assign({},S.pid||{});for(const s in BP)if(!r[BP[s]]&&S.picks['s'+s]){const pg=D().scenes[s].pages.find(p=>p.opts);const o=pg&&pg.opts.find(o=>S.picks['s'+s].startsWith(o.label));if(o)r[BP[s]]=o.id}return r}
 function letter(page){const E=EPILOGUE[S.lang],u=U(),ids=pickIds(),keys=Object.keys(E.choices),made=keys.filter(k=>ids[k]&&E.choices[k][ids[k]]),left=keys.length-made.length;
-  return `${page?'':`<div class="sub" style="margin-top:0">${esc(u.epi)}</div>`}<p class="echo" style="margin:8px 0 10px;font-size:15px">${esc(E.intro)}</p><div class="letter"><p>${esc(E.open)}</p>${made.map(k=>`<p>${esc(E.choices[k][ids[k]+'_'+ids.bp3]||E.choices[k][ids[k]])}</p>`).join('')}${left?`<p class="later">${esc(u.later(left))}</p>`:''}<p class="sign">${esc(E.close)}</p></div>`}
+  return `${page?'':`<div class="sub" style="margin-top:0">${esc(u.epi)}</div>`}<p class="echo" style="margin:8px 0 10px;font-size:15px">${esc(ids.bp6==='write'&&E.intro_write||E.intro)}</p><div class="letter"><p>${esc(E.open)}</p>${made.map(k=>`<p>${esc(E.choices[k][ids[k]+'_'+ids.bp3]||E.choices[k][ids[k]])}</p>`).join('')}${left?`<p class="later">${esc(u.later(left))}</p>`:''}<p class="sign">${esc(E.close)}</p></div>`}
 function renderEnd(){
   const u=U(),picks=Object.entries(S.picks),whole=!!D().scenes[LAST()].only;
   app.innerHTML=bg('leiden')+`<div class="title" style="justify-content:flex-end"><div class="eyebrow">${esc(whole?u.endT3:u.endT)}</div><h1 style="font-size:34px">${whole?'Lanterns · Lampion':'Leiden'}</h1><p>${esc(whole?u.endP3:u.endP)}</p>

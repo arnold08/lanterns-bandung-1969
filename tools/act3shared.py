@@ -2,7 +2,7 @@
 # the pages for the tulip diary and the money for Mama. act3b.py, act3c.py and act3d.py add their own text to these.
 import runpy
 _e = runpy.run_path('act3e.py')
-M, T, SUB, Q, H = (_e[k] for k in ('M', 'T', 'SUB', 'Q', 'H'))
+M, T, SUB, Q, H, first_word = (_e[k] for k in ('M', 'T', 'SUB', 'Q', 'H', 'first_word'))
 DIARY, HUG, RUN = _e['DIARY'], _e['HUG'], _e['RUN']
 E = _e['ACT3E']
 def GAME(kind, bg): return dict(k='game', kind=kind, bg=bg)  # a small game (see index.html); the story files don't show it

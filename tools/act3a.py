@@ -3,7 +3,7 @@
 #   scene `md=False`   the story files already hold the whole scene on the main path
 #   Q(..., None, ...)  the choice is already in the main path
 import runpy
-globals().update({k:v for k,v in runpy.run_path('act3e.py').items() if k in ('M','T','SUB','Q','H','DIARY','HUG','night_en','night_id','sleep_id')})
+globals().update({k:v for k,v in runpy.run_path('act3e.py').items() if k in ('M','T','first_word','SUB','Q','H','DIARY','HUG','night_en','night_id','sleep_id')})
 SK = {'bp5': 'sketchbook'}
 both = lambda a, b: dict(a, **b)
 WRITE, CANALS, RUN = {'bp6': 'write'}, {'bp6': 'canals'}, {'bp6': 'run'}
@@ -89,7 +89,7 @@ ACT3A['en'] = [
      "*I want to be an architect. I want to draw the buildings of Bandung, and one day build new ones.* Near the bottom she had also written: *I want other people’s sisters to have something beautiful to remember, too.*",
      "In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*"]),
   M("At the end of the month", "They stayed up there", 'lantern'),
-  M("Later that night, in the bedroom", "At the bottom of the page", 'night69'),
+  *first_word("en"), M("Later that night, in the bedroom", "At the bottom of the page", 'night69'),
  ]),
  dict(n=18, t="April 1972", bg='letter72', parts=[
   M("The envelope arrived", "They read the letter together"), M("*Lin-Lin,* it began", bg='leiden'),
@@ -182,7 +182,7 @@ ACT3A['id'] = [
      "Di bagian bawah karanganku, kutulis juga: *Saya ingin kakak-kakak orang lain juga punya sesuatu yang indah untuk dikenang.*",
      "Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*"]),
   M("Akhir bulan itu tiba malam", "Kami tinggal di atas sana", 'lantern'),
-  M("Malamnya, di kamar", "Di bagian bawah kertas", 'night69'),
+  *first_word("id"), M("Malamnya, di kamar", "Di bagian bawah kertas", 'night69'),
  ]),
  dict(n=18, t="April 1972", bg='letter72', parts=[
   M("Cici menepati janjinya", "Kami membaca surat itu"), M("*Lin-Lin,* begitu surat", bg='leiden'),

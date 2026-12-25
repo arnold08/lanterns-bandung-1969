@@ -128,7 +128,7 @@ Aku membayangkannya. Cici, yang aku yakin seumur hidupnya belum pernah terjatuh 
 
 “Agustus masih *zomer*. Musim panas. Kesempatan buatku menyesuaikan diri dan menyiapkan tempat tinggal dan pakaian-pakaian,” lanjut Cici.
 
-Di bawah ranjang Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus *double decker* di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang, salah satu gambar di dalam kaleng itu akan menjadi nyata.
+Di samping kasur Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus *double decker* di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang, salah satu gambar di dalam kaleng itu akan menjadi nyata.
 
 Malam itu, untuk pertama kalinya, aku iri pada sebuah kaleng biskuit.
 
@@ -172,7 +172,7 @@ Aku duduk tinggi di jok yang empuk, kota bergeser pelan di kiri-kananku, dan ken
 
 Bapak itu membunyikan belnya di depan gerbang Santa Angela tepat ketika lonceng sekolah pertama berbunyi. Aku berlari masuk.
 
-Kembali ke *3. Santa Angela*.
+Kembali ke *3. Santa Angela*. Di adegan 13, ibu di bemo itu cukup “Seorang ibu yang membawa keranjang ikan asin”.
 
 ### Sesudah *2. Sekolah*: Jalan kaki bersama Yenny
 
@@ -206,7 +206,7 @@ Yenny meremas tanganku. “Ya sudah, kita cari tahu sama-sama. Apa pun nanti jad
 
 Kami terlambat. Suster Fransiska memandangi kami berdua dari balik kacamatanya waktu kami menyelinap ke bangku, dan tidak berkata apa-apa. Itu lebih menakutkan.
 
-Kembali ke *3. Santa Angela*.
+Kembali ke *3. Santa Angela*. Di adegan 3, kalimat pertama tentang Yenny menjadi: Yenny duduk di bangku sebelah, sudah mulai menulis. Aku tahu isinya, karena tadi pagi dia sudah bilang: dokter, seperti pamannya di Jakarta. Di adegan 13, ibu di bemo itu cukup “Seorang ibu yang membawa keranjang ikan asin”.
 
 ### Sesudah *4. Makan Malam*: Bertanya terlalu keras
 
@@ -314,7 +314,7 @@ Aneh. Aku tidak ingat kapan terakhir kali aku menggambar sesuatu yang tidak disu
 
 Pesanan berikutnya untuk Oma Lies di Dago, di atas bukit: terlalu jauh untuk bemo, terlalu mahal kalau naik becak.
 
-“Aku antar,” kata Koko. Itu kalimat terpanjangnya minggu itu. Sore itu ia ada pertandingan di sebuah klub bulu tangkis dekat Dago, raketnya diikat di punggung seperti pedang pendekar di komik silat. “Pegang keranjangnya. Jangan goyang-goyang.”
+“Aku antar,” kata Koko. Itu kalimat terpanjangnya minggu itu. Malamnya ia ada pertandingan di sebuah klub bulu tangkis dekat Dago, raketnya diikat di punggung seperti pedang pendekar di komik silat. “Pegang keranjangnya. Jangan goyang-goyang.”
 
 Kami menanjak Jalan Dago dengan sepeda yang oleng-oleng, aku di boncengan memangku keranjang berisi daun pandan dan gula aren. Pohon-pohon di kiri-kanan jalan begitu tinggi sampai ujungnya bertemu di atas kepala kami, dan cahaya sore jatuh lewat sela-sela daunnya seperti uang receh yang ditaburkan. Kami melewati Gedung Sate dengan atap bertingkatnya yang ujungnya mirip tusuk sate. Dekat gerbang ITB, Koko harus berdiri di atas pedal. Di tembok, mahasiswa-mahasiswa berambut gondrong duduk sambil memetik gitar, menyanyikan lagu The Beatles dan mengedarkan majalah musik *Aktuil* yang sudah lecek. Spanduk di pagar sudah setengah robek. Aku hanya bisa membaca satu kata: MAHASISWA.
 
@@ -505,7 +505,7 @@ Jadi besoknya sepulang sekolah, bukannya langsung pulang, aku menyusuri Jalan Me
 
 Tadinya aku mau lewat saja. Ternyata aku berhenti di depan etalasenya. Etalase itu penuh foto: pengantin yang kaku dalam renda putih, tentara bertopi, bayi yang didudukkan di atas bantal, pasangan tua yang duduk begitu diam sampai kelihatan seperti ukiran. Dan satu keluarga, ibu, ayah, dan lima anak, berdesakan di satu bangku, semuanya menahan tawa karena sesuatu di luar bingkai. Anak yang paling kecil sudah kalah. Ia tertawa begitu keras sampai matanya hilang.
 
-Lama aku memandangi mereka. Cici akan membawa kopernya, buku-bukunya, dan mantel musim dinginnya ke Leiden. Tapi belum ada yang memikirkan bagaimana Cici akan membawa kami semua. Pena itu boleh tetap di etalasenya.
+Lama aku memandangi mereka. Cici akan membawa kopernya, buku-bukunya, dan mantel musim dinginnya ke Leiden. Tapi belum ada yang memikirkan bagaimana Cici akan membawa kami semua. Sebatang pena tidak bisa membantu soal itu.
 
 * * *
 
@@ -911,11 +911,11 @@ Selesai makan malam, Koko menemukanku duduk di tangga belakang, saputangan beris
 
 “Ayo,” katanya. “Naik.”
 
-Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua mangkuk bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan.
+Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan.
 
-Kuceritakan semuanya: pena itu, antaran-antaran, celengan ayam Bun Bun.
+Kuceritakan soal pena itu, dan etalase yang kosong.
 
-Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku sketsa Oma Lies menyembul dari dalamnya. “Kalau yang *itu*, tidak ada orang lain di dunia yang bisa kasih.”
+Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku sketsa Oma Lies menyembul dari dalamnya. “Kalau yang *itu*, tidak ada orang lain di dunia yang bisa kasih.”
 
 Aku memandangi buku sketsa itu lama sekali. Di sekeliling kami Alun-alun terus berdengung: tukang parkir bersiul, anak-anak berlarian, seseorang menawar harga jagung. Dan di tengah semua itu, kakakku yang paling pendiam baru saja mengucapkan kalimat paling penting yang pernah kudengar darinya.
 
@@ -973,7 +973,7 @@ Peron berbau asap batu bara, kue basah, dan hujan. Lokomotif mendesis seperti bi
 
 Mang Ujang tertawa keras sekali sampai seorang kuli angkut menoleh. “Pintar *pisan* nawarnya,” katanya kepada Papa, sambil menyeka mata dengan pecinya. “Sekarang siapa yang mau nawar sama Mamang?”
 
-Ketika kondektur meniup peluit pertama, kusodorkan buku sketsa itu ke tangan Cici.
+Ketika kondektur meniup peluit pertama, kusodorkan buku sketsa itu ke tangan Cici. Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya.
 
 Cici membukanya. Ia membalik halaman demi halaman dengan pelan: toko, timbangan, semut-semut. Di halaman Mang Ujang ia berhenti. Ia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis.
 
@@ -981,7 +981,7 @@ Cici membukanya. Ia membalik halaman demi halaman dengan pelan: toko, timbangan,
 
 “Persis segede itu,” kata Cici.
 
-Lalu bulan. Ketika sampai di Gedung Merdeka dan anak perempuan kecil di pundak laki-laki itu, ia menutup mulut dengan tangannya dan menoleh ke Papa. Papa kembali menatap atap stasiun, mengerjap-ngerjap kuat seperti malam itu di meja makan.
+Lalu bulan. Ketika sampai di Gedung Merdeka dan anak perempuan kecil di pundak laki-laki itu, ia menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun, mengerjap-ngerjap kuat seperti malam itu di meja makan.
 
 “Lin-Lin,” katanya. “Lin-Lin.”
 
@@ -1049,7 +1049,7 @@ Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti 
 
 Akhir bulan itu tiba malam Tiong Ciu, bulan purnama yang dirayakan dengan kue bulan. Dulu, kata Papa, seluruh jalan memasang lampion pada malam itu, dan anak-anak membawanya berkeliling naik-turun jalan, cahaya merahnya bergoyang-goyang seperti kunang-kunang yang kebesaran. Sekarang tidak ada lagi yang melakukannya. Tidak di luar rumah.
 
-Jadi selepas toko tutup, kami naik ke atap, berenam. Ci Hwa menggantungkan sebuah lampion kertas merah kecil di tali jemuran, rendah di antara bunga-bunga Cici, supaya tidak kelihatan dari jalan. Mama memotong satu kue bulan menjadi enam. Bun Bun bilang potongannya yang paling kecil, lalu menghabiskannya dalam dua gigitan.
+Jadi selepas toko tutup, kami naik ke atap, berenam. Ci Hwa menggantungkan sebuah lampion kertas merah kecil di tali jemuran, rendah di antara bunga-bunga Cici, supaya tidak kelihatan dari jalan. Mama memotong satu kue bulan menjadi tujuh, sepotong untuk Cici. Bun Bun bilang potongannya yang paling kecil, lalu menghabiskannya dalam dua gigitan.
 
 Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa disentuh.
 
@@ -1060,6 +1060,8 @@ Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa dise
 Papa menghitungnya keras-keras. Di Belanda masih siang, jadi belum. “Tapi sebentar lagi,” katanya. “Bulan yang sama. Cuma beberapa jam kemudian.”
 
 Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup.
+
+Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat.
 
 Malamnya, di kamar, Ci Hwa sudah tertidur dan kasur Cici di sebelahku masih rapi. Kunyalakan lampu, kubuka lembar pertama kertas surat biru muda itu, lalu kubuka tutup penaku.
 
@@ -1120,13 +1122,18 @@ Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah
 - Perempuan memimpin perusahaan: *Ci Hwa sekarang kuliah di Parahyangan, kampus Cici dulu, belajar mengelola perusahaan. Baru sebulan, ia sudah menemukan tiga kesalahan di buku Papa. Padahal aku cuma pernah bilang waktu makan malam, suatu hari nanti perempuan juga akan memimpin perusahaan besar. Rasanya itu langsung ia masukkan ke daftar.*
 - Profesor: *Ci Hwa sekarang kuliah di ITB, dan sepulang kuliah ia membantu seorang peneliti perempuan di sana mengerjakan penelitian doktornya. Seluruh laboratorium berjalan menurut daftar Ci Hwa. Kurasa beberapa tahun lagi ia mulai mengerjakan gelar doktornya sendiri.*
 
+*Apa yang kukatakan kepada Koko waktu makan malam* (yang berubah paragraf tentang keluarga, bukan suratnya)
+
+- Pesawat, atau mobil: *seperti di atas, di ITB*
+- Ikut membangun negara: *Koko kuliah di Parahyangan, kampus Cici dulu, tahun kedua di jurusan teknik sipil.*
+
 *Pilihan 5: Apa yang kulakukan dengan uang dan gagasanku*
 
 - Buku sketsa: *Setiap kali melihat buku sketsa itu di kepitan lengan Cici, aku senang dulu aku membuatnya sendiri dan memakai uangnya untuk kita semua. Hadiah yang paling baik memang butuh waktu lebih lama daripada belanja.*
 - Buku harian tulip: *Akhirnya aku membelikan Cici buku harian bergambar tulip dari Braga itu. Dulu aku sempat ragu, jangan-jangan itu jalan pintas. Sekarang aku berharap Cici menulis di dalamnya setiap hari, karena kalau begitu, hadiah itu memang tepat.*
 - Uang untuk Mama: *Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.*
 
-*Pilihan 6: Kata-kata terakhirku kepada Cici*
+*Pilihan 6: Kata-kata terakhirku kepada Cici* (untuk dua pilihan lainnya, kalimat “Dulu aku sudah janji akan membalas lebih cepat” dan surat pertama di adegan 17 tidak ada)
 
 - “Tulis duluan”: *Cici menulis duluan, persis seperti yang kuminta. Dan aku membalasnya malam ini juga, persis seperti janjiku.*
 - Kanal: *Cici ternyata tidak pernah kecebur kanal. Setiap surat kuperiksa, siapa tahu. Aku senang dulu aku mengucapkan sesuatu yang konyol di stasiun. Lelucon lebih mudah diingat daripada perpisahan.*
@@ -1278,6 +1285,10 @@ Buku sketsa Oma Lies masih ada di dalam tasku, lebih dari separuh halamannya mas
 
 *Sama dengan jalur utama, dari “Akhir bulan itu tiba malam Tiong” sampai paragraf yang dimulai dengan “Kami tinggal di atas sana sampai”.*
 
+**Kalau kata-kata terakhirku “Tulis duluan. Nanti aku balas lebih cepat.”, juga paragraf jalur utama yang dimulai dengan “Pagi itu pak pos”**
+
+**Di semua versi**
+
 *Sama dengan jalur utama, dari “Malamnya, di kamar, Ci Hwa sudah” sampai paragraf yang dimulai dengan “Di bagian bawah kertas kugambar toko”.*
 
 #### Epilog: April 1972
@@ -1310,9 +1321,9 @@ Buku sketsa Oma Lies masih ada di dalam tasku, lebih dari separuh halamannya mas
 
 #### 14. Alun-alun di Malam Hari
 
-*Sama dengan jalur utama, dari “Selesai makan malam, Koko menemukanku duduk” sampai paragraf yang dimulai dengan “Kuceritakan semuanya: pena itu, antaran-antaran, celengan”.*
+*Sama dengan jalur utama, dari “Selesai makan malam, Koko menemukanku duduk” sampai paragraf yang dimulai dengan “Kuceritakan soal pena itu, dan etalase”.*
 
-Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung selembar foto menyembul dari dalamnya.
+Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung selembar foto menyembul dari dalamnya.
 
 Kutarik foto itu dan kudekatkan ke cahaya lampu. Bun Bun memberi hormat kepada jalan yang sudah kosong, dan di sebelahnya Cici memegang bendera kertas kecil.
 
@@ -1352,7 +1363,7 @@ Tidak ada yang berani bernapas.
 
 Bun Bun melihat Ci Hwa. Ia melihat nasinya. “Buat kalau aku sudah jadi jenderal,” katanya, lalu memberi hormat dengan sendok, begitu mantap sampai sebutir nasi menempel di dahinya. Cici tertawa. Di seberang meja, Ci Hwa mulai bernapas lagi.
 
-Hari Selasa ada antaran ke Dago, ke rumah nyonya Belanda tua yang kebunnya penuh hortensia. Oma Lies menyimpan foto-fotonya di kaleng biskuit bergambar kincir angin. Begitu mendengar ada acara apa hari Rabu, kaleng itu sudah terbuka di pangkuannya sebelum bungkusanku sempat kuletakkan.
+Hari Selasa ada antaran ke Dago, ke rumah nyonya tua yang kebunnya penuh hortensia. Oma Lies menyimpan foto-fotonya di kaleng biskuit bergambar kincir angin. Begitu mendengar ada acara apa hari Rabu, kaleng itu sudah terbuka di pangkuannya sebelum bungkusanku sempat kuletakkan.
 
 Ada satu foto yang tidak di dalam kaleng. Foto itu tergantung di dekat pintu, dalam bingkai kayu: seorang laki-laki jangkung di depan rumah yang baru jadi, matanya ke atap, bukan ke kamera.
 
@@ -1508,7 +1519,15 @@ Kereta mulai bergerak, dan ternyata aku tidak punya kata-kata lagi. Jadi aku ber
 
 **Di semua versi**
 
+**Kameranya, kalau aku sempat bicara kepada Cici**
+
 Kamera itu masih tergantung di leherku, dengan satu fotonya. Tadi sempat kuangkat sekali, waktu Cici mencondongkan badan dari jendela, lalu kuturunkan lagi. Yang itu mau kulihat dengan mataku sendiri.
+
+**Kameranya, kalau aku berlari**
+
+Kamera itu masih tergantung di leherku, dengan satu fotonya. Sepanjang peron tadi ia memukul-mukul dadaku, dan tidak sekali pun aku teringat untuk mengangkatnya.
+
+**Di semua versi**
 
 Sekarang aku mundur beberapa langkah, sampai mereka semua masuk ke jendela kecil itu: Papa, Mama, Ci Hwa, Koko, dan Bun Bun yang tangannya masih terangkat. Tidak ada yang bergerak. Semuanya memandang ke arah yang sama, ke rel yang sudah kosong.
 
@@ -1555,6 +1574,10 @@ Jadi hari Sabtu foto itu sudah terpajang di Jalan Merdeka, di antara seorang pen
 Kucetak satu lagi untuk surat pertama ke Leiden. Di baliknya, dengan pena baruku, kutulis: *Ini yang tidak bisa Cici lihat dari kereta.*
 
 *Sama dengan jalur utama, dari “Akhir bulan itu tiba malam Tiong” sampai paragraf yang dimulai dengan “Kami tinggal di atas sana sampai”.*
+
+**Kalau kata-kata terakhirku “Tulis duluan. Nanti aku balas lebih cepat.”, juga paragraf jalur utama yang dimulai dengan “Pagi itu pak pos”**
+
+**Di semua versi**
 
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Malamnya, di kamar, Ci Hwa sudah”.*
 
@@ -1608,9 +1631,9 @@ Foto itu masih kusimpan sampai sekarang. Sudah ribuan orang yang kupotret sejak 
 
 #### 14. Alun-alun di Malam Hari
 
-*Sama dengan jalur utama, dari “Selesai makan malam, Koko menemukanku duduk” sampai paragraf yang dimulai dengan “Kuceritakan semuanya: pena itu, antaran-antaran, celengan”.*
+*Sama dengan jalur utama, dari “Selesai makan malam, Koko menemukanku duduk” sampai paragraf yang dimulai dengan “Kuceritakan soal pena itu, dan etalase”.*
 
-Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku penjualanku menyembul dari dalamnya.
+Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku penjualanku menyembul dari dalamnya.
 
 Ditariknya buku itu, lalu dibukanya halaman demi halaman di bawah lampu: apa yang laku dan apa yang tidak, pada hari apa, dan kapan hujan. “Kamu mencatat semuanya supaya tidak ada yang lupa,” katanya. Lalu ia berhenti. “Ci Maggie bisa masak?”
 
@@ -1850,6 +1873,10 @@ Di buku kecilku kutulis: *Tutti frutti 2. Dimakan: 1.*
 
 *Sama dengan jalur utama, dari “Akhir bulan itu tiba malam Tiong” sampai paragraf yang dimulai dengan “Kami tinggal di atas sana sampai”.*
 
+**Kalau kata-kata terakhirku “Tulis duluan. Nanti aku balas lebih cepat.”, juga paragraf jalur utama yang dimulai dengan “Pagi itu pak pos”**
+
+**Di semua versi**
+
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Malamnya, di kamar, Ci Hwa sudah”.*
 
 *Sama dengan jalur utama, paragraf yang dimulai dengan “Ci tersayang, tulisku. Malam ini kami”, tapi di alur ini, “Aku sudah tahu aku mau jadi apa.” menjadi:*
@@ -1904,9 +1931,9 @@ Foto itu masih kusimpan sampai sekarang. Tergantung di dinding tokoku, di sebela
 
 #### 14. Alun-alun di Malam Hari
 
-*Sama dengan jalur utama, dari “Selesai makan malam, Koko menemukanku duduk” sampai paragraf yang dimulai dengan “Kuceritakan semuanya: pena itu, antaran-antaran, celengan”.*
+*Sama dengan jalur utama, dari “Selesai makan malam, Koko menemukanku duduk” sampai paragraf yang dimulai dengan “Kuceritakan soal pena itu, dan etalase”.*
 
-Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Kartu bambu itu menyembul dari dalamnya.
+Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Kartu bambu itu menyembul dari dalamnya.
 
 “Kata Bun Bun, kalian mau main buat Ci Maggie di stasiun,” kata Koko. “Sudah empat kali dia bilang. Yang tiga kali pakai suara Cepot. Betul?”
 
@@ -2130,6 +2157,10 @@ Lalu kusenandungkan dari kertas itu, untuk memastikan sudah benar. Anak yang mem
 
 *Sama dengan jalur utama, dari “Akhir bulan itu tiba malam Tiong” sampai paragraf yang dimulai dengan “Kami tinggal di atas sana sampai”.*
 
+**Kalau kata-kata terakhirku “Tulis duluan. Nanti aku balas lebih cepat.”, juga paragraf jalur utama yang dimulai dengan “Pagi itu pak pos”**
+
+**Di semua versi**
+
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Malamnya, di kamar, Ci Hwa sudah”.*
 
 *Sama dengan jalur utama, paragraf yang dimulai dengan “Ci tersayang, tulisku. Malam ini kami”, tapi di alur ini, “Aku sudah tahu aku mau jadi apa.” menjadi:*
@@ -2184,9 +2215,9 @@ Foto itu masih kusimpan sampai sekarang. Sudah tidak terhitung lagi anak yang ku
 
 #### 14. Alun-alun di Malam Hari
 
-*Sama dengan jalur utama, dari “Selesai makan malam, Koko menemukanku duduk” sampai paragraf yang dimulai dengan “Kuceritakan semuanya: pena itu, antaran-antaran, celengan”.*
+*Sama dengan jalur utama, dari “Selesai makan malam, Koko menemukanku duduk” sampai paragraf yang dimulai dengan “Kuceritakan soal pena itu, dan etalase”.*
 
-Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku catatan obatku menyembul dari dalamnya. “Tapi siapa yang bikinkan dia teh jahe?”
+Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku catatan obatku menyembul dari dalamnya. “Tapi siapa yang bikinkan dia teh jahe?”
 
 Aku membuka mulut, lalu menutupnya lagi.
 
@@ -2395,6 +2426,10 @@ Pak Hendra membungkuk dan memandanginya lama sekali.
 “*Pas*,” katanya.
 
 *Sama dengan jalur utama, dari “Akhir bulan itu tiba malam Tiong” sampai paragraf yang dimulai dengan “Kami tinggal di atas sana sampai”.*
+
+**Kalau kata-kata terakhirku “Tulis duluan. Nanti aku balas lebih cepat.”, juga paragraf jalur utama yang dimulai dengan “Pagi itu pak pos”**
+
+**Di semua versi**
 
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Malamnya, di kamar, Ci Hwa sudah”.*
 

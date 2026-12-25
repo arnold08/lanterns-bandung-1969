@@ -123,6 +123,102 @@ Edit the first image only. Change the girl’s black skirt to the same dark gree
 Edit the first image only. The girl in the cane chair is wearing a pink blouse and skirt, white socks and shoes. Dress her in the clothes the girl on the bicycle wears in the second image: the same plain cream cotton dress with short sleeves, a small collar and a gathered skirt to the knee, and the same flat brown sandals on bare feet, with no socks. Remove the black camera at the bottom of the picture and leave the stool with the glass of tea. Do not change any face, hair or pose. Keep everything else the same: the sketchbook in her hands, the old woman beside her, the boy kneeling at the garden gate, the table and glasses, the flowers, the garden, the light and the camera angle.
 ```
 
+## Picture fixes to-do list
+
+From the check of the English version, 25 December 2026: the pictures that need a new or edited version. Numbers 1 to 7 are edits: for each one, start a new Gemini chat, upload the files in the order given, and paste the prompt. Numbers 8 and 9 are new pictures for scene 12.
+
+**1. Scene 4, the hug.** Alin and Cici wear other clothes than at the dinner a page earlier.
+
+1. `picture-fixes/01-scene4-hug.jpg` (the picture to edit)
+2. `picture-fixes/00-dinner-reference.jpg` (the dinner, for the clothes)
+
+```
+Edit the first image only. Change two pieces of clothing so that they match the second image. The girl on the left of the two hugging sisters wears the plain white cotton dress with short puffed sleeves of the girl in the second image. Her older sister on the right wears the cream patterned blouse of the young woman at the right of the second image. Do not change any face, hair or pose. Keep everything else the same: the father, the two brothers and their clothes, the food, the lamp, the room, the light and the camera angle.
+```
+
+**2. Scene 4, at the sink.** Alin wears a plain shirt here, a dress with puffed sleeves at the dinner.
+
+1. `picture-fixes/02-scene4-sink.jpg` (the picture to edit)
+2. `picture-fixes/00-dinner-reference.jpg` (the dinner, for the clothes)
+
+```
+Edit the first image only. Change the girl’s white shirt to the plain white cotton dress with short puffed sleeves that the girl wears in the second image. Do not change any face, hair or pose. Keep everything else the same: the boy drying plates and his clothes, the sink, the pots, the bowls, the lamp, the light and the camera angle.
+```
+
+**3. Scene 12, the piggy bank.** The bedroom floor is tiled here; it has wooden boards in scenes 5 and 17.
+
+1. `picture-fixes/03-scene12-piggy-bank.jpg` (the picture to edit)
+2. `picture-fixes/00-bedroom-reference.jpg` (the bedroom, for the floor)
+
+```
+Edit the first image only. Change the tiled floor to the dark, worn wooden floorboards of the second image. Do not change any face, hair, pose or clothes. Keep everything else exactly where it is: the banknotes, the broken clay piggy bank, the single button in the boy’s hand, the light and the camera angle.
+```
+
+**4. Scene 14, a closed satchel.** Only the drawing path has the sketchbook in the satchel. This version is for the other four paths; the present picture stays on the drawing path.
+
+1. `picture-fixes/04-scene14-alun-alun.jpg` (the picture to edit)
+
+```
+Edit this image. Remove the marbled sketchbook from the canvas satchel on the ground and close the satchel’s flap, buckled, with nothing sticking out. Keep everything else exactly the same: both faces, their clothes, the glasses of bandrek, the bench, the bicycle, the food cart, the mosque, the light and the camera angle.
+```
+
+**5. Scene 15, Alin drawing, without Cici.** The next page says Alin pretends to be asleep when Cici cries, but here she is awake at the lamp. This picture replaces the present one.
+
+1. `picture-fixes/05-scene15-drawing.jpg` (the picture to edit)
+
+```
+Edit this image. Remove the young woman and the photograph in her hands at the back of the room. In her place show the same shadowy corner, with the mattress and the suitcase. The girl at the table is alone, looking down at her drawing with quiet concentration. Keep everything else exactly the same: her face, hair and clothes, the oil lamp as the only light, the sketchbook, the pencils, the mosquito net, the window and the camera angle.
+```
+
+**6. Scene 16, empty hands at the train window.** Cici holds the sketchbook whatever the present was. This version is for every other present; the present picture stays for the sketchbook.
+
+1. `picture-fixes/06-scene16-station.jpg` (the picture to edit)
+
+```
+Edit this image. Remove the patterned book from the hands of the young woman leaning out of the train window. One of her hands rests on the window sill and the other waves. Change the thick brown book in the arms of the girl on the platform to a small, flat, dark gift box, about as long as a pen. Keep everything else exactly the same: both faces, their hair and clothes, the train, the suitcases, the family behind them, the rain, the smoke, the light and the camera angle.
+```
+
+**7a. Epilogue, the sketchbook’s cover.** It is painted and spiral-bound here, marbled in scenes 14 and 16.
+
+1. `picture-fixes/07-epilogue-leiden.jpg` (the picture to edit)
+2. `picture-fixes/00-sketchbook-reference.jpg` (the sketchbook in the satchel)
+
+```
+Edit the first image only. Change the book under the young woman’s arm to the old sketchbook that sticks out of the satchel in the second image: one book, bound like an ordinary hardback with no spiral, its cover swirled marbled paper in brown and cream, the corners soft and worn. Keep everything else exactly the same: her face, hair, coat, scarf and the coat’s one odd button, the tulips, the windmill, the cable cars, the light and the camera angle.
+```
+
+**7b. Epilogue, empty hands.** For every other present. The text names the diary, the portrait and so on, so the picture only needs to leave the sketchbook out.
+
+1. `picture-fixes/07-epilogue-leiden.jpg` (the picture to edit)
+
+```
+Edit this image. Remove the book under the young woman’s arm. Her arms are wrapped round herself against the wind, over her coat, without covering the coat’s buttons. Fill the place where the book was with her coat and the tulips behind it. Keep everything else exactly the same: her face, hair, coat, scarf and the coat’s one odd button, the tulips, the windmill, the cable cars, the light and the camera angle.
+```
+
+**8. Scene 12, the puppet show (new, optional).** A street stage at night on the seventeenth of August. The game shows the daytime parade here. Used on every path.
+
+```
+a street in Bandung at night, August 1969, a small stage of planks and banana trunks under a string of bare light bulbs, wooden Sundanese wayang golek rod puppets held up above the stage, one with a red face, seen a little out of focus at the back, neighbours sitting on mats on the ground, close to the camera a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair, a cotton dress, looking sideways at her older sister, a young woman of twenty-two with straight shoulder-length black hair, laughing with her head back, a round-faced boy of eight on a mat beside them, framed so that the faces sit in the upper half of the picture and the lower half is calm, filled with a woven mat and a flask of tea, colour photograph, 1969, Kodachrome, warm lamplight and deep shadow, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, plastic, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Cici’s (https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png), then Bun Bun’s (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), and write:
+
+```
+Edit the first image only. Make the girl look like the girl in the second image, aged fourteen, small and slight, watching her sister. Make the young woman look like the woman in the third image, laughing. Make the small boy look like the boy in the fourth image. Keep the stage, the puppets, the light bulbs, the mats and the camera angle.
+```
+
+**9. Scene 12, folding laundry with Ci Hwa (new, optional).** The evening talk about what Ci Hwa wants. Used on every path.
+
+```
+a small room above a shop in Bandung, 1969, evening, one warm hanging lamp, two sisters sitting on the wooden floor folding laundry, a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair, a cotton house dress, holding a folded towel and listening; beside her a Chinese-Indonesian girl of sixteen with her black hair tied back, a pale yellow blouse, smoothing a white pillowcase flat, calm, a small smile, a basket of clean washing behind them, dark wooden floorboards, framed so that both faces sit in the upper half of the picture and the lower half is calm, filled with folded white linen and the floorboards, colour photograph, 1969, Kodachrome, warm lamplight and deep shadow, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, plastic, borders, frame
+```
+
+Gemini pass: upload the Midjourney picture first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), then Ci Hwa’s (https://cdn.midjourney.com/5e355a96-4cba-4de5-b3f3-1582a92e0073/0_0.png), and write:
+
+```
+Edit the first image only. Make the girl look like the girl in the second image, aged fourteen, small and slight, listening. Make the older girl look like the third image, aged sixteen, in a pale yellow blouse, her hair tied back, smoothing the pillowcase. Keep the lamp, the laundry, the wooden floor and the camera angle.
+```
+
 ## Act Two Gemini to-do list
 
 Work down this list once the Gemini limit resets. All 16 came back on 23 December and are in the game. For each picture: upload the files in the order given (the first is the picture to edit, from the project files’ `references/` folder), paste the prompt, then send me the result and I’ll swap it into the game. Every prompt gives Alin as fourteen, small and slight. The same prompts sit under each scene further down; this list is the one to work from.

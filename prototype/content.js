@@ -49,7 +49,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat white letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door.",
+       "Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door.",
        "Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said."
       ]
      },
@@ -326,7 +326,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Under Cici’s bed was a biscuit tin that seemed to have been there since before Alin was born. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London double-decker, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Now one of those pictures was going to be real."
+       "Beside Cici’s mattress was a biscuit tin that seemed to have been there since before Alin was born. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London double-decker, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Now one of those pictures was going to be real."
       ]
      },
      {
@@ -507,7 +507,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "The next order was for Oma Lies in Dago, at the top of the hill, too far for a bemo and too dear for a becak.",
-       "“I’ll take you,” Koko said. It was the most he had said all week. He had a badminton match that afternoon at a club near Dago, his racquet strapped across his back like a sword. “Hold the basket. Don’t wriggle.”"
+       "“I’ll take you,” Koko said. It was the most he had said all week. He had a badminton match that evening at a club near Dago, his racquet strapped across his back like a sword. “Hold the basket. Don’t wriggle.”"
       ]
      },
      {
@@ -565,7 +565,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Alin looked at them for a long time. Cici would take her suitcase and her books and her winter coat to Leiden. But nobody had thought about how she would take the rest of them. The fountain pen could stay in its window."
+        "Alin looked at them for a long time. Cici would take her suitcase and her books and her winter coat to Leiden. But nobody had thought about how she would take the rest of them. A fountain pen wouldn’t help with that."
        ]
       },
       {
@@ -1093,14 +1093,14 @@ window.STORY = {
        "At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space.",
        "“A rocket?” said Koko."
       ],
-      "bg": "dusk"
+      "bg": "dinner"
      },
      {
       "kind": "text",
       "paras": [
        "“No. A star. Our own star, so we can telephone Ci Maggie from anywhere.” Everyone laughed, and Papa said maybe, one day. Bun Bun looked very satisfied, as if it were already settled."
       ],
-      "bg": "dusk"
+      "bg": "dinner"
      },
      {
       "kind": "text",
@@ -1886,91 +1886,104 @@ window.STORY = {
    {
     "eyebrow": "Scene 12 of 17 · Bun Bun’s piggy bank",
     "title": "Scene 12: Bun Bun’s piggy bank",
-    "bg": "piggy",
+    "bg": "d12",
     "slot": null,
     "pages": [
      {
       "kind": "text",
       "paras": [
        "All through late July and into August, Alin made deliveries. She went to a tailor on Jalan Pasar Selatan, a restaurant near the Alun-alun, and a Sundanese family by the Cikapundung river who paid in coins wrapped in a handkerchief. Each place went into the sketchbook: the Masjid Agung across the square, the tailor’s window, the river with women washing clothes. She added a line for Cici under each one."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses, Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Alin looked up at its little tiered roof and remembered riding past it on the back of Koko’s bicycle, with the basket of pandan leaves in her lap. It still looked like satay on a stick. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and that night Alin drew the two of them side by side. Underneath she wrote: Where will you be next seventeenth, Ci? She didn’t know the answer. She only knew it wouldn’t be here."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The dalang made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun fell asleep on Koko’s lap before the first battle, but he woke up every time Cepot came on, the red-faced clown who made fun of everyone, even the gods. Cici laughed at all the Sundanese jokes, and Alin watched her laughing and tried to remember exactly how it looked."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer.",
        "Every night, while Cici was up on the roof with her flowers, she tipped the coins out onto her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "“Your Engkong had a story,” he said. “There was a farmer in his village who couldn’t wait for his rice to grow. So one night he went out to the field and pulled every seedling up a little, to help them along.” He leaned on the door frame. “In the morning they were all dead.”",
        "Alin looked at the coins."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light.",
        "The secret did not stay secret for long. Koko worked it out from the delivery book, the way he worked out everything, and told Bun Bun about the money. Alin was furious. She and Koko had a fight on the stairs, in whispers, so that Cici wouldn’t hear."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "Ci Hwa stopped it. She sat them both on the bottom step and heard each side without interrupting. “Ko Awan, you shouldn’t have told,” she said. “Alin, he only did the sums because he wanted to help. Now we’re all in it, so we do it properly.” By the next morning there was a new list in her neat handwriting: who would keep Cici busy on Saturdays, where the delivery money would be hidden, and who would make sure everyone got to the station on time."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "The next evening, folding laundry together, Alin asked Ci Hwa if she had meant it, about being a housewife. Ci Hwa’s class had written the same essay for Suster Fransiska two years before."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "Ci Hwa smoothed a pillowcase flat. “I wrote ‘teacher’, because that’s what everyone wrote.” She folded it in half, then in half again. “Ci Maggie is going to Holland. Ko Awan reads about Germany under the blanket with a torch. Papa and Mama can’t send all of us, Alin. And if everyone goes, who looks after the house? The shop, Mama, Bun Bun, Ci Maggie’s flowers?”"
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "She said it simply, the way she read out tomorrow’s list. Alin didn’t know what to say, so she helped her fold the rest."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. Lately he called her Teh Alin, like the Sundanese kids down the street, because he knew it drove her mad. Tonight it was Ci Alin, which meant he was serious. “I want to be in it.” And before she could stop him he smashed it on the floor."
-      ]
+      ],
+      "bg": "piggy"
      },
      {
       "kind": "text",
       "paras": [
        "Rp 37 and a button.",
        "“The button is for Holland,” Bun Bun explained. “In case her coat falls off.”"
-      ]
+      ],
+      "bg": "piggy"
      },
      {
       "kind": "text",
       "paras": [
        "Alin laughed until she cried, and hugged him so hard he squeaked.",
        "Now, at last, she had enough."
-      ]
+      ],
+      "bg": "piggy"
      }
     ],
     "alt": {
@@ -2576,14 +2589,14 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "He rode her through the cool evening to the Alun-alun, the city square, where the lamps were lit around the Masjid Agung and the food carts were steaming. He bought two bowls of bandrek with his own money, which had never happened before in her life.",
-       "She told him everything: the pen, the deliveries, Bun Bun’s chicken."
+       "He rode her through the cool evening to the Alun-alun, the city square, where the lamps were lit around the Masjid Agung and the food carts were steaming. He bought two glasses of bandrek with his own money, which had never happened before in her life.",
+       "She told him about the pen, and the empty window."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of Oma Lies’s sketchbook stuck out of it. “Nobody else in the world can give her that.”"
+       "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of Oma Lies’s sketchbook stuck out of it. “Nobody else in the world can give her that.”"
       ]
      },
      {
@@ -2646,14 +2659,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "He rode her through the cool evening to the Alun-alun, the city square, where the lamps were lit around the Masjid Agung and the food carts were steaming. He bought two bowls of bandrek with his own money, which had never happened before in her life.",
-        "She told him everything: the pen, the deliveries, Bun Bun’s chicken."
+        "He rode her through the cool evening to the Alun-alun, the city square, where the lamps were lit around the Masjid Agung and the food carts were steaming. He bought two glasses of bandrek with his own money, which had never happened before in her life.",
+        "She told him about the pen, and the empty window."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of a photograph stuck out of it."
+        "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of a photograph stuck out of it."
        ]
       },
       {
@@ -2715,14 +2728,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "He rode her through the cool evening to the Alun-alun, the city square, where the lamps were lit around the Masjid Agung and the food carts were steaming. He bought two bowls of bandrek with his own money, which had never happened before in her life.",
-        "She told him everything: the pen, the deliveries, Bun Bun’s chicken."
+        "He rode her through the cool evening to the Alun-alun, the city square, where the lamps were lit around the Masjid Agung and the food carts were steaming. He bought two glasses of bandrek with his own money, which had never happened before in her life.",
+        "She told him about the pen, and the empty window."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her little sales book stuck out of it."
+        "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her little sales book stuck out of it."
        ]
       },
       {
@@ -2791,14 +2804,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "He rode her through the cool evening to the Alun-alun, the city square, where the lamps were lit around the Masjid Agung and the food carts were steaming. He bought two bowls of bandrek with his own money, which had never happened before in her life.",
-        "She told him everything: the pen, the deliveries, Bun Bun’s chicken."
+        "He rode her through the cool evening to the Alun-alun, the city square, where the lamps were lit around the Masjid Agung and the food carts were steaming. He bought two glasses of bandrek with his own money, which had never happened before in her life.",
+        "She told him about the pen, and the empty window."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The bamboo card was sticking out of it."
+        "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The bamboo card was sticking out of it."
        ]
       },
       {
@@ -2866,14 +2879,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "He rode her through the cool evening to the Alun-alun, the city square, where the lamps were lit around the Masjid Agung and the food carts were steaming. He bought two bowls of bandrek with his own money, which had never happened before in her life.",
-        "She told him everything: the pen, the deliveries, Bun Bun’s chicken."
+        "He rode her through the cool evening to the Alun-alun, the city square, where the lamps were lit around the Masjid Agung and the food carts were steaming. He bought two glasses of bandrek with his own money, which had never happened before in her life.",
+        "She told him about the pen, and the empty window."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her medicine notebook stuck out of it. “But who’s going to make her ginger tea?”",
+        "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her medicine notebook stuck out of it. “But who’s going to make her ginger tea?”",
         "Alin opened her mouth and shut it again."
        ]
       },
@@ -3216,7 +3229,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "On Tuesday there was a delivery for Dago, for the old Dutch lady with the hydrangeas. Oma Lies kept her photographs in a biscuit tin with a windmill on the lid, and when she heard what Wednesday was for, she had it open on her lap before Alin had put down the parcel."
+        "On Tuesday there was a delivery for Dago, for the old lady with the hydrangeas. Oma Lies kept her photographs in a biscuit tin with a windmill on the lid, and when she heard what Wednesday was for, she had it open on her lap before Alin had put down the parcel."
        ],
        "when": {
         "bp5": "portrait"
@@ -4228,7 +4241,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "When the guard blew the first whistle, Alin pushed the sketchbook into Cici’s hands.",
+       "When the guard blew the first whistle, Alin pushed the sketchbook into Cici’s hands. Bun Bun held out his button. “For emergencies,” he said.",
        "Cici opened it. She turned the pages slowly: the shop, the scale, the ants. At Mang Ujang she stopped. She looked at the page, and she looked up at the man himself, standing there under the very same cap."
       ],
       "when": {
@@ -4248,7 +4261,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Then came the moon. When she reached Gedung Merdeka and the little girl on the man’s shoulders, she put her hand over her mouth and looked at Papa, and Papa looked at the roof of the station again.",
+       "Then came the moon. When she reached Gedung Merdeka and the little girl on the man’s shoulders, she put her hand over her mouth and looked at Papa, and Papa looked at the roof of the station.",
        "“Lin-Lin,” she said. “Lin-Lin.”"
       ],
       "when": {
@@ -4700,13 +4713,28 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "The camera was still hanging round her neck, with its one picture. She had lifted it once, when Cici leaned out of the window, and then she had let it go again. She had wanted to see that with her own eyes.",
-        "Now she stepped back until she had them all in the little window: Papa, Mama, Ci Hwa, Koko, and Bun Bun with his hand still up. None of them had moved. They were all looking the same way, down the empty track."
-       ]
+        "The camera was still hanging round her neck, with its one picture. She had lifted it once, when Cici leaned out of the window, and then she had let it go again. She had wanted to see that with her own eyes."
+       ],
+       "when": {
+        "bp6": [
+         "write",
+         "canals"
+        ]
+       }
       },
       {
        "kind": "text",
        "paras": [
+        "The camera was still hanging round her neck, with its one picture. It had thumped against her ribs the whole length of the platform, and she hadn’t once thought of lifting it."
+       ],
+       "when": {
+        "bp6": "run"
+       }
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Now she stepped back until she had them all in the little window: Papa, Mama, Ci Hwa, Koko, and Bun Bun with his hand still up. None of them had moved. They were all looking the same way, down the empty track.",
         "She held her breath and pressed the lever."
        ]
       },
@@ -5643,7 +5671,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "So after the shop closed, they climbed up to the roof instead, all six of them. Ci Hwa hung one small red paper lantern from the washing line, low down among Cici’s flowers, where nobody in the street would see it. Mama cut a single mooncake into six pieces. Bun Bun said his piece was the smallest, and ate it in two bites.",
+       "So after the shop closed, they climbed up to the roof instead, all six of them. Ci Hwa hung one small red paper lantern from the washing line, low down among Cici’s flowers, where nobody in the street would see it. Mama cut a single mooncake into seven pieces, one of them for Cici. Bun Bun said his piece was the smallest, and ate it in two bites.",
        "The moon came up over the hills, huge and round and close enough to touch."
       ],
       "bg": "lantern"
@@ -5663,6 +5691,16 @@ window.STORY = {
        "They stayed up there until the candle in the lantern burned low, the jasmine sweet in the dark, and nobody said very much at all. Alin looked at the little red light swaying among the pots and thought that one lantern, if you hung it in the right place, was enough."
       ],
       "bg": "lantern"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "That morning the postman had brought the first letter from Leiden, two thin blue sheets in Cici’s quick, slanting hand. She had written first, just as Alin had asked. Now it was Alin’s turn to be faster."
+      ],
+      "when": {
+       "bp6": "write"
+      },
+      "bg": "night69"
      },
      {
       "kind": "text",
@@ -5827,7 +5865,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "So after the shop closed, they climbed up to the roof instead, all six of them. Ci Hwa hung one small red paper lantern from the washing line, low down among Cici’s flowers, where nobody in the street would see it. Mama cut a single mooncake into six pieces. Bun Bun said his piece was the smallest, and ate it in two bites.",
+        "So after the shop closed, they climbed up to the roof instead, all six of them. Ci Hwa hung one small red paper lantern from the washing line, low down among Cici’s flowers, where nobody in the street would see it. Mama cut a single mooncake into seven pieces, one of them for Cici. Bun Bun said his piece was the smallest, and ate it in two bites.",
         "The moon came up over the hills, huge and round and close enough to touch."
        ],
        "bg": "lantern"
@@ -5847,6 +5885,16 @@ window.STORY = {
         "They stayed up there until the candle in the lantern burned low, the jasmine sweet in the dark, and nobody said very much at all. Alin looked at the little red light swaying among the pots and thought that one lantern, if you hung it in the right place, was enough."
        ],
        "bg": "lantern"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "That morning the postman had brought the first letter from Leiden, two thin blue sheets in Cici’s quick, slanting hand. She had written first, just as Alin had asked. Now it was Alin’s turn to be faster."
+       ],
+       "when": {
+        "bp6": "write"
+       },
+       "bg": "night69"
       },
       {
        "kind": "text",
@@ -6004,7 +6052,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "So after the shop closed, they climbed up to the roof instead, all six of them. Ci Hwa hung one small red paper lantern from the washing line, low down among Cici’s flowers, where nobody in the street would see it. Mama cut a single mooncake into six pieces. Bun Bun said his piece was the smallest, and ate it in two bites.",
+        "So after the shop closed, they climbed up to the roof instead, all six of them. Ci Hwa hung one small red paper lantern from the washing line, low down among Cici’s flowers, where nobody in the street would see it. Mama cut a single mooncake into seven pieces, one of them for Cici. Bun Bun said his piece was the smallest, and ate it in two bites.",
         "The moon came up over the hills, huge and round and close enough to touch."
        ],
        "bg": "lantern"
@@ -6024,6 +6072,16 @@ window.STORY = {
         "They stayed up there until the candle in the lantern burned low, the jasmine sweet in the dark, and nobody said very much at all. Alin looked at the little red light swaying among the pots and thought that one lantern, if you hung it in the right place, was enough."
        ],
        "bg": "lantern"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "That morning the postman had brought the first letter from Leiden, two thin blue sheets in Cici’s quick, slanting hand. She had written first, just as Alin had asked. Now it was Alin’s turn to be faster."
+       ],
+       "when": {
+        "bp6": "write"
+       },
+       "bg": "night69"
       },
       {
        "kind": "text",
@@ -6165,7 +6223,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "So after the shop closed, they climbed up to the roof instead, all six of them. Ci Hwa hung one small red paper lantern from the washing line, low down among Cici’s flowers, where nobody in the street would see it. Mama cut a single mooncake into six pieces. Bun Bun said his piece was the smallest, and ate it in two bites.",
+        "So after the shop closed, they climbed up to the roof instead, all six of them. Ci Hwa hung one small red paper lantern from the washing line, low down among Cici’s flowers, where nobody in the street would see it. Mama cut a single mooncake into seven pieces, one of them for Cici. Bun Bun said his piece was the smallest, and ate it in two bites.",
         "The moon came up over the hills, huge and round and close enough to touch."
        ],
        "bg": "lantern"
@@ -6185,6 +6243,16 @@ window.STORY = {
         "They stayed up there until the candle in the lantern burned low, the jasmine sweet in the dark, and nobody said very much at all. Alin looked at the little red light swaying among the pots and thought that one lantern, if you hung it in the right place, was enough."
        ],
        "bg": "lantern"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "That morning the postman had brought the first letter from Leiden, two thin blue sheets in Cici’s quick, slanting hand. She had written first, just as Alin had asked. Now it was Alin’s turn to be faster."
+       ],
+       "when": {
+        "bp6": "write"
+       },
+       "bg": "night69"
       },
       {
        "kind": "text",
@@ -6315,7 +6383,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "So after the shop closed, they climbed up to the roof instead, all six of them. Ci Hwa hung one small red paper lantern from the washing line, low down among Cici’s flowers, where nobody in the street would see it. Mama cut a single mooncake into six pieces. Bun Bun said his piece was the smallest, and ate it in two bites.",
+        "So after the shop closed, they climbed up to the roof instead, all six of them. Ci Hwa hung one small red paper lantern from the washing line, low down among Cici’s flowers, where nobody in the street would see it. Mama cut a single mooncake into seven pieces, one of them for Cici. Bun Bun said his piece was the smallest, and ate it in two bites.",
         "The moon came up over the hills, huge and round and close enough to touch."
        ],
        "bg": "lantern"
@@ -6335,6 +6403,16 @@ window.STORY = {
         "They stayed up there until the candle in the lantern burned low, the jasmine sweet in the dark, and nobody said very much at all. Alin looked at the little red light swaying among the pots and thought that one lantern, if you hung it in the right place, was enough."
        ],
        "bg": "lantern"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "That morning the postman had brought the first letter from Leiden, two thin blue sheets in Cici’s quick, slanting hand. She had written first, just as Alin had asked. Now it was Alin’s turn to be faster."
+       ],
+       "when": {
+        "bp6": "write"
+       },
+       "bg": "night69"
       },
       {
        "kind": "text",
@@ -6475,7 +6553,7 @@ window.STORY = {
      },
      {
       "kind": "letter",
-      "bg": "night"
+      "bg": "letter72"
      },
      {
       "kind": "text",
@@ -6575,7 +6653,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "night"
+       "bg": "letter72"
       },
       {
        "kind": "text",
@@ -6677,7 +6755,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "night"
+       "bg": "letter72"
       },
       {
        "kind": "text",
@@ -6779,7 +6857,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "night"
+       "bg": "letter72"
       },
       {
        "kind": "text",
@@ -6872,7 +6950,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "night"
+       "bg": "letter72"
       },
       {
        "kind": "text",
@@ -7303,7 +7381,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Di bawah ranjang Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus double decker di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang, salah satu gambar di dalam kaleng itu akan menjadi nyata."
+       "Di samping kasur Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus double decker di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang, salah satu gambar di dalam kaleng itu akan menjadi nyata."
       ]
      },
      {
@@ -7525,7 +7603,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Pesanan berikutnya untuk Oma Lies di Dago, di atas bukit: terlalu jauh untuk bemo, terlalu mahal kalau naik becak.",
-       "“Aku antar,” kata Koko. Itu kalimat terpanjangnya minggu itu. Sore itu ia ada pertandingan di sebuah klub bulu tangkis dekat Dago, raketnya diikat di punggung seperti pedang pendekar di komik silat. “Pegang keranjangnya. Jangan goyang-goyang.”"
+       "“Aku antar,” kata Koko. Itu kalimat terpanjangnya minggu itu. Malamnya ia ada pertandingan di sebuah klub bulu tangkis dekat Dago, raketnya diikat di punggung seperti pedang pendekar di komik silat. “Pegang keranjangnya. Jangan goyang-goyang.”"
       ]
      },
      {
@@ -7590,7 +7668,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lama aku memandangi mereka. Cici akan membawa kopernya, buku-bukunya, dan mantel musim dinginnya ke Leiden. Tapi belum ada yang memikirkan bagaimana Cici akan membawa kami semua. Pena itu boleh tetap di etalasenya."
+        "Lama aku memandangi mereka. Cici akan membawa kopernya, buku-bukunya, dan mantel musim dinginnya ke Leiden. Tapi belum ada yang memikirkan bagaimana Cici akan membawa kami semua. Sebatang pena tidak bisa membantu soal itu."
        ]
       },
       {
@@ -8137,14 +8215,14 @@ window.STORY = {
        "Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa.",
        "“Roket?” tanya Koko."
       ],
-      "bg": "dusk"
+      "bg": "dinner"
      },
      {
       "kind": "text",
       "paras": [
        "“Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti. Bun Bun kelihatan puas sekali, seakan urusan itu sudah beres dan tinggal menunggu pemerintah."
       ],
-      "bg": "dusk"
+      "bg": "dinner"
      },
      {
       "kind": "text",
@@ -8950,102 +9028,117 @@ window.STORY = {
    {
     "eyebrow": "Adegan 12 dari 17 · Celengan Bun Bun",
     "title": "Adegan 12: Celengan Bun Bun",
-    "bg": "piggy",
+    "bg": "d12",
     "slot": null,
     "pages": [
      {
       "kind": "text",
       "paras": [
        "Sepanjang akhir Juli sampai Agustus, aku mengantar pesanan. Ke tukang jahit di Jalan Pasar Selatan, yang mulutnya selalu penuh jarum pentul tapi tetap bisa mengobrol. Ke rumah makan dekat Alun-alun, yang dapurnya berbau bawang goreng dari pagi sampai malam. Ke keluarga Sunda di tepi Sungai Cikapundung, yang membayar dengan uang receh terbungkus saputangan dan selalu menyelipkan sepotong ubi rebus ke tanganku sebelum aku pergi. Setiap tempat masuk ke buku sketsa: Masjid Agung di seberang alun-alun, etalase tukang jahit, sungai dengan ibu-ibu yang mencuci baju. Di bawah setiap gambar kutuliskan sebaris kalimat untuk Cici."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "Pertengahan Agustus, seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintang di atas jalan, dan pada tanggal tujuh belas barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus mereka yang paling putih, dan aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Aku mendongak ke atap bertingkatnya dan teringat waktu melewatinya di boncengan sepeda Koko, memangku keranjang daun pandan. Ujungnya masih saja mirip tusuk sate. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: Tujuh belasan tahun depan, Cici di mana?"
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun sudah tertidur di pangkuan Koko sebelum perang pertama, tapi ia terbangun setiap kali Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Cici tertawa mendengar semua lelucon dalam bahasa Sunda, dan aku memperhatikannya tertawa, berusaha mengingat persis seperti apa rupanya."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "Aku tidak tahu jawabannya. Aku hanya tahu, bukan di sini.",
        "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutumpahkan uang receh di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "“Engkong-mu dulu punya cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”",
        "Aku memandangi uangku."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "“Yang mau tumbuh tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu ia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "Rahasia itu tidak lama jadi rahasia. Di rumah kami tidak ada rahasia yang berumur panjang: dindingnya terlalu tipis dan penghuninya terlalu banyak. Koko menebaknya dari buku antaran, seperti caranya menebak segala hal, lalu memberi tahu Bun Bun soal uang itu. Aku marah besar. Aku dan Koko bertengkar di tangga sambil berbisik-bisik, supaya Cici tidak dengar. Bertengkar sambil berbisik itu melelahkan sekali. Semua kemarahan harus dijejalkan ke dalam suara yang kecil."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "Ci Hwa yang melerai. Ia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya ia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "Malam berikutnya, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah ia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Ia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”"
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "Ia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat dalam diam, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta."
-      ]
+      ],
+      "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. Akhir-akhir ini ia suka memanggilku “Teh Alin”, seperti anak-anak Sunda di ujung jalan, karena ia tahu itu membuatku jengkel. Malam ini ia memanggilku “Ci Alin”. Berarti ia sungguh-sungguh. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
-      ]
+      ],
+      "bg": "piggy"
      },
      {
       "kind": "text",
       "paras": [
        "Tiga puluh tujuh rupiah dan sebutir kancing.",
        "“Kancingnya buat di Belanda,” jelas Bun Bun. “Kalau-kalau kancing mantelnya copot.”"
-      ]
+      ],
+      "bg": "piggy"
      },
      {
       "kind": "text",
       "paras": [
        "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai ia mencicit seperti anak ayam.",
        "Akhirnya, uangnya cukup."
-      ]
+      ],
+      "bg": "piggy"
      }
     ],
     "alt": {
@@ -9735,19 +9828,19 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua mangkuk bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
+       "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Kuceritakan semuanya: pena itu, antaran-antaran, celengan ayam Bun Bun."
+       "Kuceritakan soal pena itu, dan etalase yang kosong."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku sketsa Oma Lies menyembul dari dalamnya. “Kalau yang itu, tidak ada orang lain di dunia yang bisa kasih.”"
+       "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku sketsa Oma Lies menyembul dari dalamnya. “Kalau yang itu, tidak ada orang lain di dunia yang bisa kasih.”"
       ]
      },
      {
@@ -9810,19 +9903,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua mangkuk bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
+        "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Kuceritakan semuanya: pena itu, antaran-antaran, celengan ayam Bun Bun."
+        "Kuceritakan soal pena itu, dan etalase yang kosong."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung selembar foto menyembul dari dalamnya."
+        "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung selembar foto menyembul dari dalamnya."
        ]
       },
       {
@@ -9884,19 +9977,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua mangkuk bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
+        "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Kuceritakan semuanya: pena itu, antaran-antaran, celengan ayam Bun Bun."
+        "Kuceritakan soal pena itu, dan etalase yang kosong."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku penjualanku menyembul dari dalamnya."
+        "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku penjualanku menyembul dari dalamnya."
        ]
       },
       {
@@ -9965,19 +10058,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua mangkuk bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
+        "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Kuceritakan semuanya: pena itu, antaran-antaran, celengan ayam Bun Bun."
+        "Kuceritakan soal pena itu, dan etalase yang kosong."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Kartu bambu itu menyembul dari dalamnya."
+        "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Kartu bambu itu menyembul dari dalamnya."
        ]
       },
       {
@@ -10045,19 +10138,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua mangkuk bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
+        "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Kuceritakan semuanya: pena itu, antaran-antaran, celengan ayam Bun Bun."
+        "Kuceritakan soal pena itu, dan etalase yang kosong."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku catatan obatku menyembul dari dalamnya. “Tapi siapa yang bikinkan dia teh jahe?”"
+        "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku catatan obatku menyembul dari dalamnya. “Tapi siapa yang bikinkan dia teh jahe?”"
        ]
       },
       {
@@ -10470,7 +10563,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Hari Selasa ada antaran ke Dago, ke rumah nyonya Belanda tua yang kebunnya penuh hortensia. Oma Lies menyimpan foto-fotonya di kaleng biskuit bergambar kincir angin. Begitu mendengar ada acara apa hari Rabu, kaleng itu sudah terbuka di pangkuannya sebelum bungkusanku sempat kuletakkan."
+        "Hari Selasa ada antaran ke Dago, ke rumah nyonya tua yang kebunnya penuh hortensia. Oma Lies menyimpan foto-fotonya di kaleng biskuit bergambar kincir angin. Begitu mendengar ada acara apa hari Rabu, kaleng itu sudah terbuka di pangkuannya sebelum bungkusanku sempat kuletakkan."
        ],
        "when": {
         "bp5": "portrait"
@@ -11642,7 +11735,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Ketika kondektur meniup peluit pertama, kusodorkan buku sketsa itu ke tangan Cici.",
+       "Ketika kondektur meniup peluit pertama, kusodorkan buku sketsa itu ke tangan Cici. Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya.",
        "Cici membukanya. Ia membalik halaman demi halaman dengan pelan: toko, timbangan, semut-semut. Di halaman Mang Ujang ia berhenti. Ia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis."
       ],
       "when": {
@@ -11662,7 +11755,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Lalu bulan. Ketika sampai di Gedung Merdeka dan anak perempuan kecil di pundak laki-laki itu, ia menutup mulut dengan tangannya dan menoleh ke Papa. Papa kembali menatap atap stasiun, mengerjap-ngerjap kuat seperti malam itu di meja makan.",
+       "Lalu bulan. Ketika sampai di Gedung Merdeka dan anak perempuan kecil di pundak laki-laki itu, ia menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun, mengerjap-ngerjap kuat seperti malam itu di meja makan.",
        "“Lin-Lin,” katanya. “Lin-Lin.”"
       ],
       "when": {
@@ -12127,7 +12220,22 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Kamera itu masih tergantung di leherku, dengan satu fotonya. Tadi sempat kuangkat sekali, waktu Cici mencondongkan badan dari jendela, lalu kuturunkan lagi. Yang itu mau kulihat dengan mataku sendiri."
-       ]
+       ],
+       "when": {
+        "bp6": [
+         "write",
+         "canals"
+        ]
+       }
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Kamera itu masih tergantung di leherku, dengan satu fotonya. Sepanjang peron tadi ia memukul-mukul dadaku, dan tidak sekali pun aku teringat untuk mengangkatnya."
+       ],
+       "when": {
+        "bp6": "run"
+       }
       },
       {
        "kind": "text",
@@ -13111,22 +13219,22 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Jadi selepas toko tutup, kami naik ke atap, berenam. Ci Hwa menggantungkan sebuah lampion kertas merah kecil di tali jemuran, rendah di antara bunga-bunga Cici, supaya tidak kelihatan dari jalan. Mama memotong satu kue bulan menjadi enam. Bun Bun bilang potongannya yang paling kecil, lalu menghabiskannya dalam dua gigitan.",
-       "Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa disentuh."
+       "Jadi selepas toko tutup, kami naik ke atap, berenam. Ci Hwa menggantungkan sebuah lampion kertas merah kecil di tali jemuran, rendah di antara bunga-bunga Cici, supaya tidak kelihatan dari jalan. Mama memotong satu kue bulan menjadi tujuh, sepotong untuk Cici. Bun Bun bilang potongannya yang paling kecil, lalu menghabiskannya dalam dua gigitan."
       ],
       "bg": "lantern"
      },
      {
       "kind": "text",
       "paras": [
-       "“Orang sudah jalan-jalan di situ,” kata Koko pelan. “Bulan Juli kemarin.”",
-       "“Cici juga bisa melihatnya,” kataku."
+       "Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa disentuh.",
+       "“Orang sudah jalan-jalan di situ,” kata Koko pelan. “Bulan Juli kemarin.”"
       ],
       "bg": "lantern"
      },
      {
       "kind": "text",
       "paras": [
+       "“Cici juga bisa melihatnya,” kataku.",
        "Papa menghitungnya keras-keras. Di Belanda masih siang, jadi belum. “Tapi sebentar lagi,” katanya. “Bulan yang sama. Cuma beberapa jam kemudian.”"
       ],
       "bg": "lantern"
@@ -13137,6 +13245,16 @@ window.STORY = {
        "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup."
       ],
       "bg": "lantern"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
+      ],
+      "when": {
+       "bp6": "write"
+      },
+      "bg": "night69"
      },
      {
       "kind": "text",
@@ -13302,22 +13420,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Jadi selepas toko tutup, kami naik ke atap, berenam. Ci Hwa menggantungkan sebuah lampion kertas merah kecil di tali jemuran, rendah di antara bunga-bunga Cici, supaya tidak kelihatan dari jalan. Mama memotong satu kue bulan menjadi enam. Bun Bun bilang potongannya yang paling kecil, lalu menghabiskannya dalam dua gigitan.",
-        "Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa disentuh."
+        "Jadi selepas toko tutup, kami naik ke atap, berenam. Ci Hwa menggantungkan sebuah lampion kertas merah kecil di tali jemuran, rendah di antara bunga-bunga Cici, supaya tidak kelihatan dari jalan. Mama memotong satu kue bulan menjadi tujuh, sepotong untuk Cici. Bun Bun bilang potongannya yang paling kecil, lalu menghabiskannya dalam dua gigitan."
        ],
        "bg": "lantern"
       },
       {
        "kind": "text",
        "paras": [
-        "“Orang sudah jalan-jalan di situ,” kata Koko pelan. “Bulan Juli kemarin.”",
-        "“Cici juga bisa melihatnya,” kataku."
+        "Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa disentuh.",
+        "“Orang sudah jalan-jalan di situ,” kata Koko pelan. “Bulan Juli kemarin.”"
        ],
        "bg": "lantern"
       },
       {
        "kind": "text",
        "paras": [
+        "“Cici juga bisa melihatnya,” kataku.",
         "Papa menghitungnya keras-keras. Di Belanda masih siang, jadi belum. “Tapi sebentar lagi,” katanya. “Bulan yang sama. Cuma beberapa jam kemudian.”"
        ],
        "bg": "lantern"
@@ -13328,6 +13446,16 @@ window.STORY = {
         "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup."
        ],
        "bg": "lantern"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
+       ],
+       "when": {
+        "bp6": "write"
+       },
+       "bg": "night69"
       },
       {
        "kind": "text",
@@ -13486,22 +13614,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Jadi selepas toko tutup, kami naik ke atap, berenam. Ci Hwa menggantungkan sebuah lampion kertas merah kecil di tali jemuran, rendah di antara bunga-bunga Cici, supaya tidak kelihatan dari jalan. Mama memotong satu kue bulan menjadi enam. Bun Bun bilang potongannya yang paling kecil, lalu menghabiskannya dalam dua gigitan.",
-        "Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa disentuh."
+        "Jadi selepas toko tutup, kami naik ke atap, berenam. Ci Hwa menggantungkan sebuah lampion kertas merah kecil di tali jemuran, rendah di antara bunga-bunga Cici, supaya tidak kelihatan dari jalan. Mama memotong satu kue bulan menjadi tujuh, sepotong untuk Cici. Bun Bun bilang potongannya yang paling kecil, lalu menghabiskannya dalam dua gigitan."
        ],
        "bg": "lantern"
       },
       {
        "kind": "text",
        "paras": [
-        "“Orang sudah jalan-jalan di situ,” kata Koko pelan. “Bulan Juli kemarin.”",
-        "“Cici juga bisa melihatnya,” kataku."
+        "Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa disentuh.",
+        "“Orang sudah jalan-jalan di situ,” kata Koko pelan. “Bulan Juli kemarin.”"
        ],
        "bg": "lantern"
       },
       {
        "kind": "text",
        "paras": [
+        "“Cici juga bisa melihatnya,” kataku.",
         "Papa menghitungnya keras-keras. Di Belanda masih siang, jadi belum. “Tapi sebentar lagi,” katanya. “Bulan yang sama. Cuma beberapa jam kemudian.”"
        ],
        "bg": "lantern"
@@ -13512,6 +13640,16 @@ window.STORY = {
         "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup."
        ],
        "bg": "lantern"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
+       ],
+       "when": {
+        "bp6": "write"
+       },
+       "bg": "night69"
       },
       {
        "kind": "text",
@@ -13654,22 +13792,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Jadi selepas toko tutup, kami naik ke atap, berenam. Ci Hwa menggantungkan sebuah lampion kertas merah kecil di tali jemuran, rendah di antara bunga-bunga Cici, supaya tidak kelihatan dari jalan. Mama memotong satu kue bulan menjadi enam. Bun Bun bilang potongannya yang paling kecil, lalu menghabiskannya dalam dua gigitan.",
-        "Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa disentuh."
+        "Jadi selepas toko tutup, kami naik ke atap, berenam. Ci Hwa menggantungkan sebuah lampion kertas merah kecil di tali jemuran, rendah di antara bunga-bunga Cici, supaya tidak kelihatan dari jalan. Mama memotong satu kue bulan menjadi tujuh, sepotong untuk Cici. Bun Bun bilang potongannya yang paling kecil, lalu menghabiskannya dalam dua gigitan."
        ],
        "bg": "lantern"
       },
       {
        "kind": "text",
        "paras": [
-        "“Orang sudah jalan-jalan di situ,” kata Koko pelan. “Bulan Juli kemarin.”",
-        "“Cici juga bisa melihatnya,” kataku."
+        "Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa disentuh.",
+        "“Orang sudah jalan-jalan di situ,” kata Koko pelan. “Bulan Juli kemarin.”"
        ],
        "bg": "lantern"
       },
       {
        "kind": "text",
        "paras": [
+        "“Cici juga bisa melihatnya,” kataku.",
         "Papa menghitungnya keras-keras. Di Belanda masih siang, jadi belum. “Tapi sebentar lagi,” katanya. “Bulan yang sama. Cuma beberapa jam kemudian.”"
        ],
        "bg": "lantern"
@@ -13680,6 +13818,16 @@ window.STORY = {
         "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup."
        ],
        "bg": "lantern"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
+       ],
+       "when": {
+        "bp6": "write"
+       },
+       "bg": "night69"
       },
       {
        "kind": "text",
@@ -13811,22 +13959,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Jadi selepas toko tutup, kami naik ke atap, berenam. Ci Hwa menggantungkan sebuah lampion kertas merah kecil di tali jemuran, rendah di antara bunga-bunga Cici, supaya tidak kelihatan dari jalan. Mama memotong satu kue bulan menjadi enam. Bun Bun bilang potongannya yang paling kecil, lalu menghabiskannya dalam dua gigitan.",
-        "Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa disentuh."
+        "Jadi selepas toko tutup, kami naik ke atap, berenam. Ci Hwa menggantungkan sebuah lampion kertas merah kecil di tali jemuran, rendah di antara bunga-bunga Cici, supaya tidak kelihatan dari jalan. Mama memotong satu kue bulan menjadi tujuh, sepotong untuk Cici. Bun Bun bilang potongannya yang paling kecil, lalu menghabiskannya dalam dua gigitan."
        ],
        "bg": "lantern"
       },
       {
        "kind": "text",
        "paras": [
-        "“Orang sudah jalan-jalan di situ,” kata Koko pelan. “Bulan Juli kemarin.”",
-        "“Cici juga bisa melihatnya,” kataku."
+        "Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa disentuh.",
+        "“Orang sudah jalan-jalan di situ,” kata Koko pelan. “Bulan Juli kemarin.”"
        ],
        "bg": "lantern"
       },
       {
        "kind": "text",
        "paras": [
+        "“Cici juga bisa melihatnya,” kataku.",
         "Papa menghitungnya keras-keras. Di Belanda masih siang, jadi belum. “Tapi sebentar lagi,” katanya. “Bulan yang sama. Cuma beberapa jam kemudian.”"
        ],
        "bg": "lantern"
@@ -13837,6 +13985,16 @@ window.STORY = {
         "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup."
        ],
        "bg": "lantern"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
+       ],
+       "when": {
+        "bp6": "write"
+       },
+       "bg": "night69"
       },
       {
        "kind": "text",
@@ -13977,7 +14135,7 @@ window.STORY = {
      },
      {
       "kind": "letter",
-      "bg": "night"
+      "bg": "letter72"
      },
      {
       "kind": "text",
@@ -14090,7 +14248,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "night"
+       "bg": "letter72"
       },
       {
        "kind": "text",
@@ -14205,7 +14363,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "night"
+       "bg": "letter72"
       },
       {
        "kind": "text",
@@ -14320,7 +14478,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "night"
+       "bg": "letter72"
       },
       {
        "kind": "text",
@@ -14435,7 +14593,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "night"
+       "bg": "letter72"
       },
       {
        "kind": "text",
@@ -14503,7 +14661,8 @@ window.STORY = {
 };
 window.EPILOGUE = {
  "en": {
-  "intro": "That night, Alin sat at the table above the shop and wrote back. She had promised to write back faster.",
+  "intro": "That night, Alin sat at the table above the shop and wrote back.",
+  "intro_write": "That night, Alin sat at the table above the shop and wrote back. She had promised to write back faster.",
   "open": "Ci, I’m nearly seventeen now. Some days I still feel fourteen, but not as often. I’ve been thinking about 1969.",
   "close": "The jasmine has reached the end of the wall. Come home and see it. Lin-Lin.",
   "choices": {
@@ -14562,7 +14721,8 @@ window.EPILOGUE = {
   }
  },
  "id": {
-  "intro": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah janji akan membalas lebih cepat.",
+  "intro": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici.",
+  "intro_write": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah janji akan membalas lebih cepat.",
   "open": "Ci, sekarang umurku hampir tujuh belas tahun. Kadang aku masih merasa empat belas, tapi tidak sesering dulu. Akhir-akhir ini aku sering teringat tahun 1969.",
   "close": "Melatinya sudah merambat sampai ujung tembok. Pulanglah dan lihat sendiri. Lin-Lin.",
   "choices": {
@@ -14621,12 +14781,18 @@ window.EPILOGUE = {
   }
  }
 };
-// Off-path picks: pages that replace the rest of their scene, and a line they change later ("swap"). A branch's "alt" is its version for a storyline.
+// Off-path picks: pages that replace the rest of their scene, and lines they change later ("swap": pairs of old and new paragraph). A branch's "alt" is its version for a storyline.
 window.BRANCHES = {
  "en": {
   "bp1": {
    "becak": {
     "rejoin": "Scene 3",
+    "swap": [
+     [
+      "She cried quietly all the way home on the bemo. The lady with the basket of salted fish, a different lady but the same basket, handed her a corner of her kain to wipe her face and asked no questions.",
+      "She cried quietly all the way home on the bemo. A lady with a basket of salted fish handed her a corner of her kain to wipe her face and asked no questions."
+     ]
+    ],
     "pages": [
      [
       "The driver was an old man in a faded singlet and a straw hat. “Santa Angela, Neng? Slow but sure.”",
@@ -14647,6 +14813,16 @@ window.BRANCHES = {
    },
    "walk": {
     "rejoin": "Scene 3",
+    "swap": [
+     [
+      "Yenny sat at the next desk, and Alin was sure she already knew: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree and be a prosecutor or an advocate, or maybe a notary. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin.",
+      "Yenny sat at the next desk, already writing. Alin knew what it said, because she had heard it that morning: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree and be a prosecutor or an advocate, or maybe a notary. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin."
+     ],
+     [
+      "She cried quietly all the way home on the bemo. The lady with the basket of salted fish, a different lady but the same basket, handed her a corner of her kain to wipe her face and asked no questions.",
+      "She cried quietly all the way home on the bemo. A lady with a basket of salted fish handed her a corner of her kain to wipe her face and asked no questions."
+     ]
+    ],
     "pages": [
      [
       "“Walk with me,” Yenny said. “Better than being squashed together in a bemo.”",
@@ -14730,9 +14906,17 @@ window.BRANCHES = {
      {
       "kind": "text",
       "paras": [
-       "At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space."
+       "At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space.",
+       "“A rocket?” said Koko."
       ],
-      "bg": "dusk"
+      "bg": "dinner"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“No. A star. Our own star, so we can telephone Ci Maggie from anywhere.” Everyone laughed, and Papa said maybe, one day."
+      ],
+      "bg": "dinner"
      },
      {
       "kind": "text",
@@ -14821,10 +15005,6 @@ window.BRANCHES = {
        }
       ]
      },
-     [
-      "“A rocket?” said Koko.",
-      "“No. A star. Our own star, so we can telephone Ci Maggie from anywhere.” Everyone laughed, and Papa said maybe, one day."
-     ],
      [
       "Later, in the back of Oma Lies’s sketchbook, she drew the shop as it had been that morning: the radio on the counter, Bu Imas and the baby, the becak driver’s hat in his hands, Papa leaning in to listen. Under it she wrote: 21 Juli 1969. Cici, this is where I was when they walked on the moon. Half the street was there. Only you were missing.",
       "It was the first page of something, though she didn’t know it yet."
@@ -15304,12 +15484,44 @@ window.BRANCHES = {
      ]
     }
    }
+  },
+  "koko": {
+   "country": {
+    "swap": [
+     [
+      "Alin was nearly seventeen now, in her last year at Santa Angela. A folder of drawings sat on the table, ready for the architecture entrance exam at ITB. Koko was already there, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of Dheg Dheg Plas, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.",
+      "Alin was nearly seventeen now, in her last year at Santa Angela. A folder of drawings sat on the table, ready for the architecture entrance exam at ITB. Koko was at Parahyangan, Cici’s old campus, in his second year of civil engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of Dheg Dheg Plas, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along."
+     ],
+     [
+      "Alin was nearly seventeen now, in her last year at Santa Angela. A box of prints sat on the table, the best of three years, ready for the entrance exam of the art school at ITB. Pak Harun had said that anyone who wanted to catch light had better learn to draw it first. Koko was already at ITB, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of Dheg Dheg Plas, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.",
+      "Alin was nearly seventeen now, in her last year at Santa Angela. A box of prints sat on the table, the best of three years, ready for the entrance exam of the art school at ITB. Pak Harun had said that anyone who wanted to catch light had better learn to draw it first. Koko was at Parahyangan, Cici’s old campus, in his second year of civil engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of Dheg Dheg Plas, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along."
+     ],
+     [
+      "Alin was nearly seventeen now, in her last year at Santa Angela. Her fourth sales book lay on the table, open at the page where she and Bu Wati had worked out the price of an oven, the rent of a small shop, and how long it would take her to save for them. Four years, it said at the bottom. Three, if it rains. Koko was at ITB, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of Dheg Dheg Plas, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.",
+      "Alin was nearly seventeen now, in her last year at Santa Angela. Her fourth sales book lay on the table, open at the page where she and Bu Wati had worked out the price of an oven, the rent of a small shop, and how long it would take her to save for them. Four years, it said at the bottom. Three, if it rains. Koko was at Parahyangan, Cici’s old campus, in his second year of civil engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of Dheg Dheg Plas, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along."
+     ],
+     [
+      "Alin was nearly seventeen now, in her last year at Santa Angela. Her fifth exercise book of songs lay on the table, all in numbers, on top of the forms for the teachers’ college. On Sundays she had eleven pupils of her own, and one brother who thought he was the teacher. Koko was at ITB, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of Dheg Dheg Plas, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.",
+      "Alin was nearly seventeen now, in her last year at Santa Angela. Her fifth exercise book of songs lay on the table, all in numbers, on top of the forms for the teachers’ college. On Sundays she had eleven pupils of her own, and one brother who thought he was the teacher. Koko was at Parahyangan, Cici’s old campus, in his second year of civil engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of Dheg Dheg Plas, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along."
+     ],
+     [
+      "Alin was nearly seventeen now, in her last year at Santa Angela. Her third medicine notebook lay on the table, on top of the forms for the pharmacy entrance exam at ITB. Koko was already there, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of Dheg Dheg Plas, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.",
+      "Alin was nearly seventeen now, in her last year at Santa Angela. Her third medicine notebook lay on the table, on top of the forms for the pharmacy entrance exam at ITB. Koko was at Parahyangan, Cici’s old campus, in his second year of civil engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of Dheg Dheg Plas, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along."
+     ]
+    ]
+   }
   }
  },
  "id": {
   "bp1": {
    "becak": {
     "rejoin": "Adegan 3",
+    "swap": [
+     [
+      "Sepanjang jalan pulang di bemo aku menangis tanpa suara. Seorang ibu yang membawa keranjang ikan asin (ibu yang lain, tapi keranjangnya sama) menyodorkan ujung kainnya untuk menyeka wajahku, dan tidak bertanya apa-apa. Sampai sekarang aku masih berterima kasih kepadanya. Ada kebaikan yang paling baik justru karena tidak bertanya.",
+      "Sepanjang jalan pulang di bemo aku menangis tanpa suara. Seorang ibu yang membawa keranjang ikan asin menyodorkan ujung kainnya untuk menyeka wajahku, dan tidak bertanya apa-apa. Sampai sekarang aku masih berterima kasih kepadanya. Ada kebaikan yang paling baik justru karena tidak bertanya."
+     ]
+    ],
     "pages": [
      [
       "Tukang becaknya seorang bapak tua berkaus kutang pudar dan bertopi caping. “Ke Santa Angela, Neng? Pelan-pelan asal selamat.”",
@@ -15330,6 +15542,16 @@ window.BRANCHES = {
    },
    "walk": {
     "rejoin": "Adegan 3",
+    "swap": [
+     [
+      "Yenny duduk di bangku sebelah, aku yakin dia sudah tahu jawabannya: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Sementara aku menatap kertas kosong. Cici akan menjadi sarjana hukum, mungkin jaksa atau pengacara, atau mungkin notaris. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi… Alin.",
+      "Yenny duduk di bangku sebelah, sudah mulai menulis. Aku tahu isinya, karena tadi pagi dia sudah bilang: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Sementara aku menatap kertas kosong. Cici akan menjadi sarjana hukum, mungkin jaksa atau pengacara, atau mungkin notaris. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi… Alin."
+     ],
+     [
+      "Sepanjang jalan pulang di bemo aku menangis tanpa suara. Seorang ibu yang membawa keranjang ikan asin (ibu yang lain, tapi keranjangnya sama) menyodorkan ujung kainnya untuk menyeka wajahku, dan tidak bertanya apa-apa. Sampai sekarang aku masih berterima kasih kepadanya. Ada kebaikan yang paling baik justru karena tidak bertanya.",
+      "Sepanjang jalan pulang di bemo aku menangis tanpa suara. Seorang ibu yang membawa keranjang ikan asin menyodorkan ujung kainnya untuk menyeka wajahku, dan tidak bertanya apa-apa. Sampai sekarang aku masih berterima kasih kepadanya. Ada kebaikan yang paling baik justru karena tidak bertanya."
+     ]
+    ],
     "pages": [
      [
       "“Jalan sama aku, yuk,” kata Yenny. “Daripada dempet-dempetan di bemo.”",
@@ -15413,9 +15635,17 @@ window.BRANCHES = {
      {
       "kind": "text",
       "paras": [
-       "Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa."
+       "Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa.",
+       "“Roket?” tanya Koko."
       ],
-      "bg": "dusk"
+      "bg": "dinner"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti."
+      ],
+      "bg": "dinner"
      },
      {
       "kind": "text",
@@ -15504,10 +15734,6 @@ window.BRANCHES = {
        }
       ]
      },
-     [
-      "“Roket?” tanya Koko.",
-      "“Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti."
-     ],
      [
       "Malamnya, di halaman belakang buku sketsa Oma Lies, aku menggambar toko kami pagi itu: radio di atas meja, Bu Imas dan bayinya, caping tukang becak di tangannya, Papa yang mencondongkan badan untuk mendengar. Di bawahnya kutulis: 21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan. Separuh tetangga ada di sini. Cuma Cici yang tidak ada.",
       "Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu."
@@ -15986,6 +16212,32 @@ window.BRANCHES = {
       "d11"
      ]
     }
+   }
+  },
+  "koko": {
+   "country": {
+    "swap": [
+     [
+      "Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada map berisi gambar-gambarku, siap untuk ujian masuk jurusan arsitektur ITB. Koko sudah kuliah di sana, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam Dheg Dheg Plas milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.",
+      "Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada map berisi gambar-gambarku, siap untuk ujian masuk jurusan arsitektur ITB. Koko kuliah di Parahyangan, kampus Cici dulu, tahun kedua di jurusan teknik sipil. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam Dheg Dheg Plas milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu."
+     ],
+     [
+      "Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada sekotak foto, yang paling bagus dari tiga tahun ini, siap untuk ujian masuk jurusan seni rupa ITB. Kata Pak Harun, orang yang mau menangkap cahaya sebaiknya belajar menggambarnya dulu. Koko sudah kuliah di ITB, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam Dheg Dheg Plas milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.",
+      "Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada sekotak foto, yang paling bagus dari tiga tahun ini, siap untuk ujian masuk jurusan seni rupa ITB. Kata Pak Harun, orang yang mau menangkap cahaya sebaiknya belajar menggambarnya dulu. Koko kuliah di Parahyangan, kampus Cici dulu, tahun kedua di jurusan teknik sipil. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam Dheg Dheg Plas milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu."
+     ],
+     [
+      "Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada buku penjualanku yang keempat, terbuka di halaman tempat aku dan Bu Wati menghitung harga sebuah oven, sewa toko kecil, dan berapa lama aku harus menabung untuk semua itu. Empat tahun, begitu tertulis di bawahnya. Tiga, kalau sering hujan. Koko sudah kuliah di ITB, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam Dheg Dheg Plas milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.",
+      "Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada buku penjualanku yang keempat, terbuka di halaman tempat aku dan Bu Wati menghitung harga sebuah oven, sewa toko kecil, dan berapa lama aku harus menabung untuk semua itu. Empat tahun, begitu tertulis di bawahnya. Tiga, kalau sering hujan. Koko kuliah di Parahyangan, kampus Cici dulu, tahun kedua di jurusan teknik sipil. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam Dheg Dheg Plas milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu."
+     ],
+     [
+      "Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada buku laguku yang kelima, isinya angka semua, menindih formulir pendaftaran sekolah guru. Setiap hari Minggu aku punya sebelas murid sendiri, dan satu adik yang merasa dialah gurunya. Koko sudah kuliah di ITB, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam Dheg Dheg Plas milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.",
+      "Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada buku laguku yang kelima, isinya angka semua, menindih formulir pendaftaran sekolah guru. Setiap hari Minggu aku punya sebelas murid sendiri, dan satu adik yang merasa dialah gurunya. Koko kuliah di Parahyangan, kampus Cici dulu, tahun kedua di jurusan teknik sipil. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam Dheg Dheg Plas milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu."
+     ],
+     [
+      "Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada buku catatan obatku yang ketiga, menindih formulir ujian masuk jurusan farmasi ITB. Koko sudah kuliah di sana, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam Dheg Dheg Plas milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.",
+      "Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada buku catatan obatku yang ketiga, menindih formulir ujian masuk jurusan farmasi ITB. Koko kuliah di Parahyangan, kampus Cici dulu, tahun kedua di jurusan teknik sipil. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam Dheg Dheg Plas milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu."
+     ]
+    ]
    }
   }
  }

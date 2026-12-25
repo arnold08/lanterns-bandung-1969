@@ -1,7 +1,8 @@
 # Epilogue reflections: one line per option at each choice point, in older Alin's voice.
 EPILOGUE_REFLECTIONS = {
  "en": {
-  "intro": "That night, Alin sat at the table above the shop and wrote back. She had promised to write back faster.",
+  "intro": "That night, Alin sat at the table above the shop and wrote back.",
+  "intro_write": "That night, Alin sat at the table above the shop and wrote back. She had promised to write back faster.",
   "open": "Ci, I’m nearly seventeen now. Some days I still feel fourteen, but not as often. I’ve been thinking about 1969.",
   "close": "The jasmine has reached the end of the wall. Come home and see it. Lin-Lin.",
   "choices": {
@@ -46,7 +47,8 @@ EPILOGUE_REFLECTIONS = {
   }
  },
  "id": {
-  "intro": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah janji akan membalas lebih cepat.",
+  "intro": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici.",
+  "intro_write": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah janji akan membalas lebih cepat.",
   "open": "Ci, sekarang umurku hampir tujuh belas tahun. Kadang aku masih merasa empat belas, tapi tidak sesering dulu. Akhir-akhir ini aku sering teringat tahun 1969.",
   "close": "Melatinya sudah merambat sampai ujung tembok. Pulanglah dan lihat sendiri. Lin-Lin.",
   "choices": {

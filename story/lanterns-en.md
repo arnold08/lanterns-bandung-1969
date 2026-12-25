@@ -46,7 +46,7 @@ Alin stood behind the counter, already in her school blouse, with an apron over 
 
 “Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Imas said in Sundanese. Alin stopped short. Being compared to Cici was the highest praise there was. “Thank you,” was all she said.
 
-Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat white letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door. Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said.
+Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door. Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said.
 
 In the corner, Mama ran her finger down the *buku bon*, the credit book, where the neighbours’ debts were written in pencil. “Bu Imas, Rp 40 for last week,” Mama said gently. Bu Imas laughed and promised Friday. It was always Friday. On the stool beside the till, Papa’s copy of *Pikiran Rakyat* lay folded open to a headline about the government’s new Five-Year Plan: roads, rice, fertiliser, progress.
 
@@ -128,7 +128,7 @@ That night the three sisters lay on their mattresses in the room they shared. Ci
 
 “But August is still *zomer*,” she added. “Summer. Time for me to settle in, and sort out somewhere to live, and the right clothes.”
 
-Under Cici’s bed was a biscuit tin that seemed to have been there since before Alin was born. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London double-decker, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Now one of those pictures was going to be real.
+Beside Cici’s mattress was a biscuit tin that seemed to have been there since before Alin was born. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London double-decker, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Now one of those pictures was going to be real.
 
 “Will you write every month?” Alin whispered.
 
@@ -168,7 +168,7 @@ She sat up high on the cushioned seat with the city sliding past, and one coin�
 
 The driver rang his bell at the gate of Santa Angela just as the first school bell sounded inside. Alin ran.
 
-Rejoins at *3. Santa Angela*.
+Rejoins at *3. Santa Angela*. In scene 13, the lady on the bemo is simply “A lady with a basket of salted fish”.
 
 ### After *2. The way to school*: Walk with Yenny
 
@@ -202,7 +202,7 @@ Yenny squeezed her hand. “Then we’ll find out together. And whatever it is, 
 
 They were late. Suster Fransiska looked at the two of them over her glasses as they slid into their seats, and said nothing, which was worse.
 
-Rejoins at *3. Santa Angela*.
+Rejoins at *3. Santa Angela*. In scene 3, the first line about Yenny becomes: Yenny sat at the next desk, already writing. Alin knew what it said, because she had heard it that morning: a doctor, like her uncle in Jakarta. In scene 13, the lady on the bemo is simply “A lady with a basket of salted fish”.
 
 ### After *4. The announcement*: Asking too loudly
 
@@ -300,7 +300,7 @@ Everyone knew Cici. Alin felt it again: the quiet, closed-shutter feeling. On th
 
 The next order was for Oma Lies in Dago, at the top of the hill, too far for a bemo and too dear for a becak.
 
-“I’ll take you,” Koko said. It was the most he had said all week. He had a badminton match that afternoon at a club near Dago, his racquet strapped across his back like a sword. “Hold the basket. Don’t wriggle.”
+“I’ll take you,” Koko said. It was the most he had said all week. He had a badminton match that evening at a club near Dago, his racquet strapped across his back like a sword. “Hold the basket. Don’t wriggle.”
 
 They wobbled up Jalan Dago in the late afternoon, Alin on the carrier with the basket of pandan leaves and palm sugar on her knees. On the way they passed Gedung Sate, with its little tiered roof that looked like satay on a stick. Koko had to stand on the pedals near the ITB gates, where students with long hair and guitars were sitting on the wall, strumming a Beatles song and passing around a dog-eared copy of *Aktuil*, the music magazine. A banner on the fence was half torn down; she could only read the word *MAHASISWA*, students.
 
@@ -477,7 +477,7 @@ So the next day after school, instead of going straight home, Alin carried it al
 
 She meant to walk straight past. Instead she stopped at the window. It was full of photographs: brides stiff in white lace, soldiers in caps, babies propped up on cushions, old couples sitting so still they looked carved. And one family, a mother, a father and five children, all squeezed onto one bench, all trying not to laugh at something outside the frame. The smallest boy had lost the battle. He was laughing so hard his eyes had disappeared.
 
-Alin looked at them for a long time. Cici would take her suitcase and her books and her winter coat to Leiden. But nobody had thought about how she would take the rest of them. The fountain pen could stay in its window.
+Alin looked at them for a long time. Cici would take her suitcase and her books and her winter coat to Leiden. But nobody had thought about how she would take the rest of them. A fountain pen wouldn’t help with that.
 
 * * *
 
@@ -879,11 +879,11 @@ Koko found her on the back step after dinner, the handkerchief of money in her l
 
 “Come on,” he said. “Get on.”
 
-He rode her through the cool evening to the Alun-alun, the city square, where the lamps were lit around the Masjid Agung and the food carts were steaming. He bought two bowls of *bandrek* with his own money, which had never happened before in her life.
+He rode her through the cool evening to the Alun-alun, the city square, where the lamps were lit around the Masjid Agung and the food carts were steaming. He bought two glasses of *bandrek* with his own money, which had never happened before in her life.
 
-She told him everything: the pen, the deliveries, Bun Bun’s chicken.
+She told him about the pen, and the empty window.
 
-Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of Oma Lies’s sketchbook stuck out of it. “Nobody else in the world can give her *that*.”
+Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of Oma Lies’s sketchbook stuck out of it. “Nobody else in the world can give her *that*.”
 
 Alin looked at the sketchbook for a long time.
 
@@ -937,7 +937,7 @@ The platform smelled of coal smoke and *kue* and rain. Mang Ujang came along it 
 
 Mang Ujang laughed so loudly that a porter turned round. “Very good arguer,” he told Papa, and wiped his eyes with his cap. “Who will argue with me now?”
 
-When the guard blew the first whistle, Alin pushed the sketchbook into Cici’s hands.
+When the guard blew the first whistle, Alin pushed the sketchbook into Cici’s hands. Bun Bun held out his button. “For emergencies,” he said.
 
 Cici opened it. She turned the pages slowly: the shop, the scale, the ants. At Mang Ujang she stopped. She looked at the page, and she looked up at the man himself, standing there under the very same cap.
 
@@ -945,7 +945,7 @@ Cici opened it. She turned the pages slowly: the shop, the scale, the ants. At M
 
 “Exactly that big,” said Cici.
 
-Then came the moon. When she reached Gedung Merdeka and the little girl on the man’s shoulders, she put her hand over her mouth and looked at Papa, and Papa looked at the roof of the station again.
+Then came the moon. When she reached Gedung Merdeka and the little girl on the man’s shoulders, she put her hand over her mouth and looked at Papa, and Papa looked at the roof of the station.
 
 “Lin-Lin,” she said. “Lin-Lin.”
 
@@ -1009,7 +1009,7 @@ In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. 
 
 At the end of the month came the Mid-Autumn moon. Once, Papa said, the whole street used to hang lanterns for it, and children carried them up and down the road at night. Now nobody did. Not outside.
 
-So after the shop closed, they climbed up to the roof instead, all six of them. Ci Hwa hung one small red paper lantern from the washing line, low down among Cici’s flowers, where nobody in the street would see it. Mama cut a single mooncake into six pieces. Bun Bun said his piece was the smallest, and ate it in two bites.
+So after the shop closed, they climbed up to the roof instead, all six of them. Ci Hwa hung one small red paper lantern from the washing line, low down among Cici’s flowers, where nobody in the street would see it. Mama cut a single mooncake into seven pieces, one of them for Cici. Bun Bun said his piece was the smallest, and ate it in two bites.
 
 The moon came up over the hills, huge and round and close enough to touch.
 
@@ -1020,6 +1020,8 @@ The moon came up over the hills, huge and round and close enough to touch.
 Papa worked it out aloud. It would still be afternoon in Holland, so not yet. “But soon,” he said. “The same moon. A few hours later, that’s all.”
 
 They stayed up there until the candle in the lantern burned low, the jasmine sweet in the dark, and nobody said very much at all. Alin looked at the little red light swaying among the pots and thought that one lantern, if you hung it in the right place, was enough.
+
+That morning the postman had brought the first letter from Leiden, two thin blue sheets in Cici’s quick, slanting hand. She had written first, just as Alin had asked. Now it was Alin’s turn to be faster.
 
 Later that night, in the bedroom, Ci Hwa was already asleep, and Cici’s mattress lay neat and empty beside Alin’s. She lit the lamp, unfolded the first pale-blue airmail sheet and uncapped the pen.
 
@@ -1080,13 +1082,18 @@ That night, Alin sat at the table above the shop and wrote back. She had promise
 - Women in business: *Ci Hwa is at Parahyangan now, your old campus, studying business. In her first month she found three mistakes in Papa’s books. I only told her at dinner once that women would run big businesses one day. I think she wrote it on a list.*
 - A professor: *Ci Hwa is studying at ITB now, and after class she helps a researcher who is working on a doctorate. The whole laboratory runs on Ci Hwa’s lists. I give it a few years before she starts on a doctorate of her own.*
 
+*What Alin told Koko at dinner* (this changes the paragraph about the family, not the letter)
+
+- An aeroplane, or a car: *as above, at ITB*
+- Help build the country: *Koko was at Parahyangan, Cici’s old campus, in his second year of civil engineering.*
+
 *Choice 5: What Alin did with her money and her idea*
 
 - Sketchbook: *Every time I see the sketchbook under your arm, I’m glad I made it myself and spent the money on all of us. The best gifts take longer than shopping.*
 - Tulip diary: *In the end I bought you the tulip diary from Braga. I used to wonder if that was the easy way out. Now I hope you write in it every day, because then it was the right gift after all.*
 - Money to Mama: *I gave the money to Mama for the shop and gave you only a hug. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you.*
 
-*Choice 6: Alin’s last words to Cici*
+*Choice 6: Alin’s last words to Cici* (with the other two, “She had promised to write back faster” and the first letter in scene 17 are left out)
 
 - “Write first”: *You wrote first, just as I asked. And here I am writing back the same night, just as I promised.*
 - The canals: *You never did fall into a canal. I check every letter, just in case. I’m glad I said something silly at the station. A joke is easier to remember than a goodbye.*
@@ -1234,6 +1241,10 @@ Oma Lies’s sketchbook still lay in Alin’s satchel, with more than half its p
 
 *As the main path, from “At the end of the month” to the paragraph beginning “They stayed up there until the”.*
 
+**If her last words were “Write first. I’ll write back faster.”, also the main path’s paragraph beginning “That morning the postman”**
+
+**In every version**
+
 *As the main path, from “Later that night, in the bedroom” to the paragraph beginning “At the bottom of the page”.*
 
 #### Epilogue: April 1972
@@ -1266,9 +1277,9 @@ Oma Lies’s sketchbook still lay in Alin’s satchel, with more than half its p
 
 #### 14. The Alun-alun at night
 
-*As the main path, from “Koko found her on the back” to the paragraph beginning “She told him everything: the pen”.*
+*As the main path, from “Koko found her on the back” to the paragraph beginning “She told him about the pen”.*
 
-Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of a photograph stuck out of it.
+Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of a photograph stuck out of it.
 
 Alin pulled it out and held it under the lamp. Bun Bun, saluting an empty street, and Cici beside him with the little paper flag.
 
@@ -1308,7 +1319,7 @@ Nobody breathed.
 
 Bun Bun looked at Ci Hwa. He looked at his rice. “For when I’m a general,” he said, and saluted so hard with his spoon that a grain of rice stuck to his forehead. Cici laughed. Under the table, Ci Hwa started breathing again.
 
-On Tuesday there was a delivery for Dago, for the old Dutch lady with the hydrangeas. Oma Lies kept her photographs in a biscuit tin with a windmill on the lid, and when she heard what Wednesday was for, she had it open on her lap before Alin had put down the parcel.
+On Tuesday there was a delivery for Dago, for the old lady with the hydrangeas. Oma Lies kept her photographs in a biscuit tin with a windmill on the lid, and when she heard what Wednesday was for, she had it open on her lap before Alin had put down the parcel.
 
 One photograph wasn’t in the tin. It hung by the door in a wooden frame: a tall man in front of a new house, looking up at the roof instead of the camera.
 
@@ -1456,7 +1467,15 @@ The train began to move, and Alin found that she had no words left at all. So sh
 
 **In every version**
 
+**The camera, if she spoke to Cici**
+
 The camera was still hanging round her neck, with its one picture. She had lifted it once, when Cici leaned out of the window, and then she had let it go again. She had wanted to see that with her own eyes.
+
+**The camera, if she ran**
+
+The camera was still hanging round her neck, with its one picture. It had thumped against her ribs the whole length of the platform, and she hadn’t once thought of lifting it.
+
+**In every version**
 
 Now she stepped back until she had them all in the little window: Papa, Mama, Ci Hwa, Koko, and Bun Bun with his hand still up. None of them had moved. They were all looking the same way, down the empty track.
 
@@ -1503,6 +1522,10 @@ So on Saturday it hung on Jalan Merdeka, between a bride and a general.
 Alin made a second print, for the first letter to Leiden. On the back, with the new pen, she wrote: *This is what you couldn’t see from the train.*
 
 *As the main path, from “At the end of the month” to the paragraph beginning “They stayed up there until the”.*
+
+**If her last words were “Write first. I’ll write back faster.”, also the main path’s paragraph beginning “That morning the postman”**
+
+**In every version**
 
 *As the main path: the paragraph beginning “Later that night, in the bedroom”.*
 
@@ -1552,9 +1575,9 @@ Alin was nearly seventeen now, in her last year at Santa Angela. A box of prints
 
 #### 14. The Alun-alun at night
 
-*As the main path, from “Koko found her on the back” to the paragraph beginning “She told him everything: the pen”.*
+*As the main path, from “Koko found her on the back” to the paragraph beginning “She told him about the pen”.*
 
-Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her little sales book stuck out of it.
+Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her little sales book stuck out of it.
 
 He pulled it out and turned the pages under the lamp: what sold and what didn’t, on which days, and when it rained. “You write everything down so that nobody forgets it,” he said. Then he stopped. “Can Ci Maggie cook?”
 
@@ -1786,6 +1809,10 @@ In her little book Alin wrote: *2 tutti frutti. Eaten: 1.*
 
 *As the main path, from “At the end of the month” to the paragraph beginning “They stayed up there until the”.*
 
+**If her last words were “Write first. I’ll write back faster.”, also the main path’s paragraph beginning “That morning the postman”**
+
+**In every version**
+
 *As the main path: the paragraph beginning “Later that night, in the bedroom”.*
 
 *As the main path, the paragraph beginning “Dear Cici, she wrote. Tonight we”, but on this path, “I have decided what I want to be.” becomes:*
@@ -1836,9 +1863,9 @@ Alin was nearly seventeen now, in her last year at Santa Angela. Her fourth sale
 
 #### 14. The Alun-alun at night
 
-*As the main path, from “Koko found her on the back” to the paragraph beginning “She told him everything: the pen”.*
+*As the main path, from “Koko found her on the back” to the paragraph beginning “She told him about the pen”.*
 
-Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The bamboo card was sticking out of it.
+Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The bamboo card was sticking out of it.
 
 “Bun Bun says you’re all going to play for her at the station,” said Koko. “He’s told me four times. Three times as Cepot. Is it true?”
 
@@ -2054,6 +2081,10 @@ Then she hummed it from the page, to see if it was true. The girl with *fa* join
 
 *As the main path, from “At the end of the month” to the paragraph beginning “They stayed up there until the”.*
 
+**If her last words were “Write first. I’ll write back faster.”, also the main path’s paragraph beginning “That morning the postman”**
+
+**In every version**
+
 *As the main path: the paragraph beginning “Later that night, in the bedroom”.*
 
 *As the main path, the paragraph beginning “Dear Cici, she wrote. Tonight we”, but on this path, “I have decided what I want to be.” becomes:*
@@ -2104,9 +2135,9 @@ Alin was nearly seventeen now, in her last year at Santa Angela. Her fifth exerc
 
 #### 14. The Alun-alun at night
 
-*As the main path, from “Koko found her on the back” to the paragraph beginning “She told him everything: the pen”.*
+*As the main path, from “Koko found her on the back” to the paragraph beginning “She told him about the pen”.*
 
-Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her medicine notebook stuck out of it. “But who’s going to make her ginger tea?”
+Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her medicine notebook stuck out of it. “But who’s going to make her ginger tea?”
 
 Alin opened her mouth and shut it again.
 
@@ -2307,6 +2338,10 @@ Pak Hendra bent down and looked at it for a long moment.
 “*Pas*,” he said.
 
 *As the main path, from “At the end of the month” to the paragraph beginning “They stayed up there until the”.*
+
+**If her last words were “Write first. I’ll write back faster.”, also the main path’s paragraph beginning “That morning the postman”**
+
+**In every version**
 
 *As the main path: the paragraph beginning “Later that night, in the bedroom”.*
 

@@ -11,7 +11,7 @@ EN = [
   ["Alin stood behind the counter, already in her school blouse, with an apron over the top to keep it clean. Bu Imas, one of their most loyal customers, lived only two doors down, and she wanted mung beans for her cooking. Alin weighed them out. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.",
    "“Pas,” she said. Exact.",
    "“Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Imas said in Sundanese. Alin stopped short. Being compared to Cici was the highest praise there was. “Thank you,” was all she said."],
-  ["Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat white letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door.",
+  ["Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door.",
    "Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said."],
   ["In the corner, Mama ran her finger down the buku bon, the credit book, where the neighbours’ debts were written in pencil. “Bu Imas, Rp 40 for last week,” Mama said gently. Bu Imas laughed and promised Friday. It was always Friday.",
    "On the stool beside the till, Papa’s copy of Pikiran Rakyat lay folded open to a headline about the government’s new Five-Year Plan: roads, rice, fertiliser, progress."],
@@ -70,7 +70,7 @@ EN = [
    "“I know.” A pause. “It’s far, isn’t it?”",
    "“Is it cold there?”",
    "“Very. Oma Lies says the canals freeze in winter and people skate on them.” Cici laughed softly. “Imagine me on skates.”", "“But August is still zomer,” she added. “Summer. Time for me to settle in, and sort out somewhere to live, and the right clothes.”"],
-  ["Under Cici’s bed was a biscuit tin that seemed to have been there since before Alin was born. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London double-decker, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Now one of those pictures was going to be real."],
+  ["Beside Cici’s mattress was a biscuit tin that seemed to have been there since before Alin was born. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London double-decker, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Now one of those pictures was going to be real."],
   ["“Will you write every month?” Alin whispered.",
    "“Every month.” Cici was quiet for a moment. “You know what I’d really like? A telephone with a little television in it. Imagine, we could see each other while we talk on the phone, even from opposite ends of the world. Like in the comics.”",
    "Alin giggled into her pillow. It was the silliest thing she had ever heard."],
@@ -160,7 +160,7 @@ ID = [
   ["“Di sana dingin?”",
    "“Dingin sekali. Kata Oma Lies, kalau musim dingin kanal-kanalnya membeku dan orang-orang main sepatu es di kanal.” Cici tertawa pelan. “Bayangkan aku pakai sepatu es.”",
    "Aku membayangkannya. Cici, yang aku yakin seumur hidupnya belum pernah terjatuh dari apa pun, terpeleset di atas es di luar negeri. Aku tertawa kecil. Rasanya tidak adil membayangkan Cici jatuh di tempat yang tidak bisa kulihat.", "“Agustus masih zomer. Musim panas. Kesempatan buatku menyesuaikan diri dan menyiapkan tempat tinggal dan pakaian-pakaian,” lanjut Cici."],
-  ["Di bawah ranjang Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus double decker di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang, salah satu gambar di dalam kaleng itu akan menjadi nyata."],
+  ["Di samping kasur Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus double decker di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang, salah satu gambar di dalam kaleng itu akan menjadi nyata."],
   ["Malam itu, untuk pertama kalinya, aku iri pada sebuah kaleng biskuit.",
    "“Cici bakal kirim surat setiap bulan?” bisikku.",
    "“Setiap bulan.” Cici diam sebentar. “Kamu tahu, apa yang aku pingin? Telepon yang ada televisi kecilnya. Bayangkan, kita bisa saling lihat sambil bicara di telepon, biarpun kita di ujung dunia satunya. Seperti di komik-komik.”",
@@ -196,7 +196,8 @@ UI = {
 # choice ids used above (bp1: bemo/becak/walk, bp2: o0/o1/o2); bp3 to bp6 come later in the story.
 EPILOGUE_REFLECTIONS = {
  "en": {
-  "intro": "That night, Alin sat at the table above the shop and wrote back. She had promised to write back faster.",
+  "intro": "That night, Alin sat at the table above the shop and wrote back.",
+  "intro_write": "That night, Alin sat at the table above the shop and wrote back. She had promised to write back faster.",
   "open": "Ci, I’m nearly seventeen now. Some days I still feel fourteen, but not as often. I’ve been thinking about 1969.",
   "close": "The jasmine has reached the end of the wall. Come home and see it. Lin-Lin.",
   "choices": {
@@ -235,7 +236,8 @@ EPILOGUE_REFLECTIONS = {
   }
  },
  "id": {
-  "intro": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah janji akan membalas lebih cepat.",
+  "intro": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici.",
+  "intro_write": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah janji akan membalas lebih cepat.",
   "open": "Ci, sekarang umurku hampir tujuh belas tahun. Kadang aku masih merasa empat belas, tapi tidak sesering dulu. Akhir-akhir ini aku sering teringat tahun 1969.",
   "close": "Melatinya sudah merambat sampai ujung tembok. Pulanglah dan lihat sendiri. Lin-Lin.",
   "choices": {
@@ -281,7 +283,7 @@ EPILOGUE_REFLECTIONS = {
 ACT1_BRANCHES = {
  "en": {
   "bp1": {
-   "becak": {"rejoin": "Scene 3", "pages": [
+   "becak": {"rejoin": "Scene 3", "swap": [["She cried quietly all the way home on the bemo. The lady with the basket of salted fish, a different lady but the same basket, handed her a corner of her kain to wipe her face and asked no questions.", "She cried quietly all the way home on the bemo. A lady with a basket of salted fish handed her a corner of her kain to wipe her face and asked no questions."]], "pages": [
     ["The driver was an old man in a faded singlet and a straw hat. “Santa Angela, Neng? Slow but sure.”",
      "It was slow. But at the next corner he turned off Jalan Ahmad Yani into Jalan Gudang Utara, where bemos didn’t usually go, and then on through Jalan Jawa, and suddenly the traffic was gone. “The bemo has to go the long way round,” he said, pleased with himself. “A becak goes where it likes.”"],
     ["“You won’t pass Gedung Merdeka this way, though,” he added. Alin always looked at it from the bemo. In 1955 the leaders of twenty-nine nations from Asia and Africa had met there. Papa had stood on Jalan Asia Afrika with Cici, who was eight, on his shoulders, waving a little paper flag as the delegates walked by. Alin had only just been born."],
@@ -289,7 +291,7 @@ ACT1_BRANCHES = {
      "Alin wondered who had lived there before. Rich people, surely: Dutch officials and plantation men, families with a cook and a gardener and a driver of their own. Which children had played in those gardens? Did they ever think about Bandung now, wherever they had gone? Engkong had bought the shop’s scale from someone like that."],
     ["She sat up high on the cushioned seat with the city sliding past, and one coin’s worth of comfort felt like a small kind of freedom. People who lived in houses like those never had to count their coins, she thought. One day, when I’m successful, I’ll ride a becak anywhere I like and never count them either. Maybe I’ll even live behind one of those verandas.",
      "The driver rang his bell at the gate of Santa Angela just as the first school bell sounded inside. Alin ran."]]},
-   "walk": {"rejoin": "Scene 3", "pages": [
+   "walk": {"rejoin": "Scene 3", "swap": [["Yenny sat at the next desk, and Alin was sure she already knew: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree and be a prosecutor or an advocate, or maybe a notary. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin.", "Yenny sat at the next desk, already writing. Alin knew what it said, because she had heard it that morning: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree and be a prosecutor or an advocate, or maybe a notary. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin."], ["She cried quietly all the way home on the bemo. The lady with the basket of salted fish, a different lady but the same basket, handed her a corner of her kain to wipe her face and asked no questions.", "She cried quietly all the way home on the bemo. A lady with a basket of salted fish handed her a corner of her kain to wipe her face and asked no questions."]], "pages": [
     ["“Walk with me,” Yenny said. “Better than being squashed together in a bemo.”",
      "They walked west along Jalan Ahmad Yani, swinging their satchels, past the rice stalls and the tailors pulling up their shutters. Yenny talked the whole way, as she always did."],
     ["Alin always stopped to look at Gedung Merdeka. In 1955 the leaders of twenty-nine nations from Asia and Africa had met there. Papa had stood on Jalan Asia Afrika with Cici, who was eight, on his shoulders, waving a little paper flag as the delegates walked by. Alin had only just been born.", "“Come on,” said Yenny, pulling her by the sleeve."],
@@ -317,7 +319,7 @@ ACT1_BRANCHES = {
  },
  "id": {
   "bp1": {
-   "becak": {"rejoin": "Adegan 3", "pages": [
+   "becak": {"rejoin": "Adegan 3", "swap": [["Sepanjang jalan pulang di bemo aku menangis tanpa suara. Seorang ibu yang membawa keranjang ikan asin (ibu yang lain, tapi keranjangnya sama) menyodorkan ujung kainnya untuk menyeka wajahku, dan tidak bertanya apa-apa. Sampai sekarang aku masih berterima kasih kepadanya. Ada kebaikan yang paling baik justru karena tidak bertanya.", "Sepanjang jalan pulang di bemo aku menangis tanpa suara. Seorang ibu yang membawa keranjang ikan asin menyodorkan ujung kainnya untuk menyeka wajahku, dan tidak bertanya apa-apa. Sampai sekarang aku masih berterima kasih kepadanya. Ada kebaikan yang paling baik justru karena tidak bertanya."]], "pages": [
     ["Tukang becaknya seorang bapak tua berkaus kutang pudar dan bertopi caping. “Ke Santa Angela, Neng? Pelan-pelan asal selamat.”",
      "Memang pelan. Tapi di persimpangan berikutnya ia membelok dari Jalan Ahmad Yani ke Jalan Gudang Utara, lewat jalan yang tidak biasa dilalui bemo, lalu menyusuri Jalan Jawa, dan tiba-tiba keramaian lenyap. “Bemo mah harus muter jauh,” katanya, bangga. “Becak bisa lewat mana saja.”"],
     ["“Tapi lewat sini mah tidak ketemu Gedung Merdeka, Neng,” tambahnya. Kalau naik bemo, aku selalu menoleh ke gedung itu. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku baru lahir."],
@@ -325,7 +327,7 @@ ACT1_BRANCHES = {
      "Aku bertanya-tanya siapa yang dulu tinggal di sana. Pasti orang-orang kaya: pejabat Belanda, tuan-tuan kebun, keluarga yang punya koki, tukang kebun, dan sopir sendiri. Anak-anak siapa yang dulu bermain di halaman itu? Apakah mereka masih teringat Bandung, di mana pun mereka sekarang? Engkong membeli timbangan toko kami dari orang seperti itu."],
     ["Aku duduk tinggi di jok yang empuk, kota bergeser pelan di kiri-kananku, dan kenyamanan seharga sekeping uang itu terasa seperti kebebasan kecil. Orang yang tinggal di rumah seperti itu tidak pernah perlu menghitung uang receh, pikirku. Suatu hari nanti, kalau aku sudah berhasil, aku akan naik becak ke mana saja aku suka, tanpa menghitung uang receh juga. Siapa tahu aku malah tinggal di balik salah satu beranda itu.",
      "Bapak itu membunyikan belnya di depan gerbang Santa Angela tepat ketika lonceng sekolah pertama berbunyi. Aku berlari masuk."]]},
-   "walk": {"rejoin": "Adegan 3", "pages": [
+   "walk": {"rejoin": "Adegan 3", "swap": [["Yenny duduk di bangku sebelah, aku yakin dia sudah tahu jawabannya: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Sementara aku menatap kertas kosong. Cici akan menjadi sarjana hukum, mungkin jaksa atau pengacara, atau mungkin notaris. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi… Alin.", "Yenny duduk di bangku sebelah, sudah mulai menulis. Aku tahu isinya, karena tadi pagi dia sudah bilang: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Sementara aku menatap kertas kosong. Cici akan menjadi sarjana hukum, mungkin jaksa atau pengacara, atau mungkin notaris. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi… Alin."], ["Sepanjang jalan pulang di bemo aku menangis tanpa suara. Seorang ibu yang membawa keranjang ikan asin (ibu yang lain, tapi keranjangnya sama) menyodorkan ujung kainnya untuk menyeka wajahku, dan tidak bertanya apa-apa. Sampai sekarang aku masih berterima kasih kepadanya. Ada kebaikan yang paling baik justru karena tidak bertanya.", "Sepanjang jalan pulang di bemo aku menangis tanpa suara. Seorang ibu yang membawa keranjang ikan asin menyodorkan ujung kainnya untuk menyeka wajahku, dan tidak bertanya apa-apa. Sampai sekarang aku masih berterima kasih kepadanya. Ada kebaikan yang paling baik justru karena tidak bertanya."]], "pages": [
     ["“Jalan sama aku, yuk,” kata Yenny. “Daripada dempet-dempetan di bemo.”",
      "Kami berjalan ke barat menyusuri Jalan Ahmad Yani sambil mengayun-ayunkan tas, melewati warung nasi dan tukang jahit yang baru membuka pintu tokonya. Seperti biasa, Yenny bicara sepanjang jalan."],
     ["Aku selalu berhenti untuk melihat Gedung Merdeka. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku baru lahir.", "“Ayo,” kata Yenny sambil menarik lengan bajuku."],
@@ -547,8 +549,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                 ['She meant to walk straight past. Instead she stopped at the window. It was full of photographs: brides stiff in white lace, soldiers in caps, babies propped up on cushions, old '
                  'couples sitting so still they looked carved. And one family, a mother, a father and five children, all squeezed onto one bench, all trying not to laugh at something outside the '
                  'frame. The smallest boy had lost the battle. He was laughing so hard his eyes had disappeared.',
-                 'Alin looked at them for a long time. Cici would take her suitcase and her books and her winter coat to Leiden. But nobody had thought about how she would take the rest of them. The '
-                 'fountain pen could stay in its window.'],
+                 'Alin looked at them for a long time. Cici would take her suitcase and her books and her winter coat to Leiden. But nobody had thought about how she would take the rest of them. A '
+                 'fountain pen wouldn’t help with that.'],
                 ['Inside, it smelled of vinegar and dust. An old man in a grey shirt, his sleeves rolled up, came out from behind a curtain drying his hands. When she asked how much a family '
                  'portrait cost, he told her, and then laughed, not unkindly, at her face.',
                  '“Seven people?” said Pak Harun. “And you have how much?” She told him. He laughed again. Then he looked at her more carefully: her school blouse, her parcel, the way she was still '
@@ -857,7 +859,7 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                  'bantal, pasangan tua yang duduk begitu diam sampai kelihatan seperti ukiran. Dan satu keluarga, ibu, ayah, dan lima anak, berdesakan di satu bangku, semuanya menahan tawa karena '
                  'sesuatu di luar bingkai. Anak yang paling kecil sudah kalah. Ia tertawa begitu keras sampai matanya hilang.',
                  'Lama aku memandangi mereka. Cici akan membawa kopernya, buku-bukunya, dan mantel musim dinginnya ke Leiden. Tapi belum ada yang memikirkan bagaimana Cici akan membawa kami semua. '
-                 'Pena itu boleh tetap di etalasenya.'],
+                 'Sebatang pena tidak bisa membantu soal itu.'],
                 ['Di dalam, baunya seperti cuka dan debu. Seorang bapak tua berkemeja abu-abu dengan lengan tergulung keluar dari balik tirai sambil mengeringkan tangannya. Waktu aku bertanya berapa '
                  'harga potret keluarga, ia menyebutkannya, lalu tertawa melihat wajahku, tapi tidak dengan jahat.',
                  '“Tujuh orang?” kata Pak Harun. “Dan uangmu berapa?” Kusebutkan. Ia tertawa lagi. Lalu ia memandangku lebih teliti: blus sekolahku, bungkusanku, dan caraku yang tetap bertahan '

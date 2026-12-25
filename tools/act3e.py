@@ -11,6 +11,12 @@ def T(paras, when=None, bg=None, essay=None, md=True): return dict(k='text', par
 def SUB(first, old, new, when=None, bg=None, cond=None): return dict(k='sub', first=first, old=old, new=new, when=when, bg=bg, cond=cond)
 def Q(bp, md, q, opts): return dict(k='choice', bp=bp, md=md, q=q, opts=opts)
 def H(t): return dict(k='head', t=t)
+# Cici's first letter, in scene 17: only if Alin asked her to write first. The parts carry their own heading for the story files.
+def first_word(L):
+    return [H({'en': "If her last words were “Write first. I’ll write back faster.”, also the main path’s paragraph beginning “That morning the postman”",
+               'id': "Kalau kata-kata terakhirku “Tulis duluan. Nanti aku balas lebih cepat.”, juga paragraf jalur utama yang dimulai dengan “Pagi itu pak pos”"}[L]),
+            M({'en': "That morning the postman", 'id': "Pagi itu pak pos"}[L], bg='night69', when={'bp6': 'write'}),
+            H({'en': "In every version", 'id': "Di semua versi"}[L])]
 TIN, DIARY, HUG = {'bp5': 'tin'}, {'bp5': 'diary'}, {'bp5': 'hug'}
 WRITE, CANALS, RUN = {'bp6': 'write'}, {'bp6': 'canals'}, {'bp6': 'run'}
 
@@ -20,8 +26,8 @@ night_en = "That night Alin woke and saw Cici sitting on the floor by her half-p
 ACT3E['en'] = [
  dict(n=13, t="The empty window", bg='window', parts=[M("On the last Saturday", "She cried quietly")]),
  dict(n=14, t="The Alun-alun at night", bg='alun', parts=[
-  M("Koko found her", "She told him everything"),
-  T(["Koko listened, turning his bowl in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her medicine notebook stuck out of it. “But who’s going to make her ginger tea?”",
+  M("Koko found her", "She told him about the pen"),
+  T(["Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her medicine notebook stuck out of it. “But who’s going to make her ginger tea?”",
      "Alin opened her mouth and shut it again.",
      "“When Bun Bun was ill you wrote down his temperature twice a day,” said Koko. “With the time.” He finished his *bandrek*. “Nobody else in the world can give her *that*.”",
      "Alin looked at the notebook for a long time."]),
@@ -130,7 +136,7 @@ ACT3E['en'] = [
      "Pak Hendra bent down and looked at it for a long moment.",
      "“*Pas*,” he said."], bg='e10'),
   M("At the end of the month", "They stayed up there", 'lantern'),
-  M("Later that night, in the bedroom", bg='night69'),
+  *first_word("en"), M("Later that night, in the bedroom", bg='night69'),
   SUB("*Dear Cici,*", "I have decided what I want to be.", "By my count you have only a few suns and moons left. Write and tell me how many you need, and I will fold them. I have decided what I want to be.", TIN, 'night69', "if she filled the tin"),
   M("*Dear Cici,*", bg='night69', when=DIARY), M("*Dear Cici,*", bg='night69', when=HUG),
   M("At the bottom of the page", bg='night69'),
@@ -158,8 +164,8 @@ sleep_id = "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang b
 ACT3E['id'] = [
  dict(n=13, t="Etalase yang Kosong", bg='window', parts=[M("Hari Sabtu terakhir", "Sepanjang jalan pulang")]),
  dict(n=14, t="Alun-alun di Malam Hari", bg='alun', parts=[
-  M("Selesai makan malam", "Kuceritakan semuanya"),
-  T(["Koko mendengarkan sambil memutar-mutar mangkuknya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku catatan obatku menyembul dari dalamnya. “Tapi siapa yang bikinkan dia teh jahe?”",
+  M("Selesai makan malam", "Kuceritakan soal pena itu"),
+  T(["Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku catatan obatku menyembul dari dalamnya. “Tapi siapa yang bikinkan dia teh jahe?”",
      "Aku membuka mulut, lalu menutupnya lagi.",
      "“Waktu Bun Bun sakit, kamu catat panasnya dua kali sehari,” kata Koko. “Pakai jam segala.” Ia menghabiskan bandreknya. “Kalau yang *itu*, tidak ada orang lain di dunia yang bisa kasih.”",
      "Aku memandangi buku catatan itu lama sekali. Di sekeliling kami Alun-alun terus berdengung: tukang parkir bersiul, anak-anak berlarian, seseorang menawar harga jagung. Dan di tengah semua itu, kakakku yang paling pendiam baru saja mengucapkan kalimat paling penting yang pernah kudengar darinya."]),
@@ -269,7 +275,7 @@ ACT3E['id'] = [
      "Pak Hendra membungkuk dan memandanginya lama sekali.",
      "“*Pas*,” katanya."], bg='e10'),
   M("Akhir bulan itu tiba malam", "Kami tinggal di atas sana", 'lantern'),
-  M("Malamnya, di kamar", bg='night69'),
+  *first_word("id"), M("Malamnya, di kamar", bg='night69'),
   SUB("*Ci tersayang,*", "Aku sudah tahu aku mau jadi apa.", "Menurut hitunganku, matahari dan bulan Cici tinggal beberapa. Tulis saja perlu berapa, nanti kulipatkan. Aku sudah tahu aku mau jadi apa.", TIN, 'night69', "kalau aku mengisi kaleng"),
   M("*Ci tersayang,*", bg='night69', when=DIARY), M("*Ci tersayang,*", bg='night69', when=HUG),
   M("Di bagian bawah kertas", bg='night69'),
