@@ -13,11 +13,15 @@ A choose-your-own-adventure story set in Bandung in 1969. Alin, fourteen, the fo
 | [`reader/`](reader/) | Act One as a phone-sized reader, in English and Indonesian |
 | [`prototype/`](prototype/) | All three acts as a playable game, with small games, side paths, character cards and the epilogue letter. Its [README](prototype/README.md) says which files hold which words |
 
+## Playing the game online
+
+The front page is <https://arnold08.github.io/lanterns-bandung-1969/>, and the game is at <https://arnold08.github.io/lanterns-bandung-1969/prototype/>. GitHub Pages publishes whatever is on `main`, usually within a minute or two of a push.
+
 ## Reading Act One
 
 Open [`index.html`](index.html), or go straight to [`reader/act1-en.html`](reader/act1-en.html) or [`reader/act1-id.html`](reader/act1-id.html). The pages work in any browser, with no build step. Use the buttons, or the left and right arrow keys, to turn pages.
 
-To read it online, turn on GitHub Pages for this repository (Settings → Pages → Deploy from a branch → `main`, folder `/`). The reader will then be at `https://arnold08.github.io/lanterns-bandung-1969/`.
+It's online too, through GitHub Pages, linked from the front page above.
 
 Notes on the reader:
 

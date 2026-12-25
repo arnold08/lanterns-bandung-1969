@@ -14,18 +14,20 @@
   p { margin: 0 0 20px; font-size: 17px; line-height: 1.5; }
   .go { display: flex; flex-direction: column; gap: 12px; }
   .go a { display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 24px; background: #2F5D50; color: #FFFFFF; font-family: 'Inter', sans-serif; font-size: 16px; font-weight: 600; text-decoration: none; }
-  .go a:focus-visible { outline: 3px solid #F2C14E; outline-offset: 2px; }
+  .read { margin: 20px 0 0; font-size: 15px; }
+  .read a { display: inline-block; padding: 10px 0; color: #2F5D50; }
+  .go a:focus-visible, .read a:focus-visible { outline: 3px solid #F2C14E; outline-offset: 2px; }
 </style>
 </head>
 <body>
 <main>
   <div class="eyebrow">Bandung, 1969</div>
   <h1>Lanterns · Lampion</h1>
-  <p>Alin’s eldest sister is leaving for Leiden. Before she goes, Alin means to give her a proper gift. Act One, in English and in Indonesian.</p>
+  <p>Alin’s eldest sister is leaving for Leiden. Before she goes, Alin means to give her a proper gift. A choose-your-own story game in three acts, in English and in Indonesian.</p>
   <div class="go">
-    <a href="reader/act1-en.html">Read the story in English</a>
-    <a href="reader/act1-id.html" lang="id">Baca dalam bahasa Indonesia</a>
+    <a href="prototype/"><span>Play the game · <span lang="id">Mainkan</span></span></a>
   </div>
+  <p class="read">Or just read Act One: <a href="reader/act1-en.html">English</a> · <a href="reader/act1-id.html" lang="id">Bahasa Indonesia</a></p>
 </main>
 </body>
 </html>
