@@ -66,7 +66,7 @@ At the corner near the house, Bun Bun was crouched by the gutter, where a column
 
 “Take your little brother to the end of the road, will you?” Mama called. “Then go.”
 
-Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip. There were three ways she could get to school, and only enough coins in her pocket for one.
+Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip. There were three ways she could get to school, and only enough money in her pocket for one.
 
 Alin usually took the bemo. But the one coming was already packed to the door. Behind it was an empty becak. A becak was comfortable, but slow, and it cost more. At the side of the road she spotted Yenny. “Hi Alin, good morning,” she said. She was walking to school.
 
@@ -270,7 +270,7 @@ She found Papa in the storeroom at the back of the shop, stacking sacks of sugar
 
 “Deliveries. After school and on Saturdays. Koko is always at badminton.”
 
-Papa considered this the way he considered a new supplier’s prices: slowly, and with his lips pressed together. “Five rupiah a delivery,” he said finally. “You bring back every coin the customer pays. You write each one in the book yourself. And you do not tell your Ci Maggie what it’s for. She will only argue.”
+Papa considered this the way he considered a new supplier’s prices: slowly, and with his lips pressed together. “Five rupiah a delivery,” he said finally. “You bring back every rupiah the customer pays. You write each one in the book yourself. And you do not tell your Ci Maggie what it’s for. She will only argue.”
 
 Alin shook his hand, which made him laugh.
 
@@ -381,7 +381,7 @@ The drawing of the hall was the first page of something, though she didn’t kno
 
 ### 12. Bun Bun’s piggy bank
 
-All through late July and into August, Alin made deliveries. She went to a tailor on Jalan Pasar Selatan, a restaurant near the Alun-alun, and a Sundanese family by the Cikapundung river who paid in coins wrapped in a handkerchief. Each place went into the sketchbook: the Masjid Agung across the square, the tailor’s window, the river with women washing clothes. She added a line for Cici under each one.
+All through late July and into August, Alin made deliveries. She went to a tailor on Jalan Pasar Selatan, a restaurant near the Alun-alun, and a Sundanese family by the Cikapundung river who paid in small notes folded in a handkerchief. Each place went into the sketchbook: the Masjid Agung across the square, the tailor’s window, the river with women washing clothes. She added a line for Cici under each one.
 
 In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Alin looked up at its little tiered roof and remembered riding past it on the back of Koko’s bicycle, with the basket of pandan leaves in her lap. It still looked like satay on a stick. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and that night Alin drew the two of them side by side. Underneath she wrote: *Where will you be next seventeenth, Ci?* She didn’t know the answer. She only knew it wouldn’t be here.
 
@@ -389,11 +389,11 @@ Then the gamelan started up at the end of the street. As on every seventeenth, t
 
 She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer.
 
-Every night, while Cici was up on the roof with her flowers, she tipped the coins out onto her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times.
+Every night, while Cici was up on the roof with her flowers, she spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times.
 
 “Your Engkong had a story,” he said. “There was a farmer in his village who couldn’t wait for his rice to grow. So one night he went out to the field and pulled every seedling up a little, to help them along.” He leaned on the door frame. “In the morning they were all dead.”
 
-Alin looked at the coins.
+Alin looked at the notes.
 
 “You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light.
 
@@ -1149,7 +1149,7 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 “It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
 
-Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
 
 That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
 
@@ -1371,7 +1371,7 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 “It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
 
-Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
 
 That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
 
@@ -1661,7 +1661,7 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 “It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
 
-Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
 
 That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
 
@@ -1937,7 +1937,7 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 “It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
 
-Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
 
 That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
 
@@ -2209,7 +2209,7 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 “It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
 
-Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
 
 That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
 

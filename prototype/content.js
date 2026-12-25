@@ -134,7 +134,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "There were three ways she could get to school, and only enough coins in her pocket for one."
+       "There were three ways she could get to school, and only enough money in her pocket for one."
       ]
      },
      {
@@ -402,7 +402,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Papa considered this the way he considered a new supplier’s prices: slowly, and with his lips pressed together. “Five rupiah a delivery,” he said finally. “You bring back every coin the customer pays. You write each one in the book yourself. And you do not tell your Ci Maggie what it’s for. She will only argue.”",
+       "Papa considered this the way he considered a new supplier’s prices: slowly, and with his lips pressed together. “Five rupiah a delivery,” he said finally. “You bring back every rupiah the customer pays. You write each one in the book yourself. And you do not tell your Ci Maggie what it’s for. She will only argue.”",
        "Alin shook his hand, which made him laugh."
       ]
      }
@@ -1892,7 +1892,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "All through late July and into August, Alin made deliveries. She went to a tailor on Jalan Pasar Selatan, a restaurant near the Alun-alun, and a Sundanese family by the Cikapundung river who paid in coins wrapped in a handkerchief. Each place went into the sketchbook: the Masjid Agung across the square, the tailor’s window, the river with women washing clothes. She added a line for Cici under each one."
+       "All through late July and into August, Alin made deliveries. She went to a tailor on Jalan Pasar Selatan, a restaurant near the Alun-alun, and a Sundanese family by the Cikapundung river who paid in small notes folded in a handkerchief. Each place went into the sketchbook: the Masjid Agung across the square, the tailor’s window, the river with women washing clothes. She added a line for Cici under each one."
       ],
       "bg": "d12"
      },
@@ -1914,7 +1914,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer.",
-       "Every night, while Cici was up on the roof with her flowers, she tipped the coins out onto her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+       "Every night, while Cici was up on the roof with her flowers, she spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
       ],
       "bg": "d12"
      },
@@ -1922,7 +1922,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Your Engkong had a story,” he said. “There was a farmer in his village who couldn’t wait for his rice to grow. So one night he went out to the field and pulled every seedling up a little, to help them along.” He leaned on the door frame. “In the morning they were all dead.”",
-       "Alin looked at the coins."
+       "Alin looked at the notes."
       ],
       "bg": "d12"
      },
@@ -2013,7 +2013,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer.",
-        "Every night, while Cici was up on the roof with her flowers, she tipped the coins out onto her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+        "Every night, while Cici was up on the roof with her flowers, she spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
        ],
        "bg": "b12"
       },
@@ -2021,7 +2021,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Your Engkong had a story,” he said. “There was a farmer in his village who couldn’t wait for his rice to grow. So one night he went out to the field and pulled every seedling up a little, to help them along.” He leaned on the door frame. “In the morning they were all dead.”",
-        "Alin looked at the coins."
+        "Alin looked at the notes."
        ],
        "bg": "b12"
       },
@@ -2119,7 +2119,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer.",
-        "Every night, while Cici was up on the roof with her flowers, she tipped the coins out onto her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+        "Every night, while Cici was up on the roof with her flowers, she spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
        ],
        "bg": "c12"
       },
@@ -2127,7 +2127,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Your Engkong had a story,” he said. “There was a farmer in his village who couldn’t wait for his rice to grow. So one night he went out to the field and pulled every seedling up a little, to help them along.” He leaned on the door frame. “In the morning they were all dead.”",
-        "Alin looked at the coins."
+        "Alin looked at the notes."
        ],
        "bg": "c12"
       },
@@ -2231,7 +2231,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer.",
-        "Every night, while Cici was up on the roof with her flowers, she tipped the coins out onto her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+        "Every night, while Cici was up on the roof with her flowers, she spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
        ],
        "bg": "d12"
       },
@@ -2239,7 +2239,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Your Engkong had a story,” he said. “There was a farmer in his village who couldn’t wait for his rice to grow. So one night he went out to the field and pulled every seedling up a little, to help them along.” He leaned on the door frame. “In the morning they were all dead.”",
-        "Alin looked at the coins."
+        "Alin looked at the notes."
        ],
        "bg": "d12"
       },
@@ -2358,7 +2358,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer.",
-        "Every night, while Cici was up on the roof with her flowers, she tipped the coins out onto her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+        "Every night, while Cici was up on the roof with her flowers, she spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
        ],
        "bg": "e12"
       },
@@ -2366,7 +2366,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Your Engkong had a story,” he said. “There was a farmer in his village who couldn’t wait for his rice to grow. So one night he went out to the field and pulled every seedling up a little, to help them along.” He leaned on the door frame. “In the morning they were all dead.”",
-        "Alin looked at the coins."
+        "Alin looked at the notes."
        ],
        "bg": "e12"
       },
@@ -3115,7 +3115,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
+       "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
       ],
       "when": {
        "bp5": "hug"
@@ -3413,7 +3413,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
+        "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -3671,7 +3671,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
+        "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -3892,7 +3892,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
+        "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -4145,7 +4145,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
+        "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
        ],
        "when": {
         "bp5": "hug"

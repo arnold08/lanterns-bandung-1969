@@ -45,7 +45,7 @@ ACT3A['en'] = [
   H("If she gives Mama the money"),
   T(["First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handkerchief on the shop counter, in front of Mama, and pushed all the rest across.",
      "“It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”",
-     "Mama looked at the coins for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."], HUG, 'shop'),
+     "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."], HUG, 'shop'),
   T([night_en], HUG, 'suitcase'),
   T(["In the morning she took her school timetable out of her satchel, with her lessons on one side and Mang Ujang on the other. She looked at it for a while. Then she folded it very small and put it in her pocket, and kept it for the station."], HUG, 'shop'),
  ]),

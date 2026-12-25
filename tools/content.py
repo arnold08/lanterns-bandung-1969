@@ -28,7 +28,7 @@ EN = [
       pages=[
   ["At the corner near the house, Bun Bun was crouched by the gutter, where a column of ants had caught his eye. His school shorts were already dusty, and school hadn’t even started.",
    "“Take your little brother to the end of the road, will you?” Mama called. “Then go.”",
-   "Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip. There were three ways she could get to school, and only enough coins in her pocket for one."],
+   "Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip. There were three ways she could get to school, and only enough money in her pocket for one."],
   dict(kind="pins"),
   ["Alin’s bemo came puttering up with its little snout, coughing smoke from its exhaust. Even from a distance she could see it was full, but the driver waved her in anyway. A Bandung bemo seemed to defy the laws of physics: it was never truly full. There was always room for one more, as long as that one was willing to fold up like an acrobat."],
   ["Alin spotted a hand’s width of bench between a lady with a basket of salted fish and a schoolboy reading a comic. She said excuse me, and somehow or other she was sitting down."],

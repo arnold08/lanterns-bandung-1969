@@ -88,7 +88,7 @@ window.LANTERNS = {
      "paras": [
       "At the corner near the house, Bun Bun was crouched by the gutter, where a column of ants had caught his eye. His school shorts were already dusty, and school hadn’t even started.",
       "“Take your little brother to the end of the road, will you?” Mama called. “Then go.”",
-      "Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip. There were three ways she could get to school, and only enough coins in her pocket for one."
+      "Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip. There were three ways she could get to school, and only enough money in her pocket for one."
      ]
     },
     {
