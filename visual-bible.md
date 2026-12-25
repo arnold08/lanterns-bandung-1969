@@ -4,19 +4,19 @@ Every image in the book follows the style card and the references below, so peop
 
 ## School uniform to-do list
 
-Arnold’s correction, 25 December 2026. Santa Angela girls wear a white short-sleeved blouse with a yellow SERVIAM emblem on the pocket, a dark brown pleated skirt to the knee, white knee socks, and a buttoned vest: **yellow for SMP, red for SMA**. Alin and Yenny are fourteen, so theirs is yellow. This replaces the dark green skirt.
+Arnold’s correction, 25 December 2026. Santa Angela girls wear a plain white short-sleeved blouse, a dark brown pleated skirt to the knee, and a vest: **yellow for SMP, red for SMA**. Alin and Yenny are fourteen, so theirs is yellow. No emblem anywhere. In Arnold’s clearer old school photo the vests are waist-length and many hang open over the blouse, so Alin’s and Yenny’s do too.
 
-The vest is on at school, on the way there and back, and on 17 August. It covers the emblem. After school, at the market and at her jobs, Alin has the vest off, so those pictures keep the white blouse.
+**Alin wears the vest only at school or on the way to school.** Everywhere else in school clothes, at home, after school and on 17 August, it is just the white blouse and the brown skirt.
 
 ### Step 1. Make the uniform once
 
-**1. Scene 2, Alin taking Bun Bun to school.** One upload: `uniform-brown/01-scene2-shopfront.jpg`. Run it until the uniform looks right. The result goes in the game, and it is also the second upload for every picture below.
+**1. Scene 2, Alin taking Bun Bun to school.** One upload: `uniform-brown/01-scene2-shopfront.jpg`. Run it until the uniform looks right. The result goes in the game, and it is also the second upload for steps 2 and 3.
 
 ```
-Edit this image. Change only the schoolgirl’s uniform. Over her white short-sleeved blouse she now wears a plain golden yellow school vest: sleeveless, V-necked, buttoned down the front, reaching just below the waist and ending in two short points like a waistcoat. The white collar and the short white sleeves show. Tuck the blouse in under the vest. Change her green skirt to a dark chocolate brown pleated skirt to the knee. Give her plain white knee socks. Do not change her face, hair, pose, canvas satchel or shoes. Keep everything else exactly the same: the little boy and his clothes, the woman waving in the doorway, the shop, the TOKO HALIM sign, the street, the light and the camera angle. No lettering on the clothes.
+Edit this image. Change only the schoolgirl’s uniform. Keep her plain white short-sleeved blouse, tucked into her skirt, and over it add a plain golden yellow school vest: sleeveless, waist-length, worn open at the front so that the white blouse shows down the middle, with the white collar lying over it and the white sleeves showing. Change her green skirt to a dark chocolate brown pleated skirt to the knee. Do not change her face, hair, pose, canvas satchel, socks or shoes. Keep everything else exactly the same: the little boy and his clothes, the woman waving in the doorway, the shop, the TOKO HALIM sign, the street, the light and the camera angle. No emblem and no lettering on the clothes.
 ```
 
-### Step 2. The same prompt for nine pictures
+### Step 2. The same prompt for seven pictures
 
 Start a new Gemini chat for each. Upload the picture first and the finished picture from step 1 second.
 
@@ -27,38 +27,30 @@ Start a new Gemini chat for each. Upload the picture first and the finished pict
 - **6. Scene 2, walking with Yenny.** `uniform-brown/06-scene2-choice-walk.jpg`
 - **7. Scene 3, Yenny in the classroom.** `uniform-brown/07-scene3-classroom.jpg`
 - **8. Scene 11, Alin and Yenny in the courtyard.** `uniform-brown/08-scene11-courtyard.jpg`
-- **9. Portrait path, 17 August.** `uniform-brown/09-b12-kerb.jpg`
-- **10. The cover.** `uniform-brown/10-cover.jpg`
 
 ```
-Edit the first image only. Every schoolgirl in it wears the same uniform as the schoolgirl in the second image: a white short-sleeved blouse, the golden yellow buttoned vest with two short points at the waist, and the dark chocolate brown pleated skirt to the knee. Match those two colours closely, as they would look in the light of the first image. Where only part of a girl shows, change only the part that shows. Do not change any face, hair or pose, or what anyone is holding. Everyone who is not a schoolgirl keeps their own clothes. Keep everything else exactly the same: the place, the objects, the light and the camera angle. No lettering on the clothes.
+Edit the first image only. Every schoolgirl in it wears the same uniform as the schoolgirl in the second image: a plain white short-sleeved blouse, the golden yellow waist-length vest worn open over it, and the dark chocolate brown pleated skirt to the knee. Match those two colours closely, as they would look in the light of the first image. Where only part of a girl shows, change only the part that shows. Do not change any face, hair or pose, or what anyone is holding. Everyone who is not a schoolgirl keeps their own clothes. Keep everything else exactly the same: the place, the objects, the light and the camera angle. No emblem and no lettering on the clothes.
 ```
 
-### Step 3. Three pictures with their own prompt
+### Step 3. The school hall
 
-Same two uploads as in step 2.
-
-**11. Scene 1, breakfast** (only Alin changes). `uniform-brown/11-scene1-breakfast.jpg`
+**12. Scene 11, the school hall.** Same two uploads: `uniform-brown/12-scene11-hall.jpg`, then the finished picture from step 1. The whole school is there, so the back rows wear the SMA red.
 
 ```
-Edit the first image only. The girl holding the spoon and the brown bottle is the only schoolgirl. Her white dress becomes the uniform of the schoolgirl in the second image: a white short-sleeved blouse, the golden yellow buttoned vest with two short points at the waist, and the dark chocolate brown pleated skirt to the knee. Match those two colours closely, as they would look in the light of the first image. Where only part of a girl shows, change only the part that shows. Do not change any face, hair or pose, or what anyone is holding. Everyone who is not a schoolgirl keeps their own clothes. Keep everything else exactly the same: the place, the objects, the light and the camera angle. No lettering on the clothes.
+Edit the first image only. Every schoolgirl in it wears the same uniform as the schoolgirl in the second image: a plain white short-sleeved blouse, the golden yellow waist-length vest worn open over it, and the dark chocolate brown pleated skirt to the knee. Match those two colours closely, as they would look in the light of the first image. Where only part of a girl shows, change only the part that shows. Do not change any face, hair or pose, or what anyone is holding. The girls sitting furthest back, nearest the nuns, are older pupils: their vests are dark red instead of yellow, everything else the same. The nuns stay in white. Everyone who is not a schoolgirl keeps their own clothes. Keep everything else exactly the same: the place, the objects, the light and the camera angle. No emblem and no lettering on the clothes.
 ```
 
-**12. Scene 11, the school hall** (the whole school is there, so the back rows wear the SMA red). `uniform-brown/12-scene11-hall.jpg`
+### Step 4. The parade, without vests
+
+**13. Angklung path, the 17 August parade.** One upload: `uniform-brown/13-d12-parade.jpg`.
 
 ```
-Edit the first image only. Every schoolgirl in it wears the same uniform as the schoolgirl in the second image: a white short-sleeved blouse, the golden yellow buttoned vest with two short points at the waist, and the dark chocolate brown pleated skirt to the knee. Match those two colours closely, as they would look in the light of the first image. Where only part of a girl shows, change only the part that shows. Do not change any face, hair or pose, or what anyone is holding. The girls sitting furthest back, nearest the nuns, are older pupils: their vests are dark red instead of yellow, everything else the same. The nuns stay in white. Everyone who is not a schoolgirl keeps their own clothes. Keep everything else exactly the same: the place, the objects, the light and the camera angle. No lettering on the clothes.
-```
-
-**13. Angklung path, the 17 August parade** (the other girls are in white dresses now). `uniform-brown/13-d12-parade.jpg`
-
-```
-Edit the first image only. Every schoolgirl in it wears the same uniform as the schoolgirl in the second image: a white short-sleeved blouse, the golden yellow buttoned vest with two short points at the waist, and the dark chocolate brown pleated skirt to the knee. Match those two colours closely, as they would look in the light of the first image. All the girls marching in rows are schoolgirls: their white dresses become this uniform too, and so does the long-sleeved top of the girl looking back over her shoulder. Where only part of a girl shows, change only the part that shows. Do not change any face, hair or pose, or what anyone is holding. Everyone who is not a schoolgirl keeps their own clothes. Keep everything else exactly the same: the place, the objects, the light and the camera angle. No lettering on the clothes.
+Edit this image. Dress all the marching schoolgirls alike: a plain white short-sleeved blouse with a collar, tucked into a dark chocolate brown pleated skirt to the knee. The girl looking back over her shoulder now has a long-sleeved belted top and a grey skirt: change them to this blouse and skirt. The girls in the rows ahead now wear white dresses: change each one to this blouse and skirt. Do not change any face, hair or pose. Keep everything else exactly the same: the laughing young woman and the saluting boy on the right and their clothes, the flags and bunting, Gedung Sate, the light and the camera angle. No vests, no emblem and no lettering on the clothes.
 ```
 
 ### Recoloured by Claude, nothing to do
 
-Scene 8 (Pasar Baru) and the portrait path’s studio window: skirt now dark brown, and a small yellow emblem on the pocket at the studio window.
+White blouse and brown skirt, no vest: the cover (10), breakfast (11), 17 August on the portrait path (9), Pasar Baru, and the photo studio window.
 
 ### Still waiting from before
 
@@ -247,7 +239,7 @@ Edit the first image only. Make the girl look like the girl in the second image,
 4. Bun Bun: https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png
 
 ```
-Edit the first image only. Make the girl in the right foreground look like the girl in the second image, aged fourteen, in a white school blouse, a golden yellow buttoned vest and a dark chocolate brown pleated school skirt, looking down into an old black box camera held at her waist, an Agfa box camera, not a 35mm camera. Make the young woman with the paper flag look like the woman in the third image, with straight, shoulder-length black hair. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight, solemn as a general. Keep everything else the same: the kerb, the flags and bunting, Gedung Sate and the school procession behind, the morning light and the camera angle.
+Edit the first image only. Make the girl in the right foreground look like the girl in the second image, aged fourteen, in a white school blouse and a dark chocolate brown pleated school skirt, looking down into an old black box camera held at her waist, an Agfa box camera, not a 35mm camera. Make the young woman with the paper flag look like the woman in the third image, with straight, shoulder-length black hair. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight, solemn as a general. Keep everything else the same: the kerb, the flags and bunting, Gedung Sate and the school procession behind, the morning light and the camera angle.
 ```
 
 **9. Rasa storyline, scene 9, Rasa.** **Done:** Arnold’s Gemini edit is in the game (saved as `references/…-gemini.jpg`).
@@ -727,7 +719,7 @@ In Gemini, upload the corridor still first, then Yenny (https://cdn.midjourney.c
 ```
 Make a new tall vertical 9:16 photograph set in the corridor of image 1, as it would have looked in Bandung in July 1969. Keep the corridor’s architecture and its deep straight view: high white ceiling, tall white walls painted soft green up to shoulder height, the long runner of patterned terracotta-and-cream floor tiles, pale green double doors with panes of amber ribbed glass on the right, tall windows on the left, round white globe lamps hanging on thin rods.
 
-Two schoolgirls, both aged fourteen, small and slight, have just stopped beside an open window on the left, a few steps from the camera, seen from the knees up. The girl in front is image 2 (Yenny): two loose plaits tied with white ribbon bows, white short-sleeved school blouse, golden yellow buttoned vest, dark chocolate brown pleated skirt, a canvas satchel on her shoulder. She is in the middle of a sentence, delighted with her own idea, pointing up and out of the window. Just beside her is image 3 (Alin): shoulder-length black hair worn loose, the same school uniform and a satchel, her face lifted towards the window with a small, wondering smile. Match both faces closely to their portraits. Far behind them, a few other girls in white blouses are walking home, small and out of focus.
+Two schoolgirls, both aged fourteen, small and slight, have just stopped beside an open window on the left, a few steps from the camera, seen from the knees up. The girl in front is image 2 (Yenny): two loose plaits tied with white ribbon bows, white short-sleeved school blouse, golden yellow vest worn open over it, dark chocolate brown pleated skirt, a canvas satchel on her shoulder. She is in the middle of a sentence, delighted with her own idea, pointing up and out of the window. Just beside her is image 3 (Alin): shoulder-length black hair worn loose, the same school uniform and a satchel, her face lifted towards the window with a small, wondering smile. Match both faces closely to their portraits. Far behind them, a few other girls in white blouses are walking home, small and out of focus.
 
 Bright midday light comes in through the window onto their faces. Place both girls near the centre of the picture, with both faces in the upper half. The lower half is calm: their skirts, their satchels and the patterned floor tiles. The moon itself is not in the picture.
 
@@ -748,7 +740,7 @@ In Gemini, upload the courtyard still first, then Yenny (https://cdn.midjourney.
 ```
 Make a new tall vertical 9:16 photograph set in the school courtyard of image 1, as it would have looked in Bandung in July 1969. Keep the architecture: the white two-storey school building around the garden, its steep red-tiled roofs with small pointed finials, the open upper gallery with white balustrades and dark window frames, the small white domed pavilion with its white statue on the right, the trees with orange-red blossom on the left, and the stone path curving across the lawn. It is the dry season, so the path is dry.
 
-Two schoolgirls, both aged fourteen, small and slight, have just stopped on the path on their way home, a few steps from the camera, seen from the knees up. The girl in front is image 2 (Yenny): two loose plaits tied with white ribbon bows, white short-sleeved school blouse, golden yellow buttoned vest, dark chocolate brown pleated skirt, a canvas satchel on her shoulder. She is in the middle of a sentence, delighted with her own idea, pointing up at the sky. Just beside her is image 3 (Alin): shoulder-length black hair worn loose, the same school uniform and a satchel, her face lifted to the sky with a small, wondering smile. Match both faces closely to their portraits. Far behind them, a few other girls in white blouses are walking home, small and out of focus.
+Two schoolgirls, both aged fourteen, small and slight, have just stopped on the path on their way home, a few steps from the camera, seen from the knees up. The girl in front is image 2 (Yenny): two loose plaits tied with white ribbon bows, white short-sleeved school blouse, golden yellow vest worn open over it, dark chocolate brown pleated skirt, a canvas satchel on her shoulder. She is in the middle of a sentence, delighted with her own idea, pointing up at the sky. Just beside her is image 3 (Alin): shoulder-length black hair worn loose, the same school uniform and a satchel, her face lifted to the sky with a small, wondering smile. Match both faces closely to their portraits. Far behind them, a few other girls in white blouses are walking home, small and out of focus.
 
 Bright midday sun, a clean blue sky with a few soft clouds above the roofs. Place both girls near the centre of the picture, with both faces in the upper half and some open sky above them. The lower half is calm: their skirts, their satchels, the stone path and the grass. The moon itself is not in the picture.
 
@@ -1191,7 +1183,7 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 Gemini pass: upload `references/b12-kerb.jpg` first, then Alin’s portrait (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), Cici’s (https://cdn.midjourney.com/6f653dbe-c281-4ab2-9007-35e47899c088/0_0.png) and Bun Bun’s (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), and write:
 
 ```
-Edit the first image only. Make the girl in the right foreground look like the girl in the second image, aged fourteen, in a white school blouse, a golden yellow buttoned vest and a dark chocolate brown pleated school skirt, looking down into an old black box camera held at her waist, an Agfa box camera, not a 35mm camera. Make the young woman with the paper flag look like the woman in the third image, with straight, shoulder-length black hair. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight, solemn as a general. Keep everything else the same: the kerb, the flags and bunting, Gedung Sate and the school procession behind, the morning light and the camera angle.
+Edit the first image only. Make the girl in the right foreground look like the girl in the second image, aged fourteen, in a white school blouse and a dark chocolate brown pleated school skirt, looking down into an old black box camera held at her waist, an Agfa box camera, not a 35mm camera. Make the young woman with the paper flag look like the woman in the third image, with straight, shoulder-length black hair. Make the saluting boy look like the boy in the fourth image, a round-faced boy of eight, solemn as a general. Keep everything else the same: the kerb, the flags and bunting, Gedung Sate and the school procession behind, the morning light and the camera angle.
 ```
 
 #### Storyline C: the bakery
@@ -1336,12 +1328,12 @@ Fourteen, slight, Chinese-Indonesian. Earnest and watchful: she notices things b
 | --- | --- |
 | Face | Round face, soft cheeks, dark eyes under straight brows, small mouth |
 | Hair | Black, shoulder length, worn loose and tucked behind her ears, with a plain clip on school days. No plaits |
-| School clothes | White short-sleeved blouse with a small yellow SERVIAM emblem on the pocket, golden yellow buttoned vest over it (SMP; SMA girls wear red), dark brown pleated skirt to the knee, white knee socks, black strap shoes, canvas satchel |
+| School clothes | Plain white short-sleeved blouse, dark brown pleated skirt to the knee, white socks; at school and on the way there, a golden yellow waist-length vest worn open over the blouse (SMP; SMA girls wear red), black strap shoes, canvas satchel |
 | Home clothes | Faded cotton house dress, apron over it when working in the shop |
 | Carries | Pencil behind her ear or in her hand; from Act Two, Oma Lies’s marbled sketchbook |
 | 1972 (epilogue) | Seventeen, taller, hair cut to a short bob, a folder of drawings under her arm |
 
-The uniform is Arnold’s correction of 25 December 2026, with the cut of the vest taken from an old school photograph of his. Yenny wears the same. The vest comes off after school.
+The uniform is Arnold’s correction of 25 December 2026, with the cut of the vest taken from old school photographs of his. Yenny wears the same. The vest is worn only at school or on the way there.
 
 **Prompt 1: the anchor portrait.** Generate this first and pick the face you like. That image becomes Alin’s character reference for everything else.
 
@@ -1358,10 +1350,10 @@ three head-and-shoulders photographs side by side of the person in the reference
 **Chosen:** [three angles](https://cdn.midjourney.com/efa85594-d540-4356-8d46-78b3d35f6d81/0_1.png). For scenes, put it after `--edit` together with her portrait, so Midjourney sees her from the side as well as the front.
 
 ```
-a 1960s Catholic school uniform laid out flat on a scrubbed wooden table, seen from directly above: a white short-sleeved cotton blouse with a soft collar, a sleeveless golden yellow buttoned vest ending in two short points, a dark chocolate brown pleated skirt to the knee, white knee socks, black strap shoes and a worn canvas satchel, Bandung, 1969, natural daylight, vibrant colour photograph, clean and sharp, saturated Kodachrome colours, very fine grain --ar 3:2 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, people, watermark, borders, frame
+a 1960s Catholic school uniform laid out flat on a scrubbed wooden table, seen from directly above: a white short-sleeved cotton blouse with a soft collar, a sleeveless waist-length golden yellow vest, a dark chocolate brown pleated skirt to the knee, white knee socks, black strap shoes and a worn canvas satchel, Bandung, 1969, natural daylight, vibrant colour photograph, clean and sharp, saturated Kodachrome colours, very fine grain --ar 3:2 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, people, watermark, borders, frame
 ```
 
-**Out of date (navy skirt), don’t use as a reference:** [the first uniform sheet](https://cdn.midjourney.com/fecef84a-51c1-4d0e-a59c-928adb6ed5ac/0_2.png): a white blouse with a rounded collar, a long navy pleated skirt, white socks, black strap shoes and a canvas satchel. The street from the style reference crept into the right half, so crop to the left half before using it as a reference. In scene prompts, describe the uniform as a white short-sleeved school blouse, a golden yellow buttoned vest and a dark chocolate brown pleated skirt to the knee, rather than adding this image after `--edit`, which works best for faces.
+**Out of date (navy skirt), don’t use as a reference:** [the first uniform sheet](https://cdn.midjourney.com/fecef84a-51c1-4d0e-a59c-928adb6ed5ac/0_2.png): a white blouse with a rounded collar, a long navy pleated skirt, white socks, black strap shoes and a canvas satchel. The street from the style reference crept into the right half, so crop to the left half before using it as a reference. In scene prompts, describe the uniform as a white short-sleeved school blouse and a dark chocolate brown pleated skirt to the knee, with a golden yellow waist-length vest worn open over the blouse only at school or on the way there, rather than adding this image after `--edit`, which works best for faces.
 
 **Prompt 3: expressions, one at a time.** Asking for four in one image doesn’t work: with the three-angles picture as a reference, Midjourney copies its three-across layout. Run this once per expression instead, swapping in each line from the list below, and use only the portrait as the reference.
 
@@ -1469,7 +1461,7 @@ The two inside views use the phone-screen shape (`--ar 6:13`) so they can go str
 Midjourney:
 
 ```
-a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair, white short-sleeved blouse, golden yellow buttoned vest, dark chocolate brown pleated skirt to the knee, standing on the pavement in front of the open corner doorway of a small two-storey dry-goods shop in Bandung, 1969, looking straight at the camera with a small, quiet smile, hands clasped in front of her, a cream painted sign board reading TOKO HALIM just above her head, folding wooden shutter doors fully open, weathered whitewashed plaster gone grey at the base, red clay tile roof, open sacks of rice and beans and enamel buckets on the step beside her, a becak passing in the background, late-afternoon golden light, photographed from slightly below at her eye level, framed so that the sign and her face sit in the upper half of the picture and the lower half is calm, filled with the pavement, the shop step and the sacks, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, motorbikes, borders, frame
+a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair, white short-sleeved blouse, dark chocolate brown pleated skirt to the knee, standing on the pavement in front of the open corner doorway of a small two-storey dry-goods shop in Bandung, 1969, looking straight at the camera with a small, quiet smile, hands clasped in front of her, a cream painted sign board reading TOKO HALIM just above her head, folding wooden shutter doors fully open, weathered whitewashed plaster gone grey at the base, red clay tile roof, open sacks of rice and beans and enamel buckets on the step beside her, a becak passing in the background, late-afternoon golden light, photographed from slightly below at her eye level, framed so that the sign and her face sit in the upper half of the picture and the lower half is calm, filled with the pavement, the shop step and the sacks, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, motorbikes, borders, frame
 ```
 
 Then: `--edit [cover link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/01a5b0d8-5895-4d9c-926b-0746047edd29/0_1.png`
