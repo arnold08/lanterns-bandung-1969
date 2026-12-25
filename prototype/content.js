@@ -69,7 +69,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Upstairs, breakfast ran the way it always did. Ci Hwa had already pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school. She was checking the lunch tins against it, one by one."
+       "Upstairs, breakfast ran the way it always did. Ci Hwa, already buttoned into the red vest the senior girls wore to school, had pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school. She was checking the lunch tins against it, one by one."
       ],
       "bg": "breakfast"
      },
@@ -7086,7 +7086,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Di lantai atas, sarapan berjalan seperti biasa, artinya seperti pasar kecil. Ci Hwa sudah menempelkan daftar minggu ini di dinding: siapa menyapu toko, siapa mengambil air, siapa mengantar Bun Bun ke sekolah."
+       "Di lantai atas, sarapan berjalan seperti biasa, artinya seperti pasar kecil. Ci Hwa sudah rapi dengan rompi merah anak SMA, dan daftar minggu ini sudah ia tempelkan di dinding: siapa menyapu toko, siapa mengambil air, siapa mengantar Bun Bun ke sekolah."
       ],
       "bg": "breakfast"
      },
