@@ -10,30 +10,18 @@ Arnold’s correction, 25 December 2026. Santa Angela girls wear a plain white s
 
 ### Done and in the game
 
-Arnold’s Gemini edits, 26 December: 1 shopfront, 3 Gedung Merdeka, 4 bemo, 5 becak, 6 walking with Yenny (its vests warmed slightly by Claude to match the others), 7 classroom, 8 courtyard, 12 school hall, 13 parade. Full copies are in `references/`, with `-uniform` added to the name.
+All fourteen pictures are finished. Arnold’s Gemini edits, 26 December: 1 shopfront, 2 Yenny on the roadside, 3 Gedung Merdeka, 4 bemo, 5 becak, 6 walking with Yenny (its vests warmed slightly by Claude to match the others), 7 classroom, 8 courtyard, 9 portrait path on 17 August, 12 school hall, 13 parade, and 14 Oma Lies’s veranda (Alin in the cream dress and sandals, the black camera gone). Full copies are in `references/`, with `-uniform` added to the name (`-dress` for the veranda).
+
+In the new 17 August picture Cici wears a green patterned blouse and looks towards the road. The small black-and-white print of it in Act Three (`img/b17-kerb-print.jpg`) was cropped again from the new picture to match.
 
 Recoloured by Claude: 10 the cover, 11 breakfast (Ci Hwa in a white blouse and the red SMA vest), Pasar Baru and the photo studio window.
 
-### Still to do: two pictures, one prompt
+### Prompt for any later school picture
 
-Start a new Gemini chat for each. Upload the picture first and `uniform-brown/01-finished.jpg` second.
-
-- **2. Scene 2, Yenny on the roadside.** `uniform-brown/02-scene2-street.jpg`
-- **9. Portrait path, 17 August.** `uniform-brown/09-b12-kerb.jpg` (the skirt is already brown; Alin has just marched, so she still has her vest on)
+Upload the picture first and `uniform-brown/01-finished.jpg` second.
 
 ```
 Edit the first image only. Every schoolgirl in it wears the same uniform as the schoolgirl in the second image: a plain white short-sleeved blouse, the strong, warm golden yellow waist-length V-neck vest worn open over it, ending in two short points at the front, and the dark chocolate brown pleated skirt to the knee. Match those two colours closely, as they would look in the light of the first image. Where only part of a girl shows, change only the part that shows. Do not change any face, hair or pose, or what anyone is holding. Everyone who is not a schoolgirl keeps their own clothes. Keep everything else exactly the same: the place, the objects, the light and the camera angle. No emblem and no lettering on the clothes.
-```
-
-### Still waiting from before
-
-**14. Scene 10, Oma Lies’s veranda.** Not the uniform: Alin comes here straight from Koko’s bicycle, so she should still be in the cream dress and sandals from scene 9. The scene 15 veranda with the windmill tin is another day, so her pink blouse stays there.
-
-1. `uniform-brown/14-scene10-veranda.jpg` (the picture to edit)
-2. `uniform-brown/14-dress-reference.jpg` (Alin on the bicycle in scene 9)
-
-```
-Edit the first image only. The girl in the cane chair is wearing a pink blouse and skirt, white socks and shoes. Dress her in the clothes the girl on the bicycle wears in the second image: the same plain cream cotton dress with short sleeves, a small collar and a gathered skirt to the knee, and the same flat brown sandals on bare feet, with no socks. Remove the black camera at the bottom of the picture and leave the stool with the glass of tea. Do not change any face, hair or pose. Keep everything else the same: the sketchbook in her hands, the old woman beside her, the boy kneeling at the garden gate, the table and glasses, the flowers, the garden, the light and the camera angle.
 ```
 
 ## Picture fixes to-do list
