@@ -108,7 +108,7 @@ Gemini pass: upload the Midjourney picture first, then Alin’s portrait (https:
 Edit the first image only. Make the girl look like the girl in the second image, aged fourteen, small and slight, watching her sister. Make the young woman look like the woman in the third image, laughing. Make the small boy look like the boy in the fourth image. Keep the stage, the puppets, the light bulbs, the mats and the camera angle.
 ```
 
-**9. Scene 12, folding laundry with Ci Hwa (new, optional).** The evening talk about what Ci Hwa wants. Used on every path.
+**9. Scene 12, folding laundry with Ci Hwa (new, optional).** **Replaced on 26 December by number 4 in `prompts/key-beats.md`; use that one.** The evening talk about what Ci Hwa wants. Used on every path.
 
 ```
 a small room above a shop in Bandung, 1969, evening, one warm hanging lamp, two sisters sitting on the wooden floor folding laundry, a teenage Chinese-Indonesian girl of fourteen, small and slight, shoulder-length black hair, a cotton house dress, holding a folded towel and listening; beside her a Chinese-Indonesian girl of sixteen with her black hair tied back, a pale yellow blouse, smoothing a white pillowcase flat, calm, a small smile, a basket of clean washing behind them, dark wooden floorboards, framed so that both faces sit in the upper half of the picture and the lower half is calm, filled with folded white linen and the floorboards, colour photograph, 1969, Kodachrome, warm lamplight and deep shadow, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, plastic, borders, frame
@@ -119,6 +119,12 @@ Gemini pass: upload the Midjourney picture first, then Alin’s portrait (https:
 ```
 Edit the first image only. Make the girl look like the girl in the second image, aged fourteen, small and slight, listening. Make the older girl look like the third image, aged sixteen, in a pale yellow blouse, her hair tied back, smoothing the pillowcase. Keep the lamp, the laundry, the wooden floor and the camera angle.
 ```
+
+## Key beats to-do list
+
+**Done, 27 December 2026 (Sydney):** all eleven pictures are in the game; originals in `references/`.
+
+Asked for on 26 December 2026: the pen on its cotton wool (16), Papa looks at the station roof (16), Alin counts her savings (12) and folding laundry with Ci Hwa (12; replaces number 9 above). Added the same day: the hug on the platform (16), the empty track (16), Alin’s first drawing (8), crying on the bemo (13) the shop drawing (17) and the family before Cici boards (16). Also “Just like Alin” (17). Gemini only. Prompts and placement are in the project files, `prompts/key-beats.md`; the files to upload are in `picture-beats/`.
 
 ## Act Two Gemini to-do list
 

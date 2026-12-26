@@ -16,7 +16,7 @@ The scripts that turn the story text into the game data. Run them from this fold
 
 1. `python3 mkproto2.py` reads `act2.py` and the story files and writes `act2proto.json` (not committed).
 2. `python3 mkact3.py` joins `act3a.py` to `act3e.py` to the main path's Act Three from the story files and writes `act3proto.json` (not committed). With `--story` it also rewrites the "Act Three branches" section in both story files.
-3. `node merge.js ../prototype/content.js` puts Acts Two and Three (scenes 6 to 17 and the moon-landing choice) and the epilogue lines into the game's `content.js`.
+3. `node merge.js ../prototype/content.js` puts Acts Two and Three (scenes 6 to 17 and the moon-landing choice) and the epilogue lines into the game's `content.js`. At the end it runs `keybeats.js`, which puts the key-beat pictures of scenes 8, 12, 13, 16 and 17 on their pages (found by their words) and turns the page there; it can also be run alone: `node keybeats.js ../prototype/content.js`.
 
 Other helpers:
 - `mkact2.py` writes Act Two into `../story/lanterns-en.md` and `../story/lampion-id.md`.
