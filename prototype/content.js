@@ -590,6 +590,7 @@ window.STORY = {
       },
       {
        "kind": "text",
+       "bg": "store2",
        "paras": [
         "That night she told Papa she had found a second job. He listened with his glasses pushed up on his forehead. “Seni Abadi,” said Mama from the kitchen. “Half of Bandung has been photographed there.” Papa was quiet for a moment. “Saturdays are still mine,” he said at last. “And you come home before dark.”",
         "“I will,” said Alin. She didn’t tell them what the job was for. Not yet."
@@ -643,6 +644,7 @@ window.STORY = {
       },
       {
        "kind": "text",
+       "bg": "store2",
        "paras": [
         "That night Papa listened with his glasses pushed up on his forehead. “Rasa,” he said, and something in his face changed. “I took your Mama there once, before we were married. We shared one ice cream because I couldn’t afford two.” He cleared his throat. “Saturdays are still mine. And you bring your Mama a chocolate.”"
        ]
@@ -733,6 +735,7 @@ window.STORY = {
       },
       {
        "kind": "text",
+       "bg": "store2",
        "paras": [
         "That night she went to find Papa in the storeroom again. He heard her out with his glasses pushed up on his forehead. “Saturdays are still mine,” he said at last. “Every coin goes in the book. And you wash your hands before you come back into the shop. I don’t want the rice smelling of medicine.”",
         "“I always wash my hands,” said Alin."
@@ -740,6 +743,7 @@ window.STORY = {
       },
       {
        "kind": "text",
+       "bg": "store2",
        "paras": [
         "“I know,” said Papa. “That’s why I’m saying yes.”"
        ]
@@ -6724,7 +6728,7 @@ window.STORY = {
      },
      {
       "kind": "letter",
-      "bg": "letter72"
+      "bg": "reply72"
      },
      {
       "kind": "film",
@@ -6828,7 +6832,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "letter72"
+       "bg": "reply72"
       },
       {
        "kind": "film",
@@ -6934,7 +6938,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "letter72"
+       "bg": "reply72"
       },
       {
        "kind": "film",
@@ -7040,7 +7044,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "letter72"
+       "bg": "reply72"
       },
       {
        "kind": "film",
@@ -7137,7 +7141,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "letter72"
+       "bg": "reply72"
       },
       {
        "kind": "film",
@@ -7885,6 +7889,7 @@ window.STORY = {
       },
       {
        "kind": "text",
+       "bg": "store2",
        "paras": [
         "Malam itu aku bilang kepada Papa bahwa aku dapat pekerjaan kedua. Papa mendengarkan dengan kacamata terangkat ke dahi. “Seni Abadi,” kata Mama dari dapur. “Separuh orang Bandung pernah difoto di sana.” Papa diam sebentar. “Hari Sabtu tetap buat Papa,” katanya akhirnya. “Dan pulang sebelum gelap.”",
         "“Iya, Pa,” kataku. Aku tidak bilang pekerjaan itu untuk apa. Belum."
@@ -7938,6 +7943,7 @@ window.STORY = {
       },
       {
        "kind": "text",
+       "bg": "store2",
        "paras": [
         "Malam itu Papa mendengarkan dengan kacamata terangkat ke dahi. “Rasa,” katanya, dan ada yang berubah di wajahnya. “Dulu Papa pernah mengajak Mama ke sana, sebelum kami menikah. Kami makan satu es krim berdua, karena Papa tidak sanggup beli dua.” Ia berdeham. “Hari Sabtu tetap buat Papa. Dan bawakan Mama sebutir cokelat.”"
        ]
@@ -8028,12 +8034,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Buat permulaan,” kataku, dan ia tertawa.",
+        "“Buat permulaan,” kataku, dan ia tertawa."
+       ]
+      },
+      {
+       "kind": "text",
+       "bg": "store2",
+       "paras": [
         "Malam itu aku mencari Papa lagi di gudang. Papa mendengarkan dengan kacamata baca terangkat ke dahi. “Hari Sabtu tetap buat Papa,” katanya akhirnya. “Setiap keping uang dicatat di buku. Dan cuci tangan dulu sebelum masuk toko lagi. Papa tidak mau berasnya bau obat.”"
        ]
       },
       {
        "kind": "text",
+       "bg": "store2",
        "paras": [
         "“Aku selalu cuci tangan,” kataku.",
         "“Papa tahu,” kata Papa. “Makanya Papa bilang boleh.”"
@@ -14497,7 +14510,7 @@ window.STORY = {
      },
      {
       "kind": "letter",
-      "bg": "letter72"
+      "bg": "reply72"
      },
      {
       "kind": "film",
@@ -14614,7 +14627,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "letter72"
+       "bg": "reply72"
       },
       {
        "kind": "film",
@@ -14733,7 +14746,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "letter72"
+       "bg": "reply72"
       },
       {
        "kind": "film",
@@ -14852,7 +14865,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "letter72"
+       "bg": "reply72"
       },
       {
        "kind": "film",
@@ -14971,7 +14984,7 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "letter72"
+       "bg": "reply72"
       },
       {
        "kind": "film",

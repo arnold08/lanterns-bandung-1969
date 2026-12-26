@@ -48,6 +48,11 @@ OPEN12={'B':'b12','C':'c12','D':'d12','E':'e12'}
 WORK={'B':'Seni Abadi','C':'Rasa','E':'Sumber Waras'}  # where Alin goes at half past three on the stay-home branch
 PIGGY={'en':'carrying his clay piggy bank','id':'membawa celengan tanahnya'}
 ALTPIC={(9,'B'):'b9',(9,'C'):'c9',(9,'D'):'d9',(10,'D'):'d10',(10,'C'):'c10',(10,'B'):'b10',(9,'E'):'e9',(10,'E'):'e10'}  # storyline pictures that are in (no 'Picture to come' tag)  # Act 2 scenes whose own picture is in
+# Papa says yes to the second job (scene 9, B, C and E): the scene 7 storeroom, darker because it is night, from this paragraph on
+PAPA9=('That night she told Papa','That night Papa listened','That night she went to find Papa','Malam itu aku bilang kepada Papa','Malam itu Papa mendengarkan','Malam itu aku mencari Papa lagi')
+def papa9(paras):
+    k=next((i for i,x in enumerate(paras) if x.startswith(PAPA9)),None)
+    return tp(chunk(paras)) if k is None else tp(chunk(paras[:k]))+[dict(p,bg='store2') for p in tp(chunk(paras[k:]))]
 BGS={6:'braga',7:'store',8:'pasar',9:'bike',10:'veranda',11:'hall',12:'piggy'}
 cfg={'en':(R+'story/lanterns-en.md','## Act Two: The Gift','## Act Two branches','Scene {n} of 17 · {t}','Scene {n}: {t}','Nobody was really leaving forever.','She wrote every delivery in the book, as Papa had said.'),
      'id':(R+'story/lampion-id.md','## Hadiah\n','## Cabang Hadiah','Adegan {n} dari 17 · {t}','Adegan {n}: {t}','Tidak ada yang benar-benar pergi untuk selamanya.','Kucatat setiap antaran di buku, seperti pesan Papa.')}
@@ -93,7 +98,7 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
         if n in (9,10):
             sc['alt']={}; sc['altInfo']={}
             for S in 'BCDE':
-                tt,pg=a[f'{S}{n}']; sc['alt'][S]=tp(rc(pg))
+                tt,pg=a[f'{S}{n}']; sc['alt'][S]=[p for g in pg for p in papa9(g)] if n==9 else tp(rc(pg))
                 t2=tt.split('. ',1)[1]; sc['altInfo'][S]={k:v.format(n=n,t=t2) for k,v in (('eyebrow',eb),('title',ti),('slot',ti))}
                 if n in ALTBG: sc['altInfo'][S]['bg']=ALTBG[n]
                 if (n,S) in ALTPIC: sc['altInfo'][S].update(bg=ALTPIC[(n,S)],slot=None)
