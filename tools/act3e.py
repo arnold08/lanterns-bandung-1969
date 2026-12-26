@@ -303,8 +303,8 @@ ACT3E['id'] = [
   T(["Di dalamnya ada selembar foto. Cici dengan mantel musim dingin yang panjang, berdiri di depan lautan bunga tulip, tertawa ke arah siapa pun yang memegang kamera. Syalnya melilit sampai ke dagu, dan kedua lengannya memeluk badannya sendiri, seperti sedang dipeluk seseorang. Dan di bagian depan mantelnya, kalau diperhatikan baik-baik, ada satu kancing yang tidak sama dengan yang lain."], HUG, 'leiden'),
   H("Di semua versi"),
   M("*Bilang sama Bun Bun,*", "Seminggu penuh Bun Bun", 'leiden'),
-  dict(k='letter', md="*Lalu surat balasanku, dengan satu bagian untuk setiap pilihan, dan kata penutup, sama dengan jalur utama. Di alur ini, bagian untuk Pilihan 5 menjadi:*\n\n- Kaleng: *{tin}*\n- Uang untuk Mama: *{hug_E}*\n- Buku harian tulip: *sama dengan jalur utama*\n\n*Paragraf “Foto itu masih kusimpan sampai sekarang” menjadi:*"),
-  T(["Foto itu masih kusimpan sampai sekarang. Sudah banyak bungkus obat yang kulipat sejak itu, dan lebih banyak lagi yang kujelaskan dua kali. Tapi kalau ada yang bertanya kapan aku mulai menjadi apoteker, jawabanku selalu sama: di depan pintu hijau di sebelah Pasar Baru, waktu seorang nenek keluar memegangi obatnya seperti memegang telur."], bg='roof'),
+  dict(k='letter', md="*Lalu surat balasanku, dengan satu bagian untuk setiap pilihan, dan kata penutup, sama dengan jalur utama. Di alur ini, bagian untuk Pilihan 5 menjadi:*\n\n- Kaleng: *{tin}*\n- Uang untuk Mama: *{hug_E}*\n- Buku harian tulip: *sama dengan jalur utama*\n\n*Paragraf “Foto Cici di Floriade itu masih kusimpan sampai sekarang” menjadi:*"),
+  T(["Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah banyak bungkus obat yang kulipat sejak itu, dan lebih banyak lagi yang kujelaskan dua kali. Tapi kalau ada yang bertanya kapan aku mulai menjadi apoteker, jawabanku selalu sama: di depan pintu hijau di sebelah Pasar Baru, waktu seorang nenek keluar memegangi obatnya seperti memegang telur."], bg='roof'),
   M("Nah, sebelum kamu menutup", "Dan suatu hari, ketika kamu", 'roof'),
  ]),
 ]

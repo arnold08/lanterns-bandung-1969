@@ -276,8 +276,8 @@ ACT3B['id'] = [
   photo('id', "Di kepitan lengannya ada buku harian bersampul tulip, begitu penuh sampai tidak bisa ditutup lagi, dan dari sela-selanya menyembul ujung selembar foto.", DIARY, "kalau aku membeli buku harian tulip"),
   photo('id', "Kedua lengannya memeluk badannya sendiri, seperti sedang dipeluk seseorang, dan dari saku mantelnya menyembul ujung selembar foto.", HUG, "kalau uangnya kuberikan kepada Mama"),
   M("*Bilang sama Bun Bun,*", "Seminggu penuh Bun Bun", 'leiden'),
-  dict(k='letter', md="*Lalu surat balasanku, dengan satu bagian untuk setiap pilihan, dan kata penutup, sama dengan jalur utama. Di alur ini, bagian untuk Pilihan 5 menjadi:*\n\n- Potret keluarga: *{portrait}*\n- Uang untuk Mama: *{hug_B}*\n- Buku harian tulip: *sama dengan jalur utama*\n\n*Paragraf “Foto itu masih kusimpan sampai sekarang” menjadi:*"),
-  T(["Foto itu masih kusimpan sampai sekarang. Sudah ribuan orang yang kupotret sejak itu, dan hampir semuanya kusuruh jangan melihat ke kamera. Tapi kalau ada yang bertanya kapan aku mulai menjadi juru potret, jawabanku selalu sama: di depan sebuah etalase di Jalan Merdeka, waktu melihat seorang anak di dalam foto tertawa sampai matanya hilang."], bg='roof'),
+  dict(k='letter', md="*Lalu surat balasanku, dengan satu bagian untuk setiap pilihan, dan kata penutup, sama dengan jalur utama. Di alur ini, bagian untuk Pilihan 5 menjadi:*\n\n- Potret keluarga: *{portrait}*\n- Uang untuk Mama: *{hug_B}*\n- Buku harian tulip: *sama dengan jalur utama*\n\n*Paragraf “Foto Cici di Floriade itu masih kusimpan sampai sekarang” menjadi:*"),
+  T(["Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah ribuan orang yang kupotret sejak itu, dan hampir semuanya kusuruh jangan melihat ke kamera. Tapi kalau ada yang bertanya kapan aku mulai menjadi juru potret, jawabanku selalu sama: di depan sebuah etalase di Jalan Merdeka, waktu melihat seorang anak di dalam foto tertawa sampai matanya hilang."], bg='roof'),
   M("Nah, sebelum kamu menutup", "Dan suatu hari, ketika kamu", 'roof'),
  ]),
 ]

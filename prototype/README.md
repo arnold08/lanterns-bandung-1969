@@ -15,3 +15,5 @@ To edit on GitHub, open a file, click the pencil icon, change only the text betw
 ## Pictures
 
 `img/` holds the scene pictures (`scene1.jpg`, `street.jpg`, `scene3.jpg`, `scene4.jpg`, `scene5.jpg`, `roof.jpg`, `title.jpg`, `leiden.jpg`) and the round portraits (`p-<name>.jpg`). A new picture with the same name replaces the old one. `thumbs.js` holds a tiny blurred copy of each one, shown while the real picture loads; run `tools/mkthumbs.py` after adding or replacing a picture.
+
+`img/farewell.mp4` is the farewell film (December 1972, 21.6 seconds, silent) that follows the 1972 letter on every path, and `img/farewell.jpg` is its first frame, shown while it loads. `tools/mkact3.py` puts the page in after the letter. A new cut keeps the name: H.264, 720 by 1560, no sound, `-movflags +faststart`, about 5 MB. `tools/tests/tfilm.js` tests it.

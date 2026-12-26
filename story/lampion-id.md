@@ -1161,9 +1161,9 @@ Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah
 
 Sesudah itu, suratku kututup:
 
-*Melatinya sudah merambat sampai ujung tembok. Pulanglah dan lihat sendiri. Lin-Lin.*
+*Melatinya sudah merambat sampai ujung tembok. Kuselipkan foto kami semua di depannya. Bun Bun pakai baju bagusnya. Pulanglah dan lihat sendiri. Lin-Lin.*
 
-Foto itu masih kusimpan sampai sekarang. Sudah banyak gedung yang kugambar sejak itu, dan beberapa di antaranya sungguh-sungguh berdiri. Tapi kalau ada yang bertanya kapan aku mulai menjadi arsitek, jawabanku selalu sama: di bemo pulang dari Pasar Baru, di balik selembar jadwal pelajaran, waktu aku menggambar Mang Ujang tanpa disuruh siapa-siapa.
+Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah banyak gedung yang kugambar sejak itu, dan beberapa di antaranya sungguh-sungguh berdiri. Tapi kalau ada yang bertanya kapan aku mulai menjadi arsitek, jawabanku selalu sama: di bemo pulang dari Pasar Baru, di balik selembar jadwal pelajaran, waktu aku menggambar Mang Ujang tanpa disuruh siapa-siapa.
 
 Nah, sebelum kamu menutup buku ini, ada sedikit pesan untukmu.
 
@@ -1345,7 +1345,7 @@ Buku sketsa Oma Lies masih ada di dalam tasku, lebih dari separuh halamannya mas
 
 - Uang untuk Mama: *Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan dan selembar jadwal pelajaran lama. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.*
 
-*Sama dengan jalur utama, dari “Foto itu masih kusimpan sampai sekarang” sampai paragraf yang dimulai dengan “Dan suatu hari, ketika kamu hampir”.*
+*Sama dengan jalur utama, dari “Foto Cici di Floriade itu masih” sampai paragraf yang dimulai dengan “Dan suatu hari, ketika kamu hampir”.*
 
 ### Cerita B: Potret (Panah)
 
@@ -1661,9 +1661,9 @@ Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada s
 - Uang untuk Mama: *Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan dan selembar foto. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.*
 - Buku harian tulip: *sama dengan jalur utama*
 
-*Paragraf “Foto itu masih kusimpan sampai sekarang” menjadi:*
+*Paragraf “Foto Cici di Floriade itu masih kusimpan sampai sekarang” menjadi:*
 
-Foto itu masih kusimpan sampai sekarang. Sudah ribuan orang yang kupotret sejak itu, dan hampir semuanya kusuruh jangan melihat ke kamera. Tapi kalau ada yang bertanya kapan aku mulai menjadi juru potret, jawabanku selalu sama: di depan sebuah etalase di Jalan Merdeka, waktu melihat seorang anak di dalam foto tertawa sampai matanya hilang.
+Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah ribuan orang yang kupotret sejak itu, dan hampir semuanya kusuruh jangan melihat ke kamera. Tapi kalau ada yang bertanya kapan aku mulai menjadi juru potret, jawabanku selalu sama: di depan sebuah etalase di Jalan Merdeka, waktu melihat seorang anak di dalam foto tertawa sampai matanya hilang.
 
 *Sama dengan jalur utama, dari “Nah, sebelum kamu menutup buku ini” sampai paragraf yang dimulai dengan “Dan suatu hari, ketika kamu hampir”.*
 
@@ -1969,9 +1969,9 @@ Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada b
 - Uang untuk Mama: *Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan dan selembar resep. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.*
 - Buku harian tulip: *sama dengan jalur utama*
 
-*Paragraf “Foto itu masih kusimpan sampai sekarang” menjadi:*
+*Paragraf “Foto Cici di Floriade itu masih kusimpan sampai sekarang” menjadi:*
 
-Foto itu masih kusimpan sampai sekarang. Tergantung di dinding tokoku, di sebelah laci uang, di bawah papan nama yang akhirnya kuputuskan juga. Tapi kalau ada yang bertanya kapan tokoku mulai buka, jawabanku selalu sama: di gerbang Pasar Baru, tahun 1969, waktu sebuah mobil krem lewat dan berbau cokelat.
+Foto Cici di Floriade itu masih kusimpan sampai sekarang. Tergantung di dinding tokoku, di sebelah laci uang, di bawah papan nama yang akhirnya kuputuskan juga. Tapi kalau ada yang bertanya kapan tokoku mulai buka, jawabanku selalu sama: di gerbang Pasar Baru, tahun 1969, waktu sebuah mobil krem lewat dan berbau cokelat.
 
 *Sama dengan jalur utama, dari “Nah, sebelum kamu menutup buku ini” sampai paragraf yang dimulai dengan “Dan suatu hari, ketika kamu hampir”.*
 
@@ -2263,9 +2263,9 @@ Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada b
 - Uang untuk Mama: *Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan dan selembar kartu bambu. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.*
 - Buku harian tulip: *sama dengan jalur utama*
 
-*Paragraf “Foto itu masih kusimpan sampai sekarang” menjadi:*
+*Paragraf “Foto Cici di Floriade itu masih kusimpan sampai sekarang” menjadi:*
 
-Foto itu masih kusimpan sampai sekarang. Sudah tidak terhitung lagi anak yang kuajari sejak itu, dan kepada setiap anak kukatakan hal yang sama: dengarkan dulu, baru goyang. Tapi kalau ada yang bertanya kapan aku mulai menjadi guru musik, jawabanku selalu sama: di gerbang Pasar Baru, waktu tiga anak kecil memainkan *Burung Kakatua*, kira-kira begitulah.
+Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah tidak terhitung lagi anak yang kuajari sejak itu, dan kepada setiap anak kukatakan hal yang sama: dengarkan dulu, baru goyang. Tapi kalau ada yang bertanya kapan aku mulai menjadi guru musik, jawabanku selalu sama: di gerbang Pasar Baru, waktu tiga anak kecil memainkan *Burung Kakatua*, kira-kira begitulah.
 
 *Sama dengan jalur utama, dari “Nah, sebelum kamu menutup buku ini” sampai paragraf yang dimulai dengan “Dan suatu hari, ketika kamu hampir”.*
 
@@ -2543,8 +2543,8 @@ Di dalamnya ada selembar foto. Cici dengan mantel musim dingin yang panjang, ber
 - Uang untuk Mama: *Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan dan sebutir permen jahe. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.*
 - Buku harian tulip: *sama dengan jalur utama*
 
-*Paragraf “Foto itu masih kusimpan sampai sekarang” menjadi:*
+*Paragraf “Foto Cici di Floriade itu masih kusimpan sampai sekarang” menjadi:*
 
-Foto itu masih kusimpan sampai sekarang. Sudah banyak bungkus obat yang kulipat sejak itu, dan lebih banyak lagi yang kujelaskan dua kali. Tapi kalau ada yang bertanya kapan aku mulai menjadi apoteker, jawabanku selalu sama: di depan pintu hijau di sebelah Pasar Baru, waktu seorang nenek keluar memegangi obatnya seperti memegang telur.
+Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah banyak bungkus obat yang kulipat sejak itu, dan lebih banyak lagi yang kujelaskan dua kali. Tapi kalau ada yang bertanya kapan aku mulai menjadi apoteker, jawabanku selalu sama: di depan pintu hijau di sebelah Pasar Baru, waktu seorang nenek keluar memegangi obatnya seperti memegang telur.
 
 *Sama dengan jalur utama, dari “Nah, sebelum kamu menutup buku ini” sampai paragraf yang dimulai dengan “Dan suatu hari, ketika kamu hampir”.*

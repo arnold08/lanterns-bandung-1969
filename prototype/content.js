@@ -6727,6 +6727,10 @@ window.STORY = {
       "bg": "letter72"
      },
      {
+      "kind": "film",
+      "bg": "farewell"
+     },
+     {
       "kind": "text",
       "paras": [
        "And now, before you close this book, a word just for you.",
@@ -6825,6 +6829,10 @@ window.STORY = {
       {
        "kind": "letter",
        "bg": "letter72"
+      },
+      {
+       "kind": "film",
+       "bg": "farewell"
       },
       {
        "kind": "text",
@@ -6929,6 +6937,10 @@ window.STORY = {
        "bg": "letter72"
       },
       {
+       "kind": "film",
+       "bg": "farewell"
+      },
+      {
        "kind": "text",
        "paras": [
         "And now, before you close this book, a word just for you.",
@@ -7031,6 +7043,10 @@ window.STORY = {
        "bg": "letter72"
       },
       {
+       "kind": "film",
+       "bg": "farewell"
+      },
+      {
        "kind": "text",
        "paras": [
         "And now, before you close this book, a word just for you.",
@@ -7122,6 +7138,10 @@ window.STORY = {
       {
        "kind": "letter",
        "bg": "letter72"
+      },
+      {
+       "kind": "film",
+       "bg": "farewell"
       },
       {
        "kind": "text",
@@ -14480,9 +14500,13 @@ window.STORY = {
       "bg": "letter72"
      },
      {
+      "kind": "film",
+      "bg": "farewell"
+     },
+     {
       "kind": "text",
       "paras": [
-       "Foto itu masih kusimpan sampai sekarang. Sudah banyak gedung yang kugambar sejak itu, dan beberapa di antaranya sungguh-sungguh berdiri. Tapi kalau ada yang bertanya kapan aku mulai menjadi arsitek, jawabanku selalu sama: di bemo pulang dari Pasar Baru, di balik selembar jadwal pelajaran, waktu aku menggambar Mang Ujang tanpa disuruh siapa-siapa.",
+       "Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah banyak gedung yang kugambar sejak itu, dan beberapa di antaranya sungguh-sungguh berdiri. Tapi kalau ada yang bertanya kapan aku mulai menjadi arsitek, jawabanku selalu sama: di bemo pulang dari Pasar Baru, di balik selembar jadwal pelajaran, waktu aku menggambar Mang Ujang tanpa disuruh siapa-siapa.",
        "Nah, sebelum kamu menutup buku ini, ada sedikit pesan untukmu."
       ],
       "bg": "roof"
@@ -14593,9 +14617,13 @@ window.STORY = {
        "bg": "letter72"
       },
       {
+       "kind": "film",
+       "bg": "farewell"
+      },
+      {
        "kind": "text",
        "paras": [
-        "Foto itu masih kusimpan sampai sekarang. Sudah ribuan orang yang kupotret sejak itu, dan hampir semuanya kusuruh jangan melihat ke kamera. Tapi kalau ada yang bertanya kapan aku mulai menjadi juru potret, jawabanku selalu sama: di depan sebuah etalase di Jalan Merdeka, waktu melihat seorang anak di dalam foto tertawa sampai matanya hilang."
+        "Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah ribuan orang yang kupotret sejak itu, dan hampir semuanya kusuruh jangan melihat ke kamera. Tapi kalau ada yang bertanya kapan aku mulai menjadi juru potret, jawabanku selalu sama: di depan sebuah etalase di Jalan Merdeka, waktu melihat seorang anak di dalam foto tertawa sampai matanya hilang."
        ],
        "bg": "roof"
       },
@@ -14708,9 +14736,13 @@ window.STORY = {
        "bg": "letter72"
       },
       {
+       "kind": "film",
+       "bg": "farewell"
+      },
+      {
        "kind": "text",
        "paras": [
-        "Foto itu masih kusimpan sampai sekarang. Tergantung di dinding tokoku, di sebelah laci uang, di bawah papan nama yang akhirnya kuputuskan juga. Tapi kalau ada yang bertanya kapan tokoku mulai buka, jawabanku selalu sama: di gerbang Pasar Baru, tahun 1969, waktu sebuah mobil krem lewat dan berbau cokelat."
+        "Foto Cici di Floriade itu masih kusimpan sampai sekarang. Tergantung di dinding tokoku, di sebelah laci uang, di bawah papan nama yang akhirnya kuputuskan juga. Tapi kalau ada yang bertanya kapan tokoku mulai buka, jawabanku selalu sama: di gerbang Pasar Baru, tahun 1969, waktu sebuah mobil krem lewat dan berbau cokelat."
        ],
        "bg": "roof"
       },
@@ -14823,9 +14855,13 @@ window.STORY = {
        "bg": "letter72"
       },
       {
+       "kind": "film",
+       "bg": "farewell"
+      },
+      {
        "kind": "text",
        "paras": [
-        "Foto itu masih kusimpan sampai sekarang. Sudah tidak terhitung lagi anak yang kuajari sejak itu, dan kepada setiap anak kukatakan hal yang sama: dengarkan dulu, baru goyang. Tapi kalau ada yang bertanya kapan aku mulai menjadi guru musik, jawabanku selalu sama: di gerbang Pasar Baru, waktu tiga anak kecil memainkan Burung Kakatua, kira-kira begitulah."
+        "Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah tidak terhitung lagi anak yang kuajari sejak itu, dan kepada setiap anak kukatakan hal yang sama: dengarkan dulu, baru goyang. Tapi kalau ada yang bertanya kapan aku mulai menjadi guru musik, jawabanku selalu sama: di gerbang Pasar Baru, waktu tiga anak kecil memainkan Burung Kakatua, kira-kira begitulah."
        ],
        "bg": "roof"
       },
@@ -14938,9 +14974,13 @@ window.STORY = {
        "bg": "letter72"
       },
       {
+       "kind": "film",
+       "bg": "farewell"
+      },
+      {
        "kind": "text",
        "paras": [
-        "Foto itu masih kusimpan sampai sekarang. Sudah banyak bungkus obat yang kulipat sejak itu, dan lebih banyak lagi yang kujelaskan dua kali. Tapi kalau ada yang bertanya kapan aku mulai menjadi apoteker, jawabanku selalu sama: di depan pintu hijau di sebelah Pasar Baru, waktu seorang nenek keluar memegangi obatnya seperti memegang telur."
+        "Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah banyak bungkus obat yang kulipat sejak itu, dan lebih banyak lagi yang kujelaskan dua kali. Tapi kalau ada yang bertanya kapan aku mulai menjadi apoteker, jawabanku selalu sama: di depan pintu hijau di sebelah Pasar Baru, waktu seorang nenek keluar memegangi obatnya seperti memegang telur."
        ],
        "bg": "roof"
       },
@@ -15006,7 +15046,7 @@ window.EPILOGUE = {
   "intro": "That night, Alin sat at the table above the shop and wrote back.",
   "intro_write": "That night, Alin sat at the table above the shop and wrote back. She had promised to write back faster.",
   "open": "Ci, I’m nearly seventeen now. Some days I still feel fourteen, but not as often. I’ve been thinking about 1969.",
-  "close": "The jasmine has reached the end of the wall. Come home and see it. Lin-Lin.",
+  "close": "The jasmine has reached the end of the wall. I’ve put in a photograph of all of us in front of it. Bun Bun wore his good shirt. Come home and see it. Lin-Lin.",
   "choices": {
    "bp1": {
     "title": "How Alin got to school",
@@ -15066,7 +15106,7 @@ window.EPILOGUE = {
   "intro": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici.",
   "intro_write": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah janji akan membalas lebih cepat.",
   "open": "Ci, sekarang umurku hampir tujuh belas tahun. Kadang aku masih merasa empat belas, tapi tidak sesering dulu. Akhir-akhir ini aku sering teringat tahun 1969.",
-  "close": "Melatinya sudah merambat sampai ujung tembok. Pulanglah dan lihat sendiri. Lin-Lin.",
+  "close": "Melatinya sudah merambat sampai ujung tembok. Kuselipkan foto kami semua di depannya. Bun Bun pakai baju bagusnya. Pulanglah dan lihat sendiri. Lin-Lin.",
   "choices": {
    "bp1": {
     "title": "Bagaimana aku pergi ke sekolah",

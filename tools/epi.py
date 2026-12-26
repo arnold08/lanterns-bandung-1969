@@ -4,7 +4,7 @@ EPILOGUE_REFLECTIONS = {
   "intro": "That night, Alin sat at the table above the shop and wrote back.",
   "intro_write": "That night, Alin sat at the table above the shop and wrote back. She had promised to write back faster.",
   "open": "Ci, I’m nearly seventeen now. Some days I still feel fourteen, but not as often. I’ve been thinking about 1969.",
-  "close": "The jasmine has reached the end of the wall. Come home and see it. Lin-Lin.",
+  "close": "The jasmine has reached the end of the wall. I’ve put in a photograph of all of us in front of it. Bun Bun wore his good shirt. Come home and see it. Lin-Lin.",
   "choices": {
    "bp1": {"title": "How Alin got to school",
     "bemo": "I still take the bemo, folded up like paper between strangers. Every time, it takes me back to that year, when all seven of us were still under one roof, squeezed in together and never short of room.",
@@ -50,7 +50,7 @@ EPILOGUE_REFLECTIONS = {
   "intro": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici.",
   "intro_write": "Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah janji akan membalas lebih cepat.",
   "open": "Ci, sekarang umurku hampir tujuh belas tahun. Kadang aku masih merasa empat belas, tapi tidak sesering dulu. Akhir-akhir ini aku sering teringat tahun 1969.",
-  "close": "Melatinya sudah merambat sampai ujung tembok. Pulanglah dan lihat sendiri. Lin-Lin.",
+  "close": "Melatinya sudah merambat sampai ujung tembok. Kuselipkan foto kami semua di depannya. Bun Bun pakai baju bagusnya. Pulanglah dan lihat sendiri. Lin-Lin.",
   "choices": {
    "bp1": {"title": "Bagaimana aku pergi ke sekolah",
     "bemo": "Aku masih naik bemo, terlipat seperti kertas lipat di antara orang-orang asing. Setiap kali, aku teringat tahun itu, waktu kami bertujuh masih di bawah satu atap, berdesakan tapi selalu ada tempat.",

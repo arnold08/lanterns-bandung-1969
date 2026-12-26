@@ -261,8 +261,8 @@ ACT3D['id'] = [
   photo('id', "Di kepitan lengannya ada buku harian bersampul tulip, begitu penuh sampai tidak bisa ditutup lagi, dengan selembar kartu bambu sebagai pembatas halaman.", DIARY, "kalau aku membeli buku harian tulip"),
   photo('id', "Kedua lengannya memeluk badannya sendiri, seperti sedang dipeluk seseorang, dan dari saku mantelnya menyembul selembar kartu bambu.", HUG, "kalau uangnya kuberikan kepada Mama"),
   M("*Bilang sama Bun Bun,*", "Seminggu penuh Bun Bun", 'leiden'),
-  dict(k='letter', md="*Lalu surat balasanku, dengan satu bagian untuk setiap pilihan, dan kata penutup, sama dengan jalur utama. Di alur ini, bagian untuk Pilihan 5 menjadi:*\n\n- Angklung: *{sol}*\n- Uang untuk Mama: *{hug_D}*\n- Buku harian tulip: *sama dengan jalur utama*\n\n*Paragraf “Foto itu masih kusimpan sampai sekarang” menjadi:*"),
-  T(["Foto itu masih kusimpan sampai sekarang. Sudah tidak terhitung lagi anak yang kuajari sejak itu, dan kepada setiap anak kukatakan hal yang sama: dengarkan dulu, baru goyang. Tapi kalau ada yang bertanya kapan aku mulai menjadi guru musik, jawabanku selalu sama: di gerbang Pasar Baru, waktu tiga anak kecil memainkan *Burung Kakatua*, kira-kira begitulah."], bg='roof'),
+  dict(k='letter', md="*Lalu surat balasanku, dengan satu bagian untuk setiap pilihan, dan kata penutup, sama dengan jalur utama. Di alur ini, bagian untuk Pilihan 5 menjadi:*\n\n- Angklung: *{sol}*\n- Uang untuk Mama: *{hug_D}*\n- Buku harian tulip: *sama dengan jalur utama*\n\n*Paragraf “Foto Cici di Floriade itu masih kusimpan sampai sekarang” menjadi:*"),
+  T(["Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah tidak terhitung lagi anak yang kuajari sejak itu, dan kepada setiap anak kukatakan hal yang sama: dengarkan dulu, baru goyang. Tapi kalau ada yang bertanya kapan aku mulai menjadi guru musik, jawabanku selalu sama: di gerbang Pasar Baru, waktu tiga anak kecil memainkan *Burung Kakatua*, kira-kira begitulah."], bg='roof'),
   M("Nah, sebelum kamu menutup", "Dan suatu hari, ketika kamu", 'roof'),
  ]),
 ]

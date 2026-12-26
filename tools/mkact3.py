@@ -71,7 +71,8 @@ for L,c in CFG.items():
                     md+=[] if p['md'] is None else [p['md'],'']+['- '+l for _,l,_ in p['opts']]+['']
                 elif k=='game': o['pages'].append({'kind':p['kind'],'bg':p['bg']})  # a small game; not in the story files
                 elif k=='letter':
-                    o['pages'].append({'kind':'letter','bg':'letter72'}); md+=[p['md'].format(**E[L]['choices']['bp5']),'']
+                    o['pages']+=[{'kind':'letter','bg':'letter72'},{'kind':'film','bg':'farewell'}]  # the farewell film follows the letter on every storyline; not in the story files
+                    md+=[p['md'].format(**E[L]['choices']['bp5']),'']
             md=full
             # A's scenes are the scene itself; the other storylines hang on them as "alt", with their own name and picture ("altInfo")
             if ST=='A': out.append(dict(o,only=['A'],alt={},altInfo={}))

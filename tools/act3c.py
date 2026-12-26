@@ -272,8 +272,8 @@ ACT3C['id'] = [
   photo('id', "Di kepitan lengannya ada buku harian bersampul tulip, begitu penuh sampai tidak bisa ditutup lagi, dan dari sela-selanya menyembul selembar kartu cokelat yang penuh noda mentega.", DIARY, "kalau aku membeli buku harian tulip"),
   photo('id', "Kedua lengannya memeluk badannya sendiri, seperti sedang dipeluk seseorang, dan dari saku mantelnya menyembul selembar kartu cokelat yang penuh noda mentega.", HUG, "kalau uangnya kuberikan kepada Mama"),
   M("*Bilang sama Bun Bun,*", "Seminggu penuh Bun Bun", 'leiden'),
-  dict(k='letter', md="*Lalu surat balasanku, dengan satu bagian untuk setiap pilihan, dan kata penutup, sama dengan jalur utama. Di alur ini, bagian untuk Pilihan 5 menjadi:*\n\n- Resep-resep Mama: *{recipes}*\n- Uang untuk Mama: *{hug_C}*\n- Buku harian tulip: *sama dengan jalur utama*\n\n*Paragraf “Foto itu masih kusimpan sampai sekarang” menjadi:*"),
-  T(["Foto itu masih kusimpan sampai sekarang. Tergantung di dinding tokoku, di sebelah laci uang, di bawah papan nama yang akhirnya kuputuskan juga. Tapi kalau ada yang bertanya kapan tokoku mulai buka, jawabanku selalu sama: di gerbang Pasar Baru, tahun 1969, waktu sebuah mobil krem lewat dan berbau cokelat."], bg='roof'),
+  dict(k='letter', md="*Lalu surat balasanku, dengan satu bagian untuk setiap pilihan, dan kata penutup, sama dengan jalur utama. Di alur ini, bagian untuk Pilihan 5 menjadi:*\n\n- Resep-resep Mama: *{recipes}*\n- Uang untuk Mama: *{hug_C}*\n- Buku harian tulip: *sama dengan jalur utama*\n\n*Paragraf “Foto Cici di Floriade itu masih kusimpan sampai sekarang” menjadi:*"),
+  T(["Foto Cici di Floriade itu masih kusimpan sampai sekarang. Tergantung di dinding tokoku, di sebelah laci uang, di bawah papan nama yang akhirnya kuputuskan juga. Tapi kalau ada yang bertanya kapan tokoku mulai buka, jawabanku selalu sama: di gerbang Pasar Baru, tahun 1969, waktu sebuah mobil krem lewat dan berbau cokelat."], bg='roof'),
   M("Nah, sebelum kamu menutup", "Dan suatu hari, ketika kamu", 'roof'),
  ]),
 ]

@@ -80,6 +80,14 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .peek .card{transform:translateY(calc(100% + 40px));opacity:0;pointer-events:none}.peek .cast,.peek .tag{opacity:0;pointer-events:none}.cast,.tag{transition:opacity .35s}
 #peekShow{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:6;display:none}.peek #peekShow{display:flex}
 #peek svg{display:block}
+/* The farewell film after the 1972 letter. While it plays only a small Next button stays; a tap pauses it and brings the rest back. */
+.film{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s;z-index:1}.film.on{opacity:1}
+.filmtap{position:absolute;inset:0;width:100%;height:100%;border:0;background:none;padding:0;z-index:2;display:grid;place-items:center}
+.filmtap i{width:76px;height:76px;border-radius:50%;background:rgba(43,38,32,.6);color:var(--cream);display:grid;place-items:center;box-shadow:0 2px 12px rgba(0,0,0,.4)}
+.card.film72{background:none;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none;padding:0}.film72 .say{margin:0;padding:10px 14px;border-radius:12px;background:rgba(255,248,236,.94);font-size:15px;line-height:1.4}.film72 .say:empty{display:none}
+.tag.film-when{z-index:2;right:16px;transition:opacity .8s;pointer-events:none}.films :is(#peek,#size){display:none}
+.films.playing .top,.films.playing .filmtap i,.films.playing .film72 .back,.films.loading .filmtap i{visibility:hidden}.films.playing .film-when.off{opacity:0}
+.films.playing #next{flex:none;margin-left:auto;padding:8px 20px;background:rgba(43,38,32,.55)}
 @media (prefers-reduced-motion:reduce){.card{transition:none}.essay .red{animation:none}}
 .card.up{bottom:auto;top:66px}.card.up .body{font-size:15px}.card.up h2{font-size:18px}
 .meta{display:flex;justify-content:space-between;gap:12px;font:600 12px Inter,sans-serif}
@@ -241,7 +249,7 @@ const ORDER=['alin','cici','hwa','koko','bun','mama','papa','imas','yenny','fran
 // People who appear in only one storyline join the notebook list once the reader has met them.
 const EXTRA=['ujang','lies','hendra','harun','wati'],PEOPLE_LIST=()=>ORDER.concat(EXTRA.filter(k=>S.seen.includes(k)));
 const who=k=>PEOPLE[k][S.lang];
-const BG={shop:['img/scene1.jpg','lift'],breakfast:['img/scene1-breakfast.jpg','liftB'],shopfront:['img/scene2-shopfront.jpg','liftS'],merdeka:['img/scene2-merdeka.jpg','liftM'],street:['img/street.jpg',''],hill:['img/scene3.jpg','lift'],dusk:['img/scene4.jpg','lift4'],night:['img/scene5.jpg','lift3'],page:['img/scene5.jpg','lift3'],flowers:['img/roof.jpg',''],roof:['img/roof.jpg','dusk'],bemo:['img/pick-bemo.jpg',''],becak:['img/pick-becak.jpg',''],walk:['img/pick-walk.jpg',''],court:['img/scene11-courtyard.jpg','liftY'],congrats:['img/pick-congrats.jpg',''],loud:['img/pick-loud.jpg',''],title:['img/title.jpg','lift2'],leiden:['img/leiden.jpg',''],braga:['img/scene6.jpg','lift'],store:['img/scene7.jpg','liftR'],pasar:['img/scene8.jpg',''],bike:['img/scene9.jpg',''],veranda:['img/scene10.jpg','liftR'],hall:['img/scene11.jpg',''],dinner:['img/scene11-dinner.jpg','lift2'],piggy:['img/scene12.jpg',''],b9:['img/b9-seni-abadi.jpg','lift'],b10:['img/b10-darkroom.jpg','lift'],b11:['img/b11-print.jpg',''],b12:['img/b12-kerb.jpg','liftRR'],c9:['img/c9-rasa.jpg','lift1'],c10:['img/c10-counter.jpg','lift1'],c11:['img/c11-four.jpg','lift1'],c12:['img/c12-bubos.jpg',''],d9:['img/d9-bamboo.jpg',''],d10:['img/d10-yard.jpg',''],d11:['img/d11-shelter.jpg','lift'],d12:['img/d12-parade.jpg','lift1'],e9:['img/e9-apotek.jpg','liftL'],e10:['img/e10-puyer.jpg','lift'],e11:['img/e11-four.jpg','liftR'],e11home:['img/e11-four-home.jpg','liftR'],e12:['img/e12-dokter.jpg','lift'],home:['img/pick-home.jpg',''],window:['img/scene13.jpg','lift3'],alun:['img/scene14.jpg','lift'],lamp:['img/scene15.jpg','lift1'],packets:['img/e15-packets.jpg','liftT'],suitcase:['img/scene15-night.jpg','liftC'],veranda15:['img/e15-veranda.jpg','liftT'],station:['img/scene16.jpg','lift'],lantern:['img/scene17.jpg','lift1'],dusk69:['img/scene17-dinner.jpg','lift4R'],night69:['img/scene17-night.jpg','liftL'],letter72:['img/epilogue.jpg','lift2']};
+const BG={farewell:['img/farewell.jpg',''],shop:['img/scene1.jpg','lift'],breakfast:['img/scene1-breakfast.jpg','liftB'],shopfront:['img/scene2-shopfront.jpg','liftS'],merdeka:['img/scene2-merdeka.jpg','liftM'],street:['img/street.jpg',''],hill:['img/scene3.jpg','lift'],dusk:['img/scene4.jpg','lift4'],night:['img/scene5.jpg','lift3'],page:['img/scene5.jpg','lift3'],flowers:['img/roof.jpg',''],roof:['img/roof.jpg','dusk'],bemo:['img/pick-bemo.jpg',''],becak:['img/pick-becak.jpg',''],walk:['img/pick-walk.jpg',''],court:['img/scene11-courtyard.jpg','liftY'],congrats:['img/pick-congrats.jpg',''],loud:['img/pick-loud.jpg',''],title:['img/title.jpg','lift2'],leiden:['img/leiden.jpg',''],braga:['img/scene6.jpg','lift'],store:['img/scene7.jpg','liftR'],pasar:['img/scene8.jpg',''],bike:['img/scene9.jpg',''],veranda:['img/scene10.jpg','liftR'],hall:['img/scene11.jpg',''],dinner:['img/scene11-dinner.jpg','lift2'],piggy:['img/scene12.jpg',''],b9:['img/b9-seni-abadi.jpg','lift'],b10:['img/b10-darkroom.jpg','lift'],b11:['img/b11-print.jpg',''],b12:['img/b12-kerb.jpg','liftRR'],c9:['img/c9-rasa.jpg','lift1'],c10:['img/c10-counter.jpg','lift1'],c11:['img/c11-four.jpg','lift1'],c12:['img/c12-bubos.jpg',''],d9:['img/d9-bamboo.jpg',''],d10:['img/d10-yard.jpg',''],d11:['img/d11-shelter.jpg','lift'],d12:['img/d12-parade.jpg','lift1'],e9:['img/e9-apotek.jpg','liftL'],e10:['img/e10-puyer.jpg','lift'],e11:['img/e11-four.jpg','liftR'],e11home:['img/e11-four-home.jpg','liftR'],e12:['img/e12-dokter.jpg','lift'],home:['img/pick-home.jpg',''],window:['img/scene13.jpg','lift3'],alun:['img/scene14.jpg','lift'],lamp:['img/scene15.jpg','lift1'],packets:['img/e15-packets.jpg','liftT'],suitcase:['img/scene15-night.jpg','liftC'],veranda15:['img/e15-veranda.jpg','liftT'],station:['img/scene16.jpg','lift'],lantern:['img/scene17.jpg','lift1'],dusk69:['img/scene17-dinner.jpg','lift4R'],night69:['img/scene17-night.jpg','liftL'],letter72:['img/epilogue.jpg','lift2']};
 // Act One's choices each get their own picture once picked, which stays until the next scene.
 // PICK maps scene -> option -> picture; HAVE lists the pictures that exist so far (the rest keep the scene's own picture).
 const PICK={1:{bemo:'bemo',becak:'becak',walk:'walk'},3:{o0:'congrats',o1:'loud',o2:'roof'},10:{home:'home'}};
@@ -366,7 +374,35 @@ addEventListener('resize',()=>{const pg=S&&S.view==='play'&&!S.echo&&P(S.s)[S.p]
 function essaySheet(n){const E=Object.assign({},ESSAY,ESSAY[(S.pid||{}).bp3]||ESSAY.E);return `<div class="essay${E.sketch?' drawn':''}" lang="id">${E.sketch||''}<p class="nm">${esc(E.name)}</p><p class="tt">${esc(E.title)}</p><p><span class="hi">${esc(E.read)}</span></p><p class="rest" aria-hidden="true">${esc(E.rest)}</p>${n>1?`<div class="red">${E.red.map((t,i)=>`<p${i?'':' lang="nl"'}>${esc(t)}</p>`).join('')}</div>`:''}</div>`}
 // A scene as played: a storyline can give it its own name ("altInfo").
 function SC(s){const sc=D().scenes[s],st=(S.pid||{}).bp3;return sc.altInfo&&sc.altInfo[st]?Object.assign({},sc,sc.altInfo[st]):sc}
-function render(){draw();warm()}
+// The farewell film. One <video> is kept for the whole game: it starts loading on the letter page before it, and sits over a still of its first frame, so a slow
+// connection shows the still. It has no sound, so phones may start it by themselves; where they don't, or the reader prefers less motion, there is a play button.
+// Next always works, whatever the film does.
+const FILM='img/farewell.mp4';let film=null,filmWait=0,filmWhole='';
+const onFilm=()=>S.view==='play'&&!S.echo&&(P(S.s)[S.p]||{}).kind==='film';
+const FILM_ICON={play:'<svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',again:'<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4.5h4.5"/></svg>'};
+function filmGet(){if(film)return film;const v=film=document.createElement('video');v.className='film';v.muted=v.defaultMuted=v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.disablePictureInPicture=true;
+  v.addEventListener('playing',()=>{v.classList.add('on');filmState('playing')});
+  v.addEventListener('waiting',()=>filmState('loading'));
+  v.addEventListener('pause',()=>{if(!v.ended&&!v.error)filmState('paused')});
+  v.addEventListener('ended',()=>filmState('ended'));
+  v.addEventListener('timeupdate',()=>{const t=app.querySelector('.film-when');if(t)t.classList.toggle('off',v.currentTime>4)});
+  v.addEventListener('error',()=>filmError());
+  v.src=FILM;return v}
+// Some browsers only stream a film from servers that can send it in parts. Then it is fetched whole, once, and played from memory.
+function filmError(){const v=film;if(!filmWhole){filmWhole='busy';fetch(FILM).then(r=>r.ok?r.blob():Promise.reject()).then(b=>{filmWhole='done';v.src=URL.createObjectURL(new Blob([b],{type:'video/mp4'}));if(onFilm())filmPlay()}).catch(()=>{filmWhole='failed';filmState('failed')})}else filmState('failed')}
+function filmState(st){if(!onFilm())return;clearTimeout(filmWait);const u=U().film,b=document.getElementById('filmtap'),say=app.querySelector('.film72 .say'),again=st==='ended';
+  app.classList.toggle('playing',st==='playing');app.classList.toggle('loading',st==='loading');
+  b.firstChild.innerHTML=FILM_ICON[again?'again':'play'];b.setAttribute('aria-label',(again?u.again:u.play)+'. '+u.label);say.textContent=st==='failed'?u.fail:'';
+  if(st==='loading')filmWait=setTimeout(()=>{say.textContent=u.load;filmWait=setTimeout(()=>filmState('failed'),25000)},2500)}
+function filmPlay(){const v=filmGet();filmState('loading');if(filmWhole==='busy')return;
+  if(v.error){filmWhole='';v.src=FILM}
+  const p=v.play();if(p)p.catch(e=>{if(e.name==='NotAllowedError')filmState('paused')})}
+function filmTap(){const v=filmGet();if(app.classList.contains('playing'))v.pause();else filmPlay()}
+function placeFilm(){const v=filmGet();app.classList.add('films');app.querySelector('.film-when').before(v);if(v.readyState)v.currentTime=0;v.classList.remove('on');
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)filmState('paused');else filmPlay()}
+// Called on every page: loads the film when it is next, and puts it away once the reader has moved on.
+function filmCheck(){clearTimeout(filmWait);app.classList.remove('films','playing','loading');if(onFilm())placeFilm();else{if(film)film.pause();if(S.view==='play'&&(P(S.s)[S.p+1]||{}).kind==='film')filmGet()}}
+function render(){draw();filmCheck();warm()}
 function draw(){
   document.documentElement.lang=S.lang;
   app.style.setProperty('--fs',S.big?'20px':'17px');
@@ -391,6 +427,8 @@ function draw(){
     h+=top()+(pg.essay?essaySheet(pg.essay):cast(txt))+`<section class="card${pg.one?' one':''}">${meta(sc)}<div class="body">${pg.paras.map(p=>`<p>${marked(p)}</p>`).join('')}</div>${nav(nextLabel,canBack)}</section>`;
   }else if(pg.kind==='letter'){
     h+=top()+`<section class="card">${meta(sc)}<div class="body" id="reply">${letter(true)}</div>${nav(nextLabel,canBack)}</section>`;
+  }else if(pg.kind==='film'){
+    h+=top()+`<div class="tag film-when">${esc(U().film.when)}</div><button class="filmtap" id="filmtap"><i></i></button><section class="card film72"><p class="say" role="status"></p>${nav(nextLabel,canBack)}</section>`;
   }else if(pg.kind==='pins'){
     h+=pg.opts.map(o=>{const [x,y,len,c]=PINS[o.id];return `<button class="pin pulse ${c}" data-o="${o.id}" style="left:${x}%;top:${y}%;--h:${len}cqh"><span><b class="key">${o.key}</b>${esc(o.label)}</span><i></i></button>`}).join('');
     h+=top()+`<section class="card up">${meta(sc)}<h2>${esc(pg.q)}</h2><div class="row" style="align-items:center"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span class="meta"><span>${esc(D().ui.tap)}</span></span></div></section>`;
@@ -687,7 +725,7 @@ app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return
   if(id==='peek'||id==='peekShow'){const on=app.classList.toggle('peek');(on?document.getElementById('peekShow'):b===document.getElementById('peek')?b:document.getElementById('peek'))?.focus();return}
   ({next,prev,pas,unfold,angGo:angStart,angSkip,devSkip:()=>skipGame('dev'),sumSkip:()=>skipGame('sum'),seqSkip:()=>skipGame('seq'),sumGo,seqGo:seqPlay,mute:()=>{S.mute=!S.mute;save();const m=document.getElementById('mute');if(m)m.outerHTML=muteBtn()},go:()=>{S.view='play';go()},cont:()=>{S.view='play';go()},restart:()=>{S=fresh(S.lang);S.view='play';go()},again:()=>{S=fresh(S.lang);go()},
     lang:()=>{S.lang=S.lang==='en'?'id':'en';const n=P(S.s).length;if(S.p>=n)S.p=n-1;S.echo=null;go()},
-    home:()=>{S.view='title';S.echo=null;go()},nb:notebook,size:()=>{S.big=!S.big;go()},
+    home:()=>{S.view='title';S.echo=null;go()},nb:notebook,filmtap:filmTap,size:()=>{S.big=!S.big;go()},
     wdone:()=>{if(wsum()===500){S.scaleStep=1;go()}},scoop:()=>weigh('scoop'),more:()=>weigh('more'),less:()=>weigh('less')}[id]||(()=>{}))()});
 addEventListener('keydown',e=>{if(app.querySelector('.sheet')){if(e.key==='Escape')app.querySelector('.sheet').remove();return}
   if(S.view!=='play')return;if(e.key==='ArrowRight'){const n=document.getElementById('next');if(n)n.click()}else if(e.key==='ArrowLeft'){const p=document.getElementById('prev');if(p&&!p.disabled)p.click()}

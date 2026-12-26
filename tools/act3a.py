@@ -217,6 +217,6 @@ ACT3A['id'] = [
   SUB("Di dalamnya ada selembar foto.", photo_id, "Kedua lengannya memeluk badannya sendiri, seperti sedang dipeluk seseorang, dan dari saku mantelnya menyembul ujung jadwal pelajaran yang sudah tua.", HUG, 'leiden', "kalau uangnya kuberikan kepada Mama"),
   M("*Bilang sama Bun Bun,*", "Seminggu penuh Bun Bun", 'leiden'),
   dict(k='letter', md="*Lalu surat balasanku dan kata penutup, sama dengan jalur utama. Kalau uangnya kuberikan kepada Mama, bagian untuk Pilihan 5 menjadi:*\n\n- Uang untuk Mama: *{hug_A}*"),
-  M("Foto itu masih kusimpan", "Dan suatu hari, ketika kamu", 'roof'),
+  M("Foto Cici di Floriade itu masih kusimpan", "Dan suatu hari, ketika kamu", 'roof'),
  ]),
 ]

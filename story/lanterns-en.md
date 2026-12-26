@@ -1123,7 +1123,7 @@ That night, Alin sat at the table above the shop and wrote back. She had promise
 
 After those lines, the letter ends:
 
-*The jasmine has reached the end of the wall. Come home and see it. Lin-Lin.*
+*The jasmine has reached the end of the wall. I’ve put in a photograph of all of us in front of it. Bun Bun wore his good shirt. Come home and see it. Lin-Lin.*
 
 ---
 
