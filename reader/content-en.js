@@ -72,6 +72,7 @@ window.LANTERNS = {
      "kind": "text",
      "paras": [
       "Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago.",
+      "Cici looked after them the way she looked after all of them downstairs. She knew what each one needed before it began to droop. With Cici there, nobody had to worry about anything. Alin never had.",
       "Mama had grown flowers behind the shop since before any of the children were born. Cici had her hands for it, and anything she planted grew. Secretly Alin hoped her own hands were as good. Secretly she thought they probably weren’t."
      ]
     }
@@ -258,7 +259,7 @@ window.LANTERNS = {
      "kind": "text",
      "paras": [
       "Dinner at the Halims’ was loud. Rice, sayur asem, fried tempe, salted fish, and seven people talking over each other above the shop. Well, six. Koko had come in and put his badminton racquet away, and was listening to the talk, only now and then putting in a word. Bun Bun was explaining, with great excitement, the column of ants he had seen that morning, his eyes hunting for anyone who would listen.",
-      "Then Papa tapped his glass with his spoon. Alin stopped short. He had never done that before. Papa usually let everyone chatter, the way he let the rain fall."
+      "Then Papa tapped his glass with his spoon. Alin stopped short. He had never done that before. Papa usually let everyone chatter, the way he let the rain fall. But he didn’t say anything. He only looked at Cici, and waited."
      ]
     },
     {
@@ -366,7 +367,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Beside Cici’s mattress was a biscuit tin that seemed to have been there since before Alin was born. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London double-decker, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Now one of those pictures was going to be real."
+      "Beside Cici’s mattress was a biscuit tin that seemed to have been there since before Alin was born. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London double-decker, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Alin had looked through that tin a hundred times. She had always thought they were only pictures. Now one of those pictures was going to be real."
      ]
     },
     {

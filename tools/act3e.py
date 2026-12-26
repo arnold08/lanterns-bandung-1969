@@ -22,7 +22,7 @@ WRITE, CANALS, RUN = {'bp6': 'write'}, {'bp6': 'canals'}, {'bp6': 'run'}
 
 ACT3E = {}
 # ---------------------------------------------------------------- English
-night_en = "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep."
+night_en = "That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep."
 ACT3E['en'] = [
  dict(n=13, t="The empty window", bg='window', parts=[M("On the last Saturday", "She cried quietly")]),
  dict(n=14, t="The Alun-alun at night", bg='alun', parts=[
@@ -68,6 +68,11 @@ ACT3E['en'] = [
      "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."], HUG, 'shop'),
   T([night_en], HUG, 'suitcase'),
   T(["In the morning she cut one square of paper, folded it around a ginger sweet and drew a little sun on the front. She didn’t give it to anyone. She put it in her pocket and kept it for the station."], HUG),
+  H("In every version"),
+  M("The night before Cici left", "It was due that week", bg='page'),
+  T([
+     "At Sumber Waras the name always went at the top. Then came what it was for, and then how much. And you never guessed. If you weren’t sure, you waited.",
+     "Alin had been waiting for weeks. Now she got up, washed her hands, dried them one finger at a time, and sat down again. She wrote the first line, and didn’t cross anything out."], bg='page'),
  ]),
  dict(n=16, t="Stasiun Bandung", bg='station', parts=[
   M("The whole family went to the station"),
@@ -159,7 +164,7 @@ ACT3E['en'] = [
  ]),
 ]
 # ---------------------------------------------------------------- Indonesian (Alin tells it herself)
-night_id = "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis."
+night_id = "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
 sleep_id = "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
 ACT3E['id'] = [
  dict(n=13, t="Etalase yang Kosong", bg='window', parts=[M("Hari Sabtu terakhir", "Sepanjang jalan pulang")]),
@@ -206,6 +211,11 @@ ACT3E['id'] = [
      "Lama Mama memandangi uang itu. Ia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, ia menulis *Alin*. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."], HUG, 'shop'),
   T([night_id, sleep_id], HUG, 'suitcase'),
   T(["Paginya kupotong selembar kertas, kulipat membungkus sebutir permen jahe, dan kugambar matahari kecil di depannya. Tidak kuberikan kepada siapa-siapa. Kumasukkan ke saku, kusimpan untuk di stasiun."], HUG),
+  H("Di semua versi"),
+  M("Malam terakhir sebelum", "Karangan itu harus", bg='page'),
+  T([
+     "Di Sumber Waras, nama selalu ditulis paling atas. Sesudah itu obatnya untuk apa, lalu berapa takarannya. Dan jangan pernah menebak. Kalau belum yakin, tunggu.",
+     "Aku sudah menunggu berminggu-minggu. Sekarang aku bangun, mencuci tangan, mengeringkannya jari demi jari, lalu duduk lagi. Kutulis baris pertama, dan tidak ada yang kucoret."], bg='page'),
  ]),
  dict(n=16, t="Stasiun Bandung", bg='station', parts=[
   M("Seluruh keluarga ikut"),

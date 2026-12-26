@@ -48,6 +48,19 @@ ACT3A['en'] = [
      "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."], HUG, 'shop'),
   T([night_en], HUG, 'suitcase'),
   T(["In the morning she took her school timetable out of her satchel, with her lessons on one side and Mang Ujang on the other. She looked at it for a while. Then she folded it very small and put it in her pocket, and kept it for the station."], HUG, 'shop'),
+  H("In every version"),
+  M("The night before Cici left", "It was due that week", bg='page'),
+  H("If she drew the sketchbook"),
+  M("Beside her lay", "She sharpened her pencil, and", when=SK, bg='page'),
+  H("If she buys the diary, or gives Mama the money"),
+  T([
+     "Oma Lies’s sketchbook had come out of the satchel with it. Plenty of its pages were blank too, and they had never frightened her. Whenever she opened it, she only wondered what ought to stand there.",
+     "She tried looking at the other sheet the same way. It was only a piece of ground where nobody had built anything yet.",
+     "She sharpened her pencil, and put down the first line."], DIARY, 'page'),
+  T([
+     "Oma Lies’s sketchbook had come out of the satchel with it. Plenty of its pages were blank too, and they had never frightened her. Whenever she opened it, she only wondered what ought to stand there.",
+     "She tried looking at the other sheet the same way. It was only a piece of ground where nobody had built anything yet.",
+     "She sharpened her pencil, and put down the first line."], HUG, 'page', md=False),
  ]),
  dict(n=16, t="Stasiun Bandung", bg='station', parts=[
   M("The whole family went to the station", "Mang Ujang laughed so loudly"),
@@ -141,6 +154,19 @@ ACT3A['id'] = [
      "Lama Mama memandangi uang itu. Ia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, ia menulis *Alin*. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."], HUG, 'shop'),
   T([night_id, sleep_id], HUG, 'suitcase'),
   T(["Paginya kukeluarkan jadwal pelajaranku dari tas, pelajaranku di satu sisi, Mang Ujang di sisi lain. Kupandangi sebentar. Lalu kulipat kecil-kecil, kumasukkan ke saku, dan kusimpan untuk di stasiun."], HUG, 'shop'),
+  H("Di semua versi"),
+  M("Malam terakhir sebelum", "Karangan itu harus", bg='page'),
+  H("Kalau aku menggambar buku sketsa itu"),
+  M("Di sebelahku tergeletak", "Kuraut pensilku", when=SK, bg='page'),
+  H("Kalau kubeli buku harian, atau uangnya kuberikan kepada Mama"),
+  T([
+     "Buku sketsa Oma Lies ikut keluar dari tas. Di situ juga banyak halaman kosong, tapi halaman-halaman itu tidak pernah membuatku takut. Setiap kali membukanya, yang kupikirkan cuma apa yang sebaiknya berdiri di situ.",
+     "Kucoba memandang kertas yang satu lagi dengan cara yang sama. Ternyata cuma sebidang tanah yang belum dibangun apa-apa.",
+     "Kuraut pensilku, lalu kutulis baris pertama."], DIARY, 'page'),
+  T([
+     "Buku sketsa Oma Lies ikut keluar dari tas. Di situ juga banyak halaman kosong, tapi halaman-halaman itu tidak pernah membuatku takut. Setiap kali membukanya, yang kupikirkan cuma apa yang sebaiknya berdiri di situ.",
+     "Kucoba memandang kertas yang satu lagi dengan cara yang sama. Ternyata cuma sebidang tanah yang belum dibangun apa-apa.",
+     "Kuraut pensilku, lalu kutulis baris pertama."], HUG, 'page', md=False),
  ]),
  dict(n=16, t="Stasiun Bandung", bg='station', parts=[
   M("Seluruh keluarga ikut", "Mang Ujang tertawa keras"),

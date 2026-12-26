@@ -36,7 +36,7 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                  ['The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the '
                   'moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat.',
                   'Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really '
-                  'leaving forever.'],
+                  'leaving forever. Alin told herself so twice. The second time, it sounded less certain.'],
                  ['Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop. Neither of them said another '
                   'word about it.',
                   'At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space.',
@@ -85,7 +85,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                   'father knew people there. That’s how a boy like me got a broom.” Whatever the sign over the door said now, he still called it Rathkamp, and Alin decided she would too.'],
                  ['A few days later he watched her come in from a delivery and go straight to the basin at the back to scrub her hands before she touched the counter. He said nothing. But the next '
                   'afternoon there was a clean towel on the hook, with a paper label pinned to it in his small, careful capitals: ALIN.',
-                  'It was the first thing anyone had labelled with her name that wasn’t a school book.']]),
+                  'It was the first thing anyone had labelled with her name that wasn’t a school book.',
+                  'There was nothing else on it, not even *Maggie’s sister*.']]),
         'E11_coda': [['At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side '
                       'by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands '
                       'still on the counter. “*Ongelooflijk*,” he murmured, to no one in particular. Alin didn’t ask.',
@@ -215,7 +216,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                   'She photographed Mang Ujang among his sacks, holding up a clove like a jewel. She photographed the shop at six in the morning with the shutters folded back. She photographed Bun '
                   'Bun, who wouldn’t stop pulling faces until she told him the camera only liked serious people. Then he was so serious he looked like a little judge.'],
                  ['Two of the eight came out blurred, and one was mostly her own thumb. Pak Harun held the other five up to the red light one by one and said nothing for a long time. Then he pinned '
-                  'Bun Bun the judge to the wall above the trays. “That one,” he said, “is a photograph.”']]),
+                  'Bun Bun the judge to the wall above the trays. “That one,” he said, “is a photograph.”',
+                  'It was only on the bemo home that Alin noticed. Nobody at Seni Abadi had ever heard of Neng Maggie.']]),
         'B11_coda': [['Alin had the box camera with her that day; she had carried it everywhere for a week. When the broadcast ended, nobody moved at first, as if the moon might hear them get up. '
                       'She lifted the camera, looked down into the little window, and found them all there: the radio, and every face turned towards it. She held her breath and pressed the lever.',
                       'At four o’clock she was in the darkroom at Seni Abadi. Pak Harun stood beside her while she rocked the tray, and they watched the faces come up out of the paper one by one, '
@@ -267,7 +269,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                  ['She kept a little book under the counter, just like the *buku bon*: what sold and what didn’t, on which days, and when it rained. Bu Wati found it one evening and read it from '
                   'beginning to end without a word, the pencil still behind her ear.',
                   '“Chocolate sells twice as fast when it rains,” said Alin, because somebody had to say something.',
-                  'Bu Wati closed the book and gave it back. “From now on,” she said, “you tell me on Monday what to make more of.”']]),
+                  'Bu Wati closed the book and gave it back. “From now on,” she said, “you tell me on Monday what to make more of.”',
+                  'It was only on the bemo home that Alin noticed. Bu Wati hadn’t said she was just like anybody.']]),
         'C11_coda': [['At four o’clock Alin was behind the counter at Rasa when the radio on the shelf played it all again: the crackle, the long silence, the voice. The two Dutch ladies put down '
                       'their forks. The students stopped arguing. Nobody touched their ice cream. It melted slowly in the tall glasses, and nobody minded.',
                       'When it was over, Bu Wati took the scoop and filled a little dish for everyone in the room, the bakers too. “For the moon,” she said. “On the house. Don’t get used to it.”',
@@ -335,7 +338,7 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                   'kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam '
                   'bahasa Sunda. Tukang becak itu membuka capingnya.',
                   'Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada '
-                  'yang benar-benar pergi untuk selamanya.'],
+                  'yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin.'],
                  ['Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir. Tidak ada di antara '
                   'kami yang membahasnya lagi.',
                   'Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa.',
@@ -388,7 +391,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                   'Rathkamp, dan aku memutuskan untuk ikut menyebutnya begitu.'],
                  ['Beberapa hari kemudian ia melihatku pulang dari mengantar obat dan langsung ke bak cuci di belakang untuk menggosok tangan sebelum menyentuh meja. Ia tidak berkata apa-apa. Tapi '
                   'sore berikutnya ada handuk bersih di gantungan, dengan label kertas yang disematkan, ditulis dengan huruf kapitalnya yang kecil dan rapi: ALIN.',
-                  'Itu barang pertama yang diberi label namaku, selain buku sekolah.']]),
+                  'Itu barang pertama yang diberi label namaku, selain buku sekolah.',
+                  'Tidak ada tulisan lain di situ. Tidak juga *adiknya Maggie*.']]),
         'E11_coda': [['Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan '
                       'kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang laki-laki berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak '
                       'Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja. “*Ongelooflijk*,” gumamnya, entah kepada siapa. Aku tidak bertanya.',
@@ -524,7 +528,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                   'Kupotret Mang Ujang di antara karung-karungnya, mengangkat sebutir cengkih seperti permata. Kupotret toko kami jam enam pagi, dengan pintu-pintu lipatnya sudah terbuka. Kupotret '
                   'Bun Bun, yang tidak mau berhenti memasang muka lucu sampai kubilang kamera ini cuma suka orang yang serius. Lalu ia jadi begitu serius sampai kelihatan seperti hakim kecil.'],
                  ['Dua dari delapan foto itu kabur, dan satu lagi isinya kebanyakan jempolku sendiri. Pak Harun mengangkat lima sisanya ke cahaya merah, satu per satu, dan lama tidak berkata '
-                  'apa-apa. Lalu ia menyematkan Bun Bun si hakim di dinding di atas baki-baki. “Yang itu,” katanya, “baru namanya foto.”']]),
+                  'apa-apa. Lalu ia menyematkan Bun Bun si hakim di dinding di atas baki-baki. “Yang itu,” katanya, “baru namanya foto.”',
+                  'Baru di bemo pulang aku sadar. Di Seni Abadi tidak ada yang kenal Neng Maggie.']]),
         'B11_coda': [['Hari itu kamera kotak itu ada di tasku; sudah seminggu aku membawanya ke mana-mana. Waktu siarannya selesai, mula-mula tak ada yang bergerak, seolah-olah bulan bisa mendengar '
                       'kalau kami berdiri. Kuangkat kamera itu, kulihat ke jendela kecilnya, dan semua ada di sana: radio itu, dan setiap wajah yang menghadap ke arahnya. Kutahan napas dan kutekan '
                       'tuasnya.',
@@ -578,7 +583,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                  ['Aku menyimpan buku kecil di bawah meja, persis seperti *buku bon*: apa yang laku dan apa yang tidak, pada hari apa, dan kapan hujan. Suatu sore Bu Wati menemukannya dan membacanya '
                   'dari awal sampai akhir tanpa berkata apa-apa, pensil masih terselip di telinganya.',
                   '“Cokelat lakunya dua kali lebih cepat kalau hujan,” kataku, karena harus ada yang bicara.',
-                  'Bu Wati menutup buku itu dan mengembalikannya. “Mulai sekarang,” katanya, “setiap Senin kamu bilang ke saya apa yang perlu dibuat lebih banyak.”']]),
+                  'Bu Wati menutup buku itu dan mengembalikannya. “Mulai sekarang,” katanya, “setiap Senin kamu bilang ke saya apa yang perlu dibuat lebih banyak.”',
+                  'Baru di bemo pulang aku sadar. Bu Wati tidak bilang aku persis siapa-siapa.']]),
         'C11_coda': [['Jam empat sore aku sedang di balik meja Rasa ketika radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Dua nyonya Belanda '
                       'meletakkan garpu mereka. Para mahasiswa berhenti berdebat. Tak ada yang menyentuh es krimnya. Es krim itu meleleh pelan-pelan di gelas-gelas tinggi, dan tak ada yang '
                       'keberatan.',

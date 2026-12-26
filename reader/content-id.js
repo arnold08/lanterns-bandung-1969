@@ -98,7 +98,9 @@ window.LANTERNS = {
      "kind": "text",
      "paras": [
       "Lalu Cici berseru dari bawah tangga, “Ayo, semua. Telat,” dan semua serentak bergerak. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah tertanam sedari dulu.",
-      "Sebelum sarapan, Cici sudah naik ke atap atas toko untuk menyiram bunga-bunganya: ada melati, dua pohon mawar, sederet krisan di kaleng-kaleng biskuit bekas, dan sebatang anggrek pemberian Mama bertahun-tahun lalu. Mama sudah menanam bunga di belakang toko sejak sebelum kami lahir, dan Cici mewarisi bakat berkebunnya. Apa saja yang dia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin tangan dia. Diam-diam pula aku pikir, sepertinya tidak."
+      "Sebelum sarapan, Cici sudah naik ke atap atas toko untuk menyiram bunga-bunganya: ada melati, dua pohon mawar, sederet krisan di kaleng-kaleng biskuit bekas, dan sebatang anggrek pemberian Mama bertahun-tahun lalu.",
+      "Cici merawat bunga-bunga itu seperti dia merawat kami semua di bawah. Dia tahu apa yang diperlukan masing-masing, sebelum ada yang sempat layu. Selama ada Cici, tidak ada yang perlu khawatir soal apa pun. Aku pun tidak pernah.",
+      "Mama sudah menanam bunga di belakang toko sejak sebelum kami lahir, dan Cici mewarisi bakat berkebunnya. Apa saja yang dia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin tangan dia. Diam-diam pula aku pikir, sepertinya tidak."
      ]
     }
    ],
@@ -298,7 +300,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Aku tertegun. Papa tidak pernah melakukan itu sebelumnya. Papa biasanya membiarkan semua ngobrol seperti membiarkan hujan turun.",
+      "Aku tertegun. Papa tidak pernah melakukan itu sebelumnya. Papa biasanya membiarkan semua ngobrol seperti membiarkan hujan turun. Tapi Papa tidak berkata apa-apa. Papa hanya memandang Cici, dan menunggu.",
       "Cici meletakkan sendoknya. Suaranya bergetar. “Aku diterima,” katanya. “Di Leiden. Untuk melanjutkan kuliah hukum. Aku berangkat bulan Agustus.”",
       "Hening. Beberapa saat, tidak ada yang bersuara. Bahkan angin pun seperti terdiam."
      ]
@@ -410,7 +412,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Di samping kasur Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus double decker di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang, salah satu gambar di dalam kaleng itu akan menjadi nyata."
+      "Di samping kasur Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus double decker di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sudah ratusan kali aku melihat isi kaleng itu. Kukira selama ini cuma gambar. Sekarang, salah satu gambar di dalam kaleng itu akan menjadi nyata."
      ]
     },
     {

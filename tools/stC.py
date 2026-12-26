@@ -20,7 +20,8 @@ C={"en":{
 "By the second week Bu Wati let her stand at the counter for an hour before closing, and carry the trays out to the tables. Alin learned the prices by heart, and then the regulars. The two Dutch ladies, who had stayed when everyone else went home, and ordered *koffie* and one slice of cake each, every day at four. The students from ITB, who shared one sundae with four spoons and argued about the Beatles. A Sundanese grandfather who bought six chocolates every Friday for his six grandchildren and never once ate one himself."],[
 "She kept a little book under the counter, just like the *buku bon*: what sold and what didn’t, on which days, and when it rained. Bu Wati found it one evening and read it from beginning to end without a word, the pencil still behind her ear.",
 "“Chocolate sells twice as fast when it rains,” said Alin, because somebody had to say something.",
-"Bu Wati closed the book and gave it back. “From now on,” she said, “you tell me on Monday what to make more of.”"]]),
+"Bu Wati closed the book and gave it back. “From now on,” she said, “you tell me on Monday what to make more of.”",
+"It was only on the bemo home that Alin noticed. Bu Wati hadn’t said she was just like anybody."]]),
 "C11_coda":[[
 "At four o’clock Alin was behind the counter at Rasa when the radio on the shelf played it all again: the crackle, the long silence, the voice. The two Dutch ladies put down their forks. The students stopped arguing. Nobody touched their ice cream. It melted slowly in the tall glasses, and nobody minded.",
 "When it was over, Bu Wati took the scoop and filled a little dish for everyone in the room, the bakers too. “For the moon,” she said. “On the house. Don’t get used to it.”",
@@ -54,7 +55,8 @@ WEN+" The *dalang* made the wooden puppets fight and weep and sing, doing every 
 "Minggu kedua Bu Wati membolehkanku berdiri di balik meja selama satu jam menjelang tutup, dan mengantar nampan ke meja-meja tamu. Aku menghafal harga-harga, lalu para langganan. Dua nyonya Belanda, yang tetap tinggal waktu semua orang pulang, dan setiap hari jam empat memesan *koffie* dan sepotong kue masing-masing. Mahasiswa-mahasiswa ITB, yang makan satu *sundae* dengan empat sendok sambil berdebat soal The Beatles. Seorang kakek Sunda yang setiap Jumat membeli enam butir cokelat untuk enam cucunya dan tidak pernah sekali pun memakannya sendiri."],[
 "Aku menyimpan buku kecil di bawah meja, persis seperti *buku bon*: apa yang laku dan apa yang tidak, pada hari apa, dan kapan hujan. Suatu sore Bu Wati menemukannya dan membacanya dari awal sampai akhir tanpa berkata apa-apa, pensil masih terselip di telinganya.",
 "“Cokelat lakunya dua kali lebih cepat kalau hujan,” kataku, karena harus ada yang bicara.",
-"Bu Wati menutup buku itu dan mengembalikannya. “Mulai sekarang,” katanya, “setiap Senin kamu bilang ke saya apa yang perlu dibuat lebih banyak.”"]]),
+"Bu Wati menutup buku itu dan mengembalikannya. “Mulai sekarang,” katanya, “setiap Senin kamu bilang ke saya apa yang perlu dibuat lebih banyak.”",
+"Baru di bemo pulang aku sadar. Bu Wati tidak bilang aku persis siapa-siapa."]]),
 "C11_coda":[[
 "Jam empat sore aku sedang di balik meja Rasa ketika radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Dua nyonya Belanda meletakkan garpu mereka. Para mahasiswa berhenti berdebat. Tak ada yang menyentuh es krimnya. Es krim itu meleleh pelan-pelan di gelas-gelas tinggi, dan tak ada yang keberatan.",
 "Sesudah selesai, Bu Wati mengambil sendok es krim dan mengisi sepiring kecil untuk setiap orang di ruangan itu, para pembuat roti juga. “Untuk bulan,” katanya. “Gratis. Jangan jadi kebiasaan.”",

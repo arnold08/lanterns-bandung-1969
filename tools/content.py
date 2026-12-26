@@ -20,7 +20,7 @@ EN = [
   ["Koko sat at the end of the table, saying nothing, eating rice with one hand and turning a broken padlock over in the other. He frowned at it as though it had just said something rude. Bun Bun put Papa’s reading glasses on the end of his nose, held up a newspaper upside down and said “Hmm. Hmm. Prices,” in Papa’s deepest voice. Even Koko snorted into his rice."],
   ["Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. Koko swallowed his without looking up from the padlock. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Cod liver oil had an unusual taste, and not every child in Bandung liked it, but Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
    "Then Cici called up the stairs, “Ayo, everyone. Late,” and everybody moved at once. When Cici spoke, they all listened, as if it had been planted in them long ago."],
-  ["Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago.",
+  ["Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago.", "Cici looked after them the way she looked after all of them downstairs. She knew what each one needed before it began to droop. With Cici there, nobody had to worry about anything. Alin never had.",
    "Mama had grown flowers behind the shop since before any of the children were born. Cici had her hands for it, and anything she planted grew. Secretly Alin hoped her own hands were as good. Secretly she thought they probably weren’t."],
  ]),
  dict(file="Act1-S2", eyebrow="Scene 2 of 17 · The way to school", title="Scene 2: The way to school", img=IMG2,
@@ -51,7 +51,7 @@ EN = [
       slot="Picture to come: dinner above the shop, Alin close by, Cici standing to speak",
       pages=[
   ["Dinner at the Halims’ was loud. Rice, sayur asem, fried tempe, salted fish, and seven people talking over each other above the shop. Well, six. Koko had come in and put his badminton racquet away, and was listening to the talk, only now and then putting in a word. Bun Bun was explaining, with great excitement, the column of ants he had seen that morning, his eyes hunting for anyone who would listen.",
-   "Then Papa tapped his glass with his spoon. Alin stopped short. He had never done that before. Papa usually let everyone chatter, the way he let the rain fall."],
+   "Then Papa tapped his glass with his spoon. Alin stopped short. He had never done that before. Papa usually let everyone chatter, the way he let the rain fall. But he didn’t say anything. He only looked at Cici, and waited."],
   ["Cici put down her spoon. Her voice wobbled. “I’ve been accepted,” she said. “Leiden. To continue my law studies. I leave in August.”"],
   ["For a moment nobody said anything. Even the wind seemed to hold still. Bun Bun cheered first. Then Mama smiled and hugged Cici, and the younger ones began to understand, and to wonder. Papa smiled proudly, a smile that held who knew how many hundred feelings. Koko, who never said much, reached across and squeezed Cici’s shoulder. Ci Hwa was already asking practical questions: when exactly, by plane or by ship, and what you wore when canals froze."],
   ["Alin smiled because everyone was smiling. Inside, something went very quiet, like a shop at night with the shutters down."],
@@ -70,7 +70,7 @@ EN = [
    "“I know.” A pause. “It’s far, isn’t it?”",
    "“Is it cold there?”",
    "“Very. Oma Lies says the canals freeze in winter and people skate on them.” Cici laughed softly. “Imagine me on skates.”", "“But August is still zomer,” she added. “Summer. Time for me to settle in, and sort out somewhere to live, and the right clothes.”"],
-  ["Beside Cici’s mattress was a biscuit tin that seemed to have been there since before Alin was born. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London double-decker, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Now one of those pictures was going to be real."],
+  ["Beside Cici’s mattress was a biscuit tin that seemed to have been there since before Alin was born. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London double-decker, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Alin had looked through that tin a hundred times. She had always thought they were only pictures. Now one of those pictures was going to be real."],
   ["“Will you write every month?” Alin whispered.",
    "“Every month.” Cici was quiet for a moment. “You know what I’d really like? A telephone with a little television in it. Imagine, we could see each other while we talk on the phone, even from opposite ends of the world. Like in the comics.”",
    "Alin giggled into her pillow. It was the silliest thing she had ever heard."],
@@ -103,7 +103,9 @@ ID = [
   ["Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok, seperti seorang suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura tersedak, lengkap dengan kaki menendang-nendang. Koko menelan bagiannya tanpa mengangkat mata dari gembok. “Cuci tangan,” tambahku. “Koko, gembok itu sudah diutak-atik dari subuh.”",
    "Minyak ikan itu rasanya unik, dan sepertinya tidak semua anak di Bandung suka. Tapi aku suka memegang sendoknya dan menyuapi kakak-adikku. Menolong orang-orang untuk hidup sehat rasanya menenangkan, seperti sebuah panggilan hidup."],
   ["Lalu Cici berseru dari bawah tangga, “Ayo, semua. Telat,” dan semua serentak bergerak. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah tertanam sedari dulu.",
-   "Sebelum sarapan, Cici sudah naik ke atap atas toko untuk menyiram bunga-bunganya: ada melati, dua pohon mawar, sederet krisan di kaleng-kaleng biskuit bekas, dan sebatang anggrek pemberian Mama bertahun-tahun lalu. Mama sudah menanam bunga di belakang toko sejak sebelum kami lahir, dan Cici mewarisi bakat berkebunnya. Apa saja yang dia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin tangan dia. Diam-diam pula aku pikir, sepertinya tidak."],
+   "Sebelum sarapan, Cici sudah naik ke atap atas toko untuk menyiram bunga-bunganya: ada melati, dua pohon mawar, sederet krisan di kaleng-kaleng biskuit bekas, dan sebatang anggrek pemberian Mama bertahun-tahun lalu.",
+   "Cici merawat bunga-bunga itu seperti dia merawat kami semua di bawah. Dia tahu apa yang diperlukan masing-masing, sebelum ada yang sempat layu. Selama ada Cici, tidak ada yang perlu khawatir soal apa pun. Aku pun tidak pernah.",
+   "Mama sudah menanam bunga di belakang toko sejak sebelum kami lahir, dan Cici mewarisi bakat berkebunnya. Apa saja yang dia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin tangan dia. Diam-diam pula aku pikir, sepertinya tidak."],
  ]),
  dict(file="Act1-S2-id", eyebrow="Adegan 2 dari 17 · Sekolah", title="Adegan 2: Sekolah", img=IMG2,
       img_alt="Pagi di sebuah jalan di Bandung tahun 1969: Yenny melambai dari dekat, bemo oranye-krem berhenti di pinggir jalan, sebuah becak dan pesepeda di kejauhan.",
@@ -137,7 +139,7 @@ ID = [
       pages=[
   ["Makan malam di keluarga Halim selalu ramai. Nasi, sayur asem, tempe goreng, ikan asin, dan tujuh orang yang bicara bersamaan di ruang atas toko. Ralat: enam. Koko biasanya datang, menyimpan raket bulutangkisnya, dan menyimak obrolan di meja, hanya sesekali menyahut. Bun Bun sedang menjelaskan soal semut baris-berbaris yang dia lihat tadi pagi, penuh semangat, matanya memburu tatapan, mencari perhatian siapa pun yang mau mendengar.",
    "Lalu, Papa mengetuk gelasnya dengan sendoknya."],
-  ["Aku tertegun. Papa tidak pernah melakukan itu sebelumnya. Papa biasanya membiarkan semua ngobrol seperti membiarkan hujan turun.",
+  ["Aku tertegun. Papa tidak pernah melakukan itu sebelumnya. Papa biasanya membiarkan semua ngobrol seperti membiarkan hujan turun. Tapi Papa tidak berkata apa-apa. Papa hanya memandang Cici, dan menunggu.",
    "Cici meletakkan sendoknya. Suaranya bergetar. “Aku diterima,” katanya. “Di Leiden. Untuk melanjutkan kuliah hukum. Aku berangkat bulan Agustus.”",
    "Hening. Beberapa saat, tidak ada yang bersuara. Bahkan angin pun seperti terdiam."],
   ["Bun Bun yang pertama bersorak. Lalu Mama tersenyum dan memeluk Cici, adik-adiknya mulai sadar dan bertanya-tanya. Papa tersenyum bangga, di baliknya entah berapa ratus macam emosi tersimpan. Koko, yang jarang bicara, mengulurkan tangan menyeberangi meja dan meremas bahu Cici. Ci Hwa langsung melontarkan pertanyaan praktis: kapan persisnya, naik pesawat atau kapal, dan apa yang dipakai orang waktu kanal-kanal membeku."],
@@ -160,7 +162,7 @@ ID = [
   ["“Di sana dingin?”",
    "“Dingin sekali. Kata Oma Lies, kalau musim dingin kanal-kanalnya membeku dan orang-orang main sepatu es di kanal.” Cici tertawa pelan. “Bayangkan aku pakai sepatu es.”",
    "Aku membayangkannya. Cici, yang aku yakin seumur hidupnya belum pernah terjatuh dari apa pun, terpeleset di atas es di luar negeri. Aku tertawa kecil. Rasanya tidak adil membayangkan Cici jatuh di tempat yang tidak bisa kulihat.", "“Agustus masih zomer. Musim panas. Kesempatan buatku menyesuaikan diri dan menyiapkan tempat tinggal dan pakaian-pakaian,” lanjut Cici."],
-  ["Di samping kasur Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus double decker di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sekarang, salah satu gambar di dalam kaleng itu akan menjadi nyata."],
+  ["Di samping kasur Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus double decker di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sudah ratusan kali aku melihat isi kaleng itu. Kukira selama ini cuma gambar. Sekarang, salah satu gambar di dalam kaleng itu akan menjadi nyata."],
   ["Malam itu, untuk pertama kalinya, aku iri pada sebuah kaleng biskuit.",
    "“Cici bakal kirim surat setiap bulan?” bisikku.",
    "“Setiap bulan.” Cici diam sebentar. “Kamu tahu, apa yang aku pingin? Telepon yang ada televisi kecilnya. Bayangkan, kita bisa saling lihat sambil bicara di telepon, biarpun kita di ujung dunia satunya. Seperti di komik-komik.”",
@@ -224,7 +226,7 @@ EPILOGUE_REFLECTIONS = {
     "scholar": "Ci Hwa is studying at ITB now, and after class she helps a researcher who is working on a doctorate. The whole laboratory runs on Ci Hwa’s lists. I give it a few years before she starts on a doctorate of her own."},
    "bp5": {"title": "What Alin did with her money and her idea",
     "sketchbook": "Every time I see the sketchbook under your arm, I’m glad I made it myself and spent the money on all of us. The best gifts take longer than shopping.",
-    "diary": "In the end I bought you the tulip diary from Braga. I used to wonder if that was the easy way out. Now I hope you write in it every day, because then it was the right gift after all.",
+    "diary": "In the end I bought you the tulip diary from Braga. I used to wonder if that was the easy way out. It was, a little. The real present was what I slipped inside it.",
     "hug": "I gave the money to Mama for the shop and gave you only a hug. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you.",
     "tin": "Three winters and not one cold! I’d like to say it was the tin. But Pak Hendra says never guess, so I’ll only say I’m glad you kept asking for more suns and moons.",
     "hug_A": "I gave the money to Mama for the shop and gave you only a hug and an old school timetable. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you.",
@@ -264,7 +266,7 @@ EPILOGUE_REFLECTIONS = {
     "scholar": "Ci Hwa sekarang kuliah di ITB, dan sepulang kuliah ia membantu seorang peneliti perempuan di sana mengerjakan penelitian doktornya. Seluruh laboratorium berjalan menurut daftar Ci Hwa. Kurasa beberapa tahun lagi ia mulai mengerjakan gelar doktornya sendiri."},
    "bp5": {"title": "Apa yang kulakukan dengan uang dan gagasanku",
     "sketchbook": "Setiap kali melihat buku sketsa itu di kepitan lengan Cici, aku senang dulu aku membuatnya sendiri dan memakai uangnya untuk kita semua. Hadiah yang paling baik memang butuh waktu lebih lama daripada belanja.",
-    "diary": "Akhirnya aku membelikan Cici buku harian bergambar tulip dari Braga itu. Dulu aku sempat ragu, jangan-jangan itu jalan pintas. Sekarang aku berharap Cici menulis di dalamnya setiap hari, karena kalau begitu, hadiah itu memang tepat.",
+    "diary": "Akhirnya aku membelikan Cici buku harian bergambar tulip dari Braga itu. Dulu aku sempat ragu, jangan-jangan itu jalan pintas. Memang iya, sedikit. Hadiah yang sebenarnya adalah yang kuselipkan di dalamnya.",
     "hug": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.",
     "tin": "Tiga musim dingin, dan tidak pilek sekali pun! Inginnya aku bilang itu berkat kaleng itu. Tapi kata Pak Hendra tidak boleh menebak, jadi aku cuma mau bilang, aku senang Cici terus minta matahari dan bulan lagi.",
     "hug_A": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan dan selembar jadwal pelajaran lama. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.",
@@ -395,7 +397,7 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                  ['The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the '
                   'moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat.',
                   'Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really '
-                  'leaving forever.'],
+                  'leaving forever. Alin told herself so twice. The second time, it sounded less certain.'],
                  ['Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop. Neither of them said another '
                   'word about it.',
                   'At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space.',
@@ -444,7 +446,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                   'father knew people there. That’s how a boy like me got a broom.” Whatever the sign over the door said now, he still called it Rathkamp, and Alin decided she would too.'],
                  ['A few days later he watched her come in from a delivery and go straight to the basin at the back to scrub her hands before she touched the counter. He said nothing. But the next '
                   'afternoon there was a clean towel on the hook, with a paper label pinned to it in his small, careful capitals: ALIN.',
-                  'It was the first thing anyone had labelled with her name that wasn’t a school book.']]),
+                  'It was the first thing anyone had labelled with her name that wasn’t a school book.',
+                  'There was nothing else on it, not even *Maggie’s sister*.']]),
         'E11_coda': [['At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side '
                       'by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands '
                       'still on the counter. “*Ongelooflijk*,” he murmured, to no one in particular. Alin didn’t ask.',
@@ -574,7 +577,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                   'She photographed Mang Ujang among his sacks, holding up a clove like a jewel. She photographed the shop at six in the morning with the shutters folded back. She photographed Bun '
                   'Bun, who wouldn’t stop pulling faces until she told him the camera only liked serious people. Then he was so serious he looked like a little judge.'],
                  ['Two of the eight came out blurred, and one was mostly her own thumb. Pak Harun held the other five up to the red light one by one and said nothing for a long time. Then he pinned '
-                  'Bun Bun the judge to the wall above the trays. “That one,” he said, “is a photograph.”']]),
+                  'Bun Bun the judge to the wall above the trays. “That one,” he said, “is a photograph.”',
+                  'It was only on the bemo home that Alin noticed. Nobody at Seni Abadi had ever heard of Neng Maggie.']]),
         'B11_coda': [['Alin had the box camera with her that day; she had carried it everywhere for a week. When the broadcast ended, nobody moved at first, as if the moon might hear them get up. '
                       'She lifted the camera, looked down into the little window, and found them all there: the radio, and every face turned towards it. She held her breath and pressed the lever.',
                       'At four o’clock she was in the darkroom at Seni Abadi. Pak Harun stood beside her while she rocked the tray, and they watched the faces come up out of the paper one by one, '
@@ -626,7 +630,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                  ['She kept a little book under the counter, just like the *buku bon*: what sold and what didn’t, on which days, and when it rained. Bu Wati found it one evening and read it from '
                   'beginning to end without a word, the pencil still behind her ear.',
                   '“Chocolate sells twice as fast when it rains,” said Alin, because somebody had to say something.',
-                  'Bu Wati closed the book and gave it back. “From now on,” she said, “you tell me on Monday what to make more of.”']]),
+                  'Bu Wati closed the book and gave it back. “From now on,” she said, “you tell me on Monday what to make more of.”',
+                  'It was only on the bemo home that Alin noticed. Bu Wati hadn’t said she was just like anybody.']]),
         'C11_coda': [['At four o’clock Alin was behind the counter at Rasa when the radio on the shelf played it all again: the crackle, the long silence, the voice. The two Dutch ladies put down '
                       'their forks. The students stopped arguing. Nobody touched their ice cream. It melted slowly in the tall glasses, and nobody minded.',
                       'When it was over, Bu Wati took the scoop and filled a little dish for everyone in the room, the bakers too. “For the moon,” she said. “On the house. Don’t get used to it.”',
@@ -694,7 +699,7 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                   'kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam '
                   'bahasa Sunda. Tukang becak itu membuka capingnya.',
                   'Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada '
-                  'yang benar-benar pergi untuk selamanya.'],
+                  'yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin.'],
                  ['Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir. Tidak ada di antara '
                   'kami yang membahasnya lagi.',
                   'Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa.',
@@ -747,7 +752,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                   'Rathkamp, dan aku memutuskan untuk ikut menyebutnya begitu.'],
                  ['Beberapa hari kemudian ia melihatku pulang dari mengantar obat dan langsung ke bak cuci di belakang untuk menggosok tangan sebelum menyentuh meja. Ia tidak berkata apa-apa. Tapi '
                   'sore berikutnya ada handuk bersih di gantungan, dengan label kertas yang disematkan, ditulis dengan huruf kapitalnya yang kecil dan rapi: ALIN.',
-                  'Itu barang pertama yang diberi label namaku, selain buku sekolah.']]),
+                  'Itu barang pertama yang diberi label namaku, selain buku sekolah.',
+                  'Tidak ada tulisan lain di situ. Tidak juga *adiknya Maggie*.']]),
         'E11_coda': [['Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan '
                       'kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang laki-laki berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak '
                       'Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja. “*Ongelooflijk*,” gumamnya, entah kepada siapa. Aku tidak bertanya.',
@@ -883,7 +889,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                   'Kupotret Mang Ujang di antara karung-karungnya, mengangkat sebutir cengkih seperti permata. Kupotret toko kami jam enam pagi, dengan pintu-pintu lipatnya sudah terbuka. Kupotret '
                   'Bun Bun, yang tidak mau berhenti memasang muka lucu sampai kubilang kamera ini cuma suka orang yang serius. Lalu ia jadi begitu serius sampai kelihatan seperti hakim kecil.'],
                  ['Dua dari delapan foto itu kabur, dan satu lagi isinya kebanyakan jempolku sendiri. Pak Harun mengangkat lima sisanya ke cahaya merah, satu per satu, dan lama tidak berkata '
-                  'apa-apa. Lalu ia menyematkan Bun Bun si hakim di dinding di atas baki-baki. “Yang itu,” katanya, “baru namanya foto.”']]),
+                  'apa-apa. Lalu ia menyematkan Bun Bun si hakim di dinding di atas baki-baki. “Yang itu,” katanya, “baru namanya foto.”',
+                  'Baru di bemo pulang aku sadar. Di Seni Abadi tidak ada yang kenal Neng Maggie.']]),
         'B11_coda': [['Hari itu kamera kotak itu ada di tasku; sudah seminggu aku membawanya ke mana-mana. Waktu siarannya selesai, mula-mula tak ada yang bergerak, seolah-olah bulan bisa mendengar '
                       'kalau kami berdiri. Kuangkat kamera itu, kulihat ke jendela kecilnya, dan semua ada di sana: radio itu, dan setiap wajah yang menghadap ke arahnya. Kutahan napas dan kutekan '
                       'tuasnya.',
@@ -937,7 +944,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                  ['Aku menyimpan buku kecil di bawah meja, persis seperti *buku bon*: apa yang laku dan apa yang tidak, pada hari apa, dan kapan hujan. Suatu sore Bu Wati menemukannya dan membacanya '
                   'dari awal sampai akhir tanpa berkata apa-apa, pensil masih terselip di telinganya.',
                   '“Cokelat lakunya dua kali lebih cepat kalau hujan,” kataku, karena harus ada yang bicara.',
-                  'Bu Wati menutup buku itu dan mengembalikannya. “Mulai sekarang,” katanya, “setiap Senin kamu bilang ke saya apa yang perlu dibuat lebih banyak.”']]),
+                  'Bu Wati menutup buku itu dan mengembalikannya. “Mulai sekarang,” katanya, “setiap Senin kamu bilang ke saya apa yang perlu dibuat lebih banyak.”',
+                  'Baru di bemo pulang aku sadar. Bu Wati tidak bilang aku persis siapa-siapa.']]),
         'C11_coda': [['Jam empat sore aku sedang di balik meja Rasa ketika radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Dua nyonya Belanda '
                       'meletakkan garpu mereka. Para mahasiswa berhenti berdebat. Tak ada yang menyentuh es krimnya. Es krim itu meleleh pelan-pelan di gelas-gelas tinggi, dan tak ada yang '
                       'keberatan.',

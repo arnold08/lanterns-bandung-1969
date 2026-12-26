@@ -58,7 +58,11 @@ Alin went round the table with the brown bottle of cod liver oil and a spoon, li
 
 Then Cici called up the stairs, “*Ayo*, everyone. Late,” and everybody moved at once. When Cici spoke, they all listened, as if it had been planted in them long ago.
 
-Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago. Mama had grown flowers behind the shop since before any of the children were born. Cici had her hands for it, and anything she planted grew. Secretly Alin hoped her own hands were as good. Secretly she thought they probably weren’t.
+Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago.
+
+Cici looked after them the way she looked after all of them downstairs. She knew what each one needed before it began to droop. With Cici there, nobody had to worry about anything. Alin never had.
+
+Mama had grown flowers behind the shop since before any of the children were born. Cici had her hands for it, and anything she planted grew. Secretly Alin hoped her own hands were as good. Secretly she thought they probably weren’t.
 
 ### 2. The way to school
 
@@ -98,7 +102,7 @@ After lunch a vaccination team arrived with a cool box and a queue of nervous gi
 
 Dinner at the Halims’ was loud. Rice, *sayur asem*, fried tempe, salted fish, and seven people talking over each other above the shop. Well, six. Koko had come in and put his badminton racquet away, and was listening to the talk, only now and then putting in a word. Bun Bun was explaining, with great excitement, the column of ants he had seen that morning, his eyes hunting for anyone who would listen.
 
-Then Papa tapped his glass with his spoon. Alin stopped short. He had never done that before. Papa usually let everyone chatter, the way he let the rain fall.
+Then Papa tapped his glass with his spoon. Alin stopped short. He had never done that before. Papa usually let everyone chatter, the way he let the rain fall. But he didn’t say anything. He only looked at Cici, and waited.
 
 Cici put down her spoon. Her voice wobbled. “I’ve been accepted,” she said. “Leiden. To continue my law studies. I leave in August.”
 
@@ -128,7 +132,7 @@ That night the three sisters lay on their mattresses in the room they shared. Ci
 
 “But August is still *zomer*,” she added. “Summer. Time for me to settle in, and sort out somewhere to live, and the right clothes.”
 
-Beside Cici’s mattress was a biscuit tin that seemed to have been there since before Alin was born. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London double-decker, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Now one of those pictures was going to be real.
+Beside Cici’s mattress was a biscuit tin that seemed to have been there since before Alin was born. In it were postcards and pictures cut from magazines: the Eiffel Tower, a London double-decker, snow on a mountain, a windmill in a field of tulips. Cici had started collecting them when she was smaller than Bun Bun. Alin had looked through that tin a hundred times. She had always thought they were only pictures. Now one of those pictures was going to be real.
 
 “Will you write every month?” Alin whispered.
 
@@ -326,6 +330,8 @@ Alin held the sketchbook as if it were made of glass. The first pages were full 
 
 “Draw what you love, Lientje,” said Oma Lies. “That’s all an artist is.”
 
+They were halfway down the hill from Dago before Alin noticed. Oma Lies hadn’t said she was as good as Cici.
+
 ### 11. The moon
 
 On Monday morning, the twenty-first of July, the whole world was waiting for a man to step onto the moon. In Bandung it would happen just before ten o’clock, when Alin should be sitting in class.
@@ -339,7 +345,7 @@ Just before ten, Suster Fransiska wheeled a radio into the school hall on a trol
 
 The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent.
 
-Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever.
+Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain.
 
 Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”
 
@@ -433,7 +439,7 @@ By half past nine the shop was full, and nobody was buying anything. Papa had se
 
 The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat.
 
-Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever.
+Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain.
 
 * * *
 
@@ -514,6 +520,8 @@ She photographed Mang Ujang among his sacks, holding up a clove like a jewel. Sh
 * * *
 
 Two of the eight came out blurred, and one was mostly her own thumb. Pak Harun held the other five up to the red light one by one and said nothing for a long time. Then he pinned Bun Bun the judge to the wall above the trays. “That one,” he said, “is a photograph.”
+
+It was only on the bemo home that Alin noticed. Nobody at Seni Abadi had ever heard of Neng Maggie.
 
 #### 11. The moon
 
@@ -608,6 +616,8 @@ She kept a little book under the counter, just like the *buku bon*: what sold an
 “Chocolate sells twice as fast when it rains,” said Alin, because somebody had to say something.
 
 Bu Wati closed the book and gave it back. “From now on,” she said, “you tell me on Monday what to make more of.”
+
+It was only on the bemo home that Alin noticed. Bu Wati hadn’t said she was just like anybody.
 
 #### 11. The moon
 
@@ -809,6 +819,8 @@ A few days later he watched her come in from a delivery and go straight to the b
 
 It was the first thing anyone had labelled with her name that wasn’t a school book.
 
+There was nothing else on it, not even *Maggie’s sister*.
+
 #### 11. The moon
 
 As the main path, including branch point 4 (school hall or home), up to “Nobody was really leaving forever.” The rest of the scene becomes:
@@ -911,7 +923,7 @@ Alin went on sorting red beans and said nothing. But she thought of the back of 
 
 She drew for three nights by the light of the lamp, while Cici slept and packed and slept again.
 
-On the second night she woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep. The next night she drew the photograph, because now she knew exactly what Cici would miss.
+On the second night she woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep. The next night she drew the photograph, because now she knew exactly what Cici would miss.
 
 She drew the shop: the buckets, the brass scale, Mama with the *buku bon*. She drew Bun Bun and his ants. She drew Koko’s bicycle, with Koko upside down beneath it. She drew Mang Ujang among his sacks, Oma Lies in her hydrangeas, and the hall at Santa Angela on the morning of the moon.
 
@@ -920,6 +932,16 @@ On the last night she drew Gedung Merdeka in 1955, a day she had never seen, fro
 On the cover, in her best handwriting, she wrote: *Bandung untuk Cici*. Bandung, for Cici.
 
 With the money she bought a stack of pale-blue airmail letter sheets from the post office, so Cici would have no excuse not to write. She bought a new clay piggy bank, a cat this time, for Bun Bun, and put his thirty-seven rupiah back inside, plus a little more. The rest she gave to Mama, who looked at her with an expression Alin had never seen before, and said nothing, and squeezed her hand.
+
+The night before Cici left, the suitcases stood strapped by the door. Cici was asleep, or kind enough to pretend. Alin turned the lamp down low and took a sheet of lined paper out of her satchel. *Theresia Yuliana*, it said at the top. Underneath there was still nothing.
+
+It was due that week. Cici would have filled two pages before dinner. “Teacher”, Ci Hwa had written, because that’s what everyone wrote. It was a perfectly good word, ready to use, and Alin could be in bed in ten minutes. She picked up her pencil, and put it down again.
+
+Beside her lay the sketchbook, finished. The last drawing was Gedung Merdeka, on a day she had never seen. She had begun with the building, because the building was still there, and put the people in afterwards, one by one.
+
+She looked at the empty lines. She had never seen this day, either.
+
+She sharpened her pencil, and put down the first line.
 
 ### 16. Stasiun Bandung
 
@@ -971,7 +993,7 @@ The train pulled out. Cici leaned from the window with the sketchbook held up ag
 
 Mama watched the empty track for a long time. “A bow doesn’t go anywhere,” she said at last. “It stays where it is, and it bends. That’s its job. The arrow’s job is to fly further than the bow ever could.” She put her hand on Alin’s head. “One day you’ll fly too. Don’t keep looking back to see if we’re still standing. We will be.”
 
-Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly. Maybe that was a kind of flying too.
+Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly.
 
 On the way home, a small plane droned low over the rooftops towards the airfield at Andir, where Papa said a handful of engineers were already building aircraft of their own. Papa stopped on the pavement to watch it, shading his eyes.
 
@@ -993,7 +1015,7 @@ Alin stood behind the counter, weighing red beans for Bu Imas. The weights clink
 
 Every morning now, before school, Alin and Ci Hwa climbed to the roof to water Cici’s flowers. Ci Hwa had made a list, of course: which pots, how much water, which days for the orchid. One morning the jasmine opened all at once, and the whole roof smelled of it.
 
-“See,” said Ci Hwa, with a small smile Alin hadn’t seen before. “Somebody has to stay and keep things growing.” It didn’t sound like giving something up. It sounded like an answer.
+“See,” said Ci Hwa, with a small smile Alin hadn’t seen before. “Somebody has to stay and keep things growing.”
 
 One evening Alin pinned her old school timetable to the wall above the table, with the lessons to the wall and Mang Ujang facing the room. It was only pencil, and his left ear was wrong. But it was where everything had started.
 
@@ -1090,7 +1112,7 @@ That night, Alin sat at the table above the shop and wrote back. She had promise
 *Choice 5: What Alin did with her money and her idea*
 
 - Sketchbook: *Every time I see the sketchbook under your arm, I’m glad I made it myself and spent the money on all of us. The best gifts take longer than shopping.*
-- Tulip diary: *In the end I bought you the tulip diary from Braga. I used to wonder if that was the easy way out. Now I hope you write in it every day, because then it was the right gift after all.*
+- Tulip diary: *In the end I bought you the tulip diary from Braga. I used to wonder if that was the easy way out. It was, a little. The real present was what I slipped inside it.*
 - Money to Mama: *I gave the money to Mama for the shop and gave you only a hug. I used to worry it wasn’t enough. I don’t any more. A hug is the one thing you can’t pack, so you have to take it with you.*
 
 *Choice 6: Alin’s last words to Cici* (with the other two, “She had promised to write back faster” and the first letter in scene 17 are left out)
@@ -1139,7 +1161,7 @@ On Monday after school she took the bemo back to Braga, and this time she didn�
 
 There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
 
-That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
 In the morning she took her school timetable out of her satchel. It had gone soft along the folds. On one side were her lessons, in squares, Monday to Saturday. On the other sat Mang Ujang with his cap and his sacks and his scale. She could copy the lessons from Yenny. She folded the timetable once more and slipped it inside the cover of the diary, and only then did it feel like a present from her.
 
@@ -1151,9 +1173,23 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
 
-That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
 In the morning she took her school timetable out of her satchel, with her lessons on one side and Mang Ujang on the other. She looked at it for a while. Then she folded it very small and put it in her pocket, and kept it for the station.
+
+**In every version**
+
+*As the main path, from “The night before Cici left, the” to the paragraph beginning “It was due that week. Cici”.*
+
+**If she drew the sketchbook**
+
+**If she buys the diary, or gives Mama the money**
+
+Oma Lies’s sketchbook had come out of the satchel with it. Plenty of its pages were blank too, and they had never frightened her. Whenever she opened it, she only wondered what ought to stand there.
+
+She tried looking at the other sheet the same way. It was only a piece of ground where nobody had built anything yet.
+
+She sharpened her pencil, and put down the first line.
 
 #### 16. Stasiun Bandung
 
@@ -1327,7 +1363,7 @@ Oma Lies took it out of its frame and laid it in the tin with all the others. �
 
 “He drew houses all his life, and never once looked at the camera. So I have forty pictures of a man who is happy.” She closed the lid. “Do what you love, Lientje. It shows in the photographs.”
 
-That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
 *Bun Bun: say nothing*, said Ci Hwa’s list. It should have said *Alin*, too. One more day, she told herself in the dark. Only one.
 
@@ -1359,7 +1395,7 @@ On Monday after school she took the bemo back to Braga, and this time she didn�
 
 There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
 
-That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
 In the morning she took the photograph out of her satchel: Bun Bun saluting an empty street, and Cici beside him with the paper flag. On the back it still said, in pencil, *Where will you be next seventeenth, Ci?*
 
@@ -1373,11 +1409,21 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
 
-That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
 In the morning she took the photograph out of her satchel: Bun Bun saluting an empty street, and Cici beside him with the paper flag. On the back it still said, in pencil, *Where will you be next seventeenth, Ci?*
 
 She looked at it for a while. Then she put it in her pocket, and kept it for the station.
+
+**In every version**
+
+*As the main path, from “The night before Cici left, the” to the paragraph beginning “It was due that week. Cici”.*
+
+At Seni Abadi a blank sheet had never frightened her. You slid it into the tray and rocked it, and you didn’t snatch it out again just because nothing had happened yet. The picture was already in there. You only had to wait for it to come up.
+
+So she waited. The bajigur seller went by under the window, and his call faded down the street. Then slowly, as if from deep water, something began to show.
+
+Alin picked up her pencil and wrote it down.
 
 #### 16. Stasiun Bandung
 
@@ -1639,7 +1685,7 @@ At *secukupnya* Oma Lies stopped. As much as it needs. “We have no word for th
 
 “I cooked badly for forty years, and my husband ate it all, because I was singing,” said Oma Lies, and blew the crumbs out of the tin. “Do what you love, Lientje. People can taste it.”
 
-That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
 By Wednesday night there were forty-one cards. When Alin opened the tin to count them one last time, there was something in it that she hadn’t put there: a button, wrapped in a page from an arithmetic book. *FOR EMERGENCIES*, said the label, in Bun Bun’s enormous capitals. *NOT AN INGREDIENT.*
 
@@ -1649,7 +1695,7 @@ On Monday after school she took the bemo back to Braga, and this time she didn�
 
 There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
 
-That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
 In the morning Alin asked Mama how to make *bolu kukus*, the little steamed cakes that split open like flowers. She weighed Mama’s handful of flour, and wrote it all down on a card cut from a Rasa cake box. At the bottom she put: *Don’t lift the lid. Wait.*
 
@@ -1663,11 +1709,19 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
 
-That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
 In the morning Alin asked Mama how to make *bolu kukus*, the little steamed cakes that split open like flowers. She weighed Mama’s handful of flour, and wrote it all down on a card cut from a Rasa cake box. At the bottom she put: *Don’t lift the lid. Wait.*
 
 She didn’t give it to anyone. She put it in her pocket and kept it for the station.
+
+**In every version**
+
+*As the main path, from “The night before Cici left, the” to the paragraph beginning “It was due that week. Cici”.*
+
+She held the page out at arm’s length, under the lamp. A name at the top, and nothing underneath. It looked like Toko Halim at a quarter to six in the morning, with the sign up and the shutters still closed.
+
+Shutters didn’t open by themselves. Alin pulled the lamp closer, and wrote the first word.
 
 #### 16. Stasiun Bandung
 
@@ -1913,7 +1967,7 @@ The old lady laughed until the biscuits rattled in the tin. Then she held out he
 
 “I played the piano for forty years, all alone, with all the notes,” she said. “It was never as nice as that.” She gave it back. “Do what you love, Lientje. And do it with other people. That’s the part I found out too late.”
 
-That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
 The angklung lay under Alin’s own mattress, wrapped in two towels. She kept as still as she could, so that neither of them would wake it.
 
@@ -1925,7 +1979,7 @@ On Monday after school she took the bemo back to Braga, and this time she didn�
 
 There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
 
-That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
 In the morning she took the bamboo card out of her satchel. On one side, burnt into it in neat letters: *Angklung · Padasuka*. On the other, in pencil: *21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time.*
 
@@ -1939,11 +1993,21 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
 
-That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
 In the morning she took the bamboo card out of her satchel. On one side, burnt into it in neat letters: *Angklung · Padasuka*. On the other, in pencil: *21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time.*
 
 She had written it to Cici, after all. She put it in her pocket and kept it for the station.
+
+**In every version**
+
+*As the main path, from “The night before Cici left, the” to the paragraph beginning “It was due that week. Cici”.*
+
+She tried the word under her breath. It wasn’t wrong. But it sounded like one angklung shaken all by itself: a single note, and then everybody waiting for the rest.
+
+So she listened first, the way she had been taught. Ci Hwa breathing. Cici breathing. Far away, a train at Kiaracondong. She let it go by.
+
+Then it was her turn, and she picked up the pencil.
 
 #### 16. Stasiun Bandung
 
@@ -2173,7 +2237,7 @@ When the last label was dry, she held Alin’s hand for a moment and looked at t
 
 “My husband drew houses, and people said, what an artist. But he only wanted everyone to be dry when it rained. Do what you love. It’s nearly always for somebody.”
 
-That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
 In the tin there was something for coughs, for blisters and for colds. There was nothing for that.
 
@@ -2199,7 +2263,7 @@ On Monday after school she took the bemo back to Braga, and this time she didn�
 
 There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
 
-That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
 In the morning she cut one square of paper and folded it around a ginger sweet, corner to corner, not a grain of sugar out of place. She drew a little sun on it and slipped it between the first two pages of the diary. It wasn’t much. But it was the only part of the present that nobody else could have bought.
 
@@ -2211,9 +2275,17 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
 
-That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. She pretended to be asleep.
+That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
 In the morning she cut one square of paper, folded it around a ginger sweet and drew a little sun on the front. She didn’t give it to anyone. She put it in her pocket and kept it for the station.
+
+**In every version**
+
+*As the main path, from “The night before Cici left, the” to the paragraph beginning “It was due that week. Cici”.*
+
+At Sumber Waras the name always went at the top. Then came what it was for, and then how much. And you never guessed. If you weren’t sure, you waited.
+
+Alin had been waiting for weeks. Now she got up, washed her hands, dried them one finger at a time, and sat down again. She wrote the first line, and didn’t cross anything out.
 
 #### 16. Stasiun Bandung
 

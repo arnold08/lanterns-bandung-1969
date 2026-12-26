@@ -54,6 +54,11 @@ ACT3C['en'] = [
   T(NIGHT['en'], HUG, 'suitcase'),
   T(["In the morning Alin asked Mama how to make *bolu kukus*, the little steamed cakes that split open like flowers. She weighed Mama’s handful of flour, and wrote it all down on a card cut from a Rasa cake box. At the bottom she put: *Don’t lift the lid. Wait.*",
      "She didn’t give it to anyone. She put it in her pocket and kept it for the station."], HUG, 'shop'),
+  H("In every version"),
+  M("The night before Cici left", "It was due that week", bg='page'),
+  T([
+     "She held the page out at arm’s length, under the lamp. A name at the top, and nothing underneath. It looked like Toko Halim at a quarter to six in the morning, with the sign up and the shutters still closed.",
+     "Shutters didn’t open by themselves. Alin pulled the lamp closer, and wrote the first word."], bg='page'),
  ]),
  dict(n=16, t="Stasiun Bandung", bg='station', parts=[
   M("The whole family went to the station"),
@@ -185,6 +190,11 @@ ACT3C['id'] = [
   T(NIGHT['id'], HUG, 'suitcase'),
   T(["Paginya aku bertanya kepada Mama cara membuat bolu kukus, yang kalau matang merekah seperti bunga. Kutimbang segenggam tepung Mama, dan kutulis semuanya di selembar kartu yang kupotong dari kotak kue Rasa. Paling bawah kutambahkan: *Tutupnya jangan dibuka. Tunggu.*",
      "Tidak kuberikan kepada siapa-siapa. Kumasukkan ke saku, kusimpan untuk di stasiun."], HUG, 'shop'),
+  H("Di semua versi"),
+  M("Malam terakhir sebelum", "Karangan itu harus", bg='page'),
+  T([
+     "Kupegang kertas itu jauh-jauh, di bawah lampu. Ada nama di atas, dan di bawahnya tidak ada apa-apa. Persis Toko Halim jam enam kurang seperempat pagi: papan namanya sudah terpasang, pintu-pintu lipatnya belum dibuka.",
+     "Pintu toko tidak pernah terbuka sendiri. Kudekatkan lampu, lalu kutulis kata pertama."], bg='page'),
  ]),
  dict(n=16, t="Stasiun Bandung", bg='station', parts=[
   M("Seluruh keluarga ikut"),

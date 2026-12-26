@@ -49,6 +49,12 @@ ACT3D['en'] = [
   T(NIGHT['en'], HUG, 'suitcase'),
   T(["In the morning she took the bamboo card out of her satchel. On one side, burnt into it in neat letters: *Angklung · Padasuka*. On the other, in pencil: *21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time.*",
      "She had written it to Cici, after all. She put it in her pocket and kept it for the station."], HUG, 'd11'),
+  H("In every version"),
+  M("The night before Cici left", "It was due that week", bg='page'),
+  T([
+     "She tried the word under her breath. It wasn’t wrong. But it sounded like one angklung shaken all by itself: a single note, and then everybody waiting for the rest.",
+     "So she listened first, the way she had been taught. Ci Hwa breathing. Cici breathing. Far away, a train at Kiaracondong. She let it go by.",
+     "Then it was her turn, and she picked up the pencil."], bg='page'),
  ]),
  dict(n=16, t="Stasiun Bandung", bg='station', parts=[
   M("The whole family went to the station"),
@@ -173,6 +179,12 @@ ACT3D['id'] = [
   T(NIGHT['id'], HUG, 'suitcase'),
   T(["Paginya kukeluarkan kartu bambu itu dari tas. Di satu sisi, tulisan yang dibakar dengan huruf-huruf rapi: *Angklung · Padasuka*. Di sisi lainnya, tulisan pensilku: *21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu.*",
      "Dari dulu memang untuk Cici kutulis. Kumasukkan kartu itu ke saku, kusimpan untuk di stasiun."], HUG, 'd11'),
+  H("Di semua versi"),
+  M("Malam terakhir sebelum", "Karangan itu harus", bg='page'),
+  T([
+     "Kuucapkan kata itu pelan-pelan. Tidak salah. Tapi bunyinya seperti satu angklung yang digoyang sendirian: satu nada, lalu semua orang menunggu lanjutannya.",
+     "Jadi aku mendengarkan dulu, seperti yang diajarkan kepadaku. Napas Ci Hwa. Napas Cici. Jauh di sana, kereta di stasiun Kiaracondong. Kutunggu sampai kereta itu lewat.",
+     "Sesudah itu giliranku, dan kuambil pensilku."], bg='page'),
  ]),
  dict(n=16, t="Stasiun Bandung", bg='station', parts=[
   M("Seluruh keluarga ikut"),
