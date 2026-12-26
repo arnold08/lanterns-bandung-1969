@@ -1055,7 +1055,7 @@ At the bottom of the page she drew the shop: the folded shutters, the buckets, a
 
 The envelope arrived nearly three years later, on a wet April morning. It had Dutch stamps, and it was addressed in Cici’s quick, slanting hand to *Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia*.
 
-Alin was nearly seventeen now, in her last year at Santa Angela. A folder of drawings sat on the table, ready for the architecture entrance exam at ITB. Koko was already there, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
+Alin was nearly seventeen now, in her last year at Santa Angela. A folder of drawings sat on the table, ready for the architecture entrance exam at ITB. Koko was already there, in his third year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
 
 They read the letter together, all of them, at the table above the shop.
 
@@ -1107,7 +1107,7 @@ That night, Alin sat at the table above the shop and wrote back. She had promise
 *What Alin told Koko at dinner* (this changes the paragraph about the family, not the letter)
 
 - An aeroplane, or a car: *as above, at ITB*
-- Help build the country: *Koko was at Parahyangan, Cici’s old campus, in his second year of civil engineering.*
+- Help build the country: *Koko was at Parahyangan, Cici’s old campus, in his third year of civil engineering.*
 
 *Choice 5: What Alin did with her money and her idea*
 
@@ -1585,7 +1585,7 @@ Alin made a second print, for the first letter to Leiden. On the back, with the 
 
 *As the main path: the paragraph beginning “The envelope arrived nearly three years”.*
 
-Alin was nearly seventeen now, in her last year at Santa Angela. A box of prints sat on the table, the best of three years, ready for the entrance exam of the art school at ITB. Pak Harun had said that anyone who wanted to catch light had better learn to draw it first. Koko was already at ITB, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
+Alin was nearly seventeen now, in her last year at Santa Angela. A box of prints sat on the table, the best of three years, ready for the entrance exam of the art school at ITB. Pak Harun had said that anyone who wanted to catch light had better learn to draw it first. Koko was already at ITB, in his third year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
 
 *As the main path: the paragraph beginning “They read the letter together, all”.*
 
@@ -1879,7 +1879,7 @@ In her little book Alin wrote: *2 tutti frutti. Eaten: 1.*
 
 *As the main path: the paragraph beginning “The envelope arrived nearly three years”.*
 
-Alin was nearly seventeen now, in her last year at Santa Angela. Her fourth sales book lay on the table, open at the page where she and Bu Wati had worked out the price of an oven, the rent of a small shop, and how long it would take her to save for them. *Four years*, it said at the bottom. *Three, if it rains.* Koko was at ITB, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
+Alin was nearly seventeen now, in her last year at Santa Angela. Her fourth sales book lay on the table, open at the page where she and Bu Wati had worked out the price of an oven, the rent of a small shop, and how long it would take her to save for them. *Four years*, it said at the bottom. *Three, if it rains.* Koko was at ITB, in his third year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
 
 *As the main path: the paragraph beginning “They read the letter together, all”.*
 
@@ -2161,7 +2161,7 @@ Then she hummed it from the page, to see if it was true. The girl with *fa* join
 
 *As the main path: the paragraph beginning “The envelope arrived nearly three years”.*
 
-Alin was nearly seventeen now, in her last year at Santa Angela. Her fifth exercise book of songs lay on the table, all in numbers, on top of the forms for the teachers’ college. On Sundays she had eleven pupils of her own, and one brother who thought he was the teacher. Koko was at ITB, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
+Alin was nearly seventeen now, in her last year at Santa Angela. Her fifth exercise book of songs lay on the table, all in numbers, on top of the forms for the teachers’ college. On Sundays she had eleven pupils of her own, and one brother who thought he was the teacher. Koko was at ITB, in his third year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
 
 *As the main path: the paragraph beginning “They read the letter together, all”.*
 
@@ -2427,7 +2427,7 @@ Pak Hendra bent down and looked at it for a long moment.
 
 *As the main path: the paragraph beginning “The envelope arrived nearly three years”.*
 
-Alin was nearly seventeen now, in her last year at Santa Angela. Her third medicine notebook lay on the table, on top of the forms for the pharmacy entrance exam at ITB. Koko was already there, in his second year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
+Alin was nearly seventeen now, in her last year at Santa Angela. Her third medicine notebook lay on the table, on top of the forms for the pharmacy entrance exam at ITB. Koko was already there, in his third year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
 
 *As the main path: the paragraph beginning “They read the letter together, all”.*
 

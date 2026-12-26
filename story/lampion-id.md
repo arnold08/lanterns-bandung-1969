@@ -1093,7 +1093,7 @@ Di bagian bawah kertas kugambar toko: pintu-pintu lipat yang terbuka, ember-embe
 
 Cici menepati janjinya. Hampir tiga tahun lamanya, amplop pos udara biru muda datang ke toko hampir setiap bulan, dan Bun Bun selalu berlari paling dulu untuk menerimanya dari pak pos. Tapi surat yang paling kuingat tiba pada suatu pagi bulan April yang basah, tahun 1972. Perangkonya perangko Belanda, dan alamatnya ditulis dengan tulisan tangan Cici yang cepat dan miring: *Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia*.
 
-Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada map berisi gambar-gambarku, siap untuk ujian masuk jurusan arsitektur ITB. Koko sudah kuliah di sana, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam *Dheg Dheg Plas* milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.
+Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada map berisi gambar-gambarku, siap untuk ujian masuk jurusan arsitektur ITB. Koko sudah kuliah di sana, tahun ketiga di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam *Dheg Dheg Plas* milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.
 
 Kami membaca surat itu bersama-sama, semuanya, di meja di atas toko. Aku yang membacakannya keras-keras, karena kata Mama suaraku paling mirip suara Cici. Itu tidak benar, tapi kubacakan juga.
 
@@ -1145,7 +1145,7 @@ Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah
 *Apa yang kukatakan kepada Koko waktu makan malam* (yang berubah paragraf tentang keluarga, bukan suratnya)
 
 - Pesawat, atau mobil: *seperti di atas, di ITB*
-- Ikut membangun negara: *Koko kuliah di Parahyangan, kampus Cici dulu, tahun kedua di jurusan teknik sipil.*
+- Ikut membangun negara: *Koko kuliah di Parahyangan, kampus Cici dulu, tahun ketiga di jurusan teknik sipil.*
 
 *Pilihan 5: Apa yang kulakukan dengan uang dan gagasanku*
 
@@ -1635,7 +1635,7 @@ Kucetak satu lagi untuk surat pertama ke Leiden. Di baliknya, dengan pena baruku
 
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Cici menepati janjinya. Hampir tiga tahun”.*
 
-Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada sekotak foto, yang paling bagus dari tiga tahun ini, siap untuk ujian masuk jurusan seni rupa ITB. Kata Pak Harun, orang yang mau menangkap cahaya sebaiknya belajar menggambarnya dulu. Koko sudah kuliah di ITB, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam *Dheg Dheg Plas* milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.
+Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada sekotak foto, yang paling bagus dari tiga tahun ini, siap untuk ujian masuk jurusan seni rupa ITB. Kata Pak Harun, orang yang mau menangkap cahaya sebaiknya belajar menggambarnya dulu. Koko sudah kuliah di ITB, tahun ketiga di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam *Dheg Dheg Plas* milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.
 
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Kami membaca surat itu bersama-sama, semuanya”.*
 
@@ -1941,7 +1941,7 @@ Di buku kecilku kutulis: *Tutti frutti 2. Dimakan: 1.*
 
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Cici menepati janjinya. Hampir tiga tahun”.*
 
-Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada buku penjualanku yang keempat, terbuka di halaman tempat aku dan Bu Wati menghitung harga sebuah oven, sewa toko kecil, dan berapa lama aku harus menabung untuk semua itu. *Empat tahun*, begitu tertulis di bawahnya. *Tiga, kalau sering hujan.* Koko sudah kuliah di ITB, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam *Dheg Dheg Plas* milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.
+Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada buku penjualanku yang keempat, terbuka di halaman tempat aku dan Bu Wati menghitung harga sebuah oven, sewa toko kecil, dan berapa lama aku harus menabung untuk semua itu. *Empat tahun*, begitu tertulis di bawahnya. *Tiga, kalau sering hujan.* Koko sudah kuliah di ITB, tahun ketiga di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam *Dheg Dheg Plas* milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.
 
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Kami membaca surat itu bersama-sama, semuanya”.*
 
@@ -2235,7 +2235,7 @@ Lalu kusenandungkan dari kertas itu, untuk memastikan sudah benar. Anak yang mem
 
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Cici menepati janjinya. Hampir tiga tahun”.*
 
-Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada buku laguku yang kelima, isinya angka semua, menindih formulir pendaftaran sekolah guru. Setiap hari Minggu aku punya sebelas murid sendiri, dan satu adik yang merasa dialah gurunya. Koko sudah kuliah di ITB, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam *Dheg Dheg Plas* milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.
+Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada buku laguku yang kelima, isinya angka semua, menindih formulir pendaftaran sekolah guru. Setiap hari Minggu aku punya sebelas murid sendiri, dan satu adik yang merasa dialah gurunya. Koko sudah kuliah di ITB, tahun ketiga di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam *Dheg Dheg Plas* milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.
 
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Kami membaca surat itu bersama-sama, semuanya”.*
 
@@ -2513,7 +2513,7 @@ Pak Hendra membungkuk dan memandanginya lama sekali.
 
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Cici menepati janjinya. Hampir tiga tahun”.*
 
-Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada buku catatan obatku yang ketiga, menindih formulir ujian masuk jurusan farmasi ITB. Koko sudah kuliah di sana, tahun kedua di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam *Dheg Dheg Plas* milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.
+Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada buku catatan obatku yang ketiga, menindih formulir ujian masuk jurusan farmasi ITB. Koko sudah kuliah di sana, tahun ketiga di jurusan teknik. Ia masih membicarakan Jerman, sedikit lebih sering setiap tahun. Sekarang Ci Hwa yang mengurus kebun di atap, juga halaman Mama di belakang toko. Melatinya sudah merambat di sepanjang tembok. Bun Bun sudah sebelas tahun dan belum pernah berhenti melucu barang sehari pun. Piringan hitam *Dheg Dheg Plas* milik Koko, album pertama Koes Plus yang pada tahun 1969 tidak disukai siapa pun di rumah, sekarang diputar setiap malam, dan semua orang pura-pura sudah menyukainya dari dulu.
 
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Kami membaca surat itu bersama-sama, semuanya”.*
 

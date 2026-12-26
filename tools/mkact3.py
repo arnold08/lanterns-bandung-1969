@@ -29,8 +29,8 @@ def turns(paras):
     return parts
 def quote(p): return re.sub('[“”]','',' '.join(strip(p).split()[:6])).rstrip(',.;:')
 # Koko goes to Ci Maggie's campus, not to ITB, if Alin told him to help build the country (the dinner in scene 11). The epilogue follows with a "swap".
-KOKO={'en':(r'Koko was (?:already there|already at ITB|at ITB), in his second year of engineering\.','Koko was at Parahyangan, Cici’s old campus, in his second year of civil engineering.'),
-      'id':(r'Koko sudah kuliah di (?:sana|ITB), tahun kedua di jurusan teknik\.','Koko kuliah di Parahyangan, kampus Cici dulu, tahun kedua di jurusan teknik sipil.')}
+KOKO={'en':(r'Koko was (?:already there|already at ITB|at ITB), in his third year of engineering\.','Koko was at Parahyangan, Cici’s old campus, in his third year of civil engineering.'),
+      'id':(r'Koko sudah kuliah di (?:sana|ITB), tahun ketiga di jurusan teknik\.','Koko kuliah di Parahyangan, kampus Cici dulu, tahun ketiga di jurusan teknik sipil.')}
 SCN={'swaps':{}}
 for L,c in CFG.items():
     s=open(c['f'],encoding='utf-8').read()
