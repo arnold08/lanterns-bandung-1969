@@ -629,6 +629,26 @@ Then: `the girl at the window is the first girl, the young woman behind her is t
 
 **Done:** Arnold’s Braga picture is in the game as scene 6 (`img/scene6.jpg`; full copy in the project files as `references/scene6-braga-touchup.jpg`, his touched-up version of 24 December; the earlier one is `references/scene6-braga.jpg`). Both faces stay above the text card on every page.
 
+**Scene 6, walking up Braga** (the scene's opening, from the cover through the ice cream). The white DENIS building stands on the east side of Braga, on the south corner of Naripan, and Sumber Hidangan is about 110 metres north of it. So the sisters walk north with DENIS behind them: shops on the left of the picture, road on the right.
+
+```
+Jalan Braga in Bandung, 1969, sunny Saturday afternoon, two Chinese-Indonesian sisters walking side by side towards the camera along the pavement, seen from the knees up, on the left a young woman of twenty-two with straight shoulder-length black hair in a cream cotton blouse with small orange flowers and a plain skirt, talking and smiling, on the right a girl of fourteen, small and slight, a head shorter, shoulder-length black hair worn loose, plain white short-sleeved blouse and dark brown skirt, looking around at the street; behind them on the street corner a large white 1930s streamline art deco building, long horizontal bands of windows curving round the corner like a wave, one very tall slender square white tower rising high into the blue sky, beside them a row of tall shop windows under faded striped canvas awnings, hooded becaks crossing the junction, one rounded 1950s car, high white clouds, framed so that the tower fills the top of the picture, both faces sit just above the middle and the lower half is calm, filled with their clothes and the sunlit pavement, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, motorbikes, modern cars, modern clothing, neon, ice cream, borders, frame
+```
+
+Gemini pass 1: upload the Midjourney picture, the old DENIS photo, Alin's portrait, Cici's portrait and the pen picture, and write:
+
+```
+Edit the first image only. Make the white building on the corner behind the sisters look like the building in the second image: the same curved bands of windows wrapping the corner and the same tall, slender tower, but leave the tower plain, with no letters on it. Make the becaks look like the ones in the second image. Make the younger, shorter girl look like the girl in the third image, aged fourteen, small and slight, looking around at the street with quiet pleasure. Make the older one look like the woman in the fourth image, aged twenty-two, smiling as she talks. Dress them both as in the fifth image, where they are on the same street that same afternoon: the older sister's cream blouse with orange flowers and the younger girl's plain white blouse. The younger girl's skirt is dark brown. Nobody is holding ice cream. Keep the sunny afternoon light, the shop windows, the awnings, the camera angle and the tall picture shape. No motorbikes, no border and no writing.
+```
+
+Gemini pass 2: upload the result, mirrored, and the old DENIS photo, and write:
+
+```
+Edit the first image only. Replace the large white building behind the two sisters with the building in the second image, in the same place and at a similar size. Keep the same left-to-right order as in the second image: the rounded corner with its long bands of windows on the left, then the tall, slender square tower to the right of it, then a smaller, lower wing to the right of the tower. The tower is part of the front of the building and rises straight up from the pavement, not from the roof behind. It is slimmer and a little shorter than the tower in the first image. Leave the tower plain, with no letters on it, and put no writing on the building. Give the older sister, in the flowered blouse, a small, plain brown leather handbag with short handles, held in her hand at her side. The younger girl carries nothing. Remove any writing from the shop sign on the left. Keep everything else exactly the same: both faces, their hair, their clothes, the shops on the left, the road, the becak and the car on the right, the sky, the light, the camera angle and the tall picture shape. No motorbikes, no border and no writing.
+```
+
+**Done:** Arnold’s picture is in the game (`img/scene6-braga-walk.jpg`; full copy in the project files as `references/scene6-braga-walk.jpg`). The leftover lettering on the shop sign is painted out. The pen picture now starts where Alin stops at the window.
+
 **Scene 7, a deal with Papa.** The storeroom at the back of the shop: Alin holding out her hand, Papa with his glasses pushed up on his forehead.
 
 ```

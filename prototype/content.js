@@ -357,7 +357,7 @@ window.STORY = {
    {
     "eyebrow": "Scene 6 of 17 · Braga",
     "title": "Scene 6: Braga",
-    "bg": "braga",
+    "bg": "bragawalk",
     "slot": null,
     "pages": [
      {
@@ -369,7 +369,13 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Braga was not as grand as it had been in Papa’s stories, but it still had its tall shop windows and its awnings. Cici bought two scoops of ice cream at Sumber Hidangan, the old bakery that the Dutch had called Het Snoephuis, the sweet house. They ate slowly, watching the street. In the window of a record shop opposite, a hand-painted poster announced Halo Bandung, the new record by The Rollies, a local band. Four young men with shaggy hair grinned out from it. Cici hummed something and pretended she wasn’t."
+       "Braga was not as grand as it had been in Papa’s stories. In the old days, Papa said, the Dutch had called Bandung the Paris of Java, and Braga was its heart, where ladies strolled in hats and white gloves. The hats were gone now, but the shop windows were still tall and the awnings were still up. On the corner a white building curved like a wave, with a tower as slim as a pencil. If Alin narrowed her eyes a little, she could still see Paris."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Cici bought two scoops of ice cream at Sumber Hidangan, the old bakery that the Dutch had called Het Snoephuis, the sweet house. They ate slowly, watching the street. In the window of a record shop opposite, a hand-painted poster announced Halo Bandung, the new record by The Rollies, a local band. Four young men with shaggy hair grinned out from it. Cici hummed something and pretended she wasn’t."
       ]
      },
      {
@@ -377,13 +383,15 @@ window.STORY = {
       "paras": [
        "On the walk back, Alin stopped at a stationer’s window. On a square of green velvet lay a fountain pen, black with a silver clip, the kind a real lawyer would sign real papers with. A little card gave the price. It was more than three months of her pocket money.",
        "“Alin? Come on, the bemo.”"
-      ]
+      ],
+      "bg": "braga"
      },
      {
       "kind": "text",
       "paras": [
        "Alin looked at the pen a moment longer. Then she ran to catch up. She had found the gift."
-      ]
+      ],
+      "bg": "braga"
      }
     ]
    },
@@ -7809,7 +7817,7 @@ window.STORY = {
    {
     "eyebrow": "Adegan 6 dari 17 · Braga",
     "title": "Adegan 6: Braga",
-    "bg": "braga",
+    "bg": "bragawalk",
     "slot": null,
     "pages": [
      {
@@ -7821,7 +7829,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Braga tidak semegah dalam cerita-cerita Papa. Kata Papa, dulu orang Belanda menjuluki Bandung Parijs van Java, dan Braga-lah jantungnya: nona-nona berjalan di trotoarnya dengan topi dan sarung tangan putih. Tahun itu topi-topinya sudah tidak ada, tapi etalasenya masih tinggi-tinggi, tenda-tendanya masih terpasang, dan kalau kamu menyipitkan mata sedikit, Parijs-nya masih kelihatan."
+       "Braga tidak semegah dalam cerita-cerita Papa. Kata Papa, dulu orang Belanda menjuluki Bandung Parijs van Java, dan Braga-lah jantungnya: nona-nona berjalan di trotoarnya dengan topi dan sarung tangan putih. Tahun itu topi-topinya sudah tidak ada, tapi etalasenya masih tinggi-tinggi dan tenda-tendanya masih terpasang. Di sudut jalan, sebuah gedung putih melengkung seperti ombak, menaranya seramping pensil. Kalau kamu menyipitkan mata sedikit, Parijs-nya masih kelihatan."
       ]
      },
      {
@@ -7840,20 +7848,23 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Dalam perjalanan pulang, aku berhenti di depan etalase toko alat tulis. Di atas selembar beludru hijau tergeletak sebatang pena, hitam dengan jepit perak, pena yang pantas dipakai ahli hukum untuk menandatangani surat-surat penting. Aku membayangkan tangan Cici memegangnya di sebuah meja di Leiden, menulis namanya dengan huruf yang cepat dan miring. Sebuah kartu kecil menuliskan harganya. Lebih dari tiga bulan uang jajanku."
-      ]
+      ],
+      "bg": "braga"
      },
      {
       "kind": "text",
       "paras": [
        "“Lin? Ayo, nanti ketinggalan bemo.”",
        "Aku memandangi pena itu sebentar lagi. Lalu aku berlari menyusul."
-      ]
+      ],
+      "bg": "braga"
      },
      {
       "kind": "text",
       "paras": [
        "Ada saat-saat ketika kamu sudah tahu sesuatu sebelum sempat memikirkannya. Sore itu aku tahu: aku sudah menemukan hadiahnya."
-      ]
+      ],
+      "bg": "braga"
      }
     ]
    },

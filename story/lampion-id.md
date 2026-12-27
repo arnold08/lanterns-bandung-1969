@@ -260,7 +260,7 @@ Kembali ke *5. Jam Tidur*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-Lin
 
 Sabtu sore, Cici mengajakku ke Jalan Braga, hanya kami berdua. “Traktiran,” katanya, “sebelum aku jadi mahasiswi hukum di Belanda yang membosankan.”
 
-Braga tidak semegah dalam cerita-cerita Papa. Kata Papa, dulu orang Belanda menjuluki Bandung *Parijs van Java*, dan Braga-lah jantungnya: nona-nona berjalan di trotoarnya dengan topi dan sarung tangan putih. Tahun itu topi-topinya sudah tidak ada, tapi etalasenya masih tinggi-tinggi, tenda-tendanya masih terpasang, dan kalau kamu menyipitkan mata sedikit, Parijs-nya masih kelihatan.
+Braga tidak semegah dalam cerita-cerita Papa. Kata Papa, dulu orang Belanda menjuluki Bandung *Parijs van Java*, dan Braga-lah jantungnya: nona-nona berjalan di trotoarnya dengan topi dan sarung tangan putih. Tahun itu topi-topinya sudah tidak ada, tapi etalasenya masih tinggi-tinggi dan tenda-tendanya masih terpasang. Di sudut jalan, sebuah gedung putih melengkung seperti ombak, menaranya seramping pensil. Kalau kamu menyipitkan mata sedikit, Parijs-nya masih kelihatan.
 
 Cici membeli dua sendok es krim di Sumber Hidangan, toko roti tua yang dulu oleh orang Belanda disebut Het Snoephuis, rumah manisan. Lantainya ubin hitam-putih, dan lemari kacanya penuh roti yang namanya tidak bisa kueja. Kami makan pelan-pelan sambil memperhatikan jalan. Cici makan es krim dengan cara yang sama ia melakukan segala hal: rapi, tidak terburu-buru, seakan dunia akan menunggunya. Biasanya dunia memang menunggu.
 
