@@ -401,7 +401,7 @@ Nobody had asked her, and everyone looked up. She went on stacking the empty bow
 
 ### 12. Bun Bun’s piggy bank
 
-All through late July and into August, Alin made deliveries. She went to a tailor on Jalan Pasar Selatan, a restaurant near the Alun-alun, and a Sundanese family by the Cikapundung river who paid in small notes folded in a handkerchief. Each place went into the sketchbook: the Masjid Agung across the square, the tailor’s window, the river with women washing clothes. She added a line for Cici under each one.
+All through late July and into August, Alin made deliveries. She went to a tailor on Jalan Pasar Selatan, a restaurant near the Alun-alun, and a Sundanese family by the Cikapundung river who paid in small notes folded in a handkerchief, and never let her leave without a boiled sweet potato. Each place went into the sketchbook: the Masjid Agung across the square, the tailor’s window, the river with women washing clothes. She added a line for Cici under each one.
 
 In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.
 

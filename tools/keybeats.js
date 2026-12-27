@@ -18,7 +18,7 @@ module.exports=function(STORY){
       p.forEach((pg,i)=>{if(pg.kind!=='text')return;const j=pg.paras.findIndex(x=>x.indexOf(w.draw)>0);if(j<0)return;const x=pg.paras[j],c=x.indexOf(w.draw);
         p.splice(i,1,{...pg,paras:[...pg.paras.slice(0,j),x.slice(0,c).trim()]},{...pg,paras:[x.slice(c),...pg.paras.slice(j+1)]})});
       const a=start(p,w.draw);set(p,a,p.findIndex(x=>x.opts),'drawing')});
-    each(11,p=>{const f=start(p,w.flag);set(p,f,start(p,w.pawai),'flag')}); // the flag-raising, before the procession
+    sc[11].bg='river';each(11,(p,st)=>{const f=start(p,w.flag);if(st==='A')set(p,0,f,'river');set(p,f,start(p,w.pawai),'flag')}); // the drawing path opens on the deliveries by the river; then the flag-raising, before the procession
     each(11,p=>{const y=start(p,w.wayang);start(p,w.nights);const b=start(p,w.laundry);set(p,y,y+1,'wayang');set(p,y+(p[y+1].bg==='wayang2'?2:1),b,'savings');
       const x=p[y].paras[0],c=['a flask of tea. ','termos teh. '].map(t=>x.indexOf(t)<0?-1:x.indexOf(t)+t.length).find(i=>i>0); // the stage first, then the family's faces
       if(c){p.splice(y,1,{...p[y],paras:[x.slice(0,c).trim()]},{...p[y],paras:[x.slice(c)],bg:'wayang2'})}

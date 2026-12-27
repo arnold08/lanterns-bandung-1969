@@ -2030,15 +2030,15 @@ window.STORY = {
    {
     "eyebrow": "Scene 12 of 17 · Bun Bun’s piggy bank",
     "title": "Scene 12: Bun Bun’s piggy bank",
-    "bg": "d12",
+    "bg": "river",
     "slot": null,
     "pages": [
      {
       "kind": "text",
       "paras": [
-       "All through late July and into August, Alin made deliveries. She went to a tailor on Jalan Pasar Selatan, a restaurant near the Alun-alun, and a Sundanese family by the Cikapundung river who paid in small notes folded in a handkerchief. Each place went into the sketchbook: the Masjid Agung across the square, the tailor’s window, the river with women washing clothes. She added a line for Cici under each one."
+       "All through late July and into August, Alin made deliveries. She went to a tailor on Jalan Pasar Selatan, a restaurant near the Alun-alun, and a Sundanese family by the Cikapundung river who paid in small notes folded in a handkerchief, and never let her leave without a boiled sweet potato. Each place went into the sketchbook: the Masjid Agung across the square, the tailor’s window, the river with women washing clothes. She added a line for Cici under each one."
       ],
-      "bg": "d12"
+      "bg": "river"
      },
      {
       "kind": "text",
@@ -10040,7 +10040,7 @@ window.STORY = {
    {
     "eyebrow": "Adegan 12 dari 17 · Celengan Bun Bun",
     "title": "Adegan 12: Celengan Bun Bun",
-    "bg": "d12",
+    "bg": "river",
     "slot": null,
     "pages": [
      {
@@ -10048,7 +10048,7 @@ window.STORY = {
       "paras": [
        "Sepanjang akhir Juli sampai Agustus, aku mengantar pesanan. Ke tukang jahit di Jalan Pasar Selatan, yang mulutnya selalu penuh jarum pentul tapi tetap bisa mengobrol. Ke rumah makan dekat Alun-alun, yang dapurnya berbau bawang goreng dari pagi sampai malam. Ke keluarga Sunda di tepi Sungai Cikapundung, yang membayar dengan lembaran uang kecil yang terlipat dalam saputangan dan selalu menyelipkan sepotong ubi rebus ke tanganku sebelum aku pergi. Setiap tempat masuk ke buku sketsa: Masjid Agung di seberang alun-alun, etalase tukang jahit, sungai dengan ibu-ibu yang mencuci baju. Di bawah setiap gambar kutuliskan sebaris kalimat untuk Cici."
       ],
-      "bg": "d12"
+      "bg": "river"
      },
      {
       "kind": "text",
