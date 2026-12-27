@@ -56,10 +56,10 @@ def papa9(paras):
 BGS={6:'braga',7:'store',8:'pasar',9:'bike',10:'veranda',11:'hall',12:'piggy'}
 cfg={'en':(R+'story/lanterns-en.md','## Act Two: The Gift','## Act Two branches','Scene {n} of 17 · {t}','Scene {n}: {t}','Nobody was really leaving forever.','She wrote every delivery in the book, as Papa had said.'),
      'id':(R+'story/lampion-id.md','## Hadiah\n','## Cabang Hadiah','Adegan {n} dari 17 · {t}','Adegan {n}: {t}','Tidak ada yang benar-benar pergi untuk selamanya.','Kucatat setiap antaran di buku, seperti pesan Papa.')}
-def dinner(a,alt=False):  # the moon-night dinner in every version of scene 11: Koko and Alin's answer, then Ci Hwa and Alin's answer
+def dinner(a,alt=False):  # the moon-night dinner in every version of scene 11: Koko and Alin's answer, Bun Bun's moon lady (two pages), then Ci Hwa and Alin's answer
     d=a['dinner']; t=lambda ps,**k:{"kind":"text","paras":[strip(x) for x in ps],"bg":"dinner",**k}
     ask=lambda bp,q,os:{"kind":"list","bp":bp,"bg":"dinner","q":q,"opts":[{"id":o[0],"key":k,"label":o[1],"hint":"","main":False,"written":True,"echo":o[2]} for k,o in zip('ABC',os)]}
-    return [t([d['open_alt' if alt else 'open']]+d['koko'],one=1),ask('koko',d['koko_q'],d['koko_opts']),t(d['hwa']),ask('hwa',d['q'],d['opts'])]
+    return [t([d['open_alt' if alt else 'open']]+d['koko'],one=1),ask('koko',d['koko_q'],d['koko_opts']),*[t(pg,one=1) for pg in d['lady']],t(d['hwa']),ask('hwa',d['q'],d['opts'])]
 STAR={'en':'At dinner that night, Bun Bun','id':'Waktu makan malam, Bun Bun'}  # the main dinner opens here
 def withdinner(paras,L,a):  # pages from the dinner on; the paragraphs after the talk go back to the scene's own picture
     k=[i for i,x in enumerate(paras) if x.startswith(STAR[L])][0]; end=[i for i,x in enumerate(paras) if x==a['dinner']['open']]

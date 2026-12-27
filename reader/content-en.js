@@ -37,6 +37,12 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
+      "The scale was older than Alin. The story went that Engkong had bought it from a trader who had since gone home to Holland, for three sacks of sugar and a promise that was never called in. Papa never said the story was true, but he never said it wasn’t, and in the Halim family that was how a story became true."
+     ]
+    },
+    {
+     "kind": "text",
+     "paras": [
       "Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door.",
       "Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said."
      ]

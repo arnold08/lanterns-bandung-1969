@@ -397,6 +397,16 @@ Aku menoleh ke Koko. “Koko bisa bikin roket seperti itu,” kataku.
 - “Atau yang bisa kita pakai. Mobil.” “Itu juga di ITB. Teknik mesin,” kata Koko, lalu menambah nasi. “Habis itu, mungkin ke Jerman.”
 - “Atau ikut membangun negeri kita, supaya nanti kita juga bisa mengirim orang ke sana.” “Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”
 
+“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”
+
+“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”
+
+“Tahun ini ada lampion?”
+
+Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.
+
+Bun Bun menghabiskan nasinya.
+
 “Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.
 
 Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah.
@@ -981,6 +991,14 @@ Kuraut pensilku, lalu kutulis baris pertama.
 
 Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal perjalanan, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda.
 
+“Kalau di Belanda ada yang tanya soal timbangan,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”
+
+Kami semua menoleh. Baru kali itu Papa membenarkan cerita Engkong.
+
+“Janji apa, Pa?” tanya Cici.
+
+“Engkong tidak pernah bilang,” kata Papa.
+
 Peron berbau asap batu bara, kue basah, dan hujan. Lokomotif mendesis seperti binatang besar yang tidak sabar. Mang Ujang datang menyusuri peron, pecinya terdorong ke belakang, napasnya terengah-engah, tangannya memegang bungkusan kecil kertas cokelat.
 
 “Cengkih,” katanya kepada Cici. “Buat di jalan, Neng.”
@@ -1001,7 +1019,7 @@ Cici membukanya. Ia membalik halaman demi halaman dengan pelan: toko, timbangan,
 
 “Persis segede itu,” kata Cici.
 
-Lalu bulan. Ketika sampai di Gedung Merdeka dan anak perempuan kecil di pundak laki-laki itu, ia menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun, mengerjap-ngerjap kuat seperti malam itu di meja makan.
+Lalu bulan. Ketika sampai di Gedung Merdeka dan anak perempuan kecil di pundak laki-laki itu, ia menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun, mengerjap-ngerjap kuat.
 
 “Lin-Lin,” katanya. “Lin-Lin.”
 
@@ -1104,6 +1122,8 @@ Di dalamnya ada selembar foto. Cici dengan mantel musim dingin yang panjang, ber
 *Bilang sama Bun Bun,* tulis Cici, *kancingnya awet.*
 
 Seminggu penuh Bun Bun tidak tertahankan sombongnya.
+
+*Bilang sama Papa,* tulis Cici, *aku menemukan toko bernama Toko Bandung, di pinggir Amsterdam. Aku tanya soal timbangan. Tidak ada yang tahu soal janji itu, tapi mereka ingat seorang meneer yang dulu berdagang di Bandung. Ia sering beli cengkih di situ, sampai pindah ke Rotterdam dan buka toko Indonesia sendiri. Jadi janjinya masih berlaku, dan petualanganku berlanjut.*
 
 Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah janji akan membalas lebih cepat.
 

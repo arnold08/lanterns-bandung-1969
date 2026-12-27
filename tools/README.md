@@ -36,6 +36,7 @@ Other helpers:
 - `tests/tang.js` plays the angklung game (storyline D, scene 10) by mouse, touch and keyboard: on time, too early, too long, too short and silent, and the fit at four window sizes.
 - `tests/tpictures.js` plays on a slow, failing and hanging connection: stand-ins show, pictures come back by themselves, and every picture named in the game exists.
 - `tests/tswap.js` checks the text that follows an earlier choice (the way to school, Koko's campus, the last words) in both languages.
+- `tests/tlady.js` checks that Bun Bun’s moon lady comes once in every scene 11 dinner, between Koko’s choice and Ci Hwa.
 - `tests/tnotebook.js` checks that Alin introduces her notebook once, at the first marked word.
 
 These were working scripts, so some print debugging output. Text changes still have to go into the story files, `content.py` and the doc by hand, in both languages.

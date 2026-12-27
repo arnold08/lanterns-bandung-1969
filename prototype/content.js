@@ -49,6 +49,12 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
+       "The scale was older than Alin. The story went that Engkong had bought it from a trader who had since gone home to Holland, for three sacks of sugar and a promise that was never called in. Papa never said the story was true, but he never said it wasn’t, and in the Halim family that was how a story became true."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
        "Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door.",
        "Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said."
       ]
@@ -1190,6 +1196,25 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
+       "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
+       "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+      ],
+      "bg": "dinner",
+      "one": 1
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Will there be lanterns this year?”",
+       "Papa glanced at the open window. “Eat your rice,” said Mama, quite gently.",
+       "Bun Bun ate his rice."
+      ],
+      "bg": "dinner",
+      "one": 1
+     },
+     {
+      "kind": "text",
+      "paras": [
        "“I think I’d be happy as a housewife,” said Ci Hwa.",
        "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
       ],
@@ -1371,6 +1396,25 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
+        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Will there be lanterns this year?”",
+        "Papa glanced at the open window. “Eat your rice,” said Mama, quite gently.",
+        "Bun Bun ate his rice."
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
         "“I think I’d be happy as a housewife,” said Ci Hwa.",
         "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
        ],
@@ -1535,6 +1579,25 @@ window.STORY = {
          "echo": "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”"
         }
        ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
+        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Will there be lanterns this year?”",
+        "Papa glanced at the open window. “Eat your rice,” said Mama, quite gently.",
+        "Bun Bun ate his rice."
+       ],
+       "bg": "dinner",
+       "one": 1
       },
       {
        "kind": "text",
@@ -1713,6 +1776,25 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
+        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Will there be lanterns this year?”",
+        "Papa glanced at the open window. “Eat your rice,” said Mama, quite gently.",
+        "Bun Bun ate his rice."
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
         "“I think I’d be happy as a housewife,” said Ci Hwa.",
         "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
        ],
@@ -1877,6 +1959,25 @@ window.STORY = {
          "echo": "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”"
         }
        ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
+        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Will there be lanterns this year?”",
+        "Papa glanced at the open window. “Eat your rice,” said Mama, quite gently.",
+        "Bun Bun ate his rice."
+       ],
+       "bg": "dinner",
+       "one": 1
       },
       {
        "kind": "text",
@@ -4500,6 +4601,20 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
+       "“If anyone in Holland asks about a scale,” Papa told Cici, “tell them the promise still stands.”",
+       "They all turned to look at him. It was the first time Papa had ever said the story was true."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“What promise, Pa?” asked Cici.",
+       "“Engkong never said,” said Papa."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
        "The platform smelled of coal smoke and kue and rain. Mang Ujang came along it with his cap pushed back, out of breath, holding a twist of brown paper.",
        "“Cloves,” he told Cici. “For the journey, Neng.”"
       ]
@@ -4806,6 +4921,20 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "“If anyone in Holland asks about a scale,” Papa told Cici, “tell them the promise still stands.”",
+        "They all turned to look at him. It was the first time Papa had ever said the story was true."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“What promise, Pa?” asked Cici.",
+        "“Engkong never said,” said Papa."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
         "The platform smelled of coal smoke and kue and rain. Round Alin’s neck hung the old box camera. Pak Harun had lent it to her for the day, with one picture left on the roll. “Eight to a roll,” he had said, “and you’ve used seven. So you must choose.”",
         "“Take me with the suitcase,” said Bun Bun, pulling a face like a man lifting a house. “Now. Take it now. Are you taking it?”"
        ]
@@ -5099,6 +5228,20 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "“If anyone in Holland asks about a scale,” Papa told Cici, “tell them the promise still stands.”",
+        "They all turned to look at him. It was the first time Papa had ever said the story was true."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“What promise, Pa?” asked Cici.",
+        "“Engkong never said,” said Papa."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
         "The platform smelled of coal smoke and kue and rain. A boy in a white apron came running down it, holding a cake box flat in front of him with both hands. “Halim?” he panted. “From Rasa.”",
         "Alin knew the folds. They were hers. On the lid, in pencil, somebody had written: On the house. Don’t get used to it."
        ]
@@ -5387,6 +5530,20 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "The whole family went to the station: Papa in his good shirt, Mama with a tiffin carrier of food for the journey, Ci Hwa checking her list of what was in each suitcase for the third time, Koko carrying the heaviest suitcase without being asked, and Bun Bun carrying nothing and pretending it was very heavy. Cici would take the train to Jakarta, and from there fly to Holland."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“If anyone in Holland asks about a scale,” Papa told Cici, “tell them the promise still stands.”",
+        "They all turned to look at him. It was the first time Papa had ever said the story was true."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“What promise, Pa?” asked Cici.",
+        "“Engkong never said,” said Papa."
        ]
       },
       {
@@ -5693,6 +5850,20 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "The whole family went to the station: Papa in his good shirt, Mama with a tiffin carrier of food for the journey, Ci Hwa checking her list of what was in each suitcase for the third time, Koko carrying the heaviest suitcase without being asked, and Bun Bun carrying nothing and pretending it was very heavy. Cici would take the train to Jakarta, and from there fly to Holland."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“If anyone in Holland asks about a scale,” Papa told Cici, “tell them the promise still stands.”",
+        "They all turned to look at him. It was the first time Papa had ever said the story was true."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“What promise, Pa?” asked Cici.",
+        "“Engkong never said,” said Papa."
        ]
       },
       {
@@ -6874,7 +7045,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "The envelope arrived nearly three years later, on a wet April morning. It had Dutch stamps, and it was addressed in Cici’s quick, slanting hand to Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia."
+       "Cici kept her promise. For nearly three years, pale-blue airmail envelopes came to the shop almost every month, and Bun Bun always ran to reach the postman first. But the letter Alin remembered best arrived on a wet April morning in 1972. It had Dutch stamps, and it was addressed in Cici’s quick, slanting hand to Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia."
       ]
      },
      {
@@ -6935,6 +7106,13 @@ window.STORY = {
       "bg": "leiden"
      },
      {
+      "kind": "text",
+      "paras": [
+       "Tell Papa, the letter said, I found a shop called Toko Bandung, on the edge of Amsterdam. I asked about a scale. Nobody knew anything about a promise, but they remembered a meneer who used to trade in Bandung. He came in for cloves, until he moved to Rotterdam and opened an Indonesian shop of his own. So the promise still stands, and my adventure continues."
+      ],
+      "bg": "leiden"
+     },
+     {
       "kind": "letter",
       "bg": "reply72"
      },
@@ -6978,7 +7156,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "The envelope arrived nearly three years later, on a wet April morning. It had Dutch stamps, and it was addressed in Cici’s quick, slanting hand to Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia."
+        "Cici kept her promise. For nearly three years, pale-blue airmail envelopes came to the shop almost every month, and Bun Bun always ran to reach the postman first. But the letter Alin remembered best arrived on a wet April morning in 1972. It had Dutch stamps, and it was addressed in Cici’s quick, slanting hand to Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia."
        ]
       },
       {
@@ -7039,6 +7217,13 @@ window.STORY = {
        "bg": "leiden"
       },
       {
+       "kind": "text",
+       "paras": [
+        "Tell Papa, the letter said, I found a shop called Toko Bandung, on the edge of Amsterdam. I asked about a scale. Nobody knew anything about a promise, but they remembered a meneer who used to trade in Bandung. He came in for cloves, until he moved to Rotterdam and opened an Indonesian shop of his own. So the promise still stands, and my adventure continues."
+       ],
+       "bg": "leiden"
+      },
+      {
        "kind": "letter",
        "bg": "reply72"
       },
@@ -7074,7 +7259,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "The envelope arrived nearly three years later, on a wet April morning. It had Dutch stamps, and it was addressed in Cici’s quick, slanting hand to Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia."
+        "Cici kept her promise. For nearly three years, pale-blue airmail envelopes came to the shop almost every month, and Bun Bun always ran to reach the postman first. But the letter Alin remembered best arrived on a wet April morning in 1972. It had Dutch stamps, and it was addressed in Cici’s quick, slanting hand to Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia."
        ]
       },
       {
@@ -7145,6 +7330,13 @@ window.STORY = {
        "bg": "leiden"
       },
       {
+       "kind": "text",
+       "paras": [
+        "Tell Papa, the letter said, I found a shop called Toko Bandung, on the edge of Amsterdam. I asked about a scale. Nobody knew anything about a promise, but they remembered a meneer who used to trade in Bandung. He came in for cloves, until he moved to Rotterdam and opened an Indonesian shop of his own. So the promise still stands, and my adventure continues."
+       ],
+       "bg": "leiden"
+      },
+      {
        "kind": "letter",
        "bg": "reply72"
       },
@@ -7180,7 +7372,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "The envelope arrived nearly three years later, on a wet April morning. It had Dutch stamps, and it was addressed in Cici’s quick, slanting hand to Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia."
+        "Cici kept her promise. For nearly three years, pale-blue airmail envelopes came to the shop almost every month, and Bun Bun always ran to reach the postman first. But the letter Alin remembered best arrived on a wet April morning in 1972. It had Dutch stamps, and it was addressed in Cici’s quick, slanting hand to Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia."
        ]
       },
       {
@@ -7251,6 +7443,13 @@ window.STORY = {
        "bg": "leiden"
       },
       {
+       "kind": "text",
+       "paras": [
+        "Tell Papa, the letter said, I found a shop called Toko Bandung, on the edge of Amsterdam. I asked about a scale. Nobody knew anything about a promise, but they remembered a meneer who used to trade in Bandung. He came in for cloves, until he moved to Rotterdam and opened an Indonesian shop of his own. So the promise still stands, and my adventure continues."
+       ],
+       "bg": "leiden"
+      },
+      {
        "kind": "letter",
        "bg": "reply72"
       },
@@ -7286,7 +7485,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "The envelope arrived nearly three years later, on a wet April morning. It had Dutch stamps, and it was addressed in Cici’s quick, slanting hand to Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia."
+        "Cici kept her promise. For nearly three years, pale-blue airmail envelopes came to the shop almost every month, and Bun Bun always ran to reach the postman first. But the letter Alin remembered best arrived on a wet April morning in 1972. It had Dutch stamps, and it was addressed in Cici’s quick, slanting hand to Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia."
        ]
       },
       {
@@ -7344,6 +7543,13 @@ window.STORY = {
        "paras": [
         "Tell Bun Bun, the letter said, the button held.",
         "Bun Bun was unbearable for a week."
+       ],
+       "bg": "leiden"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Tell Papa, the letter said, I found a shop called Toko Bandung, on the edge of Amsterdam. I asked about a scale. Nobody knew anything about a promise, but they remembered a meneer who used to trade in Bandung. He came in for cloves, until he moved to Rotterdam and opened an Indonesian shop of his own. So the promise still stands, and my adventure continues."
        ],
        "bg": "leiden"
       },
@@ -8716,6 +8922,25 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
+       "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
+       "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+      ],
+      "bg": "dinner",
+      "one": 1
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Tahun ini ada lampion?”",
+       "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+       "Bun Bun menghabiskan nasinya."
+      ],
+      "bg": "dinner",
+      "one": 1
+     },
+     {
+      "kind": "text",
+      "paras": [
        "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
       ],
@@ -8902,6 +9127,25 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
+        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Tahun ini ada lampion?”",
+        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Bun Bun menghabiskan nasinya."
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
         "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
@@ -9071,6 +9315,25 @@ window.STORY = {
          "echo": "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
         }
        ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
+        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Tahun ini ada lampion?”",
+        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Bun Bun menghabiskan nasinya."
+       ],
+       "bg": "dinner",
+       "one": 1
       },
       {
        "kind": "text",
@@ -9254,6 +9517,25 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
+        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Tahun ini ada lampion?”",
+        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Bun Bun menghabiskan nasinya."
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
         "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
@@ -9423,6 +9705,25 @@ window.STORY = {
          "echo": "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
         }
        ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
+        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Tahun ini ada lampion?”",
+        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Bun Bun menghabiskan nasinya."
+       ],
+       "bg": "dinner",
+       "one": 1
       },
       {
        "kind": "text",
@@ -12367,6 +12668,20 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
+       "“Kalau di Belanda ada yang tanya soal timbangan,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
+       "Kami semua menoleh. Baru kali itu Papa membenarkan cerita Engkong."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Janji apa, Pa?” tanya Cici.",
+       "“Engkong tidak pernah bilang,” kata Papa."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
        "Peron berbau asap batu bara, kue basah, dan hujan. Lokomotif mendesis seperti binatang besar yang tidak sabar. Mang Ujang datang menyusuri peron, pecinya terdorong ke belakang, napasnya terengah-engah, tangannya memegang bungkusan kecil kertas cokelat.",
        "“Cengkih,” katanya kepada Cici. “Buat di jalan, Neng.”"
       ]
@@ -12408,7 +12723,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Lalu bulan. Ketika sampai di Gedung Merdeka dan anak perempuan kecil di pundak laki-laki itu, ia menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun, mengerjap-ngerjap kuat seperti malam itu di meja makan.",
+       "Lalu bulan. Ketika sampai di Gedung Merdeka dan anak perempuan kecil di pundak laki-laki itu, ia menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun, mengerjap-ngerjap kuat.",
        "“Lin-Lin,” katanya. “Lin-Lin.”"
       ],
       "when": {
@@ -12669,6 +12984,20 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal perjalanan, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Kalau di Belanda ada yang tanya soal timbangan,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
+        "Kami semua menoleh. Baru kali itu Papa membenarkan cerita Engkong."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Janji apa, Pa?” tanya Cici.",
+        "“Engkong tidak pernah bilang,” kata Papa."
        ]
       },
       {
@@ -12969,6 +13298,20 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal perjalanan, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Kalau di Belanda ada yang tanya soal timbangan,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
+        "Kami semua menoleh. Baru kali itu Papa membenarkan cerita Engkong."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Janji apa, Pa?” tanya Cici.",
+        "“Engkong tidak pernah bilang,” kata Papa."
        ]
       },
       {
@@ -13277,6 +13620,20 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal perjalanan, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Kalau di Belanda ada yang tanya soal timbangan,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
+        "Kami semua menoleh. Baru kali itu Papa membenarkan cerita Engkong."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Janji apa, Pa?” tanya Cici.",
+        "“Engkong tidak pernah bilang,” kata Papa."
        ]
       },
       {
@@ -13595,6 +13952,20 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "“Kalau di Belanda ada yang tanya soal timbangan,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
+        "Kami semua menoleh. Baru kali itu Papa membenarkan cerita Engkong."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Janji apa, Pa?” tanya Cici.",
+        "“Engkong tidak pernah bilang,” kata Papa."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Peron berbau asap batu bara, kue basah, dan hujan. Lokomotif mendesis seperti binatang besar yang tidak sabar. Yenny datang berlari-lari, kaus kakinya tinggi sebelah. “Aku ke sini sebagai dokternya Ci Maggie,” katanya, setelah napasnya kembali.",
         "“Kamu empat belas tahun,” kata Koko."
        ]
@@ -13618,7 +13989,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Cici memandangi kincir anginnya, lalu membuka tutupnya. Ia membaca labelnya satu per satu, tulisan tanganku yang paling rapi: untuk masuk angin, untuk kaki lecet, untuk batuk. Ia membaca label Bun Bun dan tertawa. Ia mengambil bungkusan kertas cokelat itu, melihat tulisan siapa di situ, lalu menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun lekat-lekat, mengerjap-ngerjap kuat seperti malam itu di meja makan."
+        "Cici memandangi kincir anginnya, lalu membuka tutupnya. Ia membaca labelnya satu per satu, tulisan tanganku yang paling rapi: untuk masuk angin, untuk kaki lecet, untuk batuk. Ia membaca label Bun Bun dan tertawa. Ia mengambil bungkusan kertas cokelat itu, melihat tulisan siapa di situ, lalu menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun lekat-lekat, mengerjap-ngerjap kuat."
        ],
        "when": {
         "bp5": "tin"
@@ -14880,6 +15251,13 @@ window.STORY = {
       "bg": "leiden"
      },
      {
+      "kind": "text",
+      "paras": [
+       "Bilang sama Papa, tulis Cici, aku menemukan toko bernama Toko Bandung, di pinggir Amsterdam. Aku tanya soal timbangan. Tidak ada yang tahu soal janji itu, tapi mereka ingat seorang meneer yang dulu berdagang di Bandung. Ia sering beli cengkih di situ, sampai pindah ke Rotterdam dan buka toko Indonesia sendiri. Jadi janjinya masih berlaku, dan petualanganku berlanjut."
+      ],
+      "bg": "leiden"
+     },
+     {
       "kind": "letter",
       "bg": "reply72"
      },
@@ -14993,6 +15371,13 @@ window.STORY = {
        "paras": [
         "Bilang sama Bun Bun, tulis Cici, kancingnya awet.",
         "Seminggu penuh Bun Bun tidak tertahankan sombongnya."
+       ],
+       "bg": "leiden"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Bilang sama Papa, tulis Cici, aku menemukan toko bernama Toko Bandung, di pinggir Amsterdam. Aku tanya soal timbangan. Tidak ada yang tahu soal janji itu, tapi mereka ingat seorang meneer yang dulu berdagang di Bandung. Ia sering beli cengkih di situ, sampai pindah ke Rotterdam dan buka toko Indonesia sendiri. Jadi janjinya masih berlaku, dan petualanganku berlanjut."
        ],
        "bg": "leiden"
       },
@@ -15116,6 +15501,13 @@ window.STORY = {
        "bg": "leiden"
       },
       {
+       "kind": "text",
+       "paras": [
+        "Bilang sama Papa, tulis Cici, aku menemukan toko bernama Toko Bandung, di pinggir Amsterdam. Aku tanya soal timbangan. Tidak ada yang tahu soal janji itu, tapi mereka ingat seorang meneer yang dulu berdagang di Bandung. Ia sering beli cengkih di situ, sampai pindah ke Rotterdam dan buka toko Indonesia sendiri. Jadi janjinya masih berlaku, dan petualanganku berlanjut."
+       ],
+       "bg": "leiden"
+      },
+      {
        "kind": "letter",
        "bg": "reply72"
       },
@@ -15235,6 +15627,13 @@ window.STORY = {
        "bg": "leiden"
       },
       {
+       "kind": "text",
+       "paras": [
+        "Bilang sama Papa, tulis Cici, aku menemukan toko bernama Toko Bandung, di pinggir Amsterdam. Aku tanya soal timbangan. Tidak ada yang tahu soal janji itu, tapi mereka ingat seorang meneer yang dulu berdagang di Bandung. Ia sering beli cengkih di situ, sampai pindah ke Rotterdam dan buka toko Indonesia sendiri. Jadi janjinya masih berlaku, dan petualanganku berlanjut."
+       ],
+       "bg": "leiden"
+      },
+      {
        "kind": "letter",
        "bg": "reply72"
       },
@@ -15350,6 +15749,13 @@ window.STORY = {
        "paras": [
         "Bilang sama Bun Bun, tulis Cici, kancingnya awet.",
         "Seminggu penuh Bun Bun tidak tertahankan sombongnya."
+       ],
+       "bg": "leiden"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Bilang sama Papa, tulis Cici, aku menemukan toko bernama Toko Bandung, di pinggir Amsterdam. Aku tanya soal timbangan. Tidak ada yang tahu soal janji itu, tapi mereka ingat seorang meneer yang dulu berdagang di Bandung. Ia sering beli cengkih di situ, sampai pindah ke Rotterdam dan buka toko Indonesia sendiri. Jadi janjinya masih berlaku, dan petualanganku berlanjut."
        ],
        "bg": "leiden"
       },
@@ -15731,6 +16137,25 @@ window.BRANCHES = {
      {
       "kind": "text",
       "paras": [
+       "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
+       "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+      ],
+      "bg": "dinner",
+      "one": 1
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Will there be lanterns this year?”",
+       "Papa glanced at the open window. “Eat your rice,” said Mama, quite gently.",
+       "Bun Bun ate his rice."
+      ],
+      "bg": "dinner",
+      "one": 1
+     },
+     {
+      "kind": "text",
+      "paras": [
        "“I think I’d be happy as a housewife,” said Ci Hwa.",
        "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
       ],
@@ -15851,6 +16276,25 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
+        "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
+        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Will there be lanterns this year?”",
+        "Papa glanced at the open window. “Eat your rice,” said Mama, quite gently.",
+        "Bun Bun ate his rice."
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
         "“I think I’d be happy as a housewife,” said Ci Hwa.",
         "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
        ],
@@ -15959,6 +16403,25 @@ window.BRANCHES = {
          "echo": "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”"
         }
        ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
+        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Will there be lanterns this year?”",
+        "Papa glanced at the open window. “Eat your rice,” said Mama, quite gently.",
+        "Bun Bun ate his rice."
+       ],
+       "bg": "dinner",
+       "one": 1
       },
       {
        "kind": "text",
@@ -16077,6 +16540,25 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
+        "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
+        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Will there be lanterns this year?”",
+        "Papa glanced at the open window. “Eat your rice,” said Mama, quite gently.",
+        "Bun Bun ate his rice."
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
         "“I think I’d be happy as a housewife,” said Ci Hwa.",
         "Nobody had asked her, and everyone looked up. She went on stacking the empty bowls, the biggest at the bottom."
        ],
@@ -16185,6 +16667,25 @@ window.BRANCHES = {
          "echo": "“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”"
         }
        ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
+        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Will there be lanterns this year?”",
+        "Papa glanced at the open window. “Eat your rice,” said Mama, quite gently.",
+        "Bun Bun ate his rice."
+       ],
+       "bg": "dinner",
+       "one": 1
       },
       {
        "kind": "text",
@@ -16460,6 +16961,25 @@ window.BRANCHES = {
      {
       "kind": "text",
       "paras": [
+       "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
+       "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+      ],
+      "bg": "dinner",
+      "one": 1
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Tahun ini ada lampion?”",
+       "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+       "Bun Bun menghabiskan nasinya."
+      ],
+      "bg": "dinner",
+      "one": 1
+     },
+     {
+      "kind": "text",
+      "paras": [
        "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
       ],
@@ -16580,6 +17100,25 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
+        "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
+        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Tahun ini ada lampion?”",
+        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Bun Bun menghabiskan nasinya."
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
         "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
@@ -16688,6 +17227,25 @@ window.BRANCHES = {
          "echo": "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
         }
        ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
+        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Tahun ini ada lampion?”",
+        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Bun Bun menghabiskan nasinya."
+       ],
+       "bg": "dinner",
+       "one": 1
       },
       {
        "kind": "text",
@@ -16806,6 +17364,25 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
+        "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
+        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Tahun ini ada lampion?”",
+        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Bun Bun menghabiskan nasinya."
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
         "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
@@ -16914,6 +17491,25 @@ window.BRANCHES = {
          "echo": "“Berarti jalan dan jembatan dulu. Teknik sipil, di kampusnya Ci Maggie.” Koko menambah nasi. “Habis itu, mungkin ke Jerman.”"
         }
        ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
+        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+       ],
+       "bg": "dinner",
+       "one": 1
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Tahun ini ada lampion?”",
+        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Bun Bun menghabiskan nasinya."
+       ],
+       "bg": "dinner",
+       "one": 1
       },
       {
        "kind": "text",

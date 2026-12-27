@@ -46,6 +46,8 @@ Alin stood behind the counter, already in her school blouse, with an apron over 
 
 “Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Imas said in Sundanese. Alin stopped short. Being compared to Cici was the highest praise there was. “Thank you,” was all she said.
 
+The scale was older than Alin. The story went that Engkong had bought it from a trader who had since gone home to Holland, for three sacks of sugar and a promise that was never called in. Papa never said the story was true, but he never said it wasn’t, and in the Halim family that was how a story became true.
+
 Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door. Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said.
 
 In the corner, Mama ran her finger down the *buku bon*, the credit book, where the neighbours’ debts were written in pencil. “Bu Imas, Rp 40 for last week,” Mama said gently. Bu Imas laughed and promised Friday. It was always Friday. On the stool beside the till, Papa’s copy of *Pikiran Rakyat* lay folded open to a headline about the government’s new Five-Year Plan: roads, rice, fertiliser, progress.
@@ -374,6 +376,16 @@ Alin turned to Koko. “You could build a rocket like that,” she said.
 - “Then an aeroplane. A real one, made here.” “Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”
 - “Or something we can use. A car.” “That’s ITB too. Mechanical engineering,” says Koko, and takes more rice. “And after that, maybe Germany.”
 - “Or help build the country, so one day we can send someone up there too.” “Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”
+
+“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”
+
+“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”
+
+“Will there be lanterns this year?”
+
+Papa glanced at the open window. “Eat your rice,” said Mama, quite gently.
+
+Bun Bun ate his rice.
 
 “I think I’d be happy as a housewife,” said Ci Hwa.
 
@@ -949,6 +961,14 @@ She sharpened her pencil, and put down the first line.
 
 The whole family went to the station: Papa in his good shirt, Mama with a tiffin carrier of food for the journey, Ci Hwa checking her list of what was in each suitcase for the third time, Koko carrying the heaviest suitcase without being asked, and Bun Bun carrying nothing and pretending it was very heavy. Cici would take the train to Jakarta, and from there fly to Holland.
 
+“If anyone in Holland asks about a scale,” Papa told Cici, “tell them the promise still stands.”
+
+They all turned to look at him. It was the first time Papa had ever said the story was true.
+
+“What promise, Pa?” asked Cici.
+
+“Engkong never said,” said Papa.
+
 The platform smelled of coal smoke and *kue* and rain. Mang Ujang came along it with his cap pushed back, out of breath, holding a twist of brown paper.
 
 “Cloves,” he told Cici. “For the journey, Neng.”
@@ -1055,7 +1075,7 @@ At the bottom of the page she drew the shop: the folded shutters, the buckets, a
 
 ### Epilogue: April 1972
 
-The envelope arrived nearly three years later, on a wet April morning. It had Dutch stamps, and it was addressed in Cici’s quick, slanting hand to *Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia*.
+Cici kept her promise. For nearly three years, pale-blue airmail envelopes came to the shop almost every month, and Bun Bun always ran to reach the postman first. But the letter Alin remembered best arrived on a wet April morning in 1972. It had Dutch stamps, and it was addressed in Cici’s quick, slanting hand to *Toko Halim, Djalan Kiaratjondong, Bandung, Indonesia*.
 
 Alin was nearly seventeen now, in her last year at Santa Angela. A folder of drawings sat on the table, ready for the architecture entrance exam at ITB. Koko was already there, in his third year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
 
@@ -1068,6 +1088,8 @@ Inside was a photograph. There was Cici, in a long winter coat, standing in fron
 *Tell Bun Bun,* the letter said, *the button held.*
 
 Bun Bun was unbearable for a week.
+
+*Tell Papa,* the letter said, *I found a shop called Toko Bandung, on the edge of Amsterdam. I asked about a scale. Nobody knew anything about a promise, but they remembered a meneer who used to trade in Bandung. He came in for cloves, until he moved to Rotterdam and opened an Indonesian shop of his own. So the promise still stands, and my adventure continues.*
 
 That night, Alin sat at the table above the shop and wrote back. She had promised to write back faster.
 
