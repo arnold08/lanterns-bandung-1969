@@ -2043,7 +2043,20 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Alin looked up at its little tiered roof and remembered riding past it on the back of Koko’s bicycle, with the basket of pandan leaves in her lap. It still looked like satay on a stick. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and that night Alin drew the two of them side by side. Underneath she wrote: Where will you be next seventeenth, Ci? She didn’t know the answer. She only knew it wouldn’t be here."
+       "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.",
+       "On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang Indonesia Raya. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.",
+       "With a pencil, Alin thought, it would be all straight lines: the white pole, its long shadow across the yard, row after row of girls as if someone had used a ruler. Only the flag wouldn’t keep still.",
+       "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag.",
+       "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
+       "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”",
+       "“Not yet,” Cici whispered."
+      ],
+      "bg": "flag"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Alin looked up at its little tiered roof and remembered riding past it on the back of Koko’s bicycle, with the basket of pandan leaves in her lap. It still looked like satay on a stick. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and that night Alin drew the two of them side by side. Underneath she wrote: Where will you be next seventeenth, Ci? She didn’t know the answer. She only knew it wouldn’t be here."
       ],
       "bg": "d12"
      },
@@ -2155,7 +2168,20 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As soon as the procession broke up, she ran back along the kerb with the box camera and found Bun Bun still saluting, as solemn as a general, though the last line had gone, with Cici beside him holding the little paper flag she had bought him. On the back of that print Alin wrote: Where will you be next seventeenth, Ci?"
+        "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.",
+        "On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang Indonesia Raya. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.",
+        "The box camera was in her satchel, against the classroom wall. If they had let her, Alin would have pressed the lever now, with the flag still on its way. In a photograph it would never reach the top.",
+        "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag.",
+        "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
+        "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”",
+        "“Not yet,” Cici whispered."
+       ],
+       "bg": "flag"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As soon as the procession broke up, she ran back along the kerb with the box camera and found Bun Bun still saluting, as solemn as a general, though the last line had gone, with Cici beside him holding the little paper flag she had bought him. On the back of that print Alin wrote: Where will you be next seventeenth, Ci?"
        ],
        "bg": "b12"
       },
@@ -2274,7 +2300,20 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own wages, and wrote it in the book. That night, at the back of her sales book, she wrote: Where will you be next seventeenth, Ci?"
+        "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.",
+        "On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang Indonesia Raya. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.",
+        "You couldn’t hurry dough, the bakers at Rasa always said. But nobody had ever told Alin how to make it wait.",
+        "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag.",
+        "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
+        "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”",
+        "“Not yet,” Cici whispered."
+       ],
+       "bg": "flag"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own wages, and wrote it in the book. That night, at the back of her sales book, she wrote: Where will you be next seventeenth, Ci?"
        ],
        "bg": "c12"
       },
@@ -2392,7 +2431,21 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As they passed, she heard Bun Bun on the kerb humming Manuk Dadali at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and saluted."
+        "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.",
+        "On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang Indonesia Raya. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.",
+        "Alin counted what was left of the song in numbers, the way Mang Udjo had taught her, and then the pulls left on the rope. There was far more song than rope.",
+        "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag.",
+        "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
+        "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice hummed the last note of the song, a little late and perfectly in tune.",
+        "“Bun Bun,” whispered Cici. “It’s finished.”",
+        "“Not yet,” said Bun Bun, and hummed it again until his breath ran out."
+       ],
+       "bg": "flag"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As they passed, she heard Bun Bun on the kerb humming Manuk Dadali at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and saluted."
        ],
        "bg": "d12"
       },
@@ -2539,7 +2592,21 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun, fully recovered, saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: Where will you be next seventeenth, Ci? Wherever it is, wrap up warm."
+        "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.",
+        "On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang Indonesia Raya. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.",
+        "The girl in front of Alin was swaying. The sun was already hot on their necks, and perhaps she hadn’t had breakfast. Alin took hold of her elbow without turning her head, and didn’t let go. For that girl’s sake, the flag ought to hurry.",
+        "Slower, thought Alin all the same. Slower. She wasn’t sure she was still thinking about the flag.",
+        "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
+        "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence came a sneeze, the very last of Bun Bun’s cold, so loud that the birds flew up off the roof.",
+        "“Sorry, heroes,” said a small voice.",
+        "“Shh,” whispered Cici. “It isn’t finished yet.”"
+       ],
+       "bg": "flag"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun, fully recovered, saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: Where will you be next seventeenth, Ci? Wherever it is, wrap up warm."
        ],
        "bg": "e12"
       },
@@ -9986,7 +10053,20 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Pertengahan Agustus, seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintang di atas jalan, dan pada tanggal tujuh belas barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus mereka yang paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Aku mendongak ke atap bertingkatnya dan teringat waktu melewatinya di boncengan sepeda Koko, memangku keranjang daun pandan. Ujungnya masih saja mirip tusuk sate. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: Tujuh belasan tahun depan, Cici di mana? Aku tidak tahu jawabannya. Aku hanya tahu, bukan di sini."
+       "Pertengahan Agustus, seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintang di atas jalan.",
+       "Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan Indonesia Raya. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.",
+       "Kalau digambar dengan pensil, pikirku, semuanya akan jadi garis lurus: tiang putih itu, bayangannya yang panjang melintang di halaman, barisan demi barisan seperti ditarik dengan penggaris. Cuma benderanya yang tidak mau diam.",
+       "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu.",
+       "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
+       "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum?”",
+       "“Belum,” bisik Cici."
+      ],
+      "bg": "flag"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Sesudah itu barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus mereka yang paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Aku mendongak ke atap bertingkatnya dan teringat waktu melewatinya di boncengan sepeda Koko, memangku keranjang daun pandan. Ujungnya masih saja mirip tusuk sate. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: Tujuh belasan tahun depan, Cici di mana? Aku tidak tahu jawabannya. Aku hanya tahu, bukan di sini."
       ],
       "bg": "d12"
      },
@@ -10104,7 +10184,20 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Begitu barisan bubar, aku berlari kembali menyusuri pinggir jalan dengan kamera kotakku, dan kudapati Bun Bun masih memberi hormat, khidmat seperti seorang jenderal, padahal barisan terakhir sudah lewat, dengan Cici di sebelahnya memegang bendera kertas kecil yang dibelikannya. Di balik foto itu kutulis: Di mana Cici tujuh belasan tahun depan?"
+        "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintasi jalan.",
+        "Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan Indonesia Raya. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.",
+        "Kamera kotakku ada di dalam tas, tersandar di tembok kelas. Kalau boleh, sekarang juga kutekan tuasnya, selagi bendera masih di tengah jalan. Di dalam foto, bendera itu tidak akan pernah sampai ke puncak.",
+        "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu.",
+        "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
+        "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum?”",
+        "“Belum,” bisik Cici."
+       ],
+       "bg": "flag"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Begitu barisan bubar, aku berlari kembali menyusuri pinggir jalan dengan kamera kotakku, dan kudapati Bun Bun masih memberi hormat, khidmat seperti seorang jenderal, padahal barisan terakhir sudah lewat, dengan Cici di sebelahnya memegang bendera kertas kecil yang dibelikannya. Di balik foto itu kutulis: Di mana Cici tujuh belasan tahun depan?"
        ],
        "bg": "b12"
       },
@@ -10229,7 +10322,20 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Bun Bun menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil, dan aku membelikan mereka berdua kue kecil bersalut gula merah putih dari Rasa dengan upahku sendiri, lalu kucatat di buku. Malamnya, di halaman belakang buku penjualanku, kutulis: Di mana Cici tujuh belasan tahun depan?"
+        "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintasi jalan.",
+        "Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan Indonesia Raya. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.",
+        "Adonan tidak bisa diburu-buru, begitu kata para tukang roti di Rasa. Tapi tidak ada yang pernah memberitahuku cara menyuruhnya menunggu.",
+        "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu.",
+        "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
+        "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum?”",
+        "“Belum,” bisik Cici."
+       ],
+       "bg": "flag"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Bun Bun menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil, dan aku membelikan mereka berdua kue kecil bersalut gula merah putih dari Rasa dengan upahku sendiri, lalu kucatat di buku. Malamnya, di halaman belakang buku penjualanku, kutulis: Di mana Cici tujuh belasan tahun depan?"
        ],
        "bg": "c12"
       },
@@ -10353,7 +10459,21 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Waktu barisan kami lewat, kudengar Bun Bun di pinggir jalan menyenandungkan Manuk Dadali keras-keras, padahal Cici berdiri tepat di sebelahnya. Sepanjang jalan aku melotot ke arahnya. Ia nyengir lalu memberi hormat."
+        "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintasi jalan.",
+        "Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan Indonesia Raya. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.",
+        "Kuhitung sisa lagunya dalam angka, seperti yang diajarkan Mang Udjo, lalu kuhitung sisa tarikan talinya. Lagunya masih jauh lebih panjang daripada talinya.",
+        "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu.",
+        "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
+        "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar, sebuah suara kecil menyenandungkan nada terakhir lagu itu, sedikit terlambat, tapi tepat sekali nadanya.",
+        "“Bun Bun,” bisik Cici, “lagunya sudah selesai.”",
+        "“Belum,” kata Bun Bun, lalu menyenandungkannya sekali lagi sampai napasnya habis."
+       ],
+       "bg": "flag"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Waktu barisan kami lewat, kudengar Bun Bun di pinggir jalan menyenandungkan Manuk Dadali keras-keras, padahal Cici berdiri tepat di sebelahnya. Sepanjang jalan aku melotot ke arahnya. Ia nyengir lalu memberi hormat."
        ],
        "bg": "d12"
       },
@@ -10506,7 +10626,21 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Bun Bun, yang sudah sembuh benar, menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil. Malamnya, di buku catatan obatku, aku menulis: Di mana Cici tujuh belasan tahun depan? Di mana pun itu, jangan lupa pakai baju hangat."
+        "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintasi jalan.",
+        "Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan Indonesia Raya. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.",
+        "Anak di depanku mulai oleng. Matahari sudah menyengat tengkuk kami, dan mungkin dia belum sarapan. Kupegang sikunya tanpa menoleh, dan tidak kulepaskan. Demi dia, seharusnya bendera itu cepat-cepat sampai.",
+        "Tetap saja kataku dalam hati, pelan-pelan. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu.",
+        "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
+        "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar bersin, sisa terakhir masuk angin Bun Bun, begitu keras sampai burung-burung di atap beterbangan.",
+        "“Maaf, Pahlawan,” kata sebuah suara kecil.",
+        "“Sst,” bisik Cici. “Belum selesai.”"
+       ],
+       "bg": "flag"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Bun Bun, yang sudah sembuh benar, menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil. Malamnya, di buku catatan obatku, aku menulis: Di mana Cici tujuh belasan tahun depan? Di mana pun itu, jangan lupa pakai baju hangat."
        ],
        "bg": "e12"
       },

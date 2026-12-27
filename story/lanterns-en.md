@@ -403,7 +403,21 @@ Nobody had asked her, and everyone looked up. She went on stacking the empty bow
 
 All through late July and into August, Alin made deliveries. She went to a tailor on Jalan Pasar Selatan, a restaurant near the Alun-alun, and a Sundanese family by the Cikapundung river who paid in small notes folded in a handkerchief. Each place went into the sketchbook: the Masjid Agung across the square, the tailor’s window, the river with women washing clothes. She added a line for Cici under each one.
 
-In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Alin looked up at its little tiered roof and remembered riding past it on the back of Koko’s bicycle, with the basket of pandan leaves in her lap. It still looked like satay on a stick. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and that night Alin drew the two of them side by side. Underneath she wrote: *Where will you be next seventeenth, Ci?* She didn’t know the answer. She only knew it wouldn’t be here.
+In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.
+
+On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang *Indonesia Raya*. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.
+
+With a pencil, Alin thought, it would be all straight lines: the white pole, its long shadow across the yard, row after row of girls as if someone had used a ruler. Only the flag wouldn’t keep still.
+
+*Slower*, she thought. *Slower.* She wasn’t sure she was still thinking about the flag.
+
+It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.
+
+Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”
+
+“Not yet,” Cici whispered.
+
+Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Alin looked up at its little tiered roof and remembered riding past it on the back of Koko’s bicycle, with the basket of pandan leaves in her lap. It still looked like satay on a stick. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and that night Alin drew the two of them side by side. Underneath she wrote: *Where will you be next seventeenth, Ci?* She didn’t know the answer. She only knew it wouldn’t be here.
 
 Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun fell asleep on Koko’s lap before the first battle, but he woke up every time Cepot came on, the red-faced clown who made fun of everyone, even the gods. Cici laughed at all the Sundanese jokes, and Alin watched her laughing and tried to remember exactly how it looked.
 
@@ -573,7 +587,21 @@ In August Alin photographed everything she couldn’t bear Cici to forget. Ci Hw
 
 * * *
 
-In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As soon as the procession broke up, she ran back along the kerb with the box camera and found Bun Bun still saluting, as solemn as a general, though the last line had gone, with Cici beside him holding the little paper flag she had bought him. On the back of that print Alin wrote: *Where will you be next seventeenth, Ci?*
+In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.
+
+On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang *Indonesia Raya*. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.
+
+The box camera was in her satchel, against the classroom wall. If they had let her, Alin would have pressed the lever now, with the flag still on its way. In a photograph it would never reach the top.
+
+*Slower*, she thought. *Slower.* She wasn’t sure she was still thinking about the flag.
+
+It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.
+
+Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”
+
+“Not yet,” Cici whispered.
+
+Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As soon as the procession broke up, she ran back along the kerb with the box camera and found Bun Bun still saluting, as solemn as a general, though the last line had gone, with Cici beside him holding the little paper flag she had bought him. On the back of that print Alin wrote: *Where will you be next seventeenth, Ci?*
 
 Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself, and when Cepot came on, the red-faced clown who made fun of everyone, even the gods, Cici laughed so hard she had to hold on to Koko. Alin lifted the camera and pressed the lever. Two days later, in the darkroom, the photograph came up almost completely black, except for one light bulb and the faint white curve of somebody’s smile. She kept it anyway. She knew whose smile it was.
 
@@ -671,7 +699,21 @@ Bun Bun called her *Bu Bos* for a week. It drove her mad, which only made him do
 
 * * *
 
-In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own wages, and wrote it in the book. That night, at the back of her sales book, she wrote: *Where will you be next seventeenth, Ci?*
+In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.
+
+On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang *Indonesia Raya*. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.
+
+You couldn’t hurry dough, the bakers at Rasa always said. But nobody had ever told Alin how to make it wait.
+
+*Slower*, she thought. *Slower.* She wasn’t sure she was still thinking about the flag.
+
+It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.
+
+Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”
+
+“Not yet,” Cici whispered.
+
+Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own wages, and wrote it in the book. That night, at the back of her sales book, she wrote: *Where will you be next seventeenth, Ci?*
 
 Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. When Cepot came on, the red-faced clown who made fun of everyone, even the gods, he haggled with a market seller over the price of one egg, and lost. “He’s worse than Ko Awan,” Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat.
 
@@ -767,7 +809,23 @@ For Independence Day the children practised *Manuk Dadali*, a Sundanese song abo
 
 * * *
 
-In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As they passed, she heard Bun Bun on the kerb humming *Manuk Dadali* at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and saluted.
+In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.
+
+On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang *Indonesia Raya*. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.
+
+Alin counted what was left of the song in numbers, the way Mang Udjo had taught her, and then the pulls left on the rope. There was far more song than rope.
+
+*Slower*, she thought. *Slower.* She wasn’t sure she was still thinking about the flag.
+
+It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.
+
+Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice hummed the last note of the song, a little late and perfectly in tune.
+
+“Bun Bun,” whispered Cici. “It’s finished.”
+
+“Not yet,” said Bun Bun, and hummed it again until his breath ran out.
+
+Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As they passed, she heard Bun Bun on the kerb humming *Manuk Dadali* at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and saluted.
 
 That night, in her exercise book of numbers, Alin wrote: *Where will you be next seventeenth, Ci? Wherever it is, I want you to hear this song.*
 
@@ -881,7 +939,23 @@ By the third day the fever was gone and Bun Bun was enjoying himself enormously.
 
 * * *
 
-In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun, fully recovered, saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: *Where will you be next seventeenth, Ci? Wherever it is, wrap up warm.*
+In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.
+
+On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang *Indonesia Raya*. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.
+
+The girl in front of Alin was swaying. The sun was already hot on their necks, and perhaps she hadn’t had breakfast. Alin took hold of her elbow without turning her head, and didn’t let go. For that girl’s sake, the flag ought to hurry.
+
+*Slower*, thought Alin all the same. *Slower.* She wasn’t sure she was still thinking about the flag.
+
+It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.
+
+Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence came a sneeze, the very last of Bun Bun’s cold, so loud that the birds flew up off the roof.
+
+“Sorry, heroes,” said a small voice.
+
+“Shh,” whispered Cici. “It isn’t finished yet.”
+
+Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun, fully recovered, saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: *Where will you be next seventeenth, Ci? Wherever it is, wrap up warm.*
 
 Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun announced that patients who had recovered were allowed to stay up, and he lasted until Cepot came on, the red-faced clown who made fun of everyone, even the gods. Then he laughed so hard that Alin took his temperature again, just in case.
 

@@ -3,9 +3,9 @@
 //   node keybeats.js <game folder>/content.js      (merge.js runs it at the end)
 const fs=require('fs'),vm=require('vm');
 module.exports=function(STORY){
-  const W={en:{wayang:'Then the gamelan started up',window:'On the walk back, Alin stopped',draw:'On the bemo home she took a pencil',nights:'Every night, while Cici was up on the roof',laundry:'The next evening, folding laundry together',cry:'She cried quietly all the way home on the bemo',
+  const W={en:{flag:'In the middle of August the whole city',pawai:'Afterwards the school processions marched',wayang:'Then the gamelan started up',window:'On the walk back, Alin stopped',draw:'On the bemo home she took a pencil',nights:'Every night, while Cici was up on the roof',laundry:'The next evening, folding laundry together',cry:'She cried quietly all the way home on the bemo',
       mouth:/her hand over her mouth/,packets:'Then she found the packets',pen:'Inside, on a square of cotton wool',hug:/^(After that )?Alin couldn’t say anything/,gone:'Now she stepped back until she had them all',track:'Mama watched the empty track',shop:'At the bottom of the page she drew the shop'},
-    id:{wayang:'Lalu gamelan mulai berbunyi',window:'Dalam perjalanan pulang, aku berhenti',draw:'Di bemo pulang, aku mengambil pensil',nights:'Setiap malam, selagi Cici di atap',laundry:'Malam berikutnya, sambil melipat cucian',cry:'Sepanjang jalan pulang di bemo aku menangis',
+    id:{flag:'Pertengahan Agustus',pawai:'Sesudah itu barisan',wayang:'Lalu gamelan mulai berbunyi',window:'Dalam perjalanan pulang, aku berhenti',draw:'Di bemo pulang, aku mengambil pensil',nights:'Setiap malam, selagi Cici di atap',laundry:'Malam berikutnya, sambil melipat cucian',cry:'Sepanjang jalan pulang di bemo aku menangis',
       mouth:/menutup mulut dengan tangannya/,packets:'Lalu ia menemukan bungkus-bungkus',pen:'Di dalamnya, di atas segumpal kapas',hug:/^(Aku tidak bisa berkata apa-apa\.|Sesudah itu aku tidak bisa berkata)/,gone:'Sekarang aku mundur beberapa langkah',track:'Lama Mama memandangi rel',shop:'Di bagian bawah kertas kugambar toko'}};
   const hit=(p,w)=>w instanceof RegExp?w.test(p):p.startsWith(w);
   // the page that begins with these words, turning the page there first if the words come later on a page
@@ -18,6 +18,7 @@ module.exports=function(STORY){
       p.forEach((pg,i)=>{if(pg.kind!=='text')return;const j=pg.paras.findIndex(x=>x.indexOf(w.draw)>0);if(j<0)return;const x=pg.paras[j],c=x.indexOf(w.draw);
         p.splice(i,1,{...pg,paras:[...pg.paras.slice(0,j),x.slice(0,c).trim()]},{...pg,paras:[x.slice(c),...pg.paras.slice(j+1)]})});
       const a=start(p,w.draw);set(p,a,p.findIndex(x=>x.opts),'drawing')});
+    each(11,p=>{const f=start(p,w.flag);set(p,f,start(p,w.pawai),'flag')}); // the flag-raising, before the procession
     each(11,p=>{const y=start(p,w.wayang);start(p,w.nights);const b=start(p,w.laundry);set(p,y,y+1,'wayang');set(p,y+(p[y+1].bg==='wayang2'?2:1),b,'savings');
       const x=p[y].paras[0],c=['a flask of tea. ','termos teh. '].map(t=>x.indexOf(t)<0?-1:x.indexOf(t)+t.length).find(i=>i>0); // the stage first, then the family's faces
       if(c){p.splice(y,1,{...p[y],paras:[x.slice(0,c).trim()]},{...p[y],paras:[x.slice(c)],bg:'wayang2'})}

@@ -468,8 +468,15 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                        'first patient, and he charged the neighbours’ children five sen each to look at his tongue.',
                        '“You can’t charge them,” said Alin. “You’re the patient.”',
                        '“That’s why I can charge,” said Bun Bun. “Patients are rare.”'],
-                      ['In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the '
-                       'school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they '
+                      ['In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.',
+                       'On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang *Indonesia Raya*. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.',
+                       'The girl in front of Alin was swaying. The sun was already hot on their necks, and perhaps she hadn’t had breakfast. Alin took hold of her elbow without turning her head, and didn’t let go. For that girl’s sake, the flag ought to hurry.',
+                       '*Slower*, thought Alin all the same. *Slower.* She wasn’t sure she was still thinking about the flag.',
+                       'It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.',
+                       'Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence came a sneeze, the very last of Bun Bun’s cold, so loud that the birds flew up off the roof.',
+                       '“Sorry, heroes,” said a small voice.',
+                       '“Shh,” whispered Cici. “It isn’t finished yet.”',
+                       'Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they '
                        'passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun, fully '
                        'recovered, saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: *Where will you be '
                        'next seventeenth, Ci? Wherever it is, wrap up warm.*',
@@ -532,8 +539,15 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                        'hands, a different shape for every note, and to write songs down as rows of numbers in a little exercise book, the way he showed her: 1 for *do*, 5 for *sol*.',
                        'For Independence Day the children practised *Manuk Dadali*, a Sundanese song about the eagle, Garuda, flying high. It was easy enough that Bun Bun learned the high notes in '
                        'an afternoon, and beautiful enough that Alin had to stop playing the first time they got all the way through it. Mang Udjo pretended not to notice.'],
-                      ['In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the '
-                       'school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they '
+                      ['In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.',
+                       'On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang *Indonesia Raya*. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.',
+                       'Alin counted what was left of the song in numbers, the way Mang Udjo had taught her, and then the pulls left on the rope. There was far more song than rope.',
+                       '*Slower*, she thought. *Slower.* She wasn’t sure she was still thinking about the flag.',
+                       'It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.',
+                       'Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice hummed the last note of the song, a little late and perfectly in tune.',
+                       '“Bun Bun,” whispered Cici. “It’s finished.”',
+                       '“Not yet,” said Bun Bun, and hummed it again until his breath ran out.',
+                       'Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they '
                        'passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As they passed, she '
                        'heard Bun Bun on the kerb humming *Manuk Dadali* at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and '
                        'saluted.',
@@ -591,8 +605,14 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                      [['In August Alin photographed everything she couldn’t bear Cici to forget. Ci Hwa’s list on the wall. Koko’s racquet hanging by the door. The jasmine on the roof. Mama’s finger '
                        'running down the *buku bon*. Every roll was eight choices, and every choice took her longer than the last. She paid for the film out of the delivery money and gave it its own '
                        'line in the book. By the middle of the month Pak Harun was letting her develop on her own.'],
-                      ['In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the '
-                       'school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they '
+                      ['In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.',
+                       'On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang *Indonesia Raya*. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.',
+                       'The box camera was in her satchel, against the classroom wall. If they had let her, Alin would have pressed the lever now, with the flag still on its way. In a photograph it would never reach the top.',
+                       '*Slower*, she thought. *Slower.* She wasn’t sure she was still thinking about the flag.',
+                       'It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.',
+                       'Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”',
+                       '“Not yet,” Cici whispered.',
+                       'Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they '
                        'passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As soon as the '
                        'procession broke up, she ran back along the kerb with the box camera and found Bun Bun still saluting, as solemn as a general, though the last line had gone, with Cici beside '
                        'him holding the little paper flag she had bought him. On the back of that print Alin wrote: *Where will you be next seventeenth, Ci?*',
@@ -646,8 +666,14 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                        'She ran the counter alone all day. She weighed, priced, wrapped and bargained, and she wrote every sale in the book. When Papa came home on Sunday, he read the book twice. '
                        'Then he looked at Koko, and Koko shrugged. “She’s better at it,” he said. “I’d rather fix the radio.”',
                        'Bun Bun called her *Bu Bos* for a week. It drove her mad, which only made him do it more.'],
-                      ['In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, paper bunting was strung across the streets, and on the seventeenth the '
-                       'school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they '
+                      ['In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.',
+                       'On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang *Indonesia Raya*. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.',
+                       'You couldn’t hurry dough, the bakers at Rasa always said. But nobody had ever told Alin how to make it wait.',
+                       '*Slower*, she thought. *Slower.* She wasn’t sure she was still thinking about the flag.',
+                       'It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.',
+                       'Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”',
+                       '“Not yet,” Cici whispered.',
+                       'Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they '
                        'passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun saluted every '
                        'line from the kerb, as solemn as a general. Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own '
                        'wages, and wrote it in the book. That night, at the back of her sales book, she wrote: *Where will you be next seventeenth, Ci?*',
@@ -776,8 +802,15 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                        'Dokter Alin, lalu menarik bayaran lima sen dari anak-anak tetangga yang mau melihat lidahnya.',
                        '“Kamu nggak boleh minta bayaran,” kataku. “Kamu kan pasiennya.”',
                        '“Justru karena itu,” kata Bun Bun. “Pasien itu langka.”'],
-                      ['Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas '
-                       'barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah '
+                      ['Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintasi jalan.',
+                       'Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan *Indonesia Raya*. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.',
+                       'Anak di depanku mulai oleng. Matahari sudah menyengat tengkuk kami, dan mungkin dia belum sarapan. Kupegang sikunya tanpa menoleh, dan tidak kulepaskan. Demi dia, seharusnya bendera itu cepat-cepat sampai.',
+                       'Tetap saja kataku dalam hati, *pelan-pelan*. *Pelan-pelan.* Aku tidak yakin yang kupikirkan masih bendera itu.',
+                       'Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.',
+                       'Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar bersin, sisa terakhir masuk angin Bun Bun, begitu keras sampai burung-burung di atap beterbangan.',
+                       '“Maaf, Pahlawan,” kata sebuah suara kecil.',
+                       '“Sst,” bisik Cici. “Belum selesai.”',
+                       'Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah '
                        'jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga '
                        'ikut berdandan. Bun Bun, yang sudah sembuh benar, menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil. '
                        'Malamnya, di buku catatan obatku, aku menulis: *Di mana Cici tujuh belasan tahun depan? Di mana pun itu, jangan lupa pakai baju hangat.*',
@@ -843,8 +876,15 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                        'Mang Udjo, satu bentuk untuk setiap nada, dan menulis lagu sebagai deretan angka di sebuah buku tulis kecil, seperti yang ia ajarkan: 1 untuk *do*, 5 untuk *sol*.',
                        'Untuk Hari Kemerdekaan, anak-anak berlatih *Manuk Dadali*, lagu Sunda tentang burung garuda yang terbang tinggi. Lagunya cukup mudah sampai Bun Bun bisa menghafal nada-nada '
                        'tingginya dalam satu sore, dan cukup indah sampai aku harus berhenti bermain waktu pertama kali kami berhasil memainkannya sampai habis. Mang Udjo pura-pura tidak melihat.'],
-                      ['Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas '
-                       'barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah '
+                      ['Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintasi jalan.',
+                       'Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan *Indonesia Raya*. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.',
+                       'Kuhitung sisa lagunya dalam angka, seperti yang diajarkan Mang Udjo, lalu kuhitung sisa tarikan talinya. Lagunya masih jauh lebih panjang daripada talinya.',
+                       '*Pelan-pelan*, kataku dalam hati. *Pelan-pelan.* Aku tidak yakin yang kupikirkan masih bendera itu.',
+                       'Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.',
+                       'Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar, sebuah suara kecil menyenandungkan nada terakhir lagu itu, sedikit terlambat, tapi tepat sekali nadanya.',
+                       '“Bun Bun,” bisik Cici, “lagunya sudah selesai.”',
+                       '“Belum,” kata Bun Bun, lalu menyenandungkannya sekali lagi sampai napasnya habis.',
+                       'Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah '
                        'jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga '
                        'ikut berdandan. Waktu barisan kami lewat, kudengar Bun Bun di pinggir jalan menyenandungkan *Manuk Dadali* keras-keras, padahal Cici berdiri tepat di sebelahnya. Sepanjang '
                        'jalan aku melotot ke arahnya. Ia nyengir lalu memberi hormat.',
@@ -905,8 +945,14 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                      [['Bulan Agustus aku memotret semua yang tidak rela kubiarkan Cici lupakan. Daftar Ci Hwa di dinding. Raket Koko yang tergantung di dekat pintu. Melati di atap. Jari Mama yang '
                        'menelusuri *buku bon*. Setiap rol berarti delapan pilihan, dan setiap pilihan makin lama kuputuskan. Filmnya kubayar dari uang antaran, dan di buku kuberi baris sendiri. '
                        'Menjelang pertengahan bulan, Pak Harun sudah membiarkanku mencuci foto sendirian.'],
-                      ['Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas '
-                       'barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah '
+                      ['Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintasi jalan.',
+                       'Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan *Indonesia Raya*. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.',
+                       'Kamera kotakku ada di dalam tas, tersandar di tembok kelas. Kalau boleh, sekarang juga kutekan tuasnya, selagi bendera masih di tengah jalan. Di dalam foto, bendera itu tidak akan pernah sampai ke puncak.',
+                       '*Pelan-pelan*, kataku dalam hati. *Pelan-pelan.* Aku tidak yakin yang kupikirkan masih bendera itu.',
+                       'Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.',
+                       'Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum?”',
+                       '“Belum,” bisik Cici.',
+                       'Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah '
                        'jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga '
                        'ikut berdandan. Begitu barisan bubar, aku berlari kembali menyusuri pinggir jalan dengan kamera kotakku, dan kudapati Bun Bun masih memberi hormat, khidmat seperti seorang '
                        'jenderal, padahal barisan terakhir sudah lewat, dengan Cici di sebelahnya memegang bendera kertas kecil yang dibelikannya. Di balik foto itu kutulis: *Di mana Cici tujuh '
@@ -963,8 +1009,14 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                        'Seharian aku menjaga toko sendirian. Aku menimbang, menghitung harga, membungkus, dan menawar, dan setiap penjualan kucatat di buku. Waktu Papa pulang hari Minggu, ia membaca '
                        'buku itu dua kali. Lalu ia melihat Koko, dan Koko mengangkat bahu. “Dia lebih jago,” katanya. “Aku lebih suka membetulkan radio.”',
                        'Seminggu penuh Bun Bun memanggilku *Bu Bos*. Aku kesal setengah mati, dan justru karena itu ia makin rajin memanggilku begitu.'],
-                      ['Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintasi jalan, dan pada tanggal tujuh belas '
-                       'barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah '
+                      ['Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintasi jalan.',
+                       'Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan *Indonesia Raya*. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.',
+                       'Adonan tidak bisa diburu-buru, begitu kata para tukang roti di Rasa. Tapi tidak ada yang pernah memberitahuku cara menyuruhnya menunggu.',
+                       '*Pelan-pelan*, kataku dalam hati. *Pelan-pelan.* Aku tidak yakin yang kupikirkan masih bendera itu.',
+                       'Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.',
+                       'Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum?”',
+                       '“Belum,” bisik Cici.',
+                       'Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah '
                        'jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga '
                        'ikut berdandan. Bun Bun menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil, dan aku membelikan mereka '
                        'berdua kue kecil bersalut gula merah putih dari Rasa dengan upahku sendiri, lalu kucatat di buku. Malamnya, di halaman belakang buku penjualanku, kutulis: *Di mana Cici tujuh '
