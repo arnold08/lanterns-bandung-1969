@@ -963,7 +963,7 @@ Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di seti
 
 Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan *Indonesia Raya*. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.
 
-Anak di depanku mulai oleng. Matahari sudah menyengat tengkuk kami, dan mungkin dia belum sarapan. Kupegang sikunya tanpa menoleh, dan tidak kulepaskan. Demi dia, seharusnya bendera itu cepat-cepat sampai.
+Anak di sebelahku mulai oleng. Matahari sudah menyengat tengkuk kami, dan mungkin dia belum sarapan. Dengan tangan yang bebas kupegang bagian belakang rompinya tanpa menoleh, dan tidak kulepaskan. Demi dia, seharusnya bendera itu cepat-cepat sampai.
 
 Tetap saja kataku dalam hati, *pelan-pelan*. *Pelan-pelan.* Aku tidak yakin yang kupikirkan masih bendera itu.
 

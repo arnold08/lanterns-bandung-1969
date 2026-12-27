@@ -2594,7 +2594,7 @@ window.STORY = {
        "paras": [
         "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.",
         "On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang Indonesia Raya. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.",
-        "The girl in front of Alin was swaying. The sun was already hot on their necks, and perhaps she hadn’t had breakfast. Alin took hold of her elbow without turning her head, and didn’t let go. For that girl’s sake, the flag ought to hurry.",
+        "The girl next to Alin was swaying. The sun was already hot on their necks, and perhaps she hadn’t had breakfast. With her free hand, Alin took hold of the back of her vest without turning her head, and didn’t let go. For that girl’s sake, the flag ought to hurry.",
         "Slower, thought Alin all the same. Slower. She wasn’t sure she was still thinking about the flag.",
         "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
         "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence came a sneeze, the very last of Bun Bun’s cold, so loud that the birds flew up off the roof.",
@@ -10628,7 +10628,7 @@ window.STORY = {
        "paras": [
         "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintasi jalan.",
         "Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan Indonesia Raya. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.",
-        "Anak di depanku mulai oleng. Matahari sudah menyengat tengkuk kami, dan mungkin dia belum sarapan. Kupegang sikunya tanpa menoleh, dan tidak kulepaskan. Demi dia, seharusnya bendera itu cepat-cepat sampai.",
+        "Anak di sebelahku mulai oleng. Matahari sudah menyengat tengkuk kami, dan mungkin dia belum sarapan. Dengan tangan yang bebas kupegang bagian belakang rompinya tanpa menoleh, dan tidak kulepaskan. Demi dia, seharusnya bendera itu cepat-cepat sampai.",
         "Tetap saja kataku dalam hati, pelan-pelan. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu.",
         "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
         "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar bersin, sisa terakhir masuk angin Bun Bun, begitu keras sampai burung-burung di atap beterbangan.",

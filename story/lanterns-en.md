@@ -943,7 +943,7 @@ In the middle of August the whole city dressed itself in red and white. Flags we
 
 On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang *Indonesia Raya*. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.
 
-The girl in front of Alin was swaying. The sun was already hot on their necks, and perhaps she hadn’t had breakfast. Alin took hold of her elbow without turning her head, and didn’t let go. For that girl’s sake, the flag ought to hurry.
+The girl next to Alin was swaying. The sun was already hot on their necks, and perhaps she hadn’t had breakfast. With her free hand, Alin took hold of the back of her vest without turning her head, and didn’t let go. For that girl’s sake, the flag ought to hurry.
 
 *Slower*, thought Alin all the same. *Slower.* She wasn’t sure she was still thinking about the flag.
 
