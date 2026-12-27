@@ -1003,6 +1003,10 @@ Alin couldn’t say anything at all. So she hugged her sister, hard, the box squ
 
 “And water my flowers,” Cici whispered into her hair. “You and Ci Hwa. The jasmine sulks if you forget it.”
 
+Alin took the pale-blue airmail sheets out of her satchel and divided the stack in two, half for Cici and half for herself. She didn’t need to count them.
+
+“*Pas*,” said Cici, and pulled her close again.
+
 **◆ Branch point 6: What are Alin’s last words to Cici?**
 
 - **“Write first. I’ll write back faster.” (main path)**
@@ -1039,6 +1043,14 @@ Every morning now, before school, Alin and Ci Hwa climbed to the roof to water C
 
 “See,” said Ci Hwa, with a small smile Alin hadn’t seen before. “Somebody has to stay and keep things growing.”
 
+That week Koko had news too. “Koes Bersaudara have a new name,” he said at dinner. “One brother’s left, and they’ve found a drummer from outside the family.”
+
+“So they’re Koes Minus,” said Bun Bun.
+
+“Koes *Plus*,” said Koko. “And when their first record comes out, I’m buying it.”
+
+“Must you?” said Mama.
+
 One evening Alin pinned her old school timetable to the wall above the table, with the lessons to the wall and Mang Ujang facing the room. It was only pencil, and his left ear was wrong. But it was where everything had started.
 
 “He’s watching me eat,” said Bun Bun.
@@ -1050,6 +1062,10 @@ On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had 
 Under the title she had written: *Saya ingin menjadi arsitek*. I want to be an architect. I want to draw the buildings of Bandung, and one day build new ones. Near the bottom she had also written: I want other people’s sisters to have something beautiful to remember, too.
 
 In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
+
+At the next desk, Yenny held up her own essay. *I want to be the first doctor on the moon*, it said. Underneath, in the same red ink: *Bandung first.*
+
+“So that’s a yes,” whispered Yenny.
 
 At the end of the month came the Mid-Autumn moon. Once, Papa said, the whole street used to hang lanterns for it, and children carried them up and down the road at night. Now nobody did. Not outside.
 
@@ -1081,7 +1097,7 @@ Alin was nearly seventeen now, in her last year at Santa Angela. A folder of dra
 
 They read the letter together, all of them, at the table above the shop.
 
-*Lin-Lin,* it began. *Today I went to the Floriade in Amsterdam. It is the biggest flower show in the world, and it only comes once every ten years. There are gardens as far as you can see, and a cable car that floats right over them. I rode it twice. I thought of Mama, and of the roof, and of all of you.*
+*Lin-Lin,* it began. *I should be in the library, finishing my thesis. It is about promises, although my professor calls them contracts. But today I went to the Floriade in Amsterdam. It is the biggest flower show in the world, and it only comes once every ten years. There are gardens as far as you can see, and a cable car that floats right over them. I rode it twice. I thought of Mama, and of the roof, and of all of you.*
 
 Inside was a photograph. There was Cici, in a long winter coat, standing in front of a sea of tulips, laughing at whoever held the camera. Under her arm was a sketchbook with a marbled cover, worn soft at the corners. And on the front of her coat, if you looked closely, one button didn’t match the others.
 
@@ -1259,7 +1275,7 @@ Alin hadn’t thought of that. She wished she had.
 
 **In every version**
 
-*As the main path, from “Then she reached into her handbag” to the paragraph beginning “And water my flowers, Cici whispered”.*
+*As the main path, from “Then she reached into her handbag” to the paragraph beginning “Pas, said Cici, and pulled her”.*
 
 **“Write first. I’ll write back faster.” (the diary, then the hug)**
 
@@ -1291,6 +1307,8 @@ The train began to move, and Alin found that she had no words left at all. So sh
 
 *As the main path, from “Every morning now, before school, Alin” to the paragraph beginning “See, said Ci Hwa, with a”.*
 
+*As the main path, from “That week Koko had news too” to the paragraph beginning “Must you? said Mama”.*
+
 **If Cici has the timetable, the passage about pinning it to the wall becomes**
 
 Oma Lies’s sketchbook still lay in Alin’s satchel, with more than half its pages blank. One evening she sharpened her pencil and drew the station: the lamp, the wet track, the place where the platform stopped. The next evening she drew the roof, and the evening after that she drew the shop. Nobody had asked her to. It wasn’t for anyone’s suitcase. She drew them because she wanted to see how they were made.
@@ -1298,6 +1316,8 @@ Oma Lies’s sketchbook still lay in Alin’s satchel, with more than half its p
 **In every version**
 
 *As the main path, from “On Monday morning Suster Fransiska handed” to the paragraph beginning “In the margin, in Suster Fransiska’s”.*
+
+*As the main path, from “At the next desk, Yenny held” to the paragraph beginning “So that’s a yes, whispered Yenny”.*
 
 *As the main path, from “At the end of the month” to the paragraph beginning “They stayed up there until the”.*
 
@@ -1309,9 +1329,9 @@ Oma Lies’s sketchbook still lay in Alin’s satchel, with more than half its p
 
 #### Epilogue: April 1972
 
-*As the main path, from “The envelope arrived nearly three years” to the paragraph beginning “They read the letter together, all”.*
+*As the main path, from “Cici kept her promise. For nearly” to the paragraph beginning “They read the letter together, all”.*
 
-*As the main path: the paragraph beginning “Lin-Lin, it began. Today I went”.*
+*As the main path: the paragraph beginning “Lin-Lin, it began. I should be”.*
 
 *As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she bought the tulip diary, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
 
@@ -1321,7 +1341,7 @@ Oma Lies’s sketchbook still lay in Alin’s satchel, with more than half its p
 
 *She had both arms wrapped round herself, as if somebody were hugging her, and from her coat pocket stuck the corner of an old school timetable.*
 
-*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Bun Bun was unbearable for a”.*
+*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Tell Papa, the letter said, I”.*
 
 *Then her reply and the closing words, as the main path. If she gave Mama the money, the line for choice 5 is:*
 
@@ -1451,7 +1471,7 @@ Alin picked up her pencil and wrote it down.
 
 #### 16. Stasiun Bandung
 
-*As the main path: the paragraph beginning “The whole family went to the”.*
+*As the main path, from “The whole family went to the” to the paragraph beginning “Engkong never said, said Papa”.*
 
 The platform smelled of coal smoke and *kue* and rain. Round Alin’s neck hung the old box camera. Pak Harun had lent it to her for the day, with one picture left on the roll. “Eight to a roll,” he had said, “and you’ve used seven. So you must choose.”
 
@@ -1511,7 +1531,7 @@ Bun Bun put his heels together and saluted. Cici saluted back.
 
 After that Alin couldn’t say anything at all. So she hugged her sister, hard, the box squashed between them, until the guard blew the second whistle.
 
-*As the main path: the paragraph beginning “And water my flowers, Cici whispered”.*
+*As the main path, from “And water my flowers, Cici whispered” to the paragraph beginning “Pas, said Cici, and pulled her”.*
 
 **◆ Branch point 6: What are Alin’s last words to Cici?**
 
@@ -1559,6 +1579,8 @@ She held her breath and pressed the lever.
 
 *As the main path, from “Every morning now, before school, Alin” to the paragraph beginning “See, said Ci Hwa, with a”.*
 
+*As the main path, from “That week Koko had news too” to the paragraph beginning “Must you? said Mama”.*
+
 One evening Alin pinned a photograph to the wall above the table. It was the one from the night of the *wayang*, almost completely black, with one light bulb and the faint white curve of somebody’s smile.
 
 “That one’s broken,” said Bun Bun.
@@ -1573,7 +1595,9 @@ Under the title she had written: *Saya ingin menjadi juru potret*. I want to be 
 
 In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
 
-She took it to Seni Abadi in her satchel. Pak Harun read both pages under the red bulb, holding them close to his nose.
+*As the main path, from “At the next desk, Yenny held” to the paragraph beginning “So that’s a yes, whispered Yenny”.*
+
+Alin took her essay to Seni Abadi in her satchel. Pak Harun read both pages under the red bulb, holding them close to his nose.
 
 “So that nobody forgets,” he said. He took the bamboo tongs down from their nail, put them in her hand, and went to stand in the corner, the very corner where she had stood on the first afternoon.
 
@@ -1607,13 +1631,13 @@ Alin made a second print, for the first letter to Leiden. On the back, with the 
 
 #### Epilogue: April 1972
 
-*As the main path: the paragraph beginning “The envelope arrived nearly three years”.*
+*As the main path: the paragraph beginning “Cici kept her promise. For nearly”.*
 
 Alin was nearly seventeen now, in her last year at Santa Angela. A box of prints sat on the table, the best of three years, ready for the entrance exam of the art school at ITB. Pak Harun had said that anyone who wanted to catch light had better learn to draw it first. Koko was already at ITB, in his third year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
 
 *As the main path: the paragraph beginning “They read the letter together, all”.*
 
-*As the main path: the paragraph beginning “Lin-Lin, it began. Today I went”.*
+*As the main path: the paragraph beginning “Lin-Lin, it began. I should be”.*
 
 *As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she had the portrait taken, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
 
@@ -1627,7 +1651,7 @@ Alin was nearly seventeen now, in her last year at Santa Angela. A box of prints
 
 *She had both arms wrapped round herself, as if somebody were hugging her, and from her coat pocket stuck the corner of a photograph.*
 
-*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Bun Bun was unbearable for a”.*
+*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Tell Papa, the letter said, I”.*
 
 *Then her reply, with one passage for each choice, and the closing words, as the main path. On this path the lines for choice 5 are:*
 
@@ -1749,7 +1773,7 @@ Shutters didn’t open by themselves. Alin pulled the lamp closer, and wrote the
 
 #### 16. Stasiun Bandung
 
-*As the main path: the paragraph beginning “The whole family went to the”.*
+*As the main path, from “The whole family went to the” to the paragraph beginning “Engkong never said, said Papa”.*
 
 The platform smelled of coal smoke and *kue* and rain. A boy in a white apron came running down it, holding a cake box flat in front of him with both hands. “Halim?” he panted. “From Rasa.”
 
@@ -1817,7 +1841,7 @@ Bun Bun had never looked so pleased in his life.
 
 After that Alin couldn’t say anything at all. So she hugged her sister, hard, the box squashed between them, until the guard blew the second whistle.
 
-*As the main path: the paragraph beginning “And water my flowers, Cici whispered”.*
+*As the main path, from “And water my flowers, Cici whispered” to the paragraph beginning “Pas, said Cici, and pulled her”.*
 
 **◆ Branch point 6: What are Alin’s last words to Cici?**
 
@@ -1851,13 +1875,17 @@ The train began to move, and Alin found that she had no words left at all. So sh
 
 *As the main path, from “Every morning now, before school, Alin” to the paragraph beginning “See, said Ci Hwa, with a”.*
 
+*As the main path, from “That week Koko had news too” to the paragraph beginning “Must you? said Mama”.*
+
 On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had read. Alin was secretly proud that she had filled two whole pages.
 
 Under the title she had written: *Saya ingin punya toko sendiri*. I want to have my own shop one day, with my name on the sign. Near the bottom she had also written: I want it to be a shop where nobody minds if two people share one ice cream.
 
 In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
 
-She read it out at dinner.
+*As the main path, from “At the next desk, Yenny held” to the paragraph beginning “So that’s a yes, whispered Yenny”.*
+
+Alin read hers out at dinner.
 
 “Which name?” asked Bun Bun.
 
@@ -1901,13 +1929,13 @@ In her little book Alin wrote: *2 tutti frutti. Eaten: 1.*
 
 #### Epilogue: April 1972
 
-*As the main path: the paragraph beginning “The envelope arrived nearly three years”.*
+*As the main path: the paragraph beginning “Cici kept her promise. For nearly”.*
 
 Alin was nearly seventeen now, in her last year at Santa Angela. Her fourth sales book lay on the table, open at the page where she and Bu Wati had worked out the price of an oven, the rent of a small shop, and how long it would take her to save for them. *Four years*, it said at the bottom. *Three, if it rains.* Koko was at ITB, in his third year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
 
 *As the main path: the paragraph beginning “They read the letter together, all”.*
 
-*As the main path: the paragraph beginning “Lin-Lin, it began. Today I went”.*
+*As the main path: the paragraph beginning “Lin-Lin, it began. I should be”.*
 
 *As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she copied out the recipes, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
 
@@ -1923,7 +1951,7 @@ Alin was nearly seventeen now, in her last year at Santa Angela. Her fourth sale
 
 *She had both arms wrapped round herself, as if somebody were hugging her, and from her coat pocket stuck a brown card, spotted all over with butter.*
 
-*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Bun Bun was unbearable for a”.*
+*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Tell Papa, the letter said, I”.*
 
 *Then her reply, with one passage for each choice, and the closing words, as the main path. On this path the lines for choice 5 are:*
 
@@ -2035,7 +2063,7 @@ Then it was her turn, and she picked up the pencil.
 
 #### 16. Stasiun Bandung
 
-*As the main path: the paragraph beginning “The whole family went to the”.*
+*As the main path, from “The whole family went to the” to the paragraph beginning “Engkong never said, said Papa”.*
 
 The platform smelled of coal smoke and *kue* and rain. At the far end, behind a mountain of baskets, stood twelve children with twelve towels wrapped round twelve things that mustn’t rattle. Ci Hwa walked past them with her list and didn’t look at them once. That was how Alin knew that everything was in order.
 
@@ -2103,7 +2131,7 @@ So she put them round Cici instead. She held on until she could feel Cici’s he
 
 After that Alin couldn’t say anything at all. So she hugged her sister, hard, the box squashed between them, until the guard blew the second whistle.
 
-*As the main path: the paragraph beginning “And water my flowers, Cici whispered”.*
+*As the main path, from “And water my flowers, Cici whispered” to the paragraph beginning “Pas, said Cici, and pulled her”.*
 
 **◆ Branch point 6: What are Alin’s last words to Cici?**
 
@@ -2141,11 +2169,15 @@ Behind them the children had started the song again. Nobody had told them to. Th
 
 *As the main path, from “Every morning now, before school, Alin” to the paragraph beginning “See, said Ci Hwa, with a”.*
 
+*As the main path, from “That week Koko had news too” to the paragraph beginning “Must you? said Mama”.*
+
 On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had read. Alin was secretly proud that she had filled two whole pages.
 
 Under the title she had written: *Saya ingin menjadi guru musik*. I want to be a music teacher, so that everyone learns that one note alone is not a song. Near the bottom she had also written: I will give the highest note to the smallest child, because he will shake it with his whole body.
 
 In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
+
+*As the main path, from “At the next desk, Yenny held” to the paragraph beginning “So that’s a yes, whispered Yenny”.*
 
 The next Sunday the rain held up the bemo, and by the time Alin came down the lane to the yard, they had started without her. She stopped at the gate to listen.
 
@@ -2183,13 +2215,13 @@ Then she hummed it from the page, to see if it was true. The girl with *fa* join
 
 #### Epilogue: April 1972
 
-*As the main path: the paragraph beginning “The envelope arrived nearly three years”.*
+*As the main path: the paragraph beginning “Cici kept her promise. For nearly”.*
 
 Alin was nearly seventeen now, in her last year at Santa Angela. Her fifth exercise book of songs lay on the table, all in numbers, on top of the forms for the teachers’ college. On Sundays she had eleven pupils of her own, and one brother who thought he was the teacher. Koko was at ITB, in his third year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
 
 *As the main path: the paragraph beginning “They read the letter together, all”.*
 
-*As the main path: the paragraph beginning “Lin-Lin, it began. Today I went”.*
+*As the main path: the paragraph beginning “Lin-Lin, it began. I should be”.*
 
 *As the main path, the paragraph beginning “Inside was a photograph. There was”, but if she bought the angklung, “Under her arm was a sketchbook with a marbled cover, worn soft at the corners.” becomes:*
 
@@ -2205,7 +2237,7 @@ Alin was nearly seventeen now, in her last year at Santa Angela. Her fifth exerc
 
 *She had both arms wrapped round herself, as if somebody were hugging her, and from her coat pocket stuck a slip of bamboo.*
 
-*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Bun Bun was unbearable for a”.*
+*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Tell Papa, the letter said, I”.*
 
 *Then her reply, with one passage for each choice, and the closing words, as the main path. On this path the lines for choice 5 are:*
 
@@ -2313,7 +2345,7 @@ Alin had been waiting for weeks. Now she got up, washed her hands, dried them on
 
 #### 16. Stasiun Bandung
 
-*As the main path: the paragraph beginning “The whole family went to the”.*
+*As the main path, from “The whole family went to the” to the paragraph beginning “Engkong never said, said Papa”.*
 
 The platform smelled of coal smoke and *kue* and rain. Yenny came running down it with one sock lower than the other. “I’m here as your doctor,” she told Cici, when she could speak.
 
@@ -2375,7 +2407,7 @@ So she put them round Cici instead. She held on until she could feel Cici’s he
 
 After that Alin couldn’t say anything at all. So she hugged her sister, hard, the box squashed between them, until the guard blew the second whistle.
 
-*As the main path: the paragraph beginning “And water my flowers, Cici whispered”.*
+*As the main path, from “And water my flowers, Cici whispered” to the paragraph beginning “Pas, said Cici, and pulled her”.*
 
 **◆ Branch point 6: What are Alin’s last words to Cici?**
 
@@ -2409,6 +2441,8 @@ The train began to move, and Alin found that she had no words left at all. So sh
 
 *As the main path, from “Every morning now, before school, Alin” to the paragraph beginning “See, said Ci Hwa, with a”.*
 
+*As the main path, from “That week Koko had news too” to the paragraph beginning “Must you? said Mama”.*
+
 The hand-washing chart was still on the wall beside the week’s list. One evening Alin noticed that the row marked *Ci Maggie* was full. Every box had a tick in it, large and slightly crooked, right up to that day.
 
 “She isn’t here,” she told Bun Bun.
@@ -2423,7 +2457,9 @@ Under the title she had written: *Saya ingin menjadi apoteker*. I want to be a p
 
 In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*
 
-She took it to Sumber Waras in her satchel. Pak Hendra read both pages standing up. Then he took off his spectacles and polished them, although they weren’t dirty, and moved the little brass scale from his side of the counter to hers.
+*As the main path, from “At the next desk, Yenny held” to the paragraph beginning “So that’s a yes, whispered Yenny”.*
+
+Alin took her essay to Sumber Waras in her satchel. Pak Hendra read both pages standing up. Then he took off his spectacles and polished them, although they weren’t dirty, and moved the little brass scale from his side of the counter to hers.
 
 “Milk sugar only,” he said. “Until I say so. One gram.”
 
@@ -2449,13 +2485,13 @@ Pak Hendra bent down and looked at it for a long moment.
 
 #### Epilogue: April 1972
 
-*As the main path: the paragraph beginning “The envelope arrived nearly three years”.*
+*As the main path: the paragraph beginning “Cici kept her promise. For nearly”.*
 
 Alin was nearly seventeen now, in her last year at Santa Angela. Her third medicine notebook lay on the table, on top of the forms for the pharmacy entrance exam at ITB. Koko was already there, in his third year of engineering. He still talked about Germany, a little more each year. Ci Hwa ran the roof garden now, and Mama’s yard behind the shop as well. The jasmine had spread along the whole wall. Bun Bun was eleven and had not stopped telling jokes once. Koko’s copy of *Dheg Dheg Plas*, the first Koes Plus record, which nobody in the house had liked in 1969, now played every evening, and everyone pretended they had liked it all along.
 
 *As the main path: the paragraph beginning “They read the letter together, all”.*
 
-*As the main path: the paragraph beginning “Lin-Lin, it began. Today I went”.*
+*As the main path: the paragraph beginning “Lin-Lin, it began. I should be”.*
 
 **The photograph, if she filled the tin**
 
@@ -2473,7 +2509,7 @@ Inside was a photograph. There was Cici, in a long winter coat, standing in fron
 
 **In every version**
 
-*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Bun Bun was unbearable for a”.*
+*As the main path, from “Tell Bun Bun, the letter said” to the paragraph beginning “Tell Papa, the letter said, I”.*
 
 *Then her reply, with one passage for each choice, and the closing words, as the main path. On this path the lines for choice 5 are:*
 

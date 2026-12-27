@@ -100,13 +100,15 @@ ACT3C['en'] = [
  dict(n=17, t="Cita-citaku", bg='shop', parts=[
   M("In September the rains", "“No,” said Mama"),
   M("Every morning now", "“See,” said Ci Hwa", 'roof'),
+  M("That week Koko had news", "“Must you?” said Mama", 'dusk69'),
   T(["On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had read. Alin was secretly proud that she had filled two whole pages.",
      "Under the title she had written: *Saya ingin punya toko sendiri*. I want to have my own shop one day, with my name on the sign. Near the bottom she had also written: I want it to be a shop where nobody minds if two people share one ice cream.",
      "In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*"], bg='hill', essay=[
      "On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had read. Alin was secretly proud that she had filled two whole pages.",
      "*I want to have my own shop one day, with my name on the sign.* Near the bottom she had also written: *I want it to be a shop where nobody minds if two people share one ice cream.*",
      "In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*"]),
-  T(["She read it out at dinner.",
+  M("At the next desk, Yenny", "“So that’s a yes", 'hill'),
+  T(["Alin read hers out at dinner.",
      "“Which name?” asked Bun Bun.",
      "Theresia. Yuliana. Alin. *Bu Bos*. A few old aunts would have said Ah Lian. “I haven’t decided,” said Alin.",
      "Papa put down his chopsticks. He looked at her, and then he looked towards the front of the house, where the sign was. “Take your time,” he said."], bg='dusk69'),
@@ -237,13 +239,15 @@ ACT3C['id'] = [
  dict(n=17, t="Cita-citaku", bg='shop', parts=[
   M("Bulan September hujan", "Dua kata."),
   M("Sekarang setiap pagi", "“Tuh,” kata Ci Hwa", 'roof'),
+  M("Minggu itu Koko juga", "“Harus, ya?” kata Mama", 'dusk69'),
   T(["Hari Senin pagi, Suster Fransiska mengembalikan karangan *Cita-citaku* yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh.",
      "Di bawah judulnya tertulis: *Saya ingin punya toko sendiri suatu hari nanti, dengan nama saya di papan namanya.* Di bagian bawah karanganku, kutulis juga: *Saya ingin di toko saya tidak ada yang keberatan kalau satu es krim dimakan berdua.*",
      "Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*"], bg='hill', essay=[
      "Hari Senin pagi, Suster Fransiska mengembalikan karangan *Cita-citaku* yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh.",
      "Di bagian bawah karanganku, kutulis juga: *Saya ingin di toko saya tidak ada yang keberatan kalau satu es krim dimakan berdua.*",
      "Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*"]),
-  T(["Kubacakan karangan itu waktu makan malam.",
+  M("Di bangku sebelah, Yenny", "“Berarti boleh", 'hill'),
+  T(["Kubacakan karanganku waktu makan malam.",
      "“Nama yang mana?” tanya Bun Bun.",
      "Theresia. Yuliana. Alin. *Bu Bos*. Beberapa bibi tua pasti bilang Ah Lian. “Belum kuputuskan,” kataku.",
      "Papa meletakkan sumpitnya. Ia memandangku, lalu memandang ke arah depan rumah, ke tempat papan nama itu. “Tidak usah buru-buru,” katanya."], bg='dusk69'),

@@ -73,7 +73,7 @@ ACT3A['en'] = [
      "So she put them round Cici instead. She held on until she could feel Cici’s heart going, and while she held on she slipped the timetable into the pocket of the winter coat over Cici’s arm. Cici felt it. She took it out and unfolded it.",
      "She looked at the page, and she looked up at the man himself, standing there under the very same cap."] + look_en, HUG),
   H("In every version"),
-  M("Then she reached into her handbag", "“And water my flowers,”"),
+  M("Then she reached into her handbag", "“*Pas*,” said Cici"),
   Q('bp6', None, "What are Alin’s last words to Cici?", [
    ('write', "“Write first. I’ll write back faster.”", "Alin presses her face into Cici’s shoulder. There is time for one thing."),
    ('canals', "“Don’t forget the canals freeze. Don’t fall in.”", "Alin remembers a whisper in the dark, months ago: imagine me on skates."),
@@ -93,6 +93,7 @@ ACT3A['en'] = [
  dict(n=17, t="Cita-citaku", bg='shop', parts=[
   M("In September the rains", "“No,” said Mama"),
   M("Every morning now", "“See,” said Ci Hwa", 'roof'),
+  M("That week Koko had news", "“Must you?” said Mama", 'dusk69'),
   M("One evening Alin pinned", "“Good,” said Ci Hwa", 'dusk69', SK),
   H("If Cici has the timetable, the passage about pinning it to the wall becomes"),
   T([draw_en], DIARY), T([draw_en], HUG, md=False),
@@ -101,6 +102,7 @@ ACT3A['en'] = [
      "On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had read. Alin was secretly proud that she had filled two whole pages.",
      "*I want to be an architect. I want to draw the buildings of Bandung, and one day build new ones.* Near the bottom she had also written: *I want other people’s sisters to have something beautiful to remember, too.*",
      "In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*"]),
+  M("At the next desk, Yenny", "“So that’s a yes", 'hill'),
   M("At the end of the month", "They stayed up there", 'lantern'),
   *first_word("en"), M("Later that night, in the bedroom", "At the bottom of the page", 'night69'),
  ]),
@@ -179,7 +181,7 @@ ACT3A['id'] = [
      "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan jadwal pelajaranku ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan membuka lipatannya.",
      "Ia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis."] + look_id, HUG),
   H("Di semua versi"),
-  M("Lalu ia merogoh tasnya", "“Terus siram bunga-bungaku,”"),
+  M("Lalu ia merogoh tasnya", "“Pas,” kata Cici"),
   Q('bp6', None, "Apa kata-kata terakhirku kepada Cici?", [
    ('write', "“Tulis duluan. Nanti aku balas lebih cepat.”", "Kubenamkan mukaku di bahu Cici. Waktunya cuma cukup untuk satu kalimat."),
    ('canals', "“Ingat, kanalnya membeku. Jangan sampai kecebur.”", "Aku teringat bisikan Cici dalam gelap, berbulan-bulan lalu, tentang orang yang meluncur di atas kanal beku."),
@@ -199,6 +201,7 @@ ACT3A['id'] = [
  dict(n=17, t="Cita-citaku", bg='shop', parts=[
   M("Bulan September hujan", "Dua kata."),
   M("Sekarang setiap pagi", "“Tuh,” kata Ci Hwa", 'roof'),
+  M("Minggu itu Koko juga", "“Harus, ya?” kata Mama", 'dusk69'),
   M("Suatu malam kutempelkan", "“Bagus,” kata Ci Hwa", 'dusk69', SK),
   H("Kalau jadwal pelajaranku ada pada Cici, bagian tentang menempelkannya di dinding menjadi"),
   T([draw_id], DIARY), T([draw_id], HUG, md=False),
@@ -207,6 +210,7 @@ ACT3A['id'] = [
      "Hari Senin pagi, Suster Fransiska mengembalikan karangan *Cita-citaku* yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh.",
      "Di bagian bawah karanganku, kutulis juga: *Saya ingin kakak-kakak orang lain juga punya sesuatu yang indah untuk dikenang.*",
      "Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*"]),
+  M("Di bangku sebelah, Yenny", "“Berarti boleh", 'hill'),
   M("Akhir bulan itu tiba malam", "Kami tinggal di atas sana", 'lantern'),
   *first_word("id"), M("Malamnya, di kamar", "Di bagian bawah kertas", 'night69'),
  ]),

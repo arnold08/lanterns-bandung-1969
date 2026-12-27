@@ -4790,6 +4790,14 @@ window.STORY = {
       "bg": "hug"
      },
      {
+      "kind": "text",
+      "paras": [
+       "Alin took the pale-blue airmail sheets out of her satchel and divided the stack in two, half for Cici and half for herself. She didn’t need to count them.",
+       "“Pas,” said Cici, and pulled her close again."
+      ],
+      "bg": "hug"
+     },
+     {
       "kind": "list",
       "bp": "bp6",
       "q": "What are Alin’s last words to Cici?",
@@ -5095,6 +5103,14 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“And water my flowers,” Cici whispered into her hair. “You and Ci Hwa. The jasmine sulks if you forget it.”"
+       ],
+       "bg": "hug"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin took the pale-blue airmail sheets out of her satchel and divided the stack in two, half for Cici and half for herself. She didn’t need to count them.",
+        "“Pas,” said Cici, and pulled her close again."
        ],
        "bg": "hug"
       },
@@ -5437,6 +5453,14 @@ window.STORY = {
        "bg": "hug"
       },
       {
+       "kind": "text",
+       "paras": [
+        "Alin took the pale-blue airmail sheets out of her satchel and divided the stack in two, half for Cici and half for herself. She didn’t need to count them.",
+        "“Pas,” said Cici, and pulled her close again."
+       ],
+       "bg": "hug"
+      },
+      {
        "kind": "list",
        "bp": "bp6",
        "q": "What are Alin’s last words to Cici?",
@@ -5723,6 +5747,14 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“And water my flowers,” Cici whispered into her hair. “You and Ci Hwa. The jasmine sulks if you forget it.”"
+       ],
+       "bg": "hug"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin took the pale-blue airmail sheets out of her satchel and divided the stack in two, half for Cici and half for herself. She didn’t need to count them.",
+        "“Pas,” said Cici, and pulled her close again."
        ],
        "bg": "hug"
       },
@@ -6015,6 +6047,14 @@ window.STORY = {
        "bg": "hug"
       },
       {
+       "kind": "text",
+       "paras": [
+        "Alin took the pale-blue airmail sheets out of her satchel and divided the stack in two, half for Cici and half for herself. She didn’t need to count them.",
+        "“Pas,” said Cici, and pulled her close again."
+       ],
+       "bg": "hug"
+      },
+      {
        "kind": "list",
        "bp": "bp6",
        "q": "What are Alin’s last words to Cici?",
@@ -6168,6 +6208,22 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
+       "That week Koko had news too. “Koes Bersaudara have a new name,” he said at dinner. “One brother’s left, and they’ve found a drummer from outside the family.”",
+       "“So they’re Koes Minus,” said Bun Bun."
+      ],
+      "bg": "dusk69"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Koes Plus,” said Koko. “And when their first record comes out, I’m buying it.”",
+       "“Must you?” said Mama."
+      ],
+      "bg": "dusk69"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "One evening Alin pinned her old school timetable to the wall above the table, with the lessons to the wall and Mang Ujang facing the room. It was only pencil, and his left ear was wrong. But it was where everything had started.",
        "“He’s watching me eat,” said Bun Bun."
       ],
@@ -6227,6 +6283,14 @@ window.STORY = {
        "In the margin, in Suster Fransiska’s spidery red ink: Zeer goed. Very good. And underneath, in Indonesian: Then begin."
       ],
       "essay": 2,
+      "bg": "hill"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "At the next desk, Yenny held up her own essay. I want to be the first doctor on the moon, it said. Underneath, in the same red ink: Bandung first.",
+       "“So that’s a yes,” whispered Yenny."
+      ],
       "bg": "hill"
      },
      {
@@ -6335,6 +6399,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "That week Koko had news too. “Koes Bersaudara have a new name,” he said at dinner. “One brother’s left, and they’ve found a drummer from outside the family.”",
+        "“So they’re Koes Minus,” said Bun Bun."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Koes Plus,” said Koko. “And when their first record comes out, I’m buying it.”",
+        "“Must you?” said Mama."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "One evening Alin pinned a photograph to the wall above the table. It was the one from the night of the wayang, almost completely black, with one light bulb and the faint white curve of somebody’s smile.",
         "“That one’s broken,” said Bun Bun."
        ],
@@ -6374,7 +6454,15 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "She took it to Seni Abadi in her satchel. Pak Harun read both pages under the red bulb, holding them close to his nose.",
+        "At the next desk, Yenny held up her own essay. I want to be the first doctor on the moon, it said. Underneath, in the same red ink: Bandung first.",
+        "“So that’s a yes,” whispered Yenny."
+       ],
+       "bg": "hill"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin took her essay to Seni Abadi in her satchel. Pak Harun read both pages under the red bulb, holding them close to his nose.",
         "“So that nobody forgets,” he said. He took the bamboo tongs down from their nail, put them in her hand, and went to stand in the corner, the very corner where she had stood on the first afternoon."
        ],
        "bg": "b10"
@@ -6518,6 +6606,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "That week Koko had news too. “Koes Bersaudara have a new name,” he said at dinner. “One brother’s left, and they’ve found a drummer from outside the family.”",
+        "“So they’re Koes Minus,” said Bun Bun."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Koes Plus,” said Koko. “And when their first record comes out, I’m buying it.”",
+        "“Must you?” said Mama."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "On Monday morning Suster Fransiska handed back the Cita-citaku essays she had read. Alin was secretly proud that she had filled two whole pages."
        ],
        "bg": "hill"
@@ -6541,7 +6645,15 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "She read it out at dinner.",
+        "At the next desk, Yenny held up her own essay. I want to be the first doctor on the moon, it said. Underneath, in the same red ink: Bandung first.",
+        "“So that’s a yes,” whispered Yenny."
+       ],
+       "bg": "hill"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin read hers out at dinner.",
         "“Which name?” asked Bun Bun."
        ],
        "bg": "dusk69"
@@ -6702,6 +6814,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "That week Koko had news too. “Koes Bersaudara have a new name,” he said at dinner. “One brother’s left, and they’ve found a drummer from outside the family.”",
+        "“So they’re Koes Minus,” said Bun Bun."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Koes Plus,” said Koko. “And when their first record comes out, I’m buying it.”",
+        "“Must you?” said Mama."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "On Monday morning Suster Fransiska handed back the Cita-citaku essays she had read. Alin was secretly proud that she had filled two whole pages."
        ],
        "bg": "hill"
@@ -6720,6 +6848,14 @@ window.STORY = {
         "In the margin, in Suster Fransiska’s spidery red ink: Zeer goed. Very good. And underneath, in Indonesian: Then begin."
        ],
        "essay": 2,
+       "bg": "hill"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "At the next desk, Yenny held up her own essay. I want to be the first doctor on the moon, it said. Underneath, in the same red ink: Bandung first.",
+        "“So that’s a yes,” whispered Yenny."
+       ],
        "bg": "hill"
       },
       {
@@ -6870,6 +7006,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "That week Koko had news too. “Koes Bersaudara have a new name,” he said at dinner. “One brother’s left, and they’ve found a drummer from outside the family.”",
+        "“So they’re Koes Minus,” said Bun Bun."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Koes Plus,” said Koko. “And when their first record comes out, I’m buying it.”",
+        "“Must you?” said Mama."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "The hand-washing chart was still on the wall beside the week’s list. One evening Alin noticed that the row marked Ci Maggie was full. Every box had a tick in it, large and slightly crooked, right up to that day.",
         "“She isn’t here,” she told Bun Bun."
        ],
@@ -6909,7 +7061,15 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "She took it to Sumber Waras in her satchel. Pak Hendra read both pages standing up. Then he took off his spectacles and polished them, although they weren’t dirty, and moved the little brass scale from his side of the counter to hers.",
+        "At the next desk, Yenny held up her own essay. I want to be the first doctor on the moon, it said. Underneath, in the same red ink: Bandung first.",
+        "“So that’s a yes,” whispered Yenny."
+       ],
+       "bg": "hill"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin took her essay to Sumber Waras in her satchel. Pak Hendra read both pages standing up. Then he took off his spectacles and polished them, although they weren’t dirty, and moved the little brass scale from his side of the counter to hers.",
         "“Milk sugar only,” he said. “Until I say so. One gram.”"
        ],
        "bg": "e10"
@@ -7065,7 +7225,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Lin-Lin, it began. Today I went to the Floriade in Amsterdam. It is the biggest flower show in the world, and it only comes once every ten years. There are gardens as far as you can see, and a cable car that floats right over them. I rode it twice. I thought of Mama, and of the roof, and of all of you."
+       "Lin-Lin, it began. I should be in the library, finishing my thesis. It is about promises, although my professor calls them contracts. But today I went to the Floriade in Amsterdam. It is the biggest flower show in the world, and it only comes once every ten years. There are gardens as far as you can see, and a cable car that floats right over them. I rode it twice. I thought of Mama, and of the roof, and of all of you."
       ],
       "bg": "leiden"
      },
@@ -7176,7 +7336,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lin-Lin, it began. Today I went to the Floriade in Amsterdam. It is the biggest flower show in the world, and it only comes once every ten years. There are gardens as far as you can see, and a cable car that floats right over them. I rode it twice. I thought of Mama, and of the roof, and of all of you."
+        "Lin-Lin, it began. I should be in the library, finishing my thesis. It is about promises, although my professor calls them contracts. But today I went to the Floriade in Amsterdam. It is the biggest flower show in the world, and it only comes once every ten years. There are gardens as far as you can see, and a cable car that floats right over them. I rode it twice. I thought of Mama, and of the roof, and of all of you."
        ],
        "bg": "leiden"
       },
@@ -7279,7 +7439,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lin-Lin, it began. Today I went to the Floriade in Amsterdam. It is the biggest flower show in the world, and it only comes once every ten years. There are gardens as far as you can see, and a cable car that floats right over them. I rode it twice. I thought of Mama, and of the roof, and of all of you."
+        "Lin-Lin, it began. I should be in the library, finishing my thesis. It is about promises, although my professor calls them contracts. But today I went to the Floriade in Amsterdam. It is the biggest flower show in the world, and it only comes once every ten years. There are gardens as far as you can see, and a cable car that floats right over them. I rode it twice. I thought of Mama, and of the roof, and of all of you."
        ],
        "bg": "leiden"
       },
@@ -7392,7 +7552,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lin-Lin, it began. Today I went to the Floriade in Amsterdam. It is the biggest flower show in the world, and it only comes once every ten years. There are gardens as far as you can see, and a cable car that floats right over them. I rode it twice. I thought of Mama, and of the roof, and of all of you."
+        "Lin-Lin, it began. I should be in the library, finishing my thesis. It is about promises, although my professor calls them contracts. But today I went to the Floriade in Amsterdam. It is the biggest flower show in the world, and it only comes once every ten years. There are gardens as far as you can see, and a cable car that floats right over them. I rode it twice. I thought of Mama, and of the roof, and of all of you."
        ],
        "bg": "leiden"
       },
@@ -7505,7 +7665,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lin-Lin, it began. Today I went to the Floriade in Amsterdam. It is the biggest flower show in the world, and it only comes once every ten years. There are gardens as far as you can see, and a cable car that floats right over them. I rode it twice. I thought of Mama, and of the roof, and of all of you."
+        "Lin-Lin, it began. I should be in the library, finishing my thesis. It is about promises, although my professor calls them contracts. But today I went to the Floriade in Amsterdam. It is the biggest flower show in the world, and it only comes once every ten years. There are gardens as far as you can see, and a cable car that floats right over them. I rode it twice. I thought of Mama, and of the roof, and of all of you."
        ],
        "bg": "leiden"
       },
@@ -12854,6 +13014,14 @@ window.STORY = {
       "bg": "hug"
      },
      {
+      "kind": "text",
+      "paras": [
+       "Kukeluarkan kertas surat biru muda itu dari tasku, lalu kubagi dua. Separuh buat Cici, separuh buatku. Tidak perlu dihitung.",
+       "“Pas,” kata Cici, lalu memelukku lagi."
+      ],
+      "bg": "hug"
+     },
+     {
       "kind": "list",
       "bp": "bp6",
       "q": "Apa kata-kata terakhirku kepada Cici?",
@@ -13166,6 +13334,14 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Terus siram bunga-bungaku,” bisik Cici di rambutku. “Kamu sama Ci Hwa. Melatinya suka ngambek kalau dilupakan.”"
+       ],
+       "bg": "hug"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Kukeluarkan kertas surat biru muda itu dari tasku, lalu kubagi dua. Separuh buat Cici, separuh buatku. Tidak perlu dihitung.",
+        "“Pas,” kata Cici, lalu memelukku lagi."
        ],
        "bg": "hug"
       },
@@ -13523,6 +13699,14 @@ window.STORY = {
        "bg": "hug"
       },
       {
+       "kind": "text",
+       "paras": [
+        "Kukeluarkan kertas surat biru muda itu dari tasku, lalu kubagi dua. Separuh buat Cici, separuh buatku. Tidak perlu dihitung.",
+        "“Pas,” kata Cici, lalu memelukku lagi."
+       ],
+       "bg": "hug"
+      },
+      {
        "kind": "list",
        "bp": "bp6",
        "q": "Apa kata-kata terakhirku kepada Cici?",
@@ -13816,6 +14000,14 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Terus siram bunga-bungaku,” bisik Cici di rambutku. “Kamu sama Ci Hwa. Melatinya suka ngambek kalau dilupakan.”"
+       ],
+       "bg": "hug"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Kukeluarkan kertas surat biru muda itu dari tasku, lalu kubagi dua. Separuh buat Cici, separuh buatku. Tidak perlu dihitung.",
+        "“Pas,” kata Cici, lalu memelukku lagi."
        ],
        "bg": "hug"
       },
@@ -14121,6 +14313,14 @@ window.STORY = {
        "bg": "hug"
       },
       {
+       "kind": "text",
+       "paras": [
+        "Kukeluarkan kertas surat biru muda itu dari tasku, lalu kubagi dua. Separuh buat Cici, separuh buatku. Tidak perlu dihitung.",
+        "“Pas,” kata Cici, lalu memelukku lagi."
+       ],
+       "bg": "hug"
+      },
+      {
        "kind": "list",
        "bp": "bp6",
        "q": "Apa kata-kata terakhirku kepada Cici?",
@@ -14281,6 +14481,22 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
+       "Minggu itu Koko juga punya berita. “Koes Bersaudara ganti nama,” katanya waktu makan malam. “Satu saudaranya keluar, terus mereka dapat pemain drum dari luar.”",
+       "“Berarti Koes Minus,” kata Bun Bun."
+      ],
+      "bg": "dusk69"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Koes Plus,” kata Koko. “Nanti kalau piringan hitamnya keluar, aku beli.”",
+       "“Harus, ya?” kata Mama."
+      ],
+      "bg": "dusk69"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "Suatu malam kutempelkan jadwal pelajaranku yang lama di dinding di atas meja, pelajarannya menghadap tembok, Mang Ujang menghadap ke ruangan. Cuma gambar pensil, dan telinga kirinya salah. Tapi dari situlah semuanya bermula.",
        "“Dia memandangi aku makan,” kata Bun Bun."
       ],
@@ -14340,6 +14556,14 @@ window.STORY = {
        "Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: Zeer goed. Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: Kalau begitu, mulailah."
       ],
       "essay": 2,
+      "bg": "hill"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Di bangku sebelah, Yenny mengangkat karangannya. Saya ingin menjadi dokter pertama di bulan, tulisnya. Di bawahnya, dengan tinta merah yang sama: Bandung dulu.",
+       "“Berarti boleh,” bisik Yenny."
+      ],
       "bg": "hill"
      },
      {
@@ -14455,6 +14679,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "Minggu itu Koko juga punya berita. “Koes Bersaudara ganti nama,” katanya waktu makan malam. “Satu saudaranya keluar, terus mereka dapat pemain drum dari luar.”",
+        "“Berarti Koes Minus,” kata Bun Bun."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Koes Plus,” kata Koko. “Nanti kalau piringan hitamnya keluar, aku beli.”",
+        "“Harus, ya?” kata Mama."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Suatu malam kutempelkan selembar foto di dinding di atas meja. Foto dari malam wayang golek itu, yang hampir hitam semua, kecuali sebuah bola lampu dan lengkung putih samar sebuah senyum.",
         "“Yang itu gagal,” kata Bun Bun."
        ],
@@ -14494,7 +14734,15 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Karangan itu kubawa ke Seni Abadi di dalam tas. Pak Harun membaca kedua halamannya di bawah lampu merah, dekat sekali dengan hidungnya.",
+        "Di bangku sebelah, Yenny mengangkat karangannya. Saya ingin menjadi dokter pertama di bulan, tulisnya. Di bawahnya, dengan tinta merah yang sama: Bandung dulu.",
+        "“Berarti boleh,” bisik Yenny."
+       ],
+       "bg": "hill"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Karanganku kubawa ke Seni Abadi di dalam tas. Pak Harun membaca kedua halamannya di bawah lampu merah, dekat sekali dengan hidungnya.",
         "“Supaya tidak ada yang lupa,” katanya. Ia mengambil jepitan bambu dari pakunya, menaruhnya di tanganku, lalu pergi berdiri di pojok, persis di pojok tempat aku berdiri pada sore pertama."
        ],
        "bg": "b10"
@@ -14645,6 +14893,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "Minggu itu Koko juga punya berita. “Koes Bersaudara ganti nama,” katanya waktu makan malam. “Satu saudaranya keluar, terus mereka dapat pemain drum dari luar.”",
+        "“Berarti Koes Minus,” kata Bun Bun."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Koes Plus,” kata Koko. “Nanti kalau piringan hitamnya keluar, aku beli.”",
+        "“Harus, ya?” kata Mama."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Hari Senin pagi, Suster Fransiska mengembalikan karangan Cita-citaku yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh."
        ],
        "bg": "hill"
@@ -14668,7 +14932,15 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Kubacakan karangan itu waktu makan malam.",
+        "Di bangku sebelah, Yenny mengangkat karangannya. Saya ingin menjadi dokter pertama di bulan, tulisnya. Di bawahnya, dengan tinta merah yang sama: Bandung dulu.",
+        "“Berarti boleh,” bisik Yenny."
+       ],
+       "bg": "hill"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Kubacakan karanganku waktu makan malam.",
         "“Nama yang mana?” tanya Bun Bun."
        ],
        "bg": "dusk69"
@@ -14836,6 +15108,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "Minggu itu Koko juga punya berita. “Koes Bersaudara ganti nama,” katanya waktu makan malam. “Satu saudaranya keluar, terus mereka dapat pemain drum dari luar.”",
+        "“Berarti Koes Minus,” kata Bun Bun."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Koes Plus,” kata Koko. “Nanti kalau piringan hitamnya keluar, aku beli.”",
+        "“Harus, ya?” kata Mama."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Hari Senin pagi, Suster Fransiska mengembalikan karangan Cita-citaku yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh."
        ],
        "bg": "hill"
@@ -14854,6 +15142,14 @@ window.STORY = {
         "Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: Zeer goed. Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: Kalau begitu, mulailah."
        ],
        "essay": 2,
+       "bg": "hill"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Di bangku sebelah, Yenny mengangkat karangannya. Saya ingin menjadi dokter pertama di bulan, tulisnya. Di bawahnya, dengan tinta merah yang sama: Bandung dulu.",
+        "“Berarti boleh,” bisik Yenny."
+       ],
        "bg": "hill"
       },
       {
@@ -15011,6 +15307,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
+        "Minggu itu Koko juga punya berita. “Koes Bersaudara ganti nama,” katanya waktu makan malam. “Satu saudaranya keluar, terus mereka dapat pemain drum dari luar.”",
+        "“Berarti Koes Minus,” kata Bun Bun."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Koes Plus,” kata Koko. “Nanti kalau piringan hitamnya keluar, aku beli.”",
+        "“Harus, ya?” kata Mama."
+       ],
+       "bg": "dusk69"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Tabel cuci tangan itu masih menempel di dinding, di sebelah daftar minggu itu. Suatu malam kulihat baris bertulisan Ci Maggie sudah penuh. Setiap kotaknya dicentang, besar-besar dan agak miring, sampai hari itu juga.",
         "“Ci Maggie kan tidak ada di sini,” kataku kepada Bun Bun."
        ],
@@ -15050,7 +15362,15 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Karangan itu kubawa ke Sumber Waras di dalam tas. Pak Hendra membaca kedua halamannya sambil berdiri. Lalu ia melepas kacamatanya dan mengelapnya, padahal tidak kotor, dan menggeser timbangan kuningan kecil itu dari sisi mejanya ke sisiku.",
+        "Di bangku sebelah, Yenny mengangkat karangannya. Saya ingin menjadi dokter pertama di bulan, tulisnya. Di bawahnya, dengan tinta merah yang sama: Bandung dulu.",
+        "“Berarti boleh,” bisik Yenny."
+       ],
+       "bg": "hill"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Karanganku kubawa ke Sumber Waras di dalam tas. Pak Hendra membaca kedua halamannya sambil berdiri. Lalu ia melepas kacamatanya dan mengelapnya, padahal tidak kotor, dan menggeser timbangan kuningan kecil itu dari sisi mejanya ke sisiku.",
         "“Gula susu dulu,” katanya. “Sampai saya bilang boleh. Satu gram.”"
        ],
        "bg": "e10"
@@ -15212,7 +15532,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Lin-Lin, begitu surat itu dibuka. Hari ini aku pergi ke Floriade di Amsterdam. Ini pameran bunga paling besar di dunia, dan cuma ada sekali setiap sepuluh tahun. Tamannya luas sejauh mata memandang, dan ada kereta gantung yang melayang tepat di atasnya. Aku naik dua kali. Aku teringat Mama, atap rumah kita, dan kalian semua."
+       "Lin-Lin, begitu surat itu dibuka. Seharusnya aku di perpustakaan, menyelesaikan tesisku. Isinya tentang janji, meski profesorku menyebutnya perjanjian. Tapi hari ini aku pergi ke Floriade di Amsterdam. Ini pameran bunga paling besar di dunia, dan cuma ada sekali setiap sepuluh tahun. Tamannya luas sejauh mata memandang, dan ada kereta gantung yang melayang tepat di atasnya. Aku naik dua kali. Aku teringat Mama, atap rumah kita, dan kalian semua."
       ],
       "bg": "leiden"
      },
@@ -15336,7 +15656,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lin-Lin, begitu surat itu dibuka. Hari ini aku pergi ke Floriade di Amsterdam. Ini pameran bunga paling besar di dunia, dan cuma ada sekali setiap sepuluh tahun. Tamannya luas sejauh mata memandang, dan ada kereta gantung yang melayang tepat di atasnya. Aku naik dua kali. Aku teringat Mama, atap rumah kita, dan kalian semua."
+        "Lin-Lin, begitu surat itu dibuka. Seharusnya aku di perpustakaan, menyelesaikan tesisku. Isinya tentang janji, meski profesorku menyebutnya perjanjian. Tapi hari ini aku pergi ke Floriade di Amsterdam. Ini pameran bunga paling besar di dunia, dan cuma ada sekali setiap sepuluh tahun. Tamannya luas sejauh mata memandang, dan ada kereta gantung yang melayang tepat di atasnya. Aku naik dua kali. Aku teringat Mama, atap rumah kita, dan kalian semua."
        ],
        "bg": "leiden"
       },
@@ -15452,7 +15772,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lin-Lin, begitu surat itu dibuka. Hari ini aku pergi ke Floriade di Amsterdam. Ini pameran bunga paling besar di dunia, dan cuma ada sekali setiap sepuluh tahun. Tamannya luas sejauh mata memandang, dan ada kereta gantung yang melayang tepat di atasnya. Aku naik dua kali. Aku teringat Mama, atap rumah kita, dan kalian semua."
+        "Lin-Lin, begitu surat itu dibuka. Seharusnya aku di perpustakaan, menyelesaikan tesisku. Isinya tentang janji, meski profesorku menyebutnya perjanjian. Tapi hari ini aku pergi ke Floriade di Amsterdam. Ini pameran bunga paling besar di dunia, dan cuma ada sekali setiap sepuluh tahun. Tamannya luas sejauh mata memandang, dan ada kereta gantung yang melayang tepat di atasnya. Aku naik dua kali. Aku teringat Mama, atap rumah kita, dan kalian semua."
        ],
        "bg": "leiden"
       },
@@ -15578,7 +15898,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lin-Lin, begitu surat itu dibuka. Hari ini aku pergi ke Floriade di Amsterdam. Ini pameran bunga paling besar di dunia, dan cuma ada sekali setiap sepuluh tahun. Tamannya luas sejauh mata memandang, dan ada kereta gantung yang melayang tepat di atasnya. Aku naik dua kali. Aku teringat Mama, atap rumah kita, dan kalian semua."
+        "Lin-Lin, begitu surat itu dibuka. Seharusnya aku di perpustakaan, menyelesaikan tesisku. Isinya tentang janji, meski profesorku menyebutnya perjanjian. Tapi hari ini aku pergi ke Floriade di Amsterdam. Ini pameran bunga paling besar di dunia, dan cuma ada sekali setiap sepuluh tahun. Tamannya luas sejauh mata memandang, dan ada kereta gantung yang melayang tepat di atasnya. Aku naik dua kali. Aku teringat Mama, atap rumah kita, dan kalian semua."
        ],
        "bg": "leiden"
       },
@@ -15704,7 +16024,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lin-Lin, begitu surat itu dibuka. Hari ini aku pergi ke Floriade di Amsterdam. Ini pameran bunga paling besar di dunia, dan cuma ada sekali setiap sepuluh tahun. Tamannya luas sejauh mata memandang, dan ada kereta gantung yang melayang tepat di atasnya. Aku naik dua kali. Aku teringat Mama, atap rumah kita, dan kalian semua."
+        "Lin-Lin, begitu surat itu dibuka. Seharusnya aku di perpustakaan, menyelesaikan tesisku. Isinya tentang janji, meski profesorku menyebutnya perjanjian. Tapi hari ini aku pergi ke Floriade di Amsterdam. Ini pameran bunga paling besar di dunia, dan cuma ada sekali setiap sepuluh tahun. Tamannya luas sejauh mata memandang, dan ada kereta gantung yang melayang tepat di atasnya. Aku naik dua kali. Aku teringat Mama, atap rumah kita, dan kalian semua."
        ],
        "bg": "leiden"
       },

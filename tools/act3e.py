@@ -106,7 +106,7 @@ ACT3E['en'] = [
      "“That’s me,” said Yenny.",
      "“Then for the labels,” said Cici.",
      "After that Alin couldn’t say anything at all. So she hugged her sister, hard, the box squashed between them, until the guard blew the second whistle."]),
-  M("“And water my flowers,”"),
+  M("“And water my flowers,”", "“*Pas*,” said Cici"),
   Q('bp6', "**◆ Branch point 6: What are Alin’s last words to Cici?**", "What are Alin’s last words to Cici?", [
    ('write', "“Write first. I’ll write back faster.”", "Alin presses her face into Cici’s shoulder. There is time for one thing."),
    ('canals', "“Don’t forget the canals freeze. Don’t fall in.”", "Alin remembers a whisper in the dark, months ago: imagine me on skates."),
@@ -125,6 +125,7 @@ ACT3E['en'] = [
  dict(n=17, t="Cita-citaku", bg='shop', parts=[
   M("In September the rains", "“No,” said Mama"),
   M("Every morning now", "“See,” said Ci Hwa", 'roof'),
+  M("That week Koko had news", "“Must you?” said Mama", 'dusk69'),
   T(["The hand-washing chart was still on the wall beside the week’s list. One evening Alin noticed that the row marked *Ci Maggie* was full. Every box had a tick in it, large and slightly crooked, right up to that day.",
      "“She isn’t here,” she told Bun Bun.",
      "“She still has to wash her hands,” said Bun Bun. “I’m only looking after her place.”",
@@ -135,7 +136,8 @@ ACT3E['en'] = [
      "On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had read. Alin was secretly proud that she had filled two whole pages.",
      "*I want to be a pharmacist. I want people to live healthy lives, and to get well quickly when they are ill.* Near the bottom she had also written: *I want to comfort people who are sick, so that they don’t worry. I will draw a sun and a moon on their packets of medicine, so that they remember to take it.*",
      "In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*"]),
-  T(["She took it to Sumber Waras in her satchel. Pak Hendra read both pages standing up. Then he took off his spectacles and polished them, although they weren’t dirty, and moved the little brass scale from his side of the counter to hers.",
+  M("At the next desk, Yenny", "“So that’s a yes", 'hill'),
+  T(["Alin took her essay to Sumber Waras in her satchel. Pak Hendra read both pages standing up. Then he took off his spectacles and polished them, although they weren’t dirty, and moved the little brass scale from his side of the counter to hers.",
      "“Milk sugar only,” he said. “Until I say so. One gram.”",
      "Alin washed her hands. She tapped the powder from the spoon a few grains at a time, holding her breath so as not to blow it away. The needle trembled, and thought about it, and settled.",
      "Pak Hendra bent down and looked at it for a long moment.",
@@ -250,7 +252,7 @@ ACT3E['id'] = [
      "“Itu aku,” kata Yenny.",
      "“Kalau begitu, buat menulis labelnya,” kata Cici.",
      "Sesudah itu aku tidak bisa berkata apa-apa lagi. Jadi kupeluk kakakku kuat-kuat, kotak itu terjepit di antara kami, sampai kondektur meniup peluit kedua."]),
-  M("“Terus siram bunga-bungaku,”"),
+  M("“Terus siram bunga-bungaku,”", "“Pas,” kata Cici"),
   Q('bp6', "**◆ Pilihan 6: Apa kata-kata terakhir Alin kepada Cici?**", "Apa kata-kata terakhirku kepada Cici?", [
    ('write', "“Tulis duluan. Nanti aku balas lebih cepat.”", "Kubenamkan mukaku di bahu Cici. Waktunya cuma cukup untuk satu kalimat."),
    ('canals', "“Ingat, kanalnya membeku. Jangan sampai kecebur.”", "Aku teringat bisikan Cici dalam gelap, berbulan-bulan lalu, tentang orang yang meluncur di atas kanal beku."),
@@ -269,6 +271,7 @@ ACT3E['id'] = [
  dict(n=17, t="Cita-citaku", bg='shop', parts=[
   M("Bulan September hujan", "Dua kata."),
   M("Sekarang setiap pagi", "“Tuh,” kata Ci Hwa", 'roof'),
+  M("Minggu itu Koko juga", "“Harus, ya?” kata Mama", 'dusk69'),
   T(["Tabel cuci tangan itu masih menempel di dinding, di sebelah daftar minggu itu. Suatu malam kulihat baris bertulisan *Ci Maggie* sudah penuh. Setiap kotaknya dicentang, besar-besar dan agak miring, sampai hari itu juga.",
      "“Ci Maggie kan tidak ada di sini,” kataku kepada Bun Bun.",
      "“Dia tetap harus cuci tangan,” kata Bun Bun. “Aku cuma menjagakan tempatnya.”",
@@ -279,7 +282,8 @@ ACT3E['id'] = [
      "Hari Senin pagi, Suster Fransiska mengembalikan karangan *Cita-citaku* yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh.",
      "Di bagian bawah karanganku, kutulis juga: *Saya ingin menghibur orang-orang sakit supaya mereka tidak cemas. Akan saya gambarkan matahari dan bulan di bungkus obatnya supaya mereka ingat untuk meminumnya.*",
      "Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*"]),
-  T(["Karangan itu kubawa ke Sumber Waras di dalam tas. Pak Hendra membaca kedua halamannya sambil berdiri. Lalu ia melepas kacamatanya dan mengelapnya, padahal tidak kotor, dan menggeser timbangan kuningan kecil itu dari sisi mejanya ke sisiku.",
+  M("Di bangku sebelah, Yenny", "“Berarti boleh", 'hill'),
+  T(["Karanganku kubawa ke Sumber Waras di dalam tas. Pak Hendra membaca kedua halamannya sambil berdiri. Lalu ia melepas kacamatanya dan mengelapnya, padahal tidak kotor, dan menggeser timbangan kuningan kecil itu dari sisi mejanya ke sisiku.",
      "“Gula susu dulu,” katanya. “Sampai saya bilang boleh. Satu gram.”",
      "Aku mencuci tangan. Kuketuk-ketuk sendoknya supaya bubuknya jatuh beberapa butir saja setiap kali, sambil menahan napas supaya tidak tertiup. Jarumnya gemetar, berpikir sebentar, lalu diam.",
      "Pak Hendra membungkuk dan memandanginya lama sekali.",

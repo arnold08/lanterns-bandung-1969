@@ -99,12 +99,14 @@ ACT3D['en'] = [
  dict(n=17, t="Cita-citaku", bg='shop', parts=[
   M("In September the rains", "“No,” said Mama"),
   M("Every morning now", "“See,” said Ci Hwa", 'roof'),
+  M("That week Koko had news", "“Must you?” said Mama", 'dusk69'),
   T(["On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had read. Alin was secretly proud that she had filled two whole pages.",
      "Under the title she had written: *Saya ingin menjadi guru musik*. I want to be a music teacher, so that everyone learns that one note alone is not a song. Near the bottom she had also written: I will give the highest note to the smallest child, because he will shake it with his whole body.",
      "In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*"], bg='hill', essay=[
      "On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had read. Alin was secretly proud that she had filled two whole pages.",
      "*I want to be a music teacher, so that everyone learns that one note alone is not a song.* Near the bottom she had also written: *I will give the highest note to the smallest child, because he will shake it with his whole body.*",
      "In the margin, in Suster Fransiska’s spidery red ink: *Zeer goed.* Very good. And underneath, in Indonesian: *Then begin.*"]),
+  M("At the next desk, Yenny", "“So that’s a yes", 'hill'),
   T(["The next Sunday the rain held up the bemo, and by the time Alin came down the lane to the yard, they had started without her. She stopped at the gate to listen.",
      "*Do, mi, fa*, and then nothing. One beat of silence, exactly as wide as she was. Then the song went on.",
      "“We always leave it open for you,” said the girl who played *fa*, as if that went without saying. Somebody put a *sol* into Alin’s hands, and the next time round she came in on time."], bg='d11'),
@@ -230,12 +232,14 @@ ACT3D['id'] = [
  dict(n=17, t="Cita-citaku", bg='shop', parts=[
   M("Bulan September hujan", "Dua kata."),
   M("Sekarang setiap pagi", "“Tuh,” kata Ci Hwa", 'roof'),
+  M("Minggu itu Koko juga", "“Harus, ya?” kata Mama", 'dusk69'),
   T(["Hari Senin pagi, Suster Fransiska mengembalikan karangan *Cita-citaku* yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh.",
      "Di bawah judulnya tertulis: *Saya ingin menjadi guru musik, supaya semua orang tahu bahwa satu nada saja belum jadi lagu.* Di bagian bawah karanganku, kutulis juga: *Nada yang paling tinggi akan saya berikan kepada anak yang paling kecil, karena dia pasti menggoyangnya dengan seluruh badan.*",
      "Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*"], bg='hill', essay=[
      "Hari Senin pagi, Suster Fransiska mengembalikan karangan *Cita-citaku* yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh.",
      "Di bagian bawah karanganku, kutulis juga: *Nada yang paling tinggi akan saya berikan kepada anak yang paling kecil, karena dia pasti menggoyangnya dengan seluruh badan.*",
      "Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*"]),
+  M("Di bangku sebelah, Yenny", "“Berarti boleh", 'hill'),
   T(["Hari Minggu berikutnya bemoku tertahan hujan, dan waktu aku sampai di ujung gang, mereka sudah mulai tanpa aku. Aku berhenti di pagar, mendengarkan.",
      "*Do, mi, fa*, lalu tidak ada apa-apa. Satu ketukan sunyi, lebarnya persis seukuran aku. Lalu lagunya berjalan lagi.",
      "“Tempat Teteh memang selalu kami kosongkan,” kata anak perempuan yang memegang *fa*, seolah-olah itu sudah jelas. Seseorang menaruh sebuah *sol* di tanganku, dan di putaran berikutnya aku masuk tepat waktu."], bg='d11'),

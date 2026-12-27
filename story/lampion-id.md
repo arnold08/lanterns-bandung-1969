@@ -1035,6 +1035,10 @@ Aku tidak bisa berkata apa-apa. Jadi kupeluk kakakku kuat-kuat, kotak itu terjep
 
 “Terus siram bunga-bungaku,” bisik Cici di rambutku. “Kamu sama Ci Hwa. Melatinya suka ngambek kalau dilupakan.”
 
+Kukeluarkan kertas surat biru muda itu dari tasku, lalu kubagi dua. Separuh buat Cici, separuh buatku. Tidak perlu dihitung.
+
+“Pas,” kata Cici, lalu memelukku lagi.
+
 **◆ Pilihan 6: Apa kata-kata terakhir Alin kepada Cici?**
 
 - **“Tulis duluan. Nanti aku balas lebih cepat.” (jalur utama)**
@@ -1073,6 +1077,14 @@ Sekarang setiap pagi sebelum sekolah, aku dan Ci Hwa naik ke atap untuk menyiram
 
 “Tuh,” kata Ci Hwa, dengan senyum kecil yang belum pernah kulihat. “Harus ada yang tinggal dan menjaga semuanya tetap tumbuh.”
 
+Minggu itu Koko juga punya berita. “Koes Bersaudara ganti nama,” katanya waktu makan malam. “Satu saudaranya keluar, terus mereka dapat pemain drum dari luar.”
+
+“Berarti Koes Minus,” kata Bun Bun.
+
+“Koes *Plus*,” kata Koko. “Nanti kalau piringan hitamnya keluar, aku beli.”
+
+“Harus, ya?” kata Mama.
+
 Suatu malam kutempelkan jadwal pelajaranku yang lama di dinding di atas meja, pelajarannya menghadap tembok, Mang Ujang menghadap ke ruangan. Cuma gambar pensil, dan telinga kirinya salah. Tapi dari situlah semuanya bermula.
 
 “Dia memandangi aku makan,” kata Bun Bun.
@@ -1084,6 +1096,10 @@ Hari Senin pagi, Suster Fransiska mengembalikan karangan *Cita-citaku* yang suda
 Di bawah judulnya tertulis: *Saya ingin menjadi arsitek. Saya ingin menggambar gedung-gedung di Bandung, dan suatu hari membangun yang baru.* Di bagian bawah karanganku, kutulis juga: *Saya ingin kakak-kakak orang lain juga punya sesuatu yang indah untuk dikenang.*
 
 Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*
+
+Di bangku sebelah, Yenny mengangkat karangannya. *Saya ingin menjadi dokter pertama di bulan*, tulisnya. Di bawahnya, dengan tinta merah yang sama: *Bandung dulu.*
+
+“Berarti boleh,” bisik Yenny.
 
 Akhir bulan itu tiba malam Tiong Ciu, bulan purnama yang dirayakan dengan kue bulan. Dulu, kata Papa, seluruh jalan memasang lampion pada malam itu, dan anak-anak membawanya berkeliling naik-turun jalan, cahaya merahnya bergoyang-goyang seperti kunang-kunang yang kebesaran. Sekarang tidak ada lagi yang melakukannya. Tidak di luar rumah.
 
@@ -1115,7 +1131,7 @@ Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada m
 
 Kami membaca surat itu bersama-sama, semuanya, di meja di atas toko. Aku yang membacakannya keras-keras, karena kata Mama suaraku paling mirip suara Cici. Itu tidak benar, tapi kubacakan juga.
 
-*Lin-Lin,* begitu surat itu dibuka. *Hari ini aku pergi ke Floriade di Amsterdam. Ini pameran bunga paling besar di dunia, dan cuma ada sekali setiap sepuluh tahun. Tamannya luas sejauh mata memandang, dan ada kereta gantung yang melayang tepat di atasnya. Aku naik dua kali. Aku teringat Mama, atap rumah kita, dan kalian semua.*
+*Lin-Lin,* begitu surat itu dibuka. *Seharusnya aku di perpustakaan, menyelesaikan tesisku. Isinya tentang janji, meski profesorku menyebutnya perjanjian. Tapi hari ini aku pergi ke Floriade di Amsterdam. Ini pameran bunga paling besar di dunia, dan cuma ada sekali setiap sepuluh tahun. Tamannya luas sejauh mata memandang, dan ada kereta gantung yang melayang tepat di atasnya. Aku naik dua kali. Aku teringat Mama, atap rumah kita, dan kalian semua.*
 
 Di dalamnya ada selembar foto. Cici dengan mantel musim dingin yang panjang, berdiri di depan lautan bunga tulip, tertawa ke arah siapa pun yang memegang kamera. Di kepitan lengannya ada buku sketsa bersampul marmer, sudut-sudutnya sudah lembut karena sering dipegang. Dan di bagian depan mantelnya, kalau diperhatikan baik-baik, ada satu kancing yang tidak sama dengan yang lain.
 
@@ -1297,7 +1313,7 @@ Aku tidak terpikir sampai ke situ. Coba kalau iya.
 
 **Di semua versi**
 
-*Sama dengan jalur utama, dari “Lalu ia merogoh tasnya dan menekankan” sampai paragraf yang dimulai dengan “Terus siram bunga-bungaku, bisik Cici di”.*
+*Sama dengan jalur utama, dari “Lalu ia merogoh tasnya dan menekankan” sampai paragraf yang dimulai dengan “Pas, kata Cici, lalu memelukku lagi”.*
 
 **“Tulis duluan. Nanti aku balas lebih cepat.” (buku harian, lalu pelukan)**
 
@@ -1329,6 +1345,8 @@ Kereta mulai bergerak, dan ternyata aku tidak punya kata-kata lagi. Jadi aku ber
 
 *Sama dengan jalur utama, dari “Sekarang setiap pagi sebelum sekolah, aku” sampai paragraf yang dimulai dengan “Tuh, kata Ci Hwa, dengan senyum”.*
 
+*Sama dengan jalur utama, dari “Minggu itu Koko juga punya berita” sampai paragraf yang dimulai dengan “Harus, ya? kata Mama”.*
+
 **Kalau jadwal pelajaranku ada pada Cici, bagian tentang menempelkannya di dinding menjadi**
 
 Buku sketsa Oma Lies masih ada di dalam tasku, lebih dari separuh halamannya masih kosong. Suatu malam kuraut pensilku dan kugambar stasiun: lampunya, relnya yang basah, tempat peronnya habis. Malam berikutnya kugambar atap, dan malam sesudahnya kugambar toko. Tidak ada yang menyuruh. Bukan untuk koper siapa-siapa. Kugambar semuanya karena aku ingin tahu bagaimana semua itu dibuat.
@@ -1336,6 +1354,8 @@ Buku sketsa Oma Lies masih ada di dalam tasku, lebih dari separuh halamannya mas
 **Di semua versi**
 
 *Sama dengan jalur utama, dari “Hari Senin pagi, Suster Fransiska mengembalikan” sampai paragraf yang dimulai dengan “Di pinggir kertas, dengan tinta merah”.*
+
+*Sama dengan jalur utama, dari “Di bangku sebelah, Yenny mengangkat karangannya” sampai paragraf yang dimulai dengan “Berarti boleh, bisik Yenny”.*
 
 *Sama dengan jalur utama, dari “Akhir bulan itu tiba malam Tiong” sampai paragraf yang dimulai dengan “Kami tinggal di atas sana sampai”.*
 
@@ -1349,7 +1369,7 @@ Buku sketsa Oma Lies masih ada di dalam tasku, lebih dari separuh halamannya mas
 
 *Sama dengan jalur utama, dari “Cici menepati janjinya. Hampir tiga tahun” sampai paragraf yang dimulai dengan “Kami membaca surat itu bersama-sama, semuanya”.*
 
-*Sama dengan jalur utama: paragraf yang dimulai dengan “Lin-Lin, begitu surat itu dibuka. Hari”.*
+*Sama dengan jalur utama: paragraf yang dimulai dengan “Lin-Lin, begitu surat itu dibuka. Seharusnya”.*
 
 *Sama dengan jalur utama, paragraf yang dimulai dengan “Di dalamnya ada selembar foto. Cici”, tapi kalau aku membeli buku harian tulip, “Di kepitan lengannya ada buku sketsa bersampul marmer, sudut-sudutnya sudah lembut karena sering dipegang.” menjadi:*
 
@@ -1359,7 +1379,7 @@ Buku sketsa Oma Lies masih ada di dalam tasku, lebih dari separuh halamannya mas
 
 *Kedua lengannya memeluk badannya sendiri, seperti sedang dipeluk seseorang, dan dari saku mantelnya menyembul ujung jadwal pelajaran yang sudah tua.*
 
-*Sama dengan jalur utama, dari “Bilang sama Bun Bun, tulis Cici” sampai paragraf yang dimulai dengan “Seminggu penuh Bun Bun tidak tertahankan”.*
+*Sama dengan jalur utama, dari “Bilang sama Bun Bun, tulis Cici” sampai paragraf yang dimulai dengan “Bilang sama Papa, tulis Cici, aku”.*
 
 *Lalu surat balasanku dan kata penutup, sama dengan jalur utama. Kalau uangnya kuberikan kepada Mama, bagian untuk Pilihan 5 menjadi:*
 
@@ -1495,7 +1515,7 @@ Kuambil pensilku, dan kutulis.
 
 #### 16. Stasiun Bandung
 
-*Sama dengan jalur utama: paragraf yang dimulai dengan “Seluruh keluarga ikut ke stasiun: Papa”.*
+*Sama dengan jalur utama, dari “Seluruh keluarga ikut ke stasiun: Papa” sampai paragraf yang dimulai dengan “Engkong tidak pernah bilang, kata Papa”.*
 
 Peron berbau asap batu bara, kue basah, dan hujan. Di leherku tergantung kamera kotak yang butut itu. Pak Harun meminjamkannya untuk hari ini, dan di rolnya tinggal satu foto. “Satu rol isinya delapan,” katanya, “dan kamu sudah pakai tujuh. Jadi kamu harus memilih.”
 
@@ -1557,7 +1577,7 @@ Bun Bun merapatkan kakinya dan memberi hormat. Cici membalasnya.
 
 Sesudah itu aku tidak bisa berkata apa-apa lagi. Jadi kupeluk kakakku kuat-kuat, kotak itu terjepit di antara kami, sampai kondektur meniup peluit kedua.
 
-*Sama dengan jalur utama: paragraf yang dimulai dengan “Terus siram bunga-bungaku, bisik Cici di”.*
+*Sama dengan jalur utama, dari “Terus siram bunga-bungaku, bisik Cici di” sampai paragraf yang dimulai dengan “Pas, kata Cici, lalu memelukku lagi”.*
 
 **◆ Pilihan 6: Apa kata-kata terakhir Alin kepada Cici?**
 
@@ -1605,6 +1625,8 @@ Kutahan napas, lalu kutekan tuasnya.
 
 *Sama dengan jalur utama, dari “Sekarang setiap pagi sebelum sekolah, aku” sampai paragraf yang dimulai dengan “Tuh, kata Ci Hwa, dengan senyum”.*
 
+*Sama dengan jalur utama, dari “Minggu itu Koko juga punya berita” sampai paragraf yang dimulai dengan “Harus, ya? kata Mama”.*
+
 Suatu malam kutempelkan selembar foto di dinding di atas meja. Foto dari malam *wayang golek* itu, yang hampir hitam semua, kecuali sebuah bola lampu dan lengkung putih samar sebuah senyum.
 
 “Yang itu gagal,” kata Bun Bun.
@@ -1619,7 +1641,9 @@ Di bawah judulnya tertulis: *Saya ingin menjadi juru potret, supaya tidak ada ya
 
 Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*
 
-Karangan itu kubawa ke Seni Abadi di dalam tas. Pak Harun membaca kedua halamannya di bawah lampu merah, dekat sekali dengan hidungnya.
+*Sama dengan jalur utama, dari “Di bangku sebelah, Yenny mengangkat karangannya” sampai paragraf yang dimulai dengan “Berarti boleh, bisik Yenny”.*
+
+Karanganku kubawa ke Seni Abadi di dalam tas. Pak Harun membaca kedua halamannya di bawah lampu merah, dekat sekali dengan hidungnya.
 
 “Supaya tidak ada yang lupa,” katanya. Ia mengambil jepitan bambu dari pakunya, menaruhnya di tanganku, lalu pergi berdiri di pojok, persis di pojok tempat aku berdiri pada sore pertama.
 
@@ -1659,7 +1683,7 @@ Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada s
 
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Kami membaca surat itu bersama-sama, semuanya”.*
 
-*Sama dengan jalur utama: paragraf yang dimulai dengan “Lin-Lin, begitu surat itu dibuka. Hari”.*
+*Sama dengan jalur utama: paragraf yang dimulai dengan “Lin-Lin, begitu surat itu dibuka. Seharusnya”.*
 
 *Sama dengan jalur utama, paragraf yang dimulai dengan “Di dalamnya ada selembar foto. Cici”, tapi kalau kami dipotret bersama, “Di kepitan lengannya ada buku sketsa bersampul marmer, sudut-sudutnya sudah lembut karena sering dipegang.” menjadi:*
 
@@ -1673,7 +1697,7 @@ Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada s
 
 *Kedua lengannya memeluk badannya sendiri, seperti sedang dipeluk seseorang, dan dari saku mantelnya menyembul ujung selembar foto.*
 
-*Sama dengan jalur utama, dari “Bilang sama Bun Bun, tulis Cici” sampai paragraf yang dimulai dengan “Seminggu penuh Bun Bun tidak tertahankan”.*
+*Sama dengan jalur utama, dari “Bilang sama Bun Bun, tulis Cici” sampai paragraf yang dimulai dengan “Bilang sama Papa, tulis Cici, aku”.*
 
 *Lalu surat balasanku, dengan satu bagian untuk setiap pilihan, dan kata penutup, sama dengan jalur utama. Di alur ini, bagian untuk Pilihan 5 menjadi:*
 
@@ -1805,7 +1829,7 @@ Pintu toko tidak pernah terbuka sendiri. Kudekatkan lampu, lalu kutulis kata per
 
 #### 16. Stasiun Bandung
 
-*Sama dengan jalur utama: paragraf yang dimulai dengan “Seluruh keluarga ikut ke stasiun: Papa”.*
+*Sama dengan jalur utama, dari “Seluruh keluarga ikut ke stasiun: Papa” sampai paragraf yang dimulai dengan “Engkong tidak pernah bilang, kata Papa”.*
 
 Peron berbau asap batu bara, kue basah, dan hujan. Seorang anak laki-laki bercelemek putih datang berlari-lari, kedua tangannya memegang kotak kue supaya tetap datar. “Halim?” tanyanya terengah-engah. “Dari Rasa.”
 
@@ -1875,7 +1899,7 @@ Belum pernah kulihat Bun Bun sebangga itu.
 
 Sesudah itu aku tidak bisa berkata apa-apa lagi. Jadi kupeluk kakakku kuat-kuat, kotak itu terjepit di antara kami, sampai kondektur meniup peluit kedua.
 
-*Sama dengan jalur utama: paragraf yang dimulai dengan “Terus siram bunga-bungaku, bisik Cici di”.*
+*Sama dengan jalur utama, dari “Terus siram bunga-bungaku, bisik Cici di” sampai paragraf yang dimulai dengan “Pas, kata Cici, lalu memelukku lagi”.*
 
 **◆ Pilihan 6: Apa kata-kata terakhir Alin kepada Cici?**
 
@@ -1909,13 +1933,17 @@ Kereta mulai bergerak, dan ternyata aku tidak punya kata-kata lagi. Jadi aku ber
 
 *Sama dengan jalur utama, dari “Sekarang setiap pagi sebelum sekolah, aku” sampai paragraf yang dimulai dengan “Tuh, kata Ci Hwa, dengan senyum”.*
 
+*Sama dengan jalur utama, dari “Minggu itu Koko juga punya berita” sampai paragraf yang dimulai dengan “Harus, ya? kata Mama”.*
+
 Hari Senin pagi, Suster Fransiska mengembalikan karangan *Cita-citaku* yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh.
 
 Di bawah judulnya tertulis: *Saya ingin punya toko sendiri suatu hari nanti, dengan nama saya di papan namanya.* Di bagian bawah karanganku, kutulis juga: *Saya ingin di toko saya tidak ada yang keberatan kalau satu es krim dimakan berdua.*
 
 Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*
 
-Kubacakan karangan itu waktu makan malam.
+*Sama dengan jalur utama, dari “Di bangku sebelah, Yenny mengangkat karangannya” sampai paragraf yang dimulai dengan “Berarti boleh, bisik Yenny”.*
+
+Kubacakan karanganku waktu makan malam.
 
 “Nama yang mana?” tanya Bun Bun.
 
@@ -1965,7 +1993,7 @@ Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada b
 
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Kami membaca surat itu bersama-sama, semuanya”.*
 
-*Sama dengan jalur utama: paragraf yang dimulai dengan “Lin-Lin, begitu surat itu dibuka. Hari”.*
+*Sama dengan jalur utama: paragraf yang dimulai dengan “Lin-Lin, begitu surat itu dibuka. Seharusnya”.*
 
 *Sama dengan jalur utama, paragraf yang dimulai dengan “Di dalamnya ada selembar foto. Cici”, tapi kalau aku menyalin resep, “Di kepitan lengannya ada buku sketsa bersampul marmer, sudut-sudutnya sudah lembut karena sering dipegang.” menjadi:*
 
@@ -1981,7 +2009,7 @@ Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada b
 
 *Kedua lengannya memeluk badannya sendiri, seperti sedang dipeluk seseorang, dan dari saku mantelnya menyembul selembar kartu cokelat yang penuh noda mentega.*
 
-*Sama dengan jalur utama, dari “Bilang sama Bun Bun, tulis Cici” sampai paragraf yang dimulai dengan “Seminggu penuh Bun Bun tidak tertahankan”.*
+*Sama dengan jalur utama, dari “Bilang sama Bun Bun, tulis Cici” sampai paragraf yang dimulai dengan “Bilang sama Papa, tulis Cici, aku”.*
 
 *Lalu surat balasanku, dengan satu bagian untuk setiap pilihan, dan kata penutup, sama dengan jalur utama. Di alur ini, bagian untuk Pilihan 5 menjadi:*
 
@@ -2103,7 +2131,7 @@ Sesudah itu giliranku, dan kuambil pensilku.
 
 #### 16. Stasiun Bandung
 
-*Sama dengan jalur utama: paragraf yang dimulai dengan “Seluruh keluarga ikut ke stasiun: Papa”.*
+*Sama dengan jalur utama, dari “Seluruh keluarga ikut ke stasiun: Papa” sampai paragraf yang dimulai dengan “Engkong tidak pernah bilang, kata Papa”.*
 
 Peron berbau asap batu bara, kue basah, dan hujan. Di ujungnya, di balik gunungan keranjang, berdiri dua belas anak dengan dua belas handuk yang membungkus dua belas benda yang tidak boleh berbunyi. Ci Hwa melewati mereka sambil membawa daftarnya, dan sama sekali tidak menoleh. Dari situ aku tahu semuanya beres.
 
@@ -2173,7 +2201,7 @@ Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya
 
 Sesudah itu aku tidak bisa berkata apa-apa lagi. Jadi kupeluk kakakku kuat-kuat, kotak itu terjepit di antara kami, sampai kondektur meniup peluit kedua.
 
-*Sama dengan jalur utama: paragraf yang dimulai dengan “Terus siram bunga-bungaku, bisik Cici di”.*
+*Sama dengan jalur utama, dari “Terus siram bunga-bungaku, bisik Cici di” sampai paragraf yang dimulai dengan “Pas, kata Cici, lalu memelukku lagi”.*
 
 **◆ Pilihan 6: Apa kata-kata terakhir Alin kepada Cici?**
 
@@ -2211,11 +2239,15 @@ Di belakang kami, anak-anak sudah mulai memainkan lagu itu lagi. Tidak ada yang 
 
 *Sama dengan jalur utama, dari “Sekarang setiap pagi sebelum sekolah, aku” sampai paragraf yang dimulai dengan “Tuh, kata Ci Hwa, dengan senyum”.*
 
+*Sama dengan jalur utama, dari “Minggu itu Koko juga punya berita” sampai paragraf yang dimulai dengan “Harus, ya? kata Mama”.*
+
 Hari Senin pagi, Suster Fransiska mengembalikan karangan *Cita-citaku* yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh.
 
 Di bawah judulnya tertulis: *Saya ingin menjadi guru musik, supaya semua orang tahu bahwa satu nada saja belum jadi lagu.* Di bagian bawah karanganku, kutulis juga: *Nada yang paling tinggi akan saya berikan kepada anak yang paling kecil, karena dia pasti menggoyangnya dengan seluruh badan.*
 
 Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*
+
+*Sama dengan jalur utama, dari “Di bangku sebelah, Yenny mengangkat karangannya” sampai paragraf yang dimulai dengan “Berarti boleh, bisik Yenny”.*
 
 Hari Minggu berikutnya bemoku tertahan hujan, dan waktu aku sampai di ujung gang, mereka sudah mulai tanpa aku. Aku berhenti di pagar, mendengarkan.
 
@@ -2259,7 +2291,7 @@ Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada b
 
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Kami membaca surat itu bersama-sama, semuanya”.*
 
-*Sama dengan jalur utama: paragraf yang dimulai dengan “Lin-Lin, begitu surat itu dibuka. Hari”.*
+*Sama dengan jalur utama: paragraf yang dimulai dengan “Lin-Lin, begitu surat itu dibuka. Seharusnya”.*
 
 *Sama dengan jalur utama, paragraf yang dimulai dengan “Di dalamnya ada selembar foto. Cici”, tapi kalau aku membeli angklung, “Di kepitan lengannya ada buku sketsa bersampul marmer, sudut-sudutnya sudah lembut karena sering dipegang.” menjadi:*
 
@@ -2275,7 +2307,7 @@ Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada b
 
 *Kedua lengannya memeluk badannya sendiri, seperti sedang dipeluk seseorang, dan dari saku mantelnya menyembul selembar kartu bambu.*
 
-*Sama dengan jalur utama, dari “Bilang sama Bun Bun, tulis Cici” sampai paragraf yang dimulai dengan “Seminggu penuh Bun Bun tidak tertahankan”.*
+*Sama dengan jalur utama, dari “Bilang sama Bun Bun, tulis Cici” sampai paragraf yang dimulai dengan “Bilang sama Papa, tulis Cici, aku”.*
 
 *Lalu surat balasanku, dengan satu bagian untuk setiap pilihan, dan kata penutup, sama dengan jalur utama. Di alur ini, bagian untuk Pilihan 5 menjadi:*
 
@@ -2393,7 +2425,7 @@ Aku sudah menunggu berminggu-minggu. Sekarang aku bangun, mencuci tangan, menger
 
 #### 16. Stasiun Bandung
 
-*Sama dengan jalur utama: paragraf yang dimulai dengan “Seluruh keluarga ikut ke stasiun: Papa”.*
+*Sama dengan jalur utama, dari “Seluruh keluarga ikut ke stasiun: Papa” sampai paragraf yang dimulai dengan “Engkong tidak pernah bilang, kata Papa”.*
 
 Peron berbau asap batu bara, kue basah, dan hujan. Lokomotif mendesis seperti binatang besar yang tidak sabar. Yenny datang berlari-lari, kaus kakinya tinggi sebelah. “Aku ke sini sebagai dokternya Ci Maggie,” katanya, setelah napasnya kembali.
 
@@ -2407,7 +2439,7 @@ Peron berbau asap batu bara, kue basah, dan hujan. Lokomotif mendesis seperti bi
 
 Ketika kondektur meniup peluit pertama, kusodorkan kaleng itu ke tangan Cici.
 
-Cici memandangi kincir anginnya, lalu membuka tutupnya. Ia membaca labelnya satu per satu, tulisan tanganku yang paling rapi: untuk masuk angin, untuk kaki lecet, untuk batuk. Ia membaca label Bun Bun dan tertawa. Ia mengambil bungkusan kertas cokelat itu, melihat tulisan siapa di situ, lalu menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun lekat-lekat, mengerjap-ngerjap kuat seperti malam itu di meja makan.
+Cici memandangi kincir anginnya, lalu membuka tutupnya. Ia membaca labelnya satu per satu, tulisan tanganku yang paling rapi: untuk masuk angin, untuk kaki lecet, untuk batuk. Ia membaca label Bun Bun dan tertawa. Ia mengambil bungkusan kertas cokelat itu, melihat tulisan siapa di situ, lalu menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun lekat-lekat, mengerjap-ngerjap kuat.
 
 Lalu ia menemukan bungkus-bungkus itu, tiga puluh matahari dan tiga puluh bulan.
 
@@ -2457,7 +2489,7 @@ Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya
 
 Sesudah itu aku tidak bisa berkata apa-apa lagi. Jadi kupeluk kakakku kuat-kuat, kotak itu terjepit di antara kami, sampai kondektur meniup peluit kedua.
 
-*Sama dengan jalur utama: paragraf yang dimulai dengan “Terus siram bunga-bungaku, bisik Cici di”.*
+*Sama dengan jalur utama, dari “Terus siram bunga-bungaku, bisik Cici di” sampai paragraf yang dimulai dengan “Pas, kata Cici, lalu memelukku lagi”.*
 
 **◆ Pilihan 6: Apa kata-kata terakhir Alin kepada Cici?**
 
@@ -2491,6 +2523,8 @@ Kereta mulai bergerak, dan ternyata aku tidak punya kata-kata lagi. Jadi aku ber
 
 *Sama dengan jalur utama, dari “Sekarang setiap pagi sebelum sekolah, aku” sampai paragraf yang dimulai dengan “Tuh, kata Ci Hwa, dengan senyum”.*
 
+*Sama dengan jalur utama, dari “Minggu itu Koko juga punya berita” sampai paragraf yang dimulai dengan “Harus, ya? kata Mama”.*
+
 Tabel cuci tangan itu masih menempel di dinding, di sebelah daftar minggu itu. Suatu malam kulihat baris bertulisan *Ci Maggie* sudah penuh. Setiap kotaknya dicentang, besar-besar dan agak miring, sampai hari itu juga.
 
 “Ci Maggie kan tidak ada di sini,” kataku kepada Bun Bun.
@@ -2505,7 +2539,9 @@ Di bawah judulnya tertulis: *Saya ingin menjadi apoteker. Saya ingin orang hidup
 
 Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti kaki laba-laba: *Zeer goed.* Bagus sekali. Dan di bawahnya, dalam bahasa Indonesia: *Kalau begitu, mulailah.*
 
-Karangan itu kubawa ke Sumber Waras di dalam tas. Pak Hendra membaca kedua halamannya sambil berdiri. Lalu ia melepas kacamatanya dan mengelapnya, padahal tidak kotor, dan menggeser timbangan kuningan kecil itu dari sisi mejanya ke sisiku.
+*Sama dengan jalur utama, dari “Di bangku sebelah, Yenny mengangkat karangannya” sampai paragraf yang dimulai dengan “Berarti boleh, bisik Yenny”.*
+
+Karanganku kubawa ke Sumber Waras di dalam tas. Pak Hendra membaca kedua halamannya sambil berdiri. Lalu ia melepas kacamatanya dan mengelapnya, padahal tidak kotor, dan menggeser timbangan kuningan kecil itu dari sisi mejanya ke sisiku.
 
 “Gula susu dulu,” katanya. “Sampai saya bilang boleh. Satu gram.”
 
@@ -2537,7 +2573,7 @@ Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada b
 
 *Sama dengan jalur utama: paragraf yang dimulai dengan “Kami membaca surat itu bersama-sama, semuanya”.*
 
-*Sama dengan jalur utama: paragraf yang dimulai dengan “Lin-Lin, begitu surat itu dibuka. Hari”.*
+*Sama dengan jalur utama: paragraf yang dimulai dengan “Lin-Lin, begitu surat itu dibuka. Seharusnya”.*
 
 **Fotonya, kalau aku mengisi kaleng**
 
@@ -2555,7 +2591,7 @@ Di dalamnya ada selembar foto. Cici dengan mantel musim dingin yang panjang, ber
 
 **Di semua versi**
 
-*Sama dengan jalur utama, dari “Bilang sama Bun Bun, tulis Cici” sampai paragraf yang dimulai dengan “Seminggu penuh Bun Bun tidak tertahankan”.*
+*Sama dengan jalur utama, dari “Bilang sama Bun Bun, tulis Cici” sampai paragraf yang dimulai dengan “Bilang sama Papa, tulis Cici, aku”.*
 
 *Lalu surat balasanku, dengan satu bagian untuk setiap pilihan, dan kata penutup, sama dengan jalur utama. Di alur ini, bagian untuk Pilihan 5 menjadi:*
 
