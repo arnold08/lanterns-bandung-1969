@@ -345,8 +345,8 @@ window.LANTERNS = {
    "alt": "Evening dinner above the shop, Bandung, 1969: Alin close by on the left, quietly smiling, Cici across the table in a floral blouse just after speaking, the family around the lamplit table, a badminton racket on the wall and a sunset over the mountains through the window."
   },
   {
-   "eyebrow": "Scene 5 of 17 · Lights out",
-   "title": "Scene 5: Lights out",
+   "eyebrow": "Scene 5 of 17 · The biscuit tin",
+   "title": "Scene 5: The biscuit tin",
    "pages": [
     {
      "kind": "text",

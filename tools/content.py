@@ -61,7 +61,7 @@ EN = [
      ("Leave the table and go up to the roof", "", False, "Alin goes up to the roof, where Cici’s flowers are."),
   ]),
  ]),
- dict(file="Act1-S5", eyebrow="Scene 5 of 17 · Lights out", title="Scene 5: Lights out",
+ dict(file="Act1-S5", eyebrow="Scene 5 of 17 · The biscuit tin", title="Scene 5: The biscuit tin",
       slot="Picture to come: the sisters’ room at night, lamplight, Cici whispering",
       pages=[
   ["That night the three sisters lay on their mattresses in the room they shared. Ci Hwa fell asleep the moment her head touched the pillow, as she always did, with tomorrow’s list tucked underneath it. Through the window came the sound of a late bajigur seller and the distant clank of trains at Kiaracondong station."],
@@ -151,7 +151,7 @@ ID = [
      ("Meninggalkan meja dan naik ke atap", "", False, "Aku naik ke atap, ke tempat bunga-bunga Cici."),
   ]),
  ]),
- dict(file="Act1-S5-id", eyebrow="Adegan 5 dari 17 · Jam Tidur", title="Adegan 5: Jam Tidur",
+ dict(file="Act1-S5-id", eyebrow="Adegan 5 dari 17 · Kaleng Biskuit", title="Adegan 5: Kaleng Biskuit",
       slot="Gambar menyusul: kamar kami bertiga di malam hari, cahaya lampu, Cici berbisik",
       pages=[
   ["Malam itu kami bertiga berbaring di kasur masing-masing, di kamar yang kami tempati bersama. Ci Hwa langsung tertidur begitu kepalanya menyentuh bantal, seperti biasa, dengan daftar untuk besok terselip di bawahnya. Aku sering curiga Ci Hwa bisa tidur secepat itu karena semua yang ada di pikirannya sudah ditulis. Dari jendela terdengar penjual bajigur yang lewat larut malam, dan dentang kereta di stasiun Kiaracondong, jauh di sana."],

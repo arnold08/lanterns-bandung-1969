@@ -309,8 +309,8 @@ window.STORY = {
     ]
    },
    {
-    "eyebrow": "Scene 5 of 17 · Lights out",
-    "title": "Scene 5: Lights out",
+    "eyebrow": "Scene 5 of 17 · The biscuit tin",
+    "title": "Scene 5: The biscuit tin",
     "bg": "night",
     "slot": null,
     "pages": [
@@ -7761,8 +7761,8 @@ window.STORY = {
     ]
    },
    {
-    "eyebrow": "Adegan 5 dari 17 · Jam Tidur",
-    "title": "Adegan 5: Jam Tidur",
+    "eyebrow": "Adegan 5 dari 17 · Kaleng Biskuit",
+    "title": "Adegan 5: Kaleng Biskuit",
     "bg": "night",
     "slot": null,
     "pages": [

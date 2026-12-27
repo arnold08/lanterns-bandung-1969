@@ -116,7 +116,7 @@ Alin smiled because everyone was smiling. Inside, something went very quiet, lik
 - Ask loudly, “But who will help Mama with the house?”
 - Leave the table and go up to the roof
 
-### 5. Lights out
+### 5. The biscuit tin
 
 That night the three sisters lay on their mattresses in the room they shared. Ci Hwa fell asleep the moment her head touched the pillow, as she always did, with tomorrow’s list tucked underneath it. Through the window came the sound of a late *bajigur* seller and the distant clank of trains at Kiaracondong station.
 
@@ -228,7 +228,7 @@ After a while Koko came in, took a cloth off the hook and began to dry beside he
 
 He said nothing else, but he stayed until the last bowl was dry.
 
-Rejoins at *5. Lights out*. In scene 5, Cici’s first whisper becomes: “Lin-Lin,” Cici whispered. “You were very loud tonight.”
+Rejoins at *5. The biscuit tin*. In scene 5, Cici’s first whisper becomes: “Lin-Lin,” Cici whispered. “You were very loud tonight.”
 
 ### After *4. The announcement*: The roof
 
@@ -248,7 +248,7 @@ After a while the stairs creaked. Cici came up with two plates of rice and tempe
 
 So Alin didn’t. They ate in the dark, side by side, while the lights of Kiaracondong came on one by one.
 
-Rejoins at *5. Lights out*. In scene 5, Cici’s first whisper becomes: “Lin-Lin,” Cici whispered. “Thank you for eating with me up on the roof.”
+Rejoins at *5. The biscuit tin*. In scene 5, Cici’s first whisper becomes: “Lin-Lin,” Cici whispered. “Thank you for eating with me up on the roof.”
 
 ## Act Two: The Gift
 
@@ -2488,7 +2488,7 @@ The book is built as branch and bottleneck, not a gauntlet: no choice is a mista
 | # | Scene | Options | Rejoins at |
 | --- | --- | --- | --- |
 | 1 | 2. The way to school | Bemo (main); becak via Jalan Jawa; walk with Yenny (written, see Act One branches) | 3. Santa Angela |
-| 2 | 4. The announcement | Stay quiet (main); blurt out a worry; slip up to the roof, where Cici follows her (written, see Act One branches) | 5. Lights out |
+| 2 | 4. The announcement | Stay quiet (main); blurt out a worry; slip up to the roof, where Cici follows her (written, see Act One branches) | 5. The biscuit tin |
 | 3 | End of 8. Pasar Baru | The big split into Storylines A to E | Each storyline rejoins at 11, 16 and the epilogue |
 | 4 | Start of 11. The moon | School hall (main); at home around the shop radio (written, see Act Two branches) | 12 |
 | – | Dinner in 11. The moon | What Alin tells Ci Hwa: an excellent housewife; a businesswoman; a professor. Every storyline has it | Same dinner; changes one line of the 1972 letter |

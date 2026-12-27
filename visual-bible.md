@@ -489,7 +489,7 @@ Then: `the girl in the foreground is the first girl, the young woman speaking ac
 
 **Chosen for now:** [dinner above the shop](https://cdn.midjourney.com/32cfbe6b-72e8-475c-9590-1c010e70191f/0_3.png): Alin close by on the left, quietly smiling, and Cici across the table, mid-sentence. Bun Bun, a laughing girl who can be Ci Hwa, and a young man who can be Koko are behind; the racket hangs on the wall and Tangkuban Perahu shows at sunset through the window. **Still off:** there is no clear Mama in her forties or Papa in his fifties. The two people in glasses at the far left both look young, and blurred extra diners fill the foreground. To fix it, use Vary (Region) on the far-left pair with `a Chinese-Indonesian shopkeeper in his early fifties, short greying hair, thin metal-rimmed glasses, smiling proudly with shining eyes, beside his wife in her mid-forties smiling and hugging her daughter`, then `--edit` with [Papa](https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png) and [Mama](https://cdn.midjourney.com/53c1772b-58e1-4251-9599-111eef8e7183/0_0.png). It is on the scene 4 screens in both languages.
 
-**Scene 5, lights out.** The sisters’ room at night, Alin awake, Cici whispering.
+**Scene 5, the biscuit tin.** The sisters’ room at night, Alin awake, Cici whispering.
 
 ```
 a small plain bedroom above a shop in Bandung, 1969, at night, soft warm light from a small oil lamp, three thin mattresses on a wooden floor, photographed from low beside the mattresses, a teenage Chinese-Indonesian girl close to the camera, seen from the shoulders up, propped on her pillow under a faded cotton blanket, shoulder-length black hair loose, eyes open and thoughtful; on the next mattress a young woman propped on one elbow, whispering, smiling softly; beyond them a third sister asleep with a folded paper list under her pillow; an old biscuit tin under a low wooden bed with postcards peeking out, a window with a glimpse of night sky, colour photograph, 1969, Kodachrome, rich but slightly muted colours, clean and sharp, very fine grain, candid photograph --ar 6:13 --sref https://cdn.midjourney.com/918eb891-f92d-4bf4-962f-134d84503389/0_2.png --sw 50 --raw --no text, letters, watermark, modern clothing, borders, frame
@@ -604,7 +604,7 @@ Round 2, upload: the round 1 result, Koko, Ci Hwa, Bun Bun.
 
 **Done:** scene 5 with the three sisters, feet gone, is in the game (saved as `references/scene5-gemini.jpg`).
 
-**5. Scene 5, lights out.** Upload: base https://cdn.midjourney.com/03a0ae47-682f-4533-8e32-9e06c40eb456/0_1.png, Alin, Cici, Ci Hwa.
+**5. Scene 5, the biscuit tin.** Upload: base https://cdn.midjourney.com/03a0ae47-682f-4533-8e32-9e06c40eb456/0_1.png, Alin, Cici, Ci Hwa.
 
 > Edit the first image only. Keep the room, the candle on the biscuit tin, the postcards on the wall and the soft night light exactly as they are. Remove the large bare feet at the bottom of the picture and fill that space with the end of the mattress and the folded blanket. Make the girl closest to the camera, awake and thoughtful, image 2 (Alin); the young woman on the next mattress image 3 (Cici); and the sister asleep on the low bed beyond them image 4 (Ci Hwa). Keep it looking like a 1969 Kodachrome photograph, tall portrait format.
 

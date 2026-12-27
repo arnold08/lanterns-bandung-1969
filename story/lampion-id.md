@@ -112,7 +112,7 @@ Belakangan aku tahu, itu perasaan orang yang ditinggalkan. Mula-mula hanya sunyi
 - Bertanya keras-keras, “Terus siapa yang bantu Mama mengurus rumah?”
 - Meninggalkan meja dan naik ke atap
 
-### 5. Jam Tidur
+### 5. Kaleng Biskuit
 
 Malam itu kami bertiga berbaring di kasur masing-masing, di kamar yang kami tempati bersama. Ci Hwa langsung tertidur begitu kepalanya menyentuh bantal, seperti biasa, dengan daftar untuk besok terselip di bawahnya. Aku sering curiga Ci Hwa bisa tidur secepat itu karena semua yang ada di pikirannya sudah ditulis. Dari jendela terdengar penjual bajigur yang lewat larut malam, dan dentang kereta di stasiun Kiaracondong, jauh di sana.
 
@@ -232,7 +232,7 @@ Tidak lama kemudian Koko masuk, mengambil lap dari gantungan, dan mulai mengerin
 
 Ia tidak berkata apa-apa lagi, tapi ia menemaniku sampai mangkuk terakhir kering.
 
-Kembali ke *5. Jam Tidur*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-Lin,” bisik Cici. “Kamu keras sekali tadi.”
+Kembali ke *5. Kaleng Biskuit*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-Lin,” bisik Cici. “Kamu keras sekali tadi.”
 
 ### Sesudah *4. Makan Malam*: Atap
 
@@ -252,7 +252,7 @@ Tidak lama kemudian tangga berderit. Cici naik membawa dua piring nasi dan tempe
 
 Jadi aku diam saja. Kami makan dalam gelap, berdampingan, sementara lampu-lampu Kiaracondong menyala satu per satu.
 
-Kembali ke *5. Jam Tidur*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-Lin,” bisik Cici. “Makasih, ya, sudah makan sama aku di atap tadi.”
+Kembali ke *5. Kaleng Biskuit*. Di adegan 5, bisikan pertama Cici menjadi: “Lin-Lin,” bisik Cici. “Makasih, ya, sudah makan sama aku di atap tadi.”
 
 ## Hadiah
 
