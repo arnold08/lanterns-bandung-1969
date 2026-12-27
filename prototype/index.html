@@ -341,14 +341,16 @@ function meta(sc){return `<div class="meta"><span>${esc(sc.eyebrow)}</span><span
 // Long pages are split here, at paragraph breaks, so the text card stays at about the lower 45% of a phone screen and the faces in the picture stay visible. The story files keep their paragraphs as written.
 const PAGE_BUDGET=360,PARA_COST=40,_split=new Map();
 function cost(p){return p.length+PARA_COST}
-function splitPage(pg){if(pg.kind!=='text'||!pg.paras||pg.one||pg.essay||pg.sketch)return [pg];const c=pg.paras.map(cost),tot=c.reduce((a,b)=>a+b,0);if(tot<=PAGE_BUDGET*1.1&&!(pg.paras.length===1&&pg.paras[0].length>LONG_PARA))return [pg];
+function splitPage(pg){if(pg.kind!=='text'||!pg.paras||pg.one||pg.essay)return [pg];
+  if(pg.sketch)return pg.paras.flatMap(p=>p.length>300?splitPara(p,2):[p]).map(p=>Object.assign({},pg,{paras:[p]})); // short cards, so the sketch has room
+  const c=pg.paras.map(cost),tot=c.reduce((a,b)=>a+b,0);if(tot<=PAGE_BUDGET*1.1&&!(pg.paras.length===1&&pg.paras[0].length>LONG_PARA))return [pg];
   const k=Math.min(pg.paras.length,Math.ceil(tot/PAGE_BUDGET)),target=tot/k,out=[];let cur=[],acc=0,done=0;
   pg.paras.forEach((p,i)=>{const left=pg.paras.length-i;if(cur.length&&out.length<k-1&&(acc+c[i]/2>target||left<=k-1-out.length)){out.push(cur);done+=acc;cur=[];acc=0}cur.push(p);acc+=c[i]});out.push(cur);
   return out.flatMap(paras=>paras.length===1&&paras[0].length>LONG_PARA?splitPara(paras[0]).map(p=>[p]):[paras]).map(paras=>Object.assign({},pg,{paras}))}
 // A single paragraph that is still too long is split between sentences, never inside a quotation.
 const LONG_PARA=420;
-function splitPara(t){const cuts=[];const re=/[.!?…][”’"')]*\s+(?=[“"‘'(A-Z0-9À-Ý])/g;let m;while((m=re.exec(t))){const at=m.index+m[0].length,pre=t.slice(0,at);const open=(pre.match(/“/g)||[]).length-(pre.match(/”/g)||[]).length,straight=(pre.match(/"/g)||[]).length%2;if(!open&&!straight)cuts.push(at)}
-  const k=Math.ceil(t.length/PAGE_BUDGET);if(k<2||!cuts.length)return [t];const out=[];let from=0;
+function splitPara(t,k=Math.ceil(t.length/PAGE_BUDGET)){const cuts=[];const re=/[.!?…][”’"')]*\s+(?=[“"‘'(A-Z0-9À-Ý])/g;let m;while((m=re.exec(t))){const at=m.index+m[0].length,pre=t.slice(0,at);const open=(pre.match(/“/g)||[]).length-(pre.match(/”/g)||[]).length,straight=(pre.match(/"/g)||[]).length%2;if(!open&&!straight)cuts.push(at)}
+  if(k<2||!cuts.length)return [t];const out=[];let from=0;
   for(let i=1;i<k;i++){const goal=t.length*i/k;let best=null;for(const c of cuts)if(c>from+120&&t.length-c>120&&(best===null||Math.abs(c-goal)<Math.abs(best-goal)))best=c;if(best===null)break;out.push(t.slice(from,best).trim());from=best}
   out.push(t.slice(from).trim());return out}
 // A page can be limited to an earlier choice ("when"), such as the station with the tin, the diary or the hug.
@@ -388,11 +390,14 @@ const essayFont=document.fonts&&document.fonts.load?document.fonts.load("20px 'C
 addEventListener('resize',()=>{const pg=S&&S.view==='play'&&!S.echo&&P(S.s)[S.p];if(pg&&pg.essay)placeEssay(pg.essay)});
 function essaySheet(n){const E=Object.assign({},ESSAY,ESSAY[(S.pid||{}).bp3]||ESSAY.E);return `<div class="essay${E.sketch?' drawn':''}" lang="id">${E.sketch||''}<p class="nm">${esc(E.name)}</p><p class="tt">${esc(E.title)}</p><p><span class="hi">${esc(E.read)}</span></p><p class="rest" aria-hidden="true">${esc(E.rest)}</p>${n>1?`<div class="red">${E.red.map((t,i)=>`<p${i?'':' lang="nl"'}>${esc(t)}</p>`).join('')}</div>`:''}</div>`}
 // A drawing by Alin, on a page of the sketchbook, over the picture: a page with "sketch" in content.js names one of these. "note" is what she wrote under it,
-// in the reader's language, the same words as on the card. The hall is made by tools/sketch_hall.py.
+// in the reader's language, the same words as on the card. They are made by tools/sketch_hall.py and sketch_shop.py. "top" is where the note starts, for a longer one.
 const SKETCH={hall:{src:'img/scene11-sketch.jpg',
   en:{note:['21 Juli 1969.','Cici, this is where I was when they walked on the moon.'],alt:'Alin’s unfinished pencil sketch of the school hall. A tall shuttered window with one side open and the radio on its trolley are drawn with care; Suster Fransiska, her hands pressed together, and the rows of girls are only a few loose lines.'},
-  id:{note:['21 Juli 1969.','Ci, di sinilah aku waktu orang berjalan di bulan.'],alt:'Sketsa pensil aula sekolah yang belum selesai. Jendela tinggi dengan satu daun terbuka dan radio di atas troli digambar teliti; Suster Fransiska dengan kedua tangan tertangkup dan barisan anak perempuan baru berupa beberapa garis tipis.'}}};
-function sketchSheet(k){const d=SKETCH[k],t=d[S.lang],was=(P(S.s)[S.p-1]||{}).sketch===k;return `<figure class="sketch${was?'':' in'}"><img ${pic(d.src)} alt="${esc(t.alt)}"><figcaption aria-hidden="true">${t.note.map(esc).join('<br>')}</figcaption></figure>`}
+  id:{note:['21 Juli 1969.','Ci, di sinilah aku waktu orang berjalan di bulan.'],alt:'Sketsa pensil aula sekolah yang belum selesai. Jendela tinggi dengan satu daun terbuka dan radio di atas troli digambar teliti; Suster Fransiska dengan kedua tangan tertangkup dan barisan anak perempuan baru berupa beberapa garis tipis.'}},
+ shop:{src:'img/scene11-sketch-shop.jpg',top:84.5,
+  en:{note:['21 Juli 1969.','Cici, this is where I was when they walked on the moon. Half the street was there. Only you were missing.'],alt:'Alin’s unfinished pencil sketch of the shop, seen from the stairs. The folding doors, pushed back on both sides, and the radio on the counter are drawn with care; Bu Imas and the baby, the becak driver with his hat in his hands, and Papa leaning in to listen are only a few loose lines.'},
+  id:{note:['21 Juli 1969.','Ci, di sinilah aku waktu orang berjalan di bulan. Separuh tetangga ada di sini. Cuma Cici yang tidak ada.'],alt:'Sketsa pensil toko yang belum selesai, dilihat dari tangga. Pintu-pintu lipat yang terbuka di kedua sisi dan radio di atas meja digambar teliti; Bu Imas dan bayinya, tukang becak yang memegang capingnya, dan Papa yang mencondongkan badan untuk mendengar baru berupa beberapa garis tipis.'}}};
+function sketchSheet(k){const d=SKETCH[k],t=d[S.lang],was=(P(S.s)[S.p-1]||{}).sketch===k;return `<figure class="sketch${was?'':' in'}"><img ${pic(d.src)} alt="${esc(t.alt)}"><figcaption aria-hidden="true"${d.top?` style="top:${d.top}cqw"`:''}>${t.note.map(esc).join('<br>')}</figcaption></figure>`}
 // As wide as the screen allows with the whole page above the text card; full width when the text is hidden.
 function placeSketch(now){const sh=app.querySelector('.sketch'),card=app.querySelector('.card');if(!sh||!card)return;
   sh.style.transition=now?'none':'';const full=Math.min(app.clientWidth*.92,(app.clientHeight-150)/1.15);sh.style.width=(app.classList.contains('peek')?full:Math.min(full,(card.offsetTop-68-12)/1.15))+'px'}

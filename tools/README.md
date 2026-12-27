@@ -21,7 +21,7 @@ The scripts that turn the story text into the game data. Run them from this fold
 Other helpers:
 - `mkact2.py` writes Act Two into `../story/lanterns-en.md` and `../story/lampion-id.md`.
 - `mkbr.py` builds the Act One branch text for the reader.
-- `sketch_hall.py` draws Alin's pencil drawing of the school hall for scene 11 (`img/scene11-sketch.jpg`). A page with `"sketch": "hall"` shows it; the words under it are in `SKETCH` in `index.html`.
+- `sketch_hall.py` and `sketch_shop.py` draw Alin's pencil sketches for scene 11: the school hall (`img/scene11-sketch.jpg`), and the shop if she stayed at home (`img/scene11-sketch-shop.jpg`). `pencil.py` holds what they share. A page with `"sketch": "hall"` or `"shop"` shows one; the words under it are in `SKETCH` in `index.html`.
 - `mkthumbs.py` rebuilds the game's `thumbs.js` (tiny stand-ins shown while pictures load). Run it after adding or replacing a picture.
 - `mkmd.py` writes the epilogue lines out as Markdown.
 
@@ -41,4 +41,4 @@ Other helpers:
 - `tests/tnotebook.js` checks that Alin introduces her notebook once, at the first marked word.
 
 These were working scripts, so some print debugging output. Text changes still have to go into the story files, `content.py` and the doc by hand, in both languages.
-- `tests/tsketch.js` checks Alin's drawing in scene 11: on its two pages only, clear of the text card at six sizes, and the scene ends at the dinner table.
+- `tests/tsketch.js` checks Alin's sketches in scene 11 (the hall, or the shop at home): on their own pages only, clear of the text card at six sizes, and that the scene ends where it should.

@@ -72,14 +72,14 @@ def gate(a,S):  # three short pages, split before Yenny speaks, so the text fits
 def withgate(paras,a):  # the main path's pages after the choice, with the courtyard on its own picture
     g=a['gate']; full=[g['open'],g['ask'],g['jobs']['A'],g['end']]; k=paras.index(full[0]); assert paras[k:k+4]==full
     return tp(chunk(paras[:k]))+gate(a,'A')+tp(chunk(paras[k+4:]))
-# the drawing path: Alin's drawing of the hall lies over the picture on the page where she makes it, and on the line after it, which has a page of its own
+# the drawing path: Alin's drawing (the hall, or the shop if she stayed at home) lies over the picture on the page where she makes it, and on the line after it, which has a page of its own
 FIRST={'en':'It was the first page of something','id':'Gambar itu adalah halaman pertama'}
-def withsketch(pages,L):
+def withsketch(pages,L,name='hall'):
     out=[]
     for p in pages:
         k=next((i for i,x in enumerate(p.get('paras',[])) if x.startswith(FIRST[L])),None)
         if k is None: out.append(p); continue
-        assert k==1 and len(p['paras'])==2; out+=[{**p,'paras':[x],'sketch':'hall'} for x in p['paras']]
+        assert k==1 and len(p['paras'])==2; out+=[{**p,'paras':[x],'sketch':name} for x in p['paras']]
     return out
 NEW={};BR={}
 for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
@@ -147,7 +147,7 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
         out.append(sc)
     NEW[L]=out
     hs=[x for g in a['home'] for x in g]; k,ht=withdinner(hs,L,a)
-    home=[[strip(x) for x in pg] for pg in rc(a['home'][:-1])+chunk(hs[sum(map(len,a['home'][:-1])):k])]+[p if p.get('bg') else p['paras'] for p in ht]
+    home=[[strip(x) for x in pg] for pg in rc(a['home'][:-1])+chunk(hs[sum(map(len,a['home'][:-1])):k])]+[p if p.get('bg') or p.get('sketch') else p['paras'] for p in withsketch(ht,L,'shop')]
     hp=rc(a['home'][:-1])+[[a['home'][-1][0]]]
     # B to E: Mama notices Alin is well again in time to go out; in B the photograph is taken before the tea
     def homealt(S):

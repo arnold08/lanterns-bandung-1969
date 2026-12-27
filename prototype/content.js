@@ -16200,10 +16200,20 @@ window.BRANCHES = {
        }
       ]
      },
-     [
-      "Later, in the back of Oma Lies’s sketchbook, she drew the shop as it had been that morning: the radio on the counter, Bu Imas and the baby, the becak driver’s hat in his hands, Papa leaning in to listen. Under it she wrote: 21 Juli 1969. Cici, this is where I was when they walked on the moon. Half the street was there. Only you were missing.",
-      "It was the first page of something, though she didn’t know it yet."
-     ]
+     {
+      "kind": "text",
+      "paras": [
+       "Later, in the back of Oma Lies’s sketchbook, she drew the shop as it had been that morning: the radio on the counter, Bu Imas and the baby, the becak driver’s hat in his hands, Papa leaning in to listen. Under it she wrote: 21 Juli 1969. Cici, this is where I was when they walked on the moon. Half the street was there. Only you were missing."
+      ],
+      "sketch": "shop"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "It was the first page of something, though she didn’t know it yet."
+      ],
+      "sketch": "shop"
+     }
     ],
     "alt": {
      "B": [
@@ -17024,10 +17034,20 @@ window.BRANCHES = {
        }
       ]
      },
-     [
-      "Malamnya, di halaman belakang buku sketsa Oma Lies, aku menggambar toko kami pagi itu: radio di atas meja, Bu Imas dan bayinya, caping tukang becak di tangannya, Papa yang mencondongkan badan untuk mendengar. Di bawahnya kutulis: 21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan. Separuh tetangga ada di sini. Cuma Cici yang tidak ada.",
-      "Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu."
-     ]
+     {
+      "kind": "text",
+      "paras": [
+       "Malamnya, di halaman belakang buku sketsa Oma Lies, aku menggambar toko kami pagi itu: radio di atas meja, Bu Imas dan bayinya, caping tukang becak di tangannya, Papa yang mencondongkan badan untuk mendengar. Di bawahnya kutulis: 21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan. Separuh tetangga ada di sini. Cuma Cici yang tidak ada."
+      ],
+      "sketch": "shop"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu."
+      ],
+      "sketch": "shop"
+     }
     ],
     "alt": {
      "B": [
