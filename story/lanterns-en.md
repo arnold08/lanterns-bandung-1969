@@ -306,7 +306,7 @@ Everyone knew Cici. Alin felt it again: the quiet, closed-shutter feeling. On th
 
 The next order was for Oma Lies in Dago, at the top of the hill, too far for a bemo and too dear for a becak.
 
-“I’ll take you,” Koko said. It was the most he had said all week. He had a badminton match that evening at a club near Dago, his racquet strapped across his back like a sword. “Hold the basket. Don’t wriggle.”
+“I’ll take you,” Koko said. “I’ve got badminton anyway.” It was the most he had said all week. He practised at a club near Dago, and his racquet was already strapped across his back like a sword. “Hold the basket. Don’t wriggle.”
 
 They wobbled up Jalan Dago in the late afternoon, Alin on the carrier with the basket of pandan leaves and palm sugar on her knees. On the way they passed Gedung Sate, with its little tiered roof that looked like satay on a stick. Koko had to stand on the pedals near the ITB gates, where students with long hair and guitars were sitting on the wall, strumming a Beatles song and passing around a dog-eared copy of *Aktuil*, the music magazine. A banner on the fence was half torn down; she could only read the word *MAHASISWA*, students.
 

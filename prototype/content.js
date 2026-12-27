@@ -530,7 +530,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "The next order was for Oma Lies in Dago, at the top of the hill, too far for a bemo and too dear for a becak.",
-       "“I’ll take you,” Koko said. It was the most he had said all week. He had a badminton match that evening at a club near Dago, his racquet strapped across his back like a sword. “Hold the basket. Don’t wriggle.”"
+       "“I’ll take you,” Koko said. “I’ve got badminton anyway.” It was the most he had said all week. He practised at a club near Dago, and his racquet was already strapped across his back like a sword. “Hold the basket. Don’t wriggle.”"
       ]
      },
      {
@@ -8026,7 +8026,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Pesanan berikutnya untuk Oma Lies di Dago, di atas bukit: terlalu jauh untuk bemo, terlalu mahal kalau naik becak.",
-       "“Aku antar,” kata Koko. Itu kalimat terpanjangnya minggu itu. Malamnya ia ada pertandingan di sebuah klub bulu tangkis dekat Dago, raketnya diikat di punggung seperti pedang pendekar di komik silat. “Pegang keranjangnya. Jangan goyang-goyang.”"
+       "“Aku antar,” kata Koko. “Sekalian badminton.” Itu kalimat terpanjangnya minggu itu. Tempat latihannya di sebuah klub bulu tangkis dekat Dago, dan raketnya sudah diikat di punggung seperti pedang pendekar di komik silat. “Pegang keranjangnya. Jangan goyang-goyang.”"
       ]
      },
      {
