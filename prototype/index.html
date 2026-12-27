@@ -98,6 +98,12 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .films.playing .top,.films.playing .filmtap i,.films.playing .film72 .back,.films.loading .filmtap i{visibility:hidden}.films.playing .film-when.off{opacity:0}
 .films.playing #next{flex:none;margin-left:auto;padding:8px 20px;background:rgba(43,38,32,.55)}
 @media (prefers-reduced-motion:reduce){.card{transition:none}.essay .red{animation:none}}
+/* A page of Alin's sketchbook over the picture. Its width is set by placeSketch, so the whole page clears the text card. */
+.sketch{position:absolute;left:50%;top:68px;width:92cqw;z-index:2;margin:0;transform:translateX(-50%) rotate(-1.2deg);transform-origin:50% 0;container-type:inline-size;aspect-ratio:8/9;border-radius:3px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.45);background:#ecdcb8;transition:width .35s ease}
+.sketch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sketch figcaption{position:absolute;left:8cqw;right:5cqw;top:89.5cqw;color:#4c4849;font:400 4.75cqw/1.34 'Cedarville Cursive','Segoe Script',cursive;transform:rotate(-.6deg);-webkit-text-stroke:.2px currentColor}
+.sketch.in{animation:sketchin .6s ease-out both}@keyframes sketchin{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.sketch{transition:none}.sketch.in{animation:none}}
 .card.up{bottom:auto;top:66px}.card.up .body{font-size:15px}.card.up h2{font-size:18px}
 .meta{display:flex;justify-content:space-between;gap:12px;font:600 12px Inter,sans-serif}
 .meta span:first-child{color:var(--green);letter-spacing:.06em;text-transform:uppercase}
@@ -301,7 +307,7 @@ let queue=[],ahead=null;
 function warm(){const l=Object.keys(PEOPLE).map(k=>`img/p-${k}.jpg`),add=k=>{if(k&&BG[k])l.push(BG[k][0])};
   if(S.view!=='end'){const here=P(S.s),first=S.view==='title'?S.p:S.p+1;
     if(S.view==='title')add(SC(S.s).bg);
-    here.slice(first,first+8).forEach(p=>add(p.bg||SC(S.s).bg));
+    here.slice(first,first+8).forEach(p=>{add(p.bg||SC(S.s).bg);if(p.sketch)l.push(SKETCH[p.sketch].src)});
     if(here.findIndex(p=>p.opts)>=S.p)Object.values(PICK[S.s]||{}).filter(k=>HAVE.has(k)).forEach(add);
     if(S.s<LAST()){add(SC(S.s+1).bg);P(S.s+1).slice(0,4).forEach(p=>add(p.bg))}else add('leiden')}
   queue=[...new Set(l)].filter(s=>!PICS[s]);nextPic()}
@@ -335,7 +341,7 @@ function meta(sc){return `<div class="meta"><span>${esc(sc.eyebrow)}</span><span
 // Long pages are split here, at paragraph breaks, so the text card stays at about the lower 45% of a phone screen and the faces in the picture stay visible. The story files keep their paragraphs as written.
 const PAGE_BUDGET=360,PARA_COST=40,_split=new Map();
 function cost(p){return p.length+PARA_COST}
-function splitPage(pg){if(pg.kind!=='text'||!pg.paras||pg.one||pg.essay)return [pg];const c=pg.paras.map(cost),tot=c.reduce((a,b)=>a+b,0);if(tot<=PAGE_BUDGET*1.1&&!(pg.paras.length===1&&pg.paras[0].length>LONG_PARA))return [pg];
+function splitPage(pg){if(pg.kind!=='text'||!pg.paras||pg.one||pg.essay||pg.sketch)return [pg];const c=pg.paras.map(cost),tot=c.reduce((a,b)=>a+b,0);if(tot<=PAGE_BUDGET*1.1&&!(pg.paras.length===1&&pg.paras[0].length>LONG_PARA))return [pg];
   const k=Math.min(pg.paras.length,Math.ceil(tot/PAGE_BUDGET)),target=tot/k,out=[];let cur=[],acc=0,done=0;
   pg.paras.forEach((p,i)=>{const left=pg.paras.length-i;if(cur.length&&out.length<k-1&&(acc+c[i]/2>target||left<=k-1-out.length)){out.push(cur);done+=acc;cur=[];acc=0}cur.push(p);acc+=c[i]});out.push(cur);
   return out.flatMap(paras=>paras.length===1&&paras[0].length>LONG_PARA?splitPara(paras[0]).map(p=>[p]):[paras]).map(paras=>Object.assign({},pg,{paras}))}
@@ -381,6 +387,18 @@ const FACE=.515; // how far Alin's chin is from the bottom of the classroom pict
 const essayFont=document.fonts&&document.fonts.load?document.fonts.load("20px 'Cedarville Cursive'").catch(()=>{}):null;
 addEventListener('resize',()=>{const pg=S&&S.view==='play'&&!S.echo&&P(S.s)[S.p];if(pg&&pg.essay)placeEssay(pg.essay)});
 function essaySheet(n){const E=Object.assign({},ESSAY,ESSAY[(S.pid||{}).bp3]||ESSAY.E);return `<div class="essay${E.sketch?' drawn':''}" lang="id">${E.sketch||''}<p class="nm">${esc(E.name)}</p><p class="tt">${esc(E.title)}</p><p><span class="hi">${esc(E.read)}</span></p><p class="rest" aria-hidden="true">${esc(E.rest)}</p>${n>1?`<div class="red">${E.red.map((t,i)=>`<p${i?'':' lang="nl"'}>${esc(t)}</p>`).join('')}</div>`:''}</div>`}
+// A drawing by Alin, on a page of the sketchbook, over the picture: a page with "sketch" in content.js names one of these. "note" is what she wrote under it,
+// in the reader's language, the same words as on the card. The hall is made by tools/sketch_hall.py.
+const SKETCH={hall:{src:'img/scene11-sketch.jpg',
+  en:{note:['21 Juli 1969.','Cici, this is where I was when they walked on the moon.'],alt:'Alin’s unfinished pencil sketch of the school hall. A tall shuttered window with one side open and the radio on its trolley are drawn with care; Suster Fransiska, her hands pressed together, and the rows of girls are only a few loose lines.'},
+  id:{note:['21 Juli 1969.','Ci, di sinilah aku waktu orang berjalan di bulan.'],alt:'Sketsa pensil aula sekolah yang belum selesai. Jendela tinggi dengan satu daun terbuka dan radio di atas troli digambar teliti; Suster Fransiska dengan kedua tangan tertangkup dan barisan anak perempuan baru berupa beberapa garis tipis.'}}};
+function sketchSheet(k){const d=SKETCH[k],t=d[S.lang],was=(P(S.s)[S.p-1]||{}).sketch===k;return `<figure class="sketch${was?'':' in'}"><img ${pic(d.src)} alt="${esc(t.alt)}"><figcaption aria-hidden="true">${t.note.map(esc).join('<br>')}</figcaption></figure>`}
+// As wide as the screen allows with the whole page above the text card; full width when the text is hidden.
+function placeSketch(now){const sh=app.querySelector('.sketch'),card=app.querySelector('.card');if(!sh||!card)return;
+  sh.style.transition=now?'none':'';const full=Math.min(app.clientWidth*.92,(app.clientHeight-150)/1.15);sh.style.width=(app.classList.contains('peek')?full:Math.min(full,(card.offsetTop-68-12)/1.15))+'px'}
+const onSketch=()=>S&&S.view==='play'&&!S.echo&&(P(S.s)[S.p]||{}).sketch;
+addEventListener('resize',()=>{if(onSketch())placeSketch()});
+new MutationObserver(()=>{if(onSketch())placeSketch()}).observe(app,{attributes:true,attributeFilter:['class']});
 // A scene as played: a storyline can give it its own name ("altInfo").
 function SC(s){const sc=D().scenes[s],st=(S.pid||{}).bp3;return sc.altInfo&&sc.altInfo[st]?Object.assign({},sc,sc.altInfo[st]):sc}
 // The farewell film. One <video> is kept for the whole game: it starts loading on the letter page before it, and sits over a still of its first frame, so a slow
@@ -433,7 +451,7 @@ function draw(){
     h+=top()+`<section class="card"><div class="meta"><span>${esc(sc.eyebrow)}</span></div><h1 style="font-size:30px;margin:0">${esc(sc.title.replace(/^[^:]+:\s*/,''))}</h1>${nav(D().ui.next,canBack)}</section>`;
   }else if(pg.kind==='text'){
     const txt=pg.paras.join(' ');
-    h+=top()+(pg.essay?essaySheet(pg.essay):cast(txt))+`<section class="card${pg.one?' one':''}">${meta(sc)}<div class="body">${pg.paras.map(p=>`<p>${marked(p)}</p>`).join('')}</div>${nav(nextLabel,canBack)}</section>`;
+    h+=top()+(pg.essay?essaySheet(pg.essay):pg.sketch?sketchSheet(pg.sketch):cast(txt))+`<section class="card${pg.one?' one':''}">${meta(sc)}<div class="body">${pg.paras.map(p=>`<p>${marked(p)}</p>`).join('')}</div>${nav(nextLabel,canBack)}</section>`;
   }else if(pg.kind==='letter'){
     h+=top()+`<section class="card">${meta(sc)}<div class="body" id="reply">${letter(true)}</div>${nav(nextLabel,canBack)}</section>`;
   }else if(pg.kind==='film'){
@@ -456,7 +474,7 @@ function draw(){
   else if(pg.kind==='sum')h+=top()+sumCard(sc);
   else if(pg.kind==='seq')h+=top()+seqCard(sc);
   h+=`<button class="chip" id="peekShow">${esc(U().showText)}</button>`;
-  app.classList.remove('peek');app.innerHTML=h;if(!S.echo&&pg.essay){placeEssay(pg.essay);if(essayFont)essayFont.then(()=>{if(S.view==='play'&&!S.echo&&P(S.s)[S.p]===pg){essayAt=pg.essay>1?essayAt:{};placeEssay(pg.essay)}})}
+  app.classList.remove('peek');app.innerHTML=h;if(!S.echo&&pg.sketch){placeSketch(true);if(document.fonts)document.fonts.ready.then(()=>{if(onSketch())placeSketch(true)})}if(!S.echo&&pg.essay){placeEssay(pg.essay);if(essayFont)essayFont.then(()=>{if(S.view==='play'&&!S.echo&&P(S.s)[S.p]===pg){essayAt=pg.essay>1?essayAt:{};placeEssay(pg.essay)}})}
   // Everyone who has appeared goes on the notebook's Family page; their card opens from their head.
   // The first page with a marked word is where Alin introduces her notebook, once per game.
   if(!S.nbIntro&&app.querySelector('.note')){S.nbIntro=1;save();if(!S.notes.length)notebookIntro()}

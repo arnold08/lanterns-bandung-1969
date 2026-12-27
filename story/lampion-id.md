@@ -381,6 +381,8 @@ Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, s
 
 Sepulang sekolah, di halaman belakang buku sketsa Oma Lies, aku menggambar aula itu: barisan anak perempuan, radio di atas troli, Suster Fransiska dengan kedua tangan tertangkup. Di bawahnya kutulis: *21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan.*
 
+Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu. Halaman pertama memang jarang tahu dirinya halaman pertama.
+
 Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa.
 
 “Roket?” tanya Koko.
@@ -416,8 +418,6 @@ Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menump
 - “Ci Hwa pasti jadi ibu rumah tangga yang hebat.” “Nanti orang sejalan datang semua, mau pinjam daftar Ci Hwa,” tambahku. Ci Hwa tertawa, dan telinganya memerah.
 - “Suatu hari nanti perempuan juga akan memimpin perusahaan besar.” “Rumah ini saja sudah Ci Hwa yang pimpin,” tambahku. Papa tersedak tehnya. Ci Hwa tidak bilang ya, tapi juga tidak bilang tidak.
 - “Ci Hwa bisa kuliah terus. Bisa jadi profesor.” “Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama.
-
-Gambar aula itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu. Halaman pertama memang jarang tahu dirinya halaman pertama.
 
 ### 12. Celengan Bun Bun
 

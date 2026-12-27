@@ -361,6 +361,8 @@ They both looked up. The moon was already out, faint and pale in the middle of t
 
 After school, in the back of Oma Lies’s sketchbook, she drew the hall: rows of girls, the radio on its trolley, Suster Fransiska with her hands pressed together. Under it she wrote: *21 Juli 1969. Cici, this is where I was when they walked on the moon.*
 
+It was the first page of something, though she didn’t know it yet.
+
 At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space.
 
 “A rocket?” said Koko.
@@ -396,8 +398,6 @@ Nobody had asked her, and everyone looked up. She went on stacking the empty bow
 - “You’d make an excellent housewife.” “The whole street will come to borrow your lists,” Alin adds. Ci Hwa laughs, and her ears turn pink.
 - “One day women will run big businesses too.” “You already run this house,” Alin adds. Papa coughs into his tea. Ci Hwa doesn’t say yes, but she doesn’t say no.
 - “You could go on studying. You could be a professor.” “Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while.
-
-The drawing of the hall was the first page of something, though she didn’t know it yet.
 
 ### 12. Bun Bun’s piggy bank
 

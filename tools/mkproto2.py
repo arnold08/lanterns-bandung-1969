@@ -72,6 +72,15 @@ def gate(a,S):  # three short pages, split before Yenny speaks, so the text fits
 def withgate(paras,a):  # the main path's pages after the choice, with the courtyard on its own picture
     g=a['gate']; full=[g['open'],g['ask'],g['jobs']['A'],g['end']]; k=paras.index(full[0]); assert paras[k:k+4]==full
     return tp(chunk(paras[:k]))+gate(a,'A')+tp(chunk(paras[k+4:]))
+# the drawing path: Alin's drawing of the hall lies over the picture on the page where she makes it, and on the line after it, which has a page of its own
+FIRST={'en':'It was the first page of something','id':'Gambar itu adalah halaman pertama'}
+def withsketch(pages,L):
+    out=[]
+    for p in pages:
+        k=next((i for i,x in enumerate(p.get('paras',[])) if x.startswith(FIRST[L])),None)
+        if k is None: out.append(p); continue
+        assert k==1 and len(p['paras'])==2; out+=[{**p,'paras':[x],'sketch':'hall'} for x in p['paras']]
+    return out
 NEW={};BR={}
 for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
     a=A[L]; out=[]
@@ -93,7 +102,7 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
             (after if choice else before).append(p); i+=1
         pages=tp(chunk(before))
         if choice: pages.append(CH[L][choice])
-        pages+=withgate(after,a) if n==11 else tp(chunk(after))
+        pages+=withsketch(withgate(after,a),L) if n==11 else tp(chunk(after))
         sc['pages']=pages
         if n in (9,10):
             sc['alt']={}; sc['altInfo']={}

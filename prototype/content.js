@@ -1132,7 +1132,15 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "After school, in the back of Oma Lies’s sketchbook, she drew the hall: rows of girls, the radio on its trolley, Suster Fransiska with her hands pressed together. Under it she wrote: 21 Juli 1969. Cici, this is where I was when they walked on the moon."
-      ]
+      ],
+      "sketch": "hall"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "It was the first page of something, though she didn’t know it yet."
+      ],
+      "sketch": "hall"
      },
      {
       "kind": "text",
@@ -1253,12 +1261,6 @@ window.STORY = {
         "written": true,
         "echo": "“Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
        }
-      ]
-     },
-     {
-      "kind": "text",
-      "paras": [
-       "The drawing of the hall was the first page of something, though she didn’t know it yet."
       ]
      }
     ],
@@ -8858,7 +8860,15 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Sepulang sekolah, di halaman belakang buku sketsa Oma Lies, aku menggambar aula itu: barisan anak perempuan, radio di atas troli, Suster Fransiska dengan kedua tangan tertangkup. Di bawahnya kutulis: 21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan."
-      ]
+      ],
+      "sketch": "hall"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu. Halaman pertama memang jarang tahu dirinya halaman pertama."
+      ],
+      "sketch": "hall"
      },
      {
       "kind": "text",
@@ -8979,12 +8989,6 @@ window.STORY = {
         "written": true,
         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
        }
-      ]
-     },
-     {
-      "kind": "text",
-      "paras": [
-       "Gambar aula itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu. Halaman pertama memang jarang tahu dirinya halaman pertama."
       ]
      }
     ],
