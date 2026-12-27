@@ -2050,16 +2050,23 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The dalang made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun fell asleep on Koko’s lap before the first battle, but he woke up every time Cepot came on, the red-faced clown who made fun of everyone, even the gods. Cici laughed at all the Sundanese jokes, and Alin watched her laughing and tried to remember exactly how it looked."
+       "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea."
       ],
-      "bg": "d12"
+      "bg": "wayang"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "The dalang made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun fell asleep on Koko’s lap before the first battle, but he woke up every time Cepot came on, the red-faced clown who made fun of everyone, even the gods. Cici laughed at all the Sundanese jokes, and Alin watched her laughing and tried to remember exactly how it looked."
+      ],
+      "bg": "wayang2"
      },
      {
       "kind": "text",
       "paras": [
        "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer."
       ],
-      "bg": "d12"
+      "bg": "savings"
      },
      {
       "kind": "text",
@@ -2155,16 +2162,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The dalang made the wooden puppets fight and weep and sing, doing every voice himself, and when Cepot came on, the red-faced clown who made fun of everyone, even the gods, Cici laughed so hard she had to hold on to Koko. Alin lifted the camera and pressed the lever. Two days later, in the darkroom, the photograph came up almost completely black, except for one light bulb and the faint white curve of somebody’s smile. She kept it anyway. She knew whose smile it was."
+        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea."
        ],
-       "bg": "b12"
+       "bg": "wayang"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "The dalang made the wooden puppets fight and weep and sing, doing every voice himself, and when Cepot came on, the red-faced clown who made fun of everyone, even the gods, Cici laughed so hard she had to hold on to Koko. Alin lifted the camera and pressed the lever. Two days later, in the darkroom, the photograph came up almost completely black, except for one light bulb and the faint white curve of somebody’s smile. She kept it anyway. She knew whose smile it was."
+       ],
+       "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
         "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer."
        ],
-       "bg": "b12"
+       "bg": "savings"
       },
       {
        "kind": "text",
@@ -2267,16 +2281,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The dalang made the wooden puppets fight and weep and sing, doing every voice himself. When Cepot came on, the red-faced clown who made fun of everyone, even the gods, he haggled with a market seller over the price of one egg, and lost. “He’s worse than Ko Awan,” Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat."
+        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea."
        ],
-       "bg": "c12"
+       "bg": "wayang"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "The dalang made the wooden puppets fight and weep and sing, doing every voice himself. When Cepot came on, the red-faced clown who made fun of everyone, even the gods, he haggled with a market seller over the price of one egg, and lost. “He’s worse than Ko Awan,” Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat."
+       ],
+       "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
         "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer."
        ],
-       "bg": "c12"
+       "bg": "savings"
       },
       {
        "kind": "text",
@@ -2385,16 +2406,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. This time Bun Bun knew Cepot’s jokes before Cepot made them, and said them along with him in the same rude, squeaky voice, until the woman in front turned round to stare. Cici looked at him in astonishment. “Where did you learn that?” “Secret,” said Bun Bun, and Alin pinched him."
+        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea."
        ],
-       "bg": "d12"
+       "bg": "wayang"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "This time Bun Bun knew Cepot’s jokes before Cepot made them, and said them along with him in the same rude, squeaky voice, until the woman in front turned round to stare. Cici looked at him in astonishment. “Where did you learn that?” “Secret,” said Bun Bun, and Alin pinched him."
+       ],
+       "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
         "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer."
        ],
-       "bg": "d12"
+       "bg": "savings"
       },
       {
        "kind": "text",
@@ -2518,16 +2546,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The dalang made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun announced that patients who had recovered were allowed to stay up, and he lasted until Cepot came on, the red-faced clown who made fun of everyone, even the gods. Then he laughed so hard that Alin took his temperature again, just in case."
+        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea."
        ],
-       "bg": "e12"
+       "bg": "wayang"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "The dalang made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun announced that patients who had recovered were allowed to stay up, and he lasted until Cepot came on, the red-faced clown who made fun of everyone, even the gods. Then he laughed so hard that Alin took his temperature again, just in case."
+       ],
+       "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
         "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer."
        ],
-       "bg": "e12"
+       "bg": "savings"
       },
       {
        "kind": "text",
@@ -9951,24 +9986,30 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Pertengahan Agustus, seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintang di atas jalan, dan pada tanggal tujuh belas barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus mereka yang paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Aku mendongak ke atap bertingkatnya dan teringat waktu melewatinya di boncengan sepeda Koko, memangku keranjang daun pandan. Ujungnya masih saja mirip tusuk sate. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: Tujuh belasan tahun depan, Cici di mana?"
+       "Pertengahan Agustus, seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, umbul-umbul kertas dibentangkan melintang di atas jalan, dan pada tanggal tujuh belas barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus mereka yang paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Aku mendongak ke atap bertingkatnya dan teringat waktu melewatinya di boncengan sepeda Koko, memangku keranjang daun pandan. Ujungnya masih saja mirip tusuk sate. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: Tujuh belasan tahun depan, Cici di mana? Aku tidak tahu jawabannya. Aku hanya tahu, bukan di sini."
       ],
       "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
-       "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun sudah tertidur di pangkuan Koko sebelum perang pertama, tapi ia terbangun setiap kali Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Cici tertawa mendengar semua lelucon dalam bahasa Sunda, dan aku memperhatikannya tertawa, berusaha mengingat persis seperti apa rupanya."
+       "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
       ],
-      "bg": "d12"
+      "bg": "wayang"
      },
      {
       "kind": "text",
       "paras": [
-       "Aku tidak tahu jawabannya. Aku hanya tahu, bukan di sini.",
+       "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun sudah tertidur di pangkuan Koko sebelum perang pertama, tapi ia terbangun setiap kali Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Cici tertawa mendengar semua lelucon dalam bahasa Sunda, dan aku memperhatikannya tertawa, berusaha mengingat persis seperti apa rupanya."
+      ],
+      "bg": "wayang2"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun."
       ],
-      "bg": "d12"
+      "bg": "savings"
      },
      {
       "kind": "text",
@@ -10070,16 +10111,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan, dan waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, Cici tertawa begitu keras sampai harus berpegangan pada Koko. Kuangkat kameraku dan kutekan tuasnya. Dua hari kemudian, di kamar gelap, foto itu muncul hampir hitam semua, kecuali sebuah bola lampu dan lengkung putih samar sebuah senyum. Tetap kusimpan. Aku tahu senyum siapa itu."
+        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
        ],
-       "bg": "b12"
+       "bg": "wayang"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan, dan waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, Cici tertawa begitu keras sampai harus berpegangan pada Koko. Kuangkat kameraku dan kutekan tuasnya. Dua hari kemudian, di kamar gelap, foto itu muncul hampir hitam semua, kecuali sebuah bola lampu dan lengkung putih samar sebuah senyum. Tetap kusimpan. Aku tahu senyum siapa itu."
+       ],
+       "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
         "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun."
        ],
-       "bg": "b12"
+       "bg": "savings"
       },
       {
        "kind": "text",
@@ -10188,16 +10236,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, ia menawar harga sebutir telur dengan seorang pedagang pasar, dan kalah. “Dia lebih payah daripada Ko Awan,” bisik Bun Bun, cukup keras sampai Koko mendengar, dan Koko mendorongnya jatuh dari tikar."
+        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
        ],
-       "bg": "c12"
+       "bg": "wayang"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, ia menawar harga sebutir telur dengan seorang pedagang pasar, dan kalah. “Dia lebih payah daripada Ko Awan,” bisik Bun Bun, cukup keras sampai Koko mendengar, dan Koko mendorongnya jatuh dari tikar."
+       ],
+       "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
         "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun."
        ],
-       "bg": "c12"
+       "bg": "savings"
       },
       {
        "kind": "text",
@@ -10312,16 +10367,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Kali ini Bun Bun sudah hafal lelucon Cepot sebelum Cepot mengucapkannya, dan ia ikut mengucapkannya dengan suara yang sama cempreng dan kurang ajarnya, sampai ibu-ibu di depan kami menoleh dan melotot. Cici memandanginya dengan heran. “Kamu belajar dari mana?” “Rahasia,” kata Bun Bun, dan aku mencubitnya."
+        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
        ],
-       "bg": "d12"
+       "bg": "wayang"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Kali ini Bun Bun sudah hafal lelucon Cepot sebelum Cepot mengucapkannya, dan ia ikut mengucapkannya dengan suara yang sama cempreng dan kurang ajarnya, sampai ibu-ibu di depan kami menoleh dan melotot. Cici memandanginya dengan heran. “Kamu belajar dari mana?” “Rahasia,” kata Bun Bun, dan aku mencubitnya."
+       ],
+       "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
         "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun."
        ],
-       "bg": "d12"
+       "bg": "savings"
       },
       {
        "kind": "text",
@@ -10451,16 +10513,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun mengumumkan bahwa pasien yang sudah sembuh boleh begadang, dan ia bertahan sampai Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Lalu ia tertawa begitu keras sampai aku mengukur suhunya sekali lagi, untuk berjaga-jaga."
+        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
        ],
-       "bg": "e12"
+       "bg": "wayang"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun mengumumkan bahwa pasien yang sudah sembuh boleh begadang, dan ia bertahan sampai Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Lalu ia tertawa begitu keras sampai aku mengukur suhunya sekali lagi, untuk berjaga-jaga."
+       ],
+       "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
         "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun."
        ],
-       "bg": "e12"
+       "bg": "savings"
       },
       {
        "kind": "text",
