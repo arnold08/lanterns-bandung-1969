@@ -1,11 +1,11 @@
-// Puts the key-beat pictures (scenes 6, 8, 12, 13, 16 and 17) on their pages, in both languages and on all five storylines.
+// Puts the key-beat pictures (scenes 6, 8, 12, 13, 15, 16 and 17) on their pages, in both languages and on all five storylines.
 // Pages are found by their words, so it also works after a rebuild; running it twice changes nothing.
 //   node keybeats.js <game folder>/content.js      (merge.js runs it at the end)
 const fs=require('fs'),vm=require('vm');
 module.exports=function(STORY){
-  const W={en:{flag:'In the middle of August the whole city',pawai:'Afterwards the school processions marched',wayang:'Then the gamelan started up',window:'On the walk back, Alin stopped',draw:'On the bemo home she took a pencil',nights:'Every night, while Cici was up on the roof',laundry:'The next evening, folding laundry together',cry:'She cried quietly all the way home on the bemo',
+  const W={en:{crouch:'Alin crouched down and put',write:'Write the notes down for me',flag:'In the middle of August the whole city',pawai:'Afterwards the school processions marched',wayang:'Then the gamelan started up',window:'On the walk back, Alin stopped',draw:'On the bemo home she took a pencil',nights:'Every night, while Cici was up on the roof',laundry:'The next evening, folding laundry together',bench:'Papa went first.',row:'The children came out from behind',last:'The last note was still up there',glass:'Papa looked at his glass',shared:'They shared the first one',flour:'From then on, nothing was allowed',odd:'But the odd thing was',pas:/^“.{0,6}Pas,?.{0,6},?” said Alin/,sticky:'Last of all came the sticky cake',steamed:'In the morning Alin asked Mama how to make',five:'Five people came up out of the paper',window17:'So on Saturday it hung on Jalan Merdeka',cry:'She cried quietly all the way home on the bemo',
       mouth:/her hand over her mouth/,packets:'Then she found the packets',pen:'Inside, on a square of cotton wool',hug:/^(After that )?Alin couldn’t say anything/,gone:'Now she stepped back until she had them all',track:'Mama watched the empty track',shop:'At the bottom of the page she drew the shop'},
-    id:{flag:'Pertengahan Agustus',pawai:'Sesudah itu barisan',wayang:'Lalu gamelan mulai berbunyi',window:'Dalam perjalanan pulang, aku berhenti',draw:'Di bemo pulang, aku mengambil pensil',nights:'Setiap malam, selagi Cici di atap',laundry:'Malam berikutnya, sambil melipat cucian',cry:'Sepanjang jalan pulang di bemo aku menangis',
+    id:{crouch:'Aku berjongkok dan menepuk',write:'Tuliskan nada-nadanya',flag:'Pertengahan Agustus',pawai:'Sesudah itu barisan',wayang:'Lalu gamelan mulai berbunyi',window:'Dalam perjalanan pulang, aku berhenti',draw:'Di bemo pulang, aku mengambil pensil',nights:'Setiap malam, selagi Cici di atap',laundry:'Malam berikutnya, sambil melipat cucian',bench:'Papa yang pertama kalah',row:'Anak-anak keluar dari balik',last:'Nada terakhirnya masih ada',glass:'Papa memandangi gelasnya',shared:'Mereka makan yang pertama berdua',flour:'Sejak itu tidak ada apa pun',odd:'Tapi anehnya, hasilnya',pas:/^“.{0,6}Pas,?.{0,6},?” kataku/,sticky:'Yang paling akhir, kue keranjang',steamed:'Paginya aku bertanya kepada Mama cara',five:'Lima orang muncul dari kertas itu',window17:'Jadi hari Sabtu foto itu',cry:'Sepanjang jalan pulang di bemo aku menangis',
       mouth:/menutup mulut dengan tangannya/,packets:'Lalu ia menemukan bungkus-bungkus',pen:'Di dalamnya, di atas segumpal kapas',hug:/^(Aku tidak bisa berkata apa-apa\.|Sesudah itu aku tidak bisa berkata)/,gone:'Sekarang aku mundur beberapa langkah',track:'Lama Mama memandangi rel',shop:'Di bagian bawah kertas kugambar toko'}};
   const hit=(p,w)=>w instanceof RegExp?w.test(p):p.startsWith(w);
   // the page that begins with these words, turning the page there first if the words come later on a page
@@ -24,13 +24,21 @@ module.exports=function(STORY){
       if(c){p.splice(y,1,{...p[y],paras:[x.slice(0,c).trim()]},{...p[y],paras:[x.slice(c)],bg:'wayang2'})}
       set(p,start(p,w.laundry),p.findIndex(x=>x.bg==='piggy'),'laundry')});
     each(12,p=>{const a=start(p,w.cry);set(p,a,p.length,'bemorain')});
+    {const p=sc[14].alt.B,a=start(p,w.bench);p[a].bg='bench'} // the portrait: only the page where everyone laughs
+    {const p=sc[14].alt.C,a=start(p,w.flour);start(p,w.odd);const b=start(p,w.pas);set(p,a,b+1,'flour'); // Mama's handful on the scale: the recipes, then the steamed cakes with the other two presents
+      const c=start(p,w.sticky);for(let i=c;p[i].bg==='shop'||p[i].bg==='flour';i++)p[i].bg='flour';
+      p.forEach((x,i)=>{if(x.kind==='text'&&x.paras.some(q=>hit(q,w.steamed)))for(let j=i;j<p.length&&(p[j].bg==='shop'||p[j].bg==='flour')&&p[j].when&&p[j].when.bp5===x.when.bp5;j++)p[j].bg='flour'})}
     sc[15].bg='board';for(const k in sc[15].altInfo)sc[15].altInfo[k].bg='board';
     each(15,(p,st)=>{
       if(st==='E'){const i=start(p,w.packets);if(p[i].paras.length===1&&L==='en'&&p[i+1].when.bp5==='tin'){p[i+1].paras.unshift(p[i].paras[0]);p.splice(i,1)}} // the packets line opens the next page
       p.forEach(x=>{if(x.kind==='text'&&x.paras.some(q=>hit(q,w.mouth)))x.bg='paparoof'});
+      if(st==='D')set(p,start(p,w.row),start(p,w.last),'song'); // the children play, until the present
       const a=start(p,w.pen),b=start(p,w.hug),c=p.findIndex(x=>x.opts);set(p,a,b,'penbox');set(p,b,c+1,'hug');
       const e=start(p,w.track),g=st==='B'?start(p,w.gone):e;set(p,c+1,g,'station');set(p,g,p.length,'track')});
     each(16,p=>{set(p,0,p.findIndex(x=>x.bg==='roof'),'justalin');const a=start(p,w.shop);set(p,a,p.length,'shopdraw')});
+    {const p=sc[16].alt.B;set(p,start(p,w.five),start(p,w.window17),'trackprint')} // the print of the empty track, until it hangs in the shop window
+    {const p=sc[16].alt.C,a=start(p,w.glass);start(p,w.shared);set(p,a,p.findIndex(x=>x.bg==='lantern'),'icecreams')} // Papa and Mama share the first glass
+    {const p=sc[16].alt.D;set(p,start(p,w.crouch),start(p,w.write),'newest')} // Alin and the newest boy, until the rain stops
     sc[16].bg='justalin';for(const k in sc[16].altInfo)sc[16].altInfo[k].bg='justalin';
     // later pages at the counter (Oma Lies's sketchbook) keep the shop
     each(16,p=>p.forEach(x=>{if(!x.bg)x.bg='shop'}));

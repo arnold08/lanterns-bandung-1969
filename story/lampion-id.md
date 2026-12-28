@@ -1535,7 +1535,7 @@ Ia menangis sepanjang jalan ke bangku. Ia masih menangis waktu Mama menyeka pipi
 
 “Ci Maggie,” kata Bun Bun dengan galak, “kamera cuma suka orang yang serius.”
 
-Papa yang pertama kalah. Padahal Papa tidak pernah kalah. Bahunya mulai berguncang, lalu bahu Mama, lalu seluruh bangku ikut berguncang, dan di tengah-tengahnya duduk Cici dengan air mata bercucuran. Dan Pak Harun menekan tombolnya.
+Papa yang pertama kalah. Padahal Papa tidak pernah kalah. Bahunya mulai berguncang, lalu bahu Mama, lalu seluruh bangku ikut berguncang, dan di tengah ada Cici, yang berusaha keras menahan harunya. Dan Pak Harun menekan tombolnya.
 
 “Bisa saya ulang satu lagi,” katanya sesudah itu, di bawah lampu merah.
 

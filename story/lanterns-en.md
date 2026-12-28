@@ -1497,7 +1497,7 @@ She cried all the way to the bench. She cried while Mama dabbed at her with a ha
 
 “Ci Maggie,” said Bun Bun sternly, “the camera only likes serious people.”
 
-Papa went first. Papa never went first. His shoulders began to shake, and then Mama’s, and then the whole bench was shaking, and in the middle of it sat Cici with the tears running down her face. And Pak Harun pressed the bulb.
+Papa went first. Papa never went first. His shoulders began to shake, and then Mama’s, and then the whole bench was shaking, and in the middle of it all was Cici, trying very hard to hold back her tears. And Pak Harun pressed the bulb.
 
 “I can take another one,” he said afterwards, in the red light.
 

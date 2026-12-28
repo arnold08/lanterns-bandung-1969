@@ -3703,11 +3703,12 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Papa went first. Papa never went first. His shoulders began to shake, and then Mama’s, and then the whole bench was shaking, and in the middle of it sat Cici with the tears running down her face. And Pak Harun pressed the bulb."
+        "Papa went first. Papa never went first. His shoulders began to shake, and then Mama’s, and then the whole bench was shaking, and in the middle of it all was Cici, trying very hard to hold back her tears. And Pak Harun pressed the bulb."
        ],
        "when": {
         "bp5": "portrait"
-       }
+       },
+       "bg": "bench"
       },
       {
        "kind": "text",
@@ -3898,12 +3899,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "From then on, nothing was allowed into the bowl until it had been on the scale. Mama scooped up a handful of flour, and Alin weighed the handful. Mama took a pinch of salt, and Alin weighed the pinch. “Your Papa never made me do this,” said Mama.",
+        "From then on, nothing was allowed into the bowl until it had been on the scale. Mama scooped up a handful of flour, and Alin weighed the handful. Mama took a pinch of salt, and Alin weighed the pinch. “Your Papa never made me do this,” said Mama."
+       ],
+       "when": {
+        "bp5": "recipes"
+       },
+       "bg": "flour"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "But the odd thing was that it never changed. On Monday, on Tuesday and on Wednesday, Mama’s handful came out the same, down to the last gram."
        ],
        "when": {
         "bp5": "recipes"
-       }
+       },
+       "bg": "flour"
       },
       {
        "kind": "text",
@@ -3913,7 +3924,8 @@ window.STORY = {
        ],
        "when": {
         "bp5": "recipes"
-       }
+       },
+       "bg": "flour"
       },
       {
        "kind": "text",
@@ -3944,7 +3956,7 @@ window.STORY = {
        "when": {
         "bp5": "recipes"
        },
-       "bg": "shop"
+       "bg": "flour"
       },
       {
        "kind": "text",
@@ -3954,7 +3966,7 @@ window.STORY = {
        "when": {
         "bp5": "recipes"
        },
-       "bg": "shop"
+       "bg": "flour"
       },
       {
        "kind": "text",
@@ -4067,7 +4079,7 @@ window.STORY = {
        "when": {
         "bp5": "diary"
        },
-       "bg": "shop"
+       "bg": "flour"
       },
       {
        "kind": "text",
@@ -4119,7 +4131,7 @@ window.STORY = {
        "when": {
         "bp5": "hug"
        },
-       "bg": "shop"
+       "bg": "flour"
       },
       {
        "kind": "text",
@@ -5706,14 +5718,16 @@ window.STORY = {
        "paras": [
         "The children came out from behind the baskets in a ragged row, and Alin stepped into the gap they had left for her. There was no Mang Udjo in front, with his hands up. Nobody pointed to anybody. They only listened, each of them, for the note before their own.",
         "And Manuk Dadali went up under the station roof, as if a bird had got in and decided to stay."
-       ]
+       ],
+       "bg": "song"
       },
       {
        "kind": "text",
        "paras": [
         "The porters stood still. A woman selling kue began to hum. Cici was singing at the top of her voice, laughing and crying and getting the words wrong, and when sol came round, Alin was ready for it.",
         "Papa, for once, wasn’t looking at the roof. “In fifty-five they played bamboo for the guests, too,” he said to nobody in particular. “Maggie was on my shoulders. She asked me who was making it rain.”"
-       ]
+       ],
+       "bg": "song"
       },
       {
        "kind": "text",
@@ -6593,14 +6607,14 @@ window.STORY = {
         "Five people came up out of the paper, seen from behind: Papa, Mama, Ci Hwa, Koko, and Bun Bun with his hand still up. You couldn’t see a single face. You didn’t need to.",
         "Pak Harun came out of his corner and bent over the tray. He was quiet for so long that the tap dripped eleven times."
        ],
-       "bg": "b11"
+       "bg": "trackprint"
       },
       {
        "kind": "text",
        "paras": [
         "“That one,” he said, “goes in the window.”"
        ],
-       "bg": "b11"
+       "bg": "trackprint"
       },
       {
        "kind": "text",
@@ -6806,17 +6820,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Papa looked at his glass, and he looked at Mama’s, and for a moment he wasn’t anybody’s Papa at all. Then Mama picked up her spoon, and moved her chair round to his side of the table.",
+        "Papa looked at his glass, and he looked at Mama’s, and for a moment he wasn’t anybody’s Papa at all. Then Mama picked up her spoon, and moved her chair round to his side of the table."
+       ],
+       "bg": "icecreams"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "They shared the first one, slowly, all the way down to the bottom of the glass. The second one melted, and nobody minded."
        ],
-       "bg": "c9"
+       "bg": "icecreams"
       },
       {
        "kind": "text",
        "paras": [
         "In her little book Alin wrote: 2 tutti frutti. Eaten: 1."
        ],
-       "bg": "c9"
+       "bg": "icecreams"
       },
       {
        "kind": "text",
@@ -6978,17 +6998,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Mang Udjo read her essay sitting on the edge of the shelter, both pages. He didn’t say anything about it. He only brought her the newest boy in the yard, who shook his angklung as if there were ants in it.",
-        "Alin crouched down and put a hand on his shoulder. “You’re in too much of a hurry,” she said. “Wait for your friend. Your note comes after hers. Listen first, then shake.”"
+        "Mang Udjo read her essay sitting on the edge of the shelter, both pages. He didn’t say anything about it. He only brought her the newest boy in the yard, who shook his angklung as if there were ants in it."
        ],
        "bg": "d10"
       },
       {
        "kind": "text",
        "paras": [
+        "Alin crouched down and put a hand on his shoulder. “You’re in too much of a hurry,” she said. “Wait for your friend. Your note comes after hers. Listen first, then shake.”"
+       ],
+       "bg": "newest"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Mang Udjo had to go and look for something in the workshop."
        ],
-       "bg": "d10"
+       "bg": "newest"
       },
       {
        "kind": "text",
@@ -11891,11 +11917,12 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Papa yang pertama kalah. Padahal Papa tidak pernah kalah. Bahunya mulai berguncang, lalu bahu Mama, lalu seluruh bangku ikut berguncang, dan di tengah-tengahnya duduk Cici dengan air mata bercucuran. Dan Pak Harun menekan tombolnya."
+        "Papa yang pertama kalah. Padahal Papa tidak pernah kalah. Bahunya mulai berguncang, lalu bahu Mama, lalu seluruh bangku ikut berguncang, dan di tengah ada Cici, yang berusaha keras menahan harunya. Dan Pak Harun menekan tombolnya."
        ],
        "when": {
         "bp5": "portrait"
-       }
+       },
+       "bg": "bench"
       },
       {
        "kind": "text",
@@ -12115,12 +12142,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sejak itu tidak ada apa pun yang boleh masuk baskom sebelum naik timbangan. Mama meraup segenggam tepung, dan genggaman itu kutimbang. Mama menjumput garam, dan jumputan itu kutimbang juga. “Papamu saja tidak pernah menyuruh Mama begini,” kata Mama.",
+        "Sejak itu tidak ada apa pun yang boleh masuk baskom sebelum naik timbangan. Mama meraup segenggam tepung, dan genggaman itu kutimbang. Mama menjumput garam, dan jumputan itu kutimbang juga. “Papamu saja tidak pernah menyuruh Mama begini,” kata Mama."
+       ],
+       "when": {
+        "bp5": "recipes"
+       },
+       "bg": "flour"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Tapi anehnya, hasilnya tidak pernah berubah. Hari Senin, hari Selasa, hari Rabu, segenggam tepung Mama beratnya selalu sama, sampai ke gram terakhir."
        ],
        "when": {
         "bp5": "recipes"
-       }
+       },
+       "bg": "flour"
       },
       {
        "kind": "text",
@@ -12130,7 +12167,8 @@ window.STORY = {
        ],
        "when": {
         "bp5": "recipes"
-       }
+       },
+       "bg": "flour"
       },
       {
        "kind": "text",
@@ -12161,7 +12199,7 @@ window.STORY = {
        "when": {
         "bp5": "recipes"
        },
-       "bg": "shop"
+       "bg": "flour"
       },
       {
        "kind": "text",
@@ -12171,7 +12209,7 @@ window.STORY = {
        "when": {
         "bp5": "recipes"
        },
-       "bg": "shop"
+       "bg": "flour"
       },
       {
        "kind": "text",
@@ -12313,7 +12351,7 @@ window.STORY = {
        "when": {
         "bp5": "diary"
        },
-       "bg": "shop"
+       "bg": "flour"
       },
       {
        "kind": "text",
@@ -12375,7 +12413,7 @@ window.STORY = {
        "when": {
         "bp5": "hug"
        },
-       "bg": "shop"
+       "bg": "flour"
       },
       {
        "kind": "text",
@@ -14059,14 +14097,16 @@ window.STORY = {
        "paras": [
         "Anak-anak keluar dari balik keranjang dan berdiri berjajar tak rapi, dan aku masuk ke tempat yang mereka kosongkan untukku. Tidak ada Mang Udjo di depan dengan tangan terangkat. Tidak ada yang menunjuk siapa-siapa. Kami cuma mendengarkan, masing-masing menunggu nada sebelum nadanya sendiri.",
         "Dan Manuk Dadali naik sampai ke atap stasiun, seperti burung yang tersesat masuk lalu memutuskan untuk tinggal."
-       ]
+       ],
+       "bg": "song"
       },
       {
        "kind": "text",
        "paras": [
         "Kuli-kuli angkut berhenti berjalan. Seorang ibu penjual kue ikut bersenandung. Cici menyanyi sekeras-kerasnya, sambil tertawa, sambil menangis, dan kata-katanya salah semua. Dan waktu sol tiba, aku sudah siap.",
         "Sekali ini Papa tidak menatap atap. “Tahun lima puluh lima juga ada yang main bambu, buat tamu-tamu itu,” katanya, entah kepada siapa. “Maggie di pundakku. Dia tanya, siapa yang bikin hujan.”"
-       ]
+       ],
+       "bg": "song"
       },
       {
        "kind": "text",
@@ -14974,14 +15014,14 @@ window.STORY = {
         "Lima orang muncul dari kertas itu, dilihat dari belakang: Papa, Mama, Ci Hwa, Koko, dan Bun Bun dengan tangan yang masih terangkat. Tidak kelihatan satu wajah pun. Memang tidak perlu.",
         "Pak Harun keluar dari pojoknya dan membungkuk di atas baki. Ia diam begitu lama sampai keran menetes sebelas kali."
        ],
-       "bg": "b11"
+       "bg": "trackprint"
       },
       {
        "kind": "text",
        "paras": [
         "“Yang itu,” katanya, “masuk etalase.”"
        ],
-       "bg": "b11"
+       "bg": "trackprint"
       },
       {
        "kind": "text",
@@ -15194,17 +15234,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Papa memandangi gelasnya, lalu gelas Mama, dan sesaat ia bukan papa siapa-siapa. Lalu Mama mengambil sendoknya dan menggeser kursinya ke sebelah Papa.",
+        "Papa memandangi gelasnya, lalu gelas Mama, dan sesaat ia bukan papa siapa-siapa. Lalu Mama mengambil sendoknya dan menggeser kursinya ke sebelah Papa."
+       ],
+       "bg": "icecreams"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Mereka makan yang pertama berdua, pelan-pelan, sampai ke dasar gelas. Yang kedua mencair, dan tidak ada yang keberatan."
        ],
-       "bg": "c9"
+       "bg": "icecreams"
       },
       {
        "kind": "text",
        "paras": [
         "Di buku kecilku kutulis: Tutti frutti 2. Dimakan: 1."
        ],
-       "bg": "c9"
+       "bg": "icecreams"
       },
       {
        "kind": "text",
@@ -15373,17 +15419,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Mang Udjo membaca karanganku sambil duduk di tepi saung, dua-dua halamannya. Ia tidak berkata apa-apa soal itu. Ia hanya membawakan aku anak paling baru di halaman itu, yang menggoyang angklungnya seperti ada semut di dalamnya.",
-        "Aku berjongkok dan menepuk bahunya. “Kamu terlalu terburu-buru,” kataku. “Tunggu temanmu. Nadamu sesudah nadanya. Dengarkan dulu, baru goyang.”"
+        "Mang Udjo membaca karanganku sambil duduk di tepi saung, dua-dua halamannya. Ia tidak berkata apa-apa soal itu. Ia hanya membawakan aku anak paling baru di halaman itu, yang menggoyang angklungnya seperti ada semut di dalamnya."
        ],
        "bg": "d10"
       },
       {
        "kind": "text",
        "paras": [
+        "Aku berjongkok dan menepuk bahunya. “Kamu terlalu terburu-buru,” kataku. “Tunggu temanmu. Nadamu sesudah nadanya. Dengarkan dulu, baru goyang.”"
+       ],
+       "bg": "newest"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "Mang Udjo tiba-tiba harus mencari sesuatu di bengkel."
        ],
-       "bg": "d10"
+       "bg": "newest"
       },
       {
        "kind": "text",
