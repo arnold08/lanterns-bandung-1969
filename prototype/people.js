@@ -38,14 +38,14 @@ window.PEOPLE = {
        voice: "Bun Bun si bungsu, dan tugasnya membuat kami tertawa. Dia bisa menirukan suara Papa sampai pembeli pun tertipu. Tiap hari dia membuatku jengkel, dan tiap hari juga aku yang pertama mencarinya kalau rumah terlalu sepi."}},
  mama: {
   en: {name: "Mama", who: "Runs Toko Halim with Papa.", aka: [],
-       voice: "Mama hardly ever raises her voice. She doesn’t need to: she sees everything and forgets nothing. She knows each of us better than we know ourselves. If Papa is the pillar of our family, Mama is what the pillar stands on."},
+       voice: "Mama hardly ever raises her voice. She doesn’t need to: she sees everything and forgets nothing. She knows each of us better than we know ourselves. Mama is the foundation our whole family stands on."},
   id: {name: "Mama", who: "Mengurus Toko Halim bersama Papa.", aka: [],
-       voice: "Mama bicaranya pelan, tapi tidak ada yang luput dari matanya. Ingatannya tajam. Dia mengenal semua anak-anaknya lebih dalam daripada mereka sendiri. Kalau Papa pilar keluarga kami, Mama pondasinya."}},
+       voice: "Mama bicaranya pelan, tapi tidak ada yang luput dari matanya. Ingatannya tajam. Dia mengenal semua anak-anaknya lebih dalam daripada mereka sendiri. Mama adalah pondasi keluarga kami."}},
  papa: {
   en: {name: "Papa", who: "Runs Toko Halim, on a corner of Jalan Kiaracondong.", aka: [],
-       voice: "The pillar of our family. Every morning he frowns his way through the newspaper, then opens the shop as if nothing in it could worry him. Papa doesn’t hand out praise. So when I’m helping at the scale and I catch him nodding, I’m happy for the rest of the day."},
+       voice: "If Mama is our foundation, Papa is the pillars holding up the roof. Every morning he frowns his way through the newspaper, then opens the shop as if nothing in it could worry him. Papa doesn’t hand out praise. So when I’m helping at the scale and I catch him nodding, I’m happy for the rest of the day."},
   id: {name: "Papa", who: "Pemilik Toko Halim, di sudut Jalan Kiaracondong.", aka: [],
-       voice: "Pilar keluarga kami. Setiap pagi dia baca koran sampai dahinya berkerut, lalu membuka toko seperti biasa. Papa jarang memuji. Jadi kalau aku lihat dia mengangguk waktu aku bantu menimbang di toko, aku langsung senang seharian."}},
+       voice: "Kalau Mama pondasi keluarga kami, Papa adalah pilar-pilarnya. Setiap pagi dia baca koran sampai dahinya berkerut, lalu membuka toko seperti biasa. Papa jarang memuji. Jadi kalau aku lihat dia mengangguk waktu aku bantu menimbang di toko, aku langsung senang seharian."}},
  imas: {
   en: {name: "Bu Imas", who: "Our Sundanese neighbour, two doors down.", aka: [],
        voice: "Bu Imas buys on credit, laughs, and always promises Friday. It is always Friday. She calls me Neng Alin."},
