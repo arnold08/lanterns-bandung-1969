@@ -149,6 +149,7 @@ h2{font-size:20px;line-height:1.25;margin:0}
 #lang{font-size:15px;text-wrap:balance}
 .btn:hover{background:var(--green2)}
 .btn.alt{background:var(--cream);color:var(--green);border:2px solid var(--green)}
+.btn.skip{flex:none;padding:8px 14px}
 .back{width:48px;height:48px;flex:none;border-radius:24px;border:2px solid var(--green);background:var(--cream);color:var(--green);display:flex;align-items:center;justify-content:center}
 .back:disabled{opacity:.35;cursor:default}
 .note{border:0;background:linear-gradient(transparent 55%,rgba(242,193,78,.75) 55%);padding:0 1px;font:inherit;border-radius:2px}
@@ -178,7 +179,7 @@ h2{font-size:20px;line-height:1.25;margin:0}
 .toast{position:absolute;left:50%;top:70px;transform:translateX(-50%);background:var(--green);color:#fff;font:600 14px Inter,sans-serif;padding:10px 16px;border-radius:22px;z-index:9;box-shadow:0 4px 14px rgba(0,0,0,.35);animation:toast 2.4s forwards;white-space:nowrap;max-width:92%;overflow:hidden;text-overflow:ellipsis}
 @keyframes toast{0%{opacity:0;transform:translate(-50%,-8px)}10%,80%{opacity:1;transform:translate(-50%,0)}100%{opacity:0}}
 /* scale */
-.dial{position:relative;width:250px;height:144px;margin:0 auto}
+.dial{position:relative;width:min(250px,100%);aspect-ratio:250/144;flex:none;margin:0 auto}
 .card.one{max-height:72%}
 .card.scale{max-height:80%;gap:8px}.card.scale h2{font-size:17px}
 .wts{display:flex;align-items:flex-end;gap:6px;justify-content:center;background:linear-gradient(#d9b36a,#b98a3e);border:2px solid #8a6324;border-radius:8px;padding:10px 10px 12px;box-shadow:inset 0 -6px 0 rgba(0,0,0,.12)}
@@ -243,6 +244,11 @@ h2{font-size:20px;line-height:1.25;margin:0}
 .card.noting .ang{height:min(160px,24cqh)}
 @container (max-height:640px){.card.selling,.card.printing,.card.noting{gap:6px;padding:10px 14px}.card.selling h2,.card.printing h2,.card.noting h2{font-size:15px}.card.selling .speech,.card.printing .speech,.card.noting .speech{font-size:13px;line-height:1.3;min-height:34px}.drawer .bill{height:36px}.counter .bill{width:36px;height:26px}.till{padding:6px 8px;gap:4px}.till .counter{min-height:34px}.till .prices{font-size:12px;gap:1px 9px}}
 @media (prefers-reduced-motion:reduce){.dev.rock .tray{animation:none}}
+/* the six games in a small window: compact buttons in one line, and a smaller scale */
+.card.scale .row img{flex:none}
+@container (max-width:340px){.card.scale .row{gap:6px}.card.scale .row .btn{font-size:14px;padding:6px 8px}.card.scale .row .btn.skip{padding:6px 10px}.wts{gap:2px;padding:8px 4px}.bw{min-width:0;flex:1}.bw span{font-size:10px;white-space:nowrap}}
+@container (max-width:290px){.card.scale .row .btn{font-size:13px;padding:6px}}
+@container (max-height:640px){.card.scale{padding:10px 14px;gap:6px}.card.scale h2{font-size:15px}.card.scale .speech{font-size:13px;line-height:1.3}.dial{width:min(200px,100%)}.bw{height:56px}}
 /* sheets */
 .intro{text-align:left;display:flex;flex-direction:column;gap:6px;animation:up .35s ease-out}
 .intro>img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.3);margin:0 0 6px}
@@ -503,8 +509,8 @@ function draw(){
   }else if(pg.kind==='scale'){
     const u=U(),w=wsum(),step2=w===500;
     const ctl=S.scaleDone?nav(D().ui.next,true)
-      :!S.scaleStep?`<div class="wts">${WTS.map((g,i)=>`<button class="bw${S.wts.includes(i)?' on':''}" data-w="${i}" aria-pressed="${S.wts.includes(i)}" aria-label="${g>=1000?'1 kg':g+' g'}" style="--w:${[30,24,24,20,17,14,12][i]}px;--h:${[34,28,28,23,19,15,12][i]}px"><b></b><i></i><span>${g>=1000?'1 kg':g+' g'}</span></button>`).join('')}</div><div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="btn" id="wdone" ${step2?'':'disabled'}>${esc(u.wNext)}</button></div>`
-      :`<div class="grid3"><button class="btn alt" id="less">${esc(u.less)}</button><button class="btn alt" id="scoop">${esc(u.scoop)}</button><button class="btn alt" id="more">${esc(u.more)}</button></div><div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="btn" id="pas">${esc(u.done)}</button></div>`;
+      :!S.scaleStep?`<div class="wts">${WTS.map((g,i)=>`<button class="bw${S.wts.includes(i)?' on':''}" data-w="${i}" aria-pressed="${S.wts.includes(i)}" aria-label="${g>=1000?'1 kg':g+' g'}" style="--w:${[30,24,24,20,17,14,12][i]}px;--h:${[34,28,28,23,19,15,12][i]}px"><b></b><i></i><span>${g>=1000?'1 kg':g+' g'}</span></button>`).join('')}</div><div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>${skipBtn('scale')}<button class="btn" id="wdone" ${step2?'':'disabled'}>${esc(u.wNext)}</button></div>`
+      :`<div class="grid3"><button class="btn alt" id="less">${esc(u.less)}</button><button class="btn alt" id="scoop">${esc(u.scoop)}</button><button class="btn alt" id="more">${esc(u.more)}</button></div><div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>${skipBtn('scale')}<button class="btn" id="pas">${esc(u.done)}</button></div>`;
     h+=top()+cast('Bu Imas')+`<section class="card scale">${meta(sc)}<h2>${esc(S.scaleStep||S.scaleDone?u.w2:u.w1)}</h2>${balance()}<div class="row" style="align-items:center;justify-content:center"><img ${pic('img/p-imas.jpg')} alt="Bu Imas" style="width:44px;height:44px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)"><div class="speech" id="sp" style="text-align:left">${esc(scaleLine())}</div></div>${ctl}</section>`;
   }
   else if(pg.kind==='fold')h+=top()+cast('Pak Hendra')+foldCard(sc);
@@ -573,7 +579,7 @@ function foldPic(q,spill){const f=fo(),k=f.m.length,F=FOLDS[k],ls=foldLayers(f.m
   else if(!spill&&!S.foldDone)o+=`<g class="hd" id="fh" tabindex="0" role="button" aria-label="${esc(U().fold[5])}"><circle cx="150" cy="82" r="24" fill="transparent"/><circle class="ring" cx="150" cy="82" r="11" fill="rgba(242,193,78,.55)" stroke="#fff" stroke-width="1.6"/><circle id="fp" cx="150" cy="82" r="14" fill="none" stroke="#2F5D50" stroke-width="3" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 150 82)"/></g>`;
   return `<svg viewBox="${view.join(' ')}">${o}</svg>`}
 function foldCard(sc){const u=U(),f=fo(),k=f.m.length,done=S.foldDone;
-  return `<section class="card scale folding">${meta(sc)}<h2>${esc(done?u.foldDone:u.fold[k])}</h2><div class="fold" id="fold">${foldPic()}</div><div class="row" style="align-items:center"><img ${pic('img/p-hendra.jpg')} alt="Pak Hendra" style="width:44px;height:44px;flex:none;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)"><div class="speech" id="sp" style="text-align:left">${esc(done?u.foldGood:typeof f.msg==='number'?u.foldSpill(u.foldAt[f.msg]):f.msg?u[f.msg]:u.foldHi)}</div></div>${done?nav(D().ui.next,true):`<div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="btn alt" id="unfold" ${k?'':'disabled'}>${esc(u.unfold)}</button></div>`}</section>`}
+  return `<section class="card scale folding">${meta(sc)}<h2>${esc(done?u.foldDone:u.fold[k])}</h2><div class="fold" id="fold">${foldPic()}</div><div class="row" style="align-items:center"><img ${pic('img/p-hendra.jpg')} alt="Pak Hendra" style="width:44px;height:44px;flex:none;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)"><div class="speech" id="sp" style="text-align:left">${esc(done?u.foldGood:typeof f.msg==='number'?u.foldSpill(u.foldAt[f.msg]):f.msg?u[f.msg]:u.foldHi)}</div></div>${done?nav(D().ui.next,true):`<div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>${skipBtn('fold')}<button class="btn alt" id="unfold" ${k?'':'disabled'}>${esc(u.unfold)}</button></div>`}</section>`}
 let drag=null;
 const onFold=()=>S&&S.view==='play'&&!S.echo&&!S.foldDone&&document.getElementById('fold');
 function foldTo(q){const f=fo(),k=f.m.length,F=FOLDS[k],d=Math.hypot(q[0]-F.to[0],q[1]-F.to[1]),ok=F.ok*(1+.5*(f.tries-1));
@@ -613,7 +619,7 @@ function angPic(){const tube=(x,y,w,h,f)=>`<rect x="${x}" y="${y}" width="${w}" 
   return `<svg viewBox="0 0 332 160" aria-hidden="true"><g class="yard"><rect x="-40" y="118" width="412" height="80" fill="#b98a4e"/>${[1,2,3,4,5,6].map(one).join('')}</g><g id="hand" transform="translate(${noteX(1)} -90)"><rect x="-12" y="-34" width="24" height="26" rx="3" fill="#FFF8EC" stroke="#8b7a5c"/><rect x="-10" y="-10" width="21" height="18" rx="8" fill="#a8703f" stroke="#6b4221"/><rect x="-8" y="0" width="7.5" height="22" rx="3.7" fill="#a8703f" stroke="#6b4221"/><path d="M2 4v5M6.5 3v5" stroke="#6b4221" stroke-linecap="round"/></g></svg>`}
 const muteBtn=()=>`<button class="mute" id="mute" aria-pressed="${!!S.mute}" aria-label="${esc(U().angMute)}" title="${esc(U().angMute)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/>${S.mute?'<path d="M17 9l5 6M22 9l-5 6"/>':'<path d="M17 9a4 4 0 010 6M19.5 6a8 8 0 010 12"/>'}</svg></button>`;
 function angCard(sc){const u=U(),a=an(),done=S.angDone;
-  return `<section class="card scale playing">${meta(sc)}<h2>${esc(done?u.angDone:u.ang[a.round])}</h2><div class="ang" id="ang">${angPic()}${muteBtn()}</div><div class="speech" id="sp" aria-live="polite">${esc(done?u.angGood:a.msg?u[a.msg]:u.angHi)}</div>${done?nav(D().ui.next,true):`<div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>${a.fails>=3?`<button class="btn alt" id="angSkip">${esc(u.angSkip)}</button>`:''}<button class="btn" id="angGo">${esc(a.fails?u.angAgain:u.angGo)}</button></div>`}</section>`}
+  return `<section class="card scale playing">${meta(sc)}<h2>${esc(done?u.angDone:u.ang[a.round])}</h2><div class="ang" id="ang">${angPic()}${muteBtn()}</div><div class="speech" id="sp" aria-live="polite">${esc(done?u.angGood:a.msg?u[a.msg]:u.angHi)}</div>${done?nav(D().ui.next,true):`<div class="row"><button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>${skipBtn('ang')}<button class="btn" id="angGo">${esc(a.fails?u.angAgain:u.angGo)}</button></div>`}</section>`}
 function angStart(){const box=document.getElementById('ang'),b=document.getElementById('angGo');if(!box||run)return;
   try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
   let t=3*BEAT;const notes=TUNE.map(([n,l])=>{const o={n,s:t,e:t+l*BEAT};t=o.e;return o});
@@ -641,17 +647,18 @@ function angTick(){const r=run;if(!r)return;if(!r.box.isConnected||r.stop||app.q
   run=null;const a=an(),byK=document.activeElement?.id==='shake',good=r.sol.every(s=>s.r==='ok')&&r.extra<=a.fails;
   if(good&&a.round){S.angDone=a.tries}else if(good){a.round=1;a.fails=0;a.msg='angNext'}else{a.tries++;a.fails++;a.msg=r.errs[0]}
   go();if(good&&S.angDone)toast('Pas!');if(byK)document.getElementById(S.angDone?'next':'angGo')?.focus({preventScroll:true})}
-function angSkip(){S.angDone=-1;go();advance()}
 app.addEventListener('pointerdown',e=>{if(!run||e.button||e.target.closest('#mute')||!e.target.closest('#shake,#ang'))return;e.preventDefault();run.pid=e.pointerId;angDown()});
 for(const k of ['pointerup','pointercancel'])addEventListener(k,e=>{if(run&&e.pointerId===run.pid)angUp()});
 app.addEventListener('contextmenu',e=>{if(e.target.closest('#shake,#ang'))e.preventDefault()});
 const angKey=e=>run&&(e.key===' '||e.key==='Enter')&&!e.target.closest?.('button:not(#shake)');
 addEventListener('keydown',e=>{if(angKey(e)){e.preventDefault();if(!e.repeat)angDown()}});addEventListener('keyup',e=>{if(angKey(e)){e.preventDefault();angUp()}});
 addEventListener('blur',()=>angUp());document.addEventListener('visibilitychange',()=>{if(run&&document.hidden)run.stop=1});
-// The three games of Act Three, all in scene 17, one on each of storylines B, C and D. After three misses a "Carry on" button appears.
+// The three games of Act Three, all in scene 17, one on each of storylines B, C and D.
 const backBtn=()=>`<button class="back" id="prev" aria-label="${esc(D().ui.prev)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>`;
-const skipBtn=(k,fails)=>fails>=3?`<button class="btn alt" id="${k}Skip">${esc(U().angSkip)}</button>`:'';
-function skipGame(k){S[k+'Done']=-1;go();advance()}
+// Every small game can be skipped from the start. A skipped game is marked -1; going back to it opens it for playing again (see prev).
+const GAMES=/^(scale|fold|ang|dev|sum|seq)$/;
+const skipBtn=k=>`<button class="btn alt skip" id="${k}Skip" data-skip="${k}">${esc(U().skip)}</button>`;
+function skipGame(k){S[k+'Done']=-1;advance()}
 // B: making a print. Holding the button rocks the tray and the picture comes up; letting go lifts the paper out. Too soon and it's pale, too long and it goes black.
 // First the picture of 17 August, with Pak Harun saying when; then the one from the station, which starts slowly and comes quickly, and he keeps quiet.
 // lvl(t) is how far the print has come after t seconds: 1 is right, and OK is the range that passes (wider after a miss).
@@ -660,7 +667,7 @@ const dv=()=>S.dev||(S.dev={round:0,tries:1,fails:0,msg:'',lvl:0});
 function devLook(l){const d=Math.max(0,l-1);return [`opacity:${Math.min(1,Math.pow(l,1.15)).toFixed(3)};filter:contrast(${(1.5-Math.min(1,l)*.4).toFixed(2)}) brightness(${(1.12-Math.min(1,l)*.1-d*.45).toFixed(2)})`,`opacity:${Math.min(.93,d*1.15).toFixed(3)}`]}
 function devPaper(r,l){const [a,b]=devLook(l);return `<div class="paper" style="aspect-ratio:${PRINTS[r].ratio}"><img class="pic" ${r?pic('img/b17-track-print.jpg'):pic('img/b17-kerb-print.jpg')} alt="" draggable="false" style="${a}"><i style="${b}"></i></div>`}
 function devCard(sc){const u=U(),a=dv(),done=S.devDone;
-  return `<section class="card scale printing">${meta(sc)}<h2>${esc(done?u.devDone:u.dev[a.round])}</h2><div class="dev${done?' lit up':a.msg&&a.lvl?' up':''}" id="dev"><div class="tray">${devPaper(done?1:a.round,done?1:a.msg&&a.msg!=='devNext'?a.lvl:0)}</div></div><div class="speech" id="sp" aria-live="polite">${esc(done?u.devGood:a.msg?u[a.msg]:u.devHi)}</div>${done?nav(D().ui.next,true):`<div class="row">${backBtn()}${skipBtn('dev',a.fails)}<button class="btn" id="rock">${esc(u.devHold)}</button></div>`}</section>`}
+  return `<section class="card scale printing">${meta(sc)}<h2>${esc(done?u.devDone:u.dev[a.round])}</h2><div class="dev${done?' lit up':a.msg&&a.lvl?' up':''}" id="dev"><div class="tray">${devPaper(done?1:a.round,done?1:a.msg&&a.msg!=='devNext'?a.lvl:0)}</div></div><div class="speech" id="sp" aria-live="polite">${esc(done?u.devGood:a.msg?u[a.msg]:u.devHi)}</div>${done?nav(D().ui.next,true):`<div class="row">${backBtn()}${skipBtn('dev')}<button class="btn" id="rock">${esc(u.devHold)}</button></div>`}</section>`}
 let bath=null;
 function devDown(pid){const box=document.getElementById('dev'),a=dv();if(!box||bath||S.devDone)return;
   box.classList.remove('up');box.classList.add('rock');box.querySelector('.tray').innerHTML=devPaper(a.round,0);document.getElementById('devSkip')?.remove();document.getElementById('rock').classList.add('on');document.getElementById('sp').textContent=U().devWait;
@@ -688,7 +695,7 @@ const sm=()=>S.sum||(S.sum={i:0,given:[],fails:0,tries:1,msg:''}),due=o=>o.pay-o
 const bill=(v,at)=>`<button class="bill" style="--b:${BILLS.find(b=>b[0]===v)[1]}" ${at} aria-label="Rp ${rp(v)}">${rp(v)}</button>`;
 function sumCard(sc){const u=U(),a=sm(),done=S.sumDone,o=ORDERS[a.i],tot=a.given.reduce((x,y)=>x+y,0);
   if(done)return `<section class="card scale selling">${meta(sc)}<h2>${esc(u.sumDone)}</h2><div class="till"><div class="counter"><p>${esc(u.sumBook)}</p></div></div><div class="speech" id="sp">${esc(u.sumGood)}</div>${nav(D().ui.next,true)}</section>`;
-  return `<section class="card scale selling">${meta(sc)}<h2>${esc(u.sumWho[a.i])}</h2><div class="till"><div class="prices">${PRICE.map(([k,v])=>`<span>${esc(u.sumThing[k])} <b>${rp(v)}</b></span>`).join('')}</div><div class="counter">${a.given.length?a.given.map((v,i)=>bill(v,`data-back="${i}"`)).join(''):`<p>${esc(u.sumEmpty)}</p>`}</div><div class="sum">${esc(u.sumChange(rp(tot)))}</div><div class="drawer">${BILLS.map(([v])=>bill(v,`data-give="${v}"`)).join('')}</div></div><div class="speech" id="sp" aria-live="polite">${esc(a.msg==='hint'?u.sumHint(o.buy.map(([n,k])=>`${n} × ${rp(PRICE[k][1])}`).join(' + '),rp(o.pay)):a.msg?u[a.msg]:u.sumPay(o.pay))}</div><div class="row">${backBtn()}${skipBtn('sum',a.fails)}<button class="btn" id="sumGo" ${a.given.length?'':'disabled'}>${esc(u.sumGo)}</button></div></section>`}
+  return `<section class="card scale selling">${meta(sc)}<h2>${esc(u.sumWho[a.i])}</h2><div class="till"><div class="prices">${PRICE.map(([k,v])=>`<span>${esc(u.sumThing[k])} <b>${rp(v)}</b></span>`).join('')}</div><div class="counter">${a.given.length?a.given.map((v,i)=>bill(v,`data-back="${i}"`)).join(''):`<p>${esc(u.sumEmpty)}</p>`}</div><div class="sum">${esc(u.sumChange(rp(tot)))}</div><div class="drawer">${BILLS.map(([v])=>bill(v,`data-give="${v}"`)).join('')}</div></div><div class="speech" id="sp" aria-live="polite">${esc(a.msg==='hint'?u.sumHint(o.buy.map(([n,k])=>`${n} × ${rp(PRICE[k][1])}`).join(' + '),rp(o.pay)):a.msg?u[a.msg]:u.sumPay)}</div><div class="row">${backBtn()}${skipBtn('sum')}<button class="btn" id="sumGo" ${a.given.length?'':'disabled'}>${esc(u.sumGo)}</button></div></section>`}
 const refind=sel=>{const b=app.querySelector(sel);if(b)b.focus({preventScroll:true})};
 function sumGive(v){const a=sm();if(a.given.length>=8)return;a.given.push(v);a.given.sort((x,y)=>y-x);a.msg='';go();refind(`[data-give="${v}"]`)}
 function sumBack(i){const a=sm();a.given.splice(i,1);a.msg='';go();refind('[data-back],[data-give]')}
@@ -703,7 +710,7 @@ let song=null;
 function shakeIt(n,ms){const box=document.getElementById('ang'),g=box&&box.querySelector(`[data-k="${n}"]`);if(!g)return;g.classList.add('on');const t1=performance.now()+ms;(function f(){if(performance.now()>=t1||!g.isConnected){g.classList.remove('on');return}knock(n);setTimeout(f,88+Math.random()*18)})()}
 function seqCard(sc){const u=U(),a=sq(),done=S.seqDone;
   const rows=LINES.map((l,i)=>`<div>${l.map(([n],j)=>{const w=done||i<a.row||i===a.row&&j<a.got.length;return `<span class="${!done&&i===a.row&&j===a.got.length&&a.heard?'now':''}${w?'':' dot'}">${w?n:i<=a.row?'·':''}</span>`}).join('')}</div>`).join('');
-  return `<section class="card scale noting">${meta(sc)}<h2>${esc(done?u.seqDone:u.seq)}</h2><div class="sheet3" aria-label="${esc(u.seqPaper)}">${rows}</div><div class="ang" id="ang">${angPic().replace(/<g id="hand"[\s\S]*<\/g><\/svg>/,'</svg>')}<div class="keys">${[1,2,3,4,5,6].map(n=>`<button data-note="${n}" aria-label="${n}, ${SOLFA[n-1]}"></button>`).join('')}</div>${muteBtn()}</div><div class="speech" id="sp" aria-live="polite">${esc(done?u.seqGood:a.msg?u[a.msg]:a.heard?u.seqTurn:u.seqHi)}</div>${done?nav(D().ui.next,true):`<div class="row">${backBtn()}${skipBtn('seq',a.fails)}<button class="btn${a.heard?' alt':''}" id="seqGo">${esc(a.heard?u.seqAgain:u.seqGo)}</button></div>`}</section>`}
+  return `<section class="card scale noting">${meta(sc)}<h2>${esc(done?u.seqDone:u.seq)}</h2><div class="sheet3" aria-label="${esc(u.seqPaper)}">${rows}</div><div class="ang" id="ang">${angPic().replace(/<g id="hand"[\s\S]*<\/g><\/svg>/,'</svg>')}<div class="keys">${[1,2,3,4,5,6].map(n=>`<button data-note="${n}" aria-label="${n}, ${SOLFA[n-1]}"></button>`).join('')}</div>${muteBtn()}</div><div class="speech" id="sp" aria-live="polite">${esc(done?u.seqGood:a.msg?u[a.msg]:a.heard?u.seqTurn:u.seqHi)}</div>${done?nav(D().ui.next,true):`<div class="row">${backBtn()}${skipBtn('seq')}<button class="btn${a.heard?' alt':''}" id="seqGo">${esc(a.heard?u.seqAgain:u.seqGo)}</button></div>`}</section>`}
 function sound(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}}
 function seqPlay(){const a=sq();if(song||S.seqDone)return;sound();const box=document.getElementById('ang');if(!box)return;const me=song={box};box.classList.add('busy');document.getElementById('sp').textContent=U().seqListen;document.getElementById('seqGo').disabled=true;document.getElementById('seqSkip')?.remove();
   const beat=560,l=LINES[a.row];let t=250;l.forEach(([n,b])=>{setTimeout(()=>{if(song===me&&box.isConnected)shakeIt(n,b*beat-150)},t);t+=b*beat});
@@ -727,7 +734,7 @@ function renderEnd(){
   app.innerHTML=bg('leiden')+`<div class="title" style="justify-content:flex-end"><div class="eyebrow">${esc(whole?u.endT3:u.endT)}</div><h1 style="font-size:34px">${whole?'Lanterns · Lampion':'Leiden'}</h1><p>${esc(whole?u.endP3:u.endP)}</p>
   <div style="background:rgba(255,248,236,.94);color:var(--ink);border-radius:16px;padding:14px 16px;max-height:58%;overflow-y:auto">
   ${whole?'':letter()}<div class="sub"${whole?' style="margin-top:0"':''}>${esc(u.found)} · ${S.notes.length}/${noteTotal()}</div><ul class="nl">${noteList()}</ul>
-  <div class="sub">${esc(u.scaleR)}</div><p style="margin:6px 0">${esc(u.scaleOk(S.tries))}</p>${S.foldDone&&(S.pid||{}).bp3==='E'?`<div class="sub">${esc(u.foldR)}</div><p style="margin:6px 0">${esc(u.foldOk(S.foldDone))}</p>`:''}${S.angDone&&(S.pid||{}).bp3==='D'?`<div class="sub">${esc(u.angR)}</div><p style="margin:6px 0">${esc(u.angOk(S.angDone))}</p>`:''}${[['dev','B'],['sum','C'],['seq','D']].map(([k,st])=>S[k+'Done']&&(S.pid||{}).bp3===st?`<div class="sub">${esc(u[k+'R'])}</div><p style="margin:6px 0">${esc(u[k+'Ok'](S[k+'Done']))}</p>`:'').join('')}
+  <div class="sub">${esc(u.scaleR)}</div><p style="margin:6px 0">${esc(u.scaleOk(S.scaleDone<0?-1:S.tries))}</p>${S.foldDone&&(S.pid||{}).bp3==='E'?`<div class="sub">${esc(u.foldR)}</div><p style="margin:6px 0">${esc(u.foldOk(S.foldDone))}</p>`:''}${S.angDone&&(S.pid||{}).bp3==='D'?`<div class="sub">${esc(u.angR)}</div><p style="margin:6px 0">${esc(u.angOk(S.angDone))}</p>`:''}${[['dev','B'],['sum','C'],['seq','D']].map(([k,st])=>S[k+'Done']&&(S.pid||{}).bp3===st?`<div class="sub">${esc(u[k+'R'])}</div><p style="margin:6px 0">${esc(u[k+'Ok'](S[k+'Done']))}</p>`:'').join('')}
   <div class="sub">${esc(u.choices)}</div>${picks.map(([k,v])=>`<p style="margin:6px 0">${esc(v)}</p>`).join('')}</div>
   <div class="col" style="margin-top:12px"><button class="btn" id="again">${esc(u.again)}</button><button class="btn alt" id="lang">${esc(u.lang)}</button></div></div>`;
 }
@@ -755,11 +762,11 @@ function toast(t){const e=document.createElement('div');e.className='toast';e.te
 function next(){
   if(S.echo){S.echo=null;return advance()}
   const pg=P(S.s)[S.p];
-  if(/^(scale|fold|ang|dev|sum|seq)$/.test(pg.kind)&&!S[pg.kind+'Done'])return;
+  if(GAMES.test(pg.kind)&&!S[pg.kind+'Done'])return;
   advance();
 }
 function advance(){if(S.p<P(S.s).length-1)S.p++;else if(S.s<LAST()){S.s++;S.p=0}else S.view='end';go()}
-function prev(){if(S.echo)return;if(S.p>0)S.p--;else if(S.s>0){S.s--;S.p=P(S.s).length-1}go()}
+function prev(){if(S.echo)return;if(S.p>0)S.p--;else if(S.s>0){S.s--;S.p=P(S.s).length-1}const k=P(S.s)[S.p].kind;if(GAMES.test(k)&&S[k+'Done']<0)S[k+'Done']=0;go()}
 // Acts One and Two hold the first four of the story's six choices: bp1 (getting to school), bp2 (at the table),
 // bp3 (what catches Alin's eye at Pasar Baru, which picks the storyline) and bp4 (where she hears the moon landing).
 // A page can also carry its own choice ("bp"), such as what Alin tells Ci Hwa at dinner in scene 11; it changes only the letter.
@@ -776,9 +783,10 @@ app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return
   if(b.dataset.p){b.classList.remove('new');meet(b.dataset.p);return}
   if(b.dataset.n!==undefined){const n=+b.dataset.n;if(!S.notes.includes(n)){S.notes.push(n);go();toast(U().saved)}return}
   if(b.dataset.give)return sumGive(+b.dataset.give);if(b.dataset.back!==undefined)return sumBack(+b.dataset.back);if(b.dataset.note)return seqTap(+b.dataset.note);
+  if(b.dataset.skip)return skipGame(b.dataset.skip);
   if(b.dataset.o)return choose(b.dataset.o);
   if(id==='peek'||id==='peekShow'){const on=app.classList.toggle('peek');(on?document.getElementById('peekShow'):b===document.getElementById('peek')?b:document.getElementById('peek'))?.focus();return}
-  ({next,prev,pas,unfold,angGo:angStart,angSkip,devSkip:()=>skipGame('dev'),sumSkip:()=>skipGame('sum'),seqSkip:()=>skipGame('seq'),sumGo,seqGo:seqPlay,mute:()=>{S.mute=!S.mute;save();const m=document.getElementById('mute');if(m)m.outerHTML=muteBtn()},go:()=>{S.view='play';go()},cont:()=>{S.view='play';go()},restart:()=>{S=fresh(S.lang);S.view='play';go()},again:()=>{S=fresh(S.lang);go()},
+  ({next,prev,pas,unfold,angGo:angStart,sumGo,seqGo:seqPlay,mute:()=>{S.mute=!S.mute;save();const m=document.getElementById('mute');if(m)m.outerHTML=muteBtn()},go:()=>{S.view='play';go()},cont:()=>{S.view='play';go()},restart:()=>{S=fresh(S.lang);S.view='play';go()},again:()=>{S=fresh(S.lang);go()},
     lang:()=>{S.lang=S.lang==='en'?'id':'en';const n=P(S.s).length;if(S.p>=n)S.p=n-1;S.echo=null;go()},
     home:()=>{S.view='title';S.echo=null;go()},nb:notebook,filmtap:filmTap,size:()=>{S.big=!S.big;go()},
     wdone:()=>{if(wsum()===500){S.scaleStep=1;go()}},scoop:()=>weigh('scoop'),more:()=>weigh('more'),less:()=>weigh('less')}[id]||(()=>{}))()});

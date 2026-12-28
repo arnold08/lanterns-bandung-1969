@@ -1,5 +1,5 @@
 // Plays the three games of Act Three's scene 17 in both languages, and checks that each card fits at every window size:
-// the darkroom (storyline B), change at Rasa's counter (C) and writing down the moon song (D), with a miss, a clean run, the keyboard and "Carry on".
+// the darkroom (storyline B), change at Rasa's counter (C) and writing down the moon song (D), with a miss, a clean run, the keyboard and "Skip".
 const {chromium}=require('playwright');const SHOT=process.env.SHOT;(async()=>{const b=await chromium.launch();let bad=0,n=0;const ok=(c,m)=>{n++;if(!c){bad++;console.log('FAIL',m)}};
 const url=require('url').pathToFileURL(require('path').resolve(__dirname,'../../prototype/index.html')).href;
 await Promise.all((process.env.LANGS||'en,id').split(',').flatMap(lang=>[[390,844],[360,640],[1536,730],[1280,600]].map(async([w,h])=>{

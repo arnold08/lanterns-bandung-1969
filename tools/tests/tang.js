@@ -18,10 +18,10 @@ const one=async(lang,w,h,how)=>{
   await play('5',100,0,w<700?'touch':'key');s=await state();ok(s.angDone===1,id+' done '+JSON.stringify(s.ang));await shot('done');
   await pg.click('#next');ok(/All the way home|Sepanjang jalan pulang/.test(await pg.innerText('.body')),id+' story goes on');await pg.click('#prev');ok(await pg.$('#next'),id+' stays done')}
  else{for(const [from,wait,hold,msg] of [['4',50,200,'angEarly'],['5',60,2900,'angLong'],['5',60,120,'angShort']]){await play(from,wait,hold);const s=await state();ok(s.ang.msg===msg&&s.ang.round===0,id+' '+msg+' '+JSON.stringify(s.ang));await shot(msg)}
-  ok(await pg.$('#angSkip'),id+' can carry on');await play('9',0,1);ok((await state()).ang.msg==='angLate',id+' silent');
+  ok(await pg.$('#angSkip'),id+' can skip');await play('9',0,1);ok((await state()).ang.msg==='angLate',id+' silent');
   await pg.click('#angGo');await pg.waitForTimeout(2500);await pg.click('#nb');await pg.waitForTimeout(200);ok(await pg.$('.sheet'),id+' notebook stays open');await pg.keyboard.press('Escape');await pg.waitForTimeout(100);ok(await pg.$('#angGo'),id+' notebook stops the song');
   await pg.click('#angGo');await pg.waitForTimeout(500);await pg.click('#home');await pg.waitForTimeout(300);ok(await pg.$('.title'),id+' home');await pg.click('#cont');
-  await pg.click('#angSkip');ok(/All the way home|Sepanjang jalan pulang/.test(await pg.innerText('.body')),id+' carries on')}
+  await pg.click('#angSkip');ok(/All the way home|Sepanjang jalan pulang/.test(await pg.innerText('.body')),id+' skips')}
  ok(!errs.length,id+' errors '+errs.join(';'));await ctx.close()};
 const jobs=[];for(const lang of ['en','id'])for(const [w,h] of [[390,844],[360,640],[1536,730],[1280,600]])jobs.push([lang,w,h,'good']);jobs.push(['en',390,844,'bad'],['id',360,640,'bad']);
 await Promise.all([0,1,2,3,4,5,6,7,8,9].map(async()=>{while(jobs.length)await one(...jobs.shift())}));
