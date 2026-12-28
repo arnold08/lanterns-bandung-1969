@@ -24,17 +24,17 @@ window.PEOPLE = {
        voice: "Ci Hwa mandor di rumah kami. Dia punya daftar untuk segala hal, dan namaku selalu ada di situ. Kadang aku sebal disuruh-suruh. Tapi waktu dia sakit dua hari, tidak ada yang tahu kaus kaki siapa di mana."}},
  koko: {
   en: {name: "Koko", who: "Yohanes Kurniawan Halim, 18. My elder brother.",
-       aka: ["Ko Awan (Ci Hwa and Bun Bun)"],
+       aka: ["Ko Awan (Ci Hwa and Bun Bun)", "Kang Awan (the neighbours)", "Ah Wan (a few old relatives)"],
        voice: "The family repairman. If something is broken, he takes it apart. Sometimes he takes it apart when it isn’t. He says so little that I often wonder what goes on in his head, but whenever I ask, all I get is “Nothing.”"},
   id: {name: "Koko", who: "Yohanes Kurniawan Halim, 18 tahun. Kakak laki-lakiku.",
-       aka: ["Ko Awan (Ci Hwa dan Bun Bun)"],
-       voice: "Koko tukang reparasi keluarga. Apa saja yang rusak pasti dia bongkar, kadang yang tidak rusak juga. Bicaranya sedikit sekali. Aku sering penasaran apa isi kepalanya, tapi kalau ditanya, jawabannya cuma “nggak apa-apa”."}},
+       aka: ["Ko Awan (Ci Hwa dan Bun Bun)", "Kang Awan (para tetangga)", "Ah Wan (beberapa kerabat tua)"],
+       voice: "Tukang reparasi keluarga. Apa saja yang rusak pasti dia bongkar, kadang yang tidak rusak juga. Bicaranya sedikit. Aku sering penasaran apa isi kepalanya, tapi kalau ditanya, jawabnya cuma “nggak apa-apa”."}},
  bun: {
   en: {name: "Bun Bun", who: "Paulus Budiman Halim, 8. The youngest.",
-       aka: ["Paulus Budiman (on paper)"],
+       aka: ["Dede (Papa and Mama)", "Paulus Budiman (on paper)"],
        voice: "The youngest, and in charge of making us laugh. His Papa voice is so good it fools the customers. He drives me mad every single day. And every single day, when the house goes too quiet, I’m the first to go looking for him."},
   id: {name: "Bun Bun", who: "Paulus Budiman Halim, 8 tahun. Si bungsu.",
-       aka: ["Paulus Budiman (di atas kertas)"],
+       aka: ["Dede (Papa dan Mama)", "Paulus Budiman (di atas kertas)"],
        voice: "Bun Bun si bungsu, dan tugasnya membuat kami tertawa. Dia bisa menirukan suara Papa sampai pembeli pun tertipu. Tiap hari dia membuatku jengkel, dan tiap hari juga aku yang pertama mencarinya kalau rumah terlalu sepi."}},
  mama: {
   en: {name: "Mama", who: "Runs Toko Halim with Papa.", aka: [],
