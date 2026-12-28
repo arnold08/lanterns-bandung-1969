@@ -16719,6 +16719,14 @@ window.BRANCHES = {
    }
   },
   "bp2": {
+   "o0": {
+    "rejoin": "Scene 5",
+    "pages": [
+     [
+      "“I’m really happy for you,” Alin said, in a voice that was trying desperately to hide her feelings. It was like painting over a crack in a very large dam."
+     ]
+    ]
+   },
    "o1": {
     "rejoin": "Scene 5",
     "swap": [
@@ -17553,6 +17561,14 @@ window.BRANCHES = {
    }
   },
   "bp2": {
+   "o0": {
+    "rejoin": "Adegan 5",
+    "pages": [
+     [
+      "“Aku senang sekali buat Cici,” kataku, dengan suara yang mati-matian menyembunyikan perasaanku. Rasanya seperti menutup retakan di bendungan yang sangat besar dengan selapis cat."
+     ]
+    ]
+   },
    "o1": {
     "rejoin": "Adegan 5",
     "swap": [

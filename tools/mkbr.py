@@ -20,6 +20,7 @@ for L in ['en','id']:
     t=T[L]; out=[t['h'],'',t['intro'],'']
     for bp in ['bp1','bp2']:
         for k,v in B[L][bp].items():
+            if k=='o0': continue  # main path: its page is in scene 4 itself
             o=opts[(L,k)]
             out+=[f"### {t[bp]}: {t['names'][k]}",'',f"*{o['label']}*",'',o['echo'],'']
             for i,pg in enumerate(v['pages']):

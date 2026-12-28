@@ -112,6 +112,8 @@ Belakangan aku tahu, itu perasaan orang yang ditinggalkan. Mula-mula hanya sunyi
 - Bertanya keras-keras, “Terus siapa yang bantu Mama mengurus rumah?”
 - Meninggalkan meja dan naik ke atap
 
+“Aku senang sekali buat Cici,” kataku, dengan suara yang mati-matian menyembunyikan perasaanku. Rasanya seperti menutup retakan di bendungan yang sangat besar dengan selapis cat.
+
 ### 5. Kaleng Biskuit
 
 Malam itu kami bertiga berbaring di kasur masing-masing, di kamar yang kami tempati bersama. Ci Hwa langsung tertidur begitu kepalanya menyentuh bantal, seperti biasa, dengan daftar untuk besok terselip di bawahnya. Aku sering curiga Ci Hwa bisa tidur secepat itu karena semua yang ada di pikirannya sudah ditulis. Dari jendela terdengar penjual bajigur yang lewat larut malam, dan dentang kereta di stasiun Kiaracondong, jauh di sana.

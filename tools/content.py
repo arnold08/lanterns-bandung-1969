@@ -306,6 +306,7 @@ ACT1_BRANCHES = {
      "They were late. Suster Fransiska looked at the two of them over her glasses as they slid into their seats, and said nothing, which was worse."]]}
   },
   "bp2": {
+   "o0": {"rejoin": "Scene 5", "pages": [["“I’m really happy for you,” Alin said, in a voice that was trying desperately to hide her feelings. It was like painting over a crack in a very large dam."]]},
    "o1": {"rejoin": "Scene 5", "swap": ["“Lin-Lin,” Cici whispered. “Are you still awake?”", "“Lin-Lin,” Cici whispered. “You were very loud tonight.”"], "pages": [
     ["Bun Bun stopped cheering. Cici’s smile wavered.",
      "“There’s Koko, and there’s Ah Hwa,” Mama said gently. “We’ll all help.” Across the table, Ci Hwa simply nodded, the way she nodded at a list, as if she had already written it down. And Koko, Alin was almost sure, winked at her. A rare event. Maybe he saved signals like that for when she really needed calming down, like a superhero in the comics."],
@@ -342,6 +343,7 @@ ACT1_BRANCHES = {
      "Kami terlambat. Suster Fransiska memandangi kami berdua dari balik kacamatanya waktu kami menyelinap ke bangku, dan tidak berkata apa-apa. Itu lebih menakutkan."]]}
   },
   "bp2": {
+   "o0": {"rejoin": "Adegan 5", "pages": [["“Aku senang sekali buat Cici,” kataku, dengan suara yang mati-matian menyembunyikan perasaanku. Rasanya seperti menutup retakan di bendungan yang sangat besar dengan selapis cat."]]},
    "o1": {"rejoin": "Adegan 5", "swap": ["“Lin-Lin,” bisik Cici. “Kamu masih bangun?”", "“Lin-Lin,” bisik Cici. “Kamu keras sekali tadi.”"], "pages": [
     ["Bun Bun berhenti bersorak. Senyum Cici goyah.",
      "“Ada Koko, ada Ci Hwa,” kata Mama pelan. “Kita semua bantu.” Di seberang meja, Ci Hwa hanya mengangguk, seperti caranya mengangguk pada daftar, seolah-olah semua itu sudah ia catat. Koko, sepertinya aku lihat dia mengedipkan mata kepadaku. Sebuah peristiwa langka. Mungkin dia simpan sinyal-sinyal seperti ini untuk menenangkanku, saat aku betul-betul perlu. Seperti superhero di komik-komik."],

@@ -328,7 +328,12 @@ window.LANTERNS = {
        "label": "Mengucapkan selamat",
        "hint": "Jalur utama",
        "main": true,
-       "echo": "Aku memeluk Cici dan mengucapkan selamat. Rasa sunyi itu kusimpan sendiri."
+       "echo": "Aku memeluk Cici dan mengucapkan selamat. Rasa sunyi itu kusimpan sendiri.",
+       "branch": [
+        [
+         "“Aku senang sekali buat Cici,” kataku, dengan suara yang mati-matian menyembunyikan perasaanku. Rasanya seperti menutup retakan di bendungan yang sangat besar dengan selapis cat."
+        ]
+       ]
       },
       {
        "id": "o1",

@@ -118,6 +118,8 @@ Alin smiled because everyone was smiling. Inside, something went very quiet, lik
 - Ask loudly, “But who will help Mama with the house?”
 - Leave the table and go up to the roof
 
+“I’m really happy for you,” Alin said, in a voice that was trying desperately to hide her feelings. It was like painting over a crack in a very large dam.
+
 ### 5. The biscuit tin
 
 That night the three sisters lay on their mattresses in the room they shared. Ci Hwa fell asleep the moment her head touched the pillow, as she always did, with tomorrow’s list tucked underneath it. Through the window came the sound of a late *bajigur* seller and the distant clank of trains at Kiaracondong station.

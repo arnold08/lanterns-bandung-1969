@@ -296,7 +296,12 @@ window.LANTERNS = {
        "label": "Say congratulations",
        "hint": "Main path",
        "main": true,
-       "echo": "Alin hugs Cici and says congratulations. The quiet feeling she keeps to herself."
+       "echo": "Alin hugs Cici and says congratulations. The quiet feeling she keeps to herself.",
+       "branch": [
+        [
+         "“I’m really happy for you,” Alin said, in a voice that was trying desperately to hide her feelings. It was like painting over a crack in a very large dam."
+        ]
+       ]
       },
       {
        "id": "o1",
