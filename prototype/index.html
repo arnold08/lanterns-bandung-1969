@@ -680,7 +680,8 @@ function devTick(){const b=bath;if(!b||b.out)return;if(!b.box.isConnected){bath=
   const l=devLvl(),[p,q]=devLook(l),sp=document.getElementById('sp'),ps=b.box.querySelector('.paper').children;ps[0].style.cssText=p;ps[1].style.cssText=q;
   const say=b.round?(l>.12?1:0):l>.9?3:l>.6?2:l>.2?1:0;if(say>b.said){b.said=say;sp.textContent=b.round?U().devQuiet:U().devSay[say-1];if(say===3)document.getElementById('rock').classList.add('pulse')}
   if(l>=1.95){devOut();return}requestAnimationFrame(devTick)}
-function devOut(){const b=bath;if(!b||b.out||performance.now()-b.t0<400)return;const l=devLvl(),a=dv(),w=.05*a.fails,k=document.getElementById('rock');b.out=1;b.box.classList.remove('rock');b.box.classList.add('up');const byK=document.activeElement===k;k.classList.remove('on','pulse');
+// A tap in the first second is the second half of a double tap, so it doesn't lift the paper.
+function devOut(){const b=bath;if(!b||b.out||performance.now()-b.t0<1000)return;const l=devLvl(),a=dv(),w=.05*a.fails,k=document.getElementById('rock');b.out=1;b.box.classList.remove('rock');b.box.classList.add('up');const byK=document.activeElement===k;k.classList.remove('on','pulse');
   setTimeout(()=>{bath=null;if(!b.box.isConnected)return;if(l<PRINT_OK[0]-w||l>PRINT_OK[1]+w){a.tries++;a.fails++;a.lvl=l;a.msg=l<1?'devPale':'devDark'}
     else if(!a.round){a.round=1;a.fails=0;a.lvl=0;a.msg='devNext'}else S.devDone=a.tries;
     go();if(S.devDone)toast('Pas!');if(byK)document.getElementById(S.devDone?'next':'rock')?.focus({preventScroll:true})},650)}
