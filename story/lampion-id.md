@@ -112,7 +112,7 @@ Belakangan aku tahu, itu perasaan orang yang ditinggalkan. Mula-mula hanya sunyi
 - Bertanya keras-keras, “Terus siapa yang bantu Mama mengurus rumah?”
 - Meninggalkan meja dan naik ke atap
 
-“Aku senang sekali buat Cici,” kataku, dengan suara yang mati-matian menyembunyikan perasaanku. Rasanya seperti menutup retakan di bendungan yang sangat besar dengan selapis cat.
+“Aku senang sekali buat Cici,” kataku, dengan suara yang mati-matian menyembunyikan perasaanku. Rasanya seperti menambal tanggul dengan kertas.
 
 ### 5. Kaleng Biskuit
 

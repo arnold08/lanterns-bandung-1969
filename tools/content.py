@@ -343,7 +343,7 @@ ACT1_BRANCHES = {
      "Kami terlambat. Suster Fransiska memandangi kami berdua dari balik kacamatanya waktu kami menyelinap ke bangku, dan tidak berkata apa-apa. Itu lebih menakutkan."]]}
   },
   "bp2": {
-   "o0": {"rejoin": "Adegan 5", "pages": [["“Aku senang sekali buat Cici,” kataku, dengan suara yang mati-matian menyembunyikan perasaanku. Rasanya seperti menutup retakan di bendungan yang sangat besar dengan selapis cat."]]},
+   "o0": {"rejoin": "Adegan 5", "pages": [["“Aku senang sekali buat Cici,” kataku, dengan suara yang mati-matian menyembunyikan perasaanku. Rasanya seperti menambal tanggul dengan kertas."]]},
    "o1": {"rejoin": "Adegan 5", "swap": ["“Lin-Lin,” bisik Cici. “Kamu masih bangun?”", "“Lin-Lin,” bisik Cici. “Kamu keras sekali tadi.”"], "pages": [
     ["Bun Bun berhenti bersorak. Senyum Cici goyah.",
      "“Ada Koko, ada Ci Hwa,” kata Mama pelan. “Kita semua bantu.” Di seberang meja, Ci Hwa hanya mengangguk, seperti caranya mengangguk pada daftar, seolah-olah semua itu sudah ia catat. Koko, sepertinya aku lihat dia mengedipkan mata kepadaku. Sebuah peristiwa langka. Mungkin dia simpan sinyal-sinyal seperti ini untuk menenangkanku, saat aku betul-betul perlu. Seperti superhero di komik-komik."],

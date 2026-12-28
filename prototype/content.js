@@ -17565,7 +17565,7 @@ window.BRANCHES = {
     "rejoin": "Adegan 5",
     "pages": [
      [
-      "“Aku senang sekali buat Cici,” kataku, dengan suara yang mati-matian menyembunyikan perasaanku. Rasanya seperti menutup retakan di bendungan yang sangat besar dengan selapis cat."
+      "“Aku senang sekali buat Cici,” kataku, dengan suara yang mati-matian menyembunyikan perasaanku. Rasanya seperti menambal tanggul dengan kertas."
      ]
     ]
    },
