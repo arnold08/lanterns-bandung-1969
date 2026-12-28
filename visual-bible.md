@@ -28,6 +28,8 @@ Edit the first image only. Every schoolgirl in it wears the same uniform as the 
 
 From the check of the English version, 25 December 2026: the pictures that need a new or edited version. Numbers 1 to 7 are edits: for each one, start a new Gemini chat, upload the files in the order given, and paste the prompt. Numbers 8 and 9 are new pictures for scene 12.
 
+**All in the game since 28 December 2026.** Numbers 1 to 7 are Arnold’s finished edits. 4 (closed satchel) shows on every path except drawing; 6 and 7b (empty hands) show for every present except the sketchbook; 7a shows for the sketchbook. In 3, Claude painted out three coins and a ring on Bun Bun’s finger. Originals are in `references/`.
+
 **1. Scene 4, the hug.** Alin and Cici wear other clothes than at the dinner a page earlier.
 
 1. `picture-fixes/01-scene4-hug.jpg` (the picture to edit)
