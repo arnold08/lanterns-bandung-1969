@@ -124,9 +124,11 @@ Lin-Lin. Hanya Cici yang memanggilku begitu, dan hanya kalau lampu sudah padam.
 
 “Aku senang buat Cici.”
 
-“Aku tahu.” Hening sebentar. “Jauh, ya?”
+“Aku tahu.”
 
-“Di sana dingin?”
+Hening sebentar. “Jauh, ya, Ci?” tanyaku.
+
+Cici tidak langsung menjawab. “Di sana dingin?” tanyaku lagi, lebih pelan.
 
 “Dingin sekali. Kata Oma Lies, kalau musim dingin kanal-kanalnya membeku dan orang-orang main sepatu es di kanal.” Cici tertawa pelan. “Bayangkan aku pakai sepatu es.”
 

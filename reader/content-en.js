@@ -370,8 +370,9 @@ window.LANTERNS = {
      "paras": [
       "“Lin-Lin,” Cici whispered. “Are you still awake?”",
       "“I’m happy for you.”",
-      "“I know.” A pause. “It’s far, isn’t it?”",
-      "“Is it cold there?”",
+      "“I know.”",
+      "A pause. “It’s far, isn’t it?” Alin asked.",
+      "Cici didn’t answer right away. “Is it cold there?” Alin asked, more quietly.",
       "“Very. Oma Lies says the canals freeze in winter and people skate on them.” Cici laughed softly. “Imagine me on skates.”", "“But August is still zomer,” she added. “Summer. Time for me to settle in, and sort out somewhere to live, and the right clothes.”"
      ]
     },

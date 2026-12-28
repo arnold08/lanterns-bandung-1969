@@ -333,8 +333,9 @@ window.STORY = {
       "paras": [
        "“Lin-Lin,” Cici whispered. “Are you still awake?”",
        "“I’m happy for you.”",
-       "“I know.” A pause. “It’s far, isn’t it?”",
-       "“Is it cold there?”",
+       "“I know.”",
+       "A pause. “It’s far, isn’t it?” Alin asked.",
+       "Cici didn’t answer right away. “Is it cold there?” Alin asked, more quietly.",
        "“Very. Oma Lies says the canals freeze in winter and people skate on them.” Cici laughed softly. “Imagine me on skates.”",
        "“But August is still zomer,” she added. “Summer. Time for me to settle in, and sort out somewhere to live, and the right clothes.”"
       ]
@@ -8337,13 +8338,14 @@ window.STORY = {
        "“Lin-Lin,” bisik Cici. “Kamu masih bangun?”",
        "Lin-Lin. Hanya Cici yang memanggilku begitu, dan hanya kalau lampu sudah padam.",
        "“Aku senang buat Cici.”",
-       "“Aku tahu.” Hening sebentar. “Jauh, ya?”"
+       "“Aku tahu.”",
+       "Hening sebentar. “Jauh, ya, Ci?” tanyaku."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "“Di sana dingin?”",
+       "Cici tidak langsung menjawab. “Di sana dingin?” tanyaku lagi, lebih pelan.",
        "“Dingin sekali. Kata Oma Lies, kalau musim dingin kanal-kanalnya membeku dan orang-orang main sepatu es di kanal.” Cici tertawa pelan. “Bayangkan aku pakai sepatu es.”",
        "Aku membayangkannya. Cici, yang aku yakin seumur hidupnya belum pernah terjatuh dari apa pun, terpeleset di atas es di luar negeri. Aku tertawa kecil. Rasanya tidak adil membayangkan Cici jatuh di tempat yang tidak bisa kulihat.",
        "“Agustus masih zomer. Musim panas. Kesempatan buatku menyesuaikan diri dan menyiapkan tempat tinggal dan pakaian-pakaian,” lanjut Cici."

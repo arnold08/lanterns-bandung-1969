@@ -128,9 +128,11 @@ That night the three sisters lay on their mattresses in the room they shared. Ci
 
 “I’m happy for you.”
 
-“I know.” A pause. “It’s far, isn’t it?”
+“I know.”
 
-“Is it cold there?”
+A pause. “It’s far, isn’t it?” Alin asked.
+
+Cici didn’t answer right away. “Is it cold there?” Alin asked, more quietly.
 
 “Very. Oma Lies says the canals freeze in winter and people skate on them.” Cici laughed softly. “Imagine me on skates.”
 

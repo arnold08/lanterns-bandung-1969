@@ -403,13 +403,14 @@ window.LANTERNS = {
       "“Lin-Lin,” bisik Cici. “Kamu masih bangun?”",
       "Lin-Lin. Hanya Cici yang memanggilku begitu, dan hanya kalau lampu sudah padam.",
       "“Aku senang buat Cici.”",
-      "“Aku tahu.” Hening sebentar. “Jauh, ya?”"
+      "“Aku tahu.”",
+      "Hening sebentar. “Jauh, ya, Ci?” tanyaku."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "“Di sana dingin?”",
+      "Cici tidak langsung menjawab. “Di sana dingin?” tanyaku lagi, lebih pelan.",
       "“Dingin sekali. Kata Oma Lies, kalau musim dingin kanal-kanalnya membeku dan orang-orang main sepatu es di kanal.” Cici tertawa pelan. “Bayangkan aku pakai sepatu es.”",
       "Aku membayangkannya. Cici, yang aku yakin seumur hidupnya belum pernah terjatuh dari apa pun, terpeleset di atas es di luar negeri. Aku tertawa kecil. Rasanya tidak adil membayangkan Cici jatuh di tempat yang tidak bisa kulihat.", "“Agustus masih zomer. Musim panas. Kesempatan buatku menyesuaikan diri dan menyiapkan tempat tinggal dan pakaian-pakaian,” lanjut Cici."
      ]
