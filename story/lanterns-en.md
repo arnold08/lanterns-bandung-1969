@@ -1387,6 +1387,12 @@ The train began to move, and Alin found that she had no words left at all. So sh
 
 Oma Lies’s sketchbook still lay in Alin’s satchel, with more than half its pages blank. One evening she sharpened her pencil and drew the station: the lamp, the wet track, the place where the platform stopped. The next evening she drew the roof, and the evening after that she drew the shop. Nobody had asked her to. It wasn’t for anyone’s suitcase. She drew them because she wanted to see how they were made.
 
+She pinned the station to the wall above the table.
+
+“Where’s the train?” asked Bun Bun.
+
+“It’s already gone,” said Alin.
+
 **In every version**
 
 *As the main path, from “On Monday morning Suster Fransiska handed” to the paragraph beginning “In the margin, in Suster Fransiska’s”.*

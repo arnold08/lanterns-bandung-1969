@@ -19,6 +19,8 @@ look_en = ["“Is my nose that big?” said Mang Ujang, leaning over her arm.",
   "“Lin-Lin,” said Cici. “Lin-Lin.”"]
 bye_en = "The train pulled out. Cici leaned from the window, {}, until she was only a hand, and then only the train, and then only the sound of it."
 draw_en = "Oma Lies’s sketchbook still lay in Alin’s satchel, with more than half its pages blank. One evening she sharpened her pencil and drew the station: the lamp, the wet track, the place where the platform stopped. The next evening she drew the roof, and the evening after that she drew the shop. Nobody had asked her to. It wasn’t for anyone’s suitcase. She drew them because she wanted to see how they were made."
+hang_en = "She pinned the station to the wall above the table."
+train_en = ["“Where’s the train?” asked Bun Bun.", "“It’s already gone,” said Alin."]
 photo_en = "Under her arm was a sketchbook with a marbled cover, worn soft at the corners."
 ACT3A['en'] = [
  dict(n=13, t="The empty window", bg='window', md=False, parts=[M("On the last Saturday", "She cried quietly")]),
@@ -94,9 +96,14 @@ ACT3A['en'] = [
   M("In September the rains", "“No,” said Mama"),
   M("Every morning now", "“See,” said Ci Hwa", 'roof'),
   M("That week Koko had news", "“Must you?” said Mama", 'dusk69'),
-  M("One evening Alin pinned", "“Good,” said Ci Hwa", 'dusk69', SK),
+  M("One evening Alin pinned", None, 'dusk69', SK),
+  dict(k='game', kind='han', bg='dusk69', when=SK),  # hanging the timetable above the table (index.html)
+  M("“He’s watching me eat", "“Good,” said Ci Hwa", 'dusk69', SK),
   H("If Cici has the timetable, the passage about pinning it to the wall becomes"),
   T([draw_en], DIARY), T([draw_en], HUG, md=False),
+  T([hang_en], DIARY, 'dusk69'), T([hang_en], HUG, 'dusk69', md=False),
+  dict(k='game', kind='han', bg='dusk69', when={'bp5': ['diary', 'hug']}),  # the same game, with the station
+  T(train_en, DIARY, 'dusk69'), T(train_en, HUG, 'dusk69', md=False),
   H("In every version"),
   M("On Monday morning Suster", "In the margin,", 'hill', essay=[
      "On Monday morning Suster Fransiska handed back the *Cita-citaku* essays she had read. Alin was secretly proud that she had filled two whole pages.",
@@ -126,6 +133,8 @@ look_id = ["“Hidung Mamang segede itu?” tanya Mang Ujang, melongok dari bali
   "“Lin-Lin,” kata Cici. “Lin-Lin.”"]
 bye_id = "Kereta mulai bergerak. Cici mencondongkan badan dari jendela, {}, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
 draw_id = "Buku sketsa Oma Lies masih ada di dalam tasku, lebih dari separuh halamannya masih kosong. Suatu malam kuraut pensilku dan kugambar stasiun: lampunya, relnya yang basah, tempat peronnya habis. Malam berikutnya kugambar atap, dan malam sesudahnya kugambar toko. Tidak ada yang menyuruh. Bukan untuk koper siapa-siapa. Kugambar semuanya karena aku ingin tahu bagaimana semua itu dibuat."
+hang_id = "Gambar stasiun itu kutempelkan di dinding di atas meja."
+train_id = ["“Keretanya mana?” tanya Bun Bun.", "“Sudah berangkat,” kataku."]
 photo_id = "Di kepitan lengannya ada buku sketsa bersampul marmer, sudut-sudutnya sudah lembut karena sering dipegang."
 ACT3A['id'] = [
  dict(n=13, t="Etalase yang Kosong", bg='window', md=False, parts=[M("Hari Sabtu terakhir", "Sepanjang jalan pulang")]),
@@ -202,9 +211,14 @@ ACT3A['id'] = [
   M("Bulan September hujan", "Dua kata."),
   M("Sekarang setiap pagi", "“Tuh,” kata Ci Hwa", 'roof'),
   M("Minggu itu Koko juga", "“Harus, ya?” kata Mama", 'dusk69'),
-  M("Suatu malam kutempelkan", "“Bagus,” kata Ci Hwa", 'dusk69', SK),
+  M("Suatu malam kutempelkan", None, 'dusk69', SK),
+  dict(k='game', kind='han', bg='dusk69', when=SK),  # hanging the timetable above the table (index.html)
+  M("“Dia memandangi aku makan", "“Bagus,” kata Ci Hwa", 'dusk69', SK),
   H("Kalau jadwal pelajaranku ada pada Cici, bagian tentang menempelkannya di dinding menjadi"),
   T([draw_id], DIARY), T([draw_id], HUG, md=False),
+  T([hang_id], DIARY, 'dusk69'), T([hang_id], HUG, 'dusk69', md=False),
+  dict(k='game', kind='han', bg='dusk69', when={'bp5': ['diary', 'hug']}),  # the same game, with the station
+  T(train_id, DIARY, 'dusk69'), T(train_id, HUG, 'dusk69', md=False),
   H("Di semua versi"),
   M("Hari Senin pagi, Suster", "Di pinggir kertas,", 'hill', essay=[
      "Hari Senin pagi, Suster Fransiska mengembalikan karangan *Cita-citaku* yang sudah dia baca. Aku diam-diam bangga bisa menulis dua halaman penuh.",

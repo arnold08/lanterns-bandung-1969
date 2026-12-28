@@ -1423,6 +1423,12 @@ Kereta mulai bergerak, dan ternyata aku tidak punya kata-kata lagi. Jadi aku ber
 
 Buku sketsa Oma Lies masih ada di dalam tasku, lebih dari separuh halamannya masih kosong. Suatu malam kuraut pensilku dan kugambar stasiun: lampunya, relnya yang basah, tempat peronnya habis. Malam berikutnya kugambar atap, dan malam sesudahnya kugambar toko. Tidak ada yang menyuruh. Bukan untuk koper siapa-siapa. Kugambar semuanya karena aku ingin tahu bagaimana semua itu dibuat.
 
+Gambar stasiun itu kutempelkan di dinding di atas meja.
+
+“Keretanya mana?” tanya Bun Bun.
+
+“Sudah berangkat,” kataku.
+
 **Di semua versi**
 
 *Sama dengan jalur utama, dari “Hari Senin pagi, Suster Fransiska mengembalikan” sampai paragraf yang dimulai dengan “Di pinggir kertas, dengan tinta merah”.*

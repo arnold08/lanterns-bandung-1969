@@ -13,7 +13,7 @@ for(const lang of ['en','id']){const T=TX[lang];
   // Read the scenes page by page, as a player would.
   const sc=Array(18).fill('');
   for(const s of [2,10,12,15,16,17]){
-   await pg.evaluate(([lang,pid,s])=>localStorage.setItem('lanterns-proto-v2',JSON.stringify({lang,view:'play',s,p:0,echo:null,notes:[],met:[],seen:['alin'],picks:{},pid,grams:500,tries:1,scaleDone:1,foldDone:1,angDone:1,devDone:1,sumDone:1,seqDone:1,scaleStep:1,wts:[],nbIntro:1})),[lang,pid,s]);await pg.reload();
+   await pg.evaluate(([lang,pid,s])=>localStorage.setItem('lanterns-proto-v2',JSON.stringify({lang,view:'play',s,p:0,echo:null,notes:[],met:[],seen:['alin'],picks:{},pid,grams:500,tries:1,scaleDone:1,foldDone:1,angDone:1,devDone:1,sumDone:1,seqDone:1,hanDone:1,scaleStep:1,wts:[],nbIntro:1})),[lang,pid,s]);await pg.reload();
    sc[s]=await pg.evaluate(([s,picks])=>{let t='';for(let k=0;k<90;k++){const S=JSON.parse(localStorage.getItem('lanterns-proto-v2')),c=document.querySelector('.card');if(!c||S.view!=='play'||S.s!==s)return t;t+='\n'+c.innerText;const o=picks.map(k=>document.querySelector(`[data-o="${k}"]`)).find(Boolean)||document.querySelector('#next');if(!o)return t+' STUCK';o.click()}return t+' STUCK'},[s,Object.values(pid)]);
    ok(sc[s]&&!sc[s].includes('STUCK'),[lang,bp3,bp1,bp6,'scene',s+1,'plays through'].join(' '))}
   const at=k=>sc.findIndex(x=>x.includes(k))+1,w=[lang,bp3,bp1,koko,bp4,bp6].join(' ');

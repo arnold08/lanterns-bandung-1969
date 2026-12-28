@@ -31,11 +31,12 @@ Other helpers:
 
 - `tests/tact3.js` plays Act Three on all five storylines with every gift and every last word, in both languages. `LANGS=id STS=BC` runs a part.
 - `tests/tthree.js` plays the three Act Three games (the darkroom, change at Rasa's counter, writing down the moon song) in four window sizes: wins, misses, “Skip”, and that everything fits.
+- `tests/twall.js` plays hanging a drawing on the wall (storyline A, scene 17) with a finger, the mouse and the keyboard, after every present, in five window sizes. The two drawings in it come from `sheet_ujang.py` and `sheet_station.js`.
 - `tests/tfull.js` plays the whole game on every route, storyline and moon-landing branch, and checks that every keepsake can be found (twelve on every storyline).
 - `tests/tchoices.js` opens every choice list in both languages at eight window sizes and checks that no option is cut off.
 - `tests/tfold.js` plays the puyer folding game (storyline E, scene 10) by mouse, touch and keyboard: a neat packet, a loose one that spills, and the fit at four window sizes.
 - `tests/tang.js` plays the angklung game (storyline D, scene 10) by mouse, touch and keyboard: on time, too early, too long, too short and silent, and the fit at four window sizes.
-- `tests/tskip.js` skips each of the six small games in four window sizes: the button is there from the start and fits, the story goes on, and going back opens the game again.
+- `tests/tskip.js` skips each of the seven small games in four window sizes: the button is there from the start and fits, the story goes on, and going back opens the game again.
 - `tests/ttouch.js` plays the darkroom game with a finger: taps, long presses, a click alone, and with animations off.
 - `tests/tpictures.js` plays on a slow, failing and hanging connection: stand-ins show, pictures come back by themselves, and every picture named in the game exists.
 - `tests/tswap.js` checks the text that follows an earlier choice (the way to school, Koko's campus, the last words) in both languages.

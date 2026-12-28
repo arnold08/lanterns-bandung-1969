@@ -6340,9 +6340,15 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "One evening Alin pinned her old school timetable to the wall above the table, with the lessons to the wall and Mang Ujang facing the room. It was only pencil, and his left ear was wrong. But it was where everything had started.",
-       "“He’s watching me eat,” said Bun Bun."
+       "One evening Alin pinned her old school timetable to the wall above the table, with the lessons to the wall and Mang Ujang facing the room. It was only pencil, and his left ear was wrong. But it was where everything had started."
       ],
+      "when": {
+       "bp5": "sketchbook"
+      },
+      "bg": "dusk69"
+     },
+     {
+      "kind": "han",
       "when": {
        "bp5": "sketchbook"
       },
@@ -6351,6 +6357,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
+       "“He’s watching me eat,” said Bun Bun.",
        "“Good,” said Ci Hwa. “Sit up straight.”"
       ],
       "when": {
@@ -6377,6 +6384,58 @@ window.STORY = {
        "bp5": "hug"
       },
       "bg": "shop"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "She pinned the station to the wall above the table."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "dusk69"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "She pinned the station to the wall above the table."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "dusk69"
+     },
+     {
+      "kind": "han",
+      "when": {
+       "bp5": [
+        "diary",
+        "hug"
+       ]
+      },
+      "bg": "dusk69"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Where’s the train?” asked Bun Bun.",
+       "“It’s already gone,” said Alin."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "dusk69"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Where’s the train?” asked Bun Bun.",
+       "“It’s already gone,” said Alin."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "dusk69"
      },
      {
       "kind": "text",
@@ -14740,9 +14799,15 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Suatu malam kutempelkan jadwal pelajaranku yang lama di dinding di atas meja, pelajarannya menghadap tembok, Mang Ujang menghadap ke ruangan. Cuma gambar pensil, dan telinga kirinya salah. Tapi dari situlah semuanya bermula.",
-       "“Dia memandangi aku makan,” kata Bun Bun."
+       "Suatu malam kutempelkan jadwal pelajaranku yang lama di dinding di atas meja, pelajarannya menghadap tembok, Mang Ujang menghadap ke ruangan. Cuma gambar pensil, dan telinga kirinya salah. Tapi dari situlah semuanya bermula."
       ],
+      "when": {
+       "bp5": "sketchbook"
+      },
+      "bg": "dusk69"
+     },
+     {
+      "kind": "han",
       "when": {
        "bp5": "sketchbook"
       },
@@ -14751,6 +14816,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
+       "“Dia memandangi aku makan,” kata Bun Bun.",
        "“Bagus,” kata Ci Hwa. “Duduk yang tegak.”"
       ],
       "when": {
@@ -14777,6 +14843,58 @@ window.STORY = {
        "bp5": "hug"
       },
       "bg": "shop"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Gambar stasiun itu kutempelkan di dinding di atas meja."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "dusk69"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Gambar stasiun itu kutempelkan di dinding di atas meja."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "dusk69"
+     },
+     {
+      "kind": "han",
+      "when": {
+       "bp5": [
+        "diary",
+        "hug"
+       ]
+      },
+      "bg": "dusk69"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Keretanya mana?” tanya Bun Bun.",
+       "“Sudah berangkat,” kataku."
+      ],
+      "when": {
+       "bp5": "diary"
+      },
+      "bg": "dusk69"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Keretanya mana?” tanya Bun Bun.",
+       "“Sudah berangkat,” kataku."
+      ],
+      "when": {
+       "bp5": "hug"
+      },
+      "bg": "dusk69"
      },
      {
       "kind": "text",

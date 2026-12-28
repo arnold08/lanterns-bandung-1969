@@ -69,7 +69,7 @@ for L,c in CFG.items():
                 elif k=='choice':
                     o['pages'].append({'kind':'list','bp':p['bp'],'q':p['q'],'opts':[{'id':i,'key':key,'label':strip(l),'hint':'','main':False,'written':True,'echo':strip(e)} for key,(i,l,e) in zip('ABC',p['opts'])]})
                     md+=[] if p['md'] is None else [p['md'],'']+['- '+l for _,l,_ in p['opts']]+['']
-                elif k=='game': o['pages'].append({'kind':p['kind'],'bg':p['bg']})  # a small game; not in the story files
+                elif k=='game': o['pages'].append({'kind':p['kind'],**ex})  # a small game; not in the story files
                 elif k=='letter':
                     o['pages']+=[{'kind':'letter','bg':'reply72'},{'kind':'film','bg':'farewell'}]  # the farewell film follows the letter on every storyline; not in the story files
                     md+=[p['md'].format(**E[L]['choices']['bp5']),'']
