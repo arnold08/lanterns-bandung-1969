@@ -659,34 +659,38 @@ const backBtn=()=>`<button class="back" id="prev" aria-label="${esc(D().ui.prev)
 const GAMES=/^(scale|fold|ang|dev|sum|seq)$/;
 const skipBtn=k=>`<button class="btn alt skip" id="${k}Skip" data-skip="${k}">${esc(U().skip)}</button>`;
 function skipGame(k){S[k+'Done']=-1;advance()}
-// B: making a print. Holding the button rocks the tray and the picture comes up; letting go lifts the paper out. Too soon and it's pale, too long and it goes black.
+// B: making a print. One tap puts the paper in and the tray rocks by itself while the picture comes up; the next tap lifts the paper out. Too soon and it's pale, too long and it goes black.
+// Two taps, not a hold: on a phone nobody guesses that a press has to last five seconds (Arnold, 28 Dec 2026).
 // First the picture of 17 August, with Pak Harun saying when; then the one from the station, which starts slowly and comes quickly, and he keeps quiet.
 // lvl(t) is how far the print has come after t seconds: 1 is right, and OK is the range that passes (wider after a miss).
-const PRINTS=[{ratio:.76,lvl:t=>t/4.6},{ratio:1.5,lvl:t=>Math.pow(t/4,1.6)}],PRINT_OK=[.84,1.26];
+const PRINTS=[{ratio:.76,lvl:t=>t/4.6},{ratio:1.5,lvl:t=>Math.pow(t/5,1.6)}],PRINT_OK=[.84,1.26];
 const dv=()=>S.dev||(S.dev={round:0,tries:1,fails:0,msg:'',lvl:0});
 function devLook(l){const d=Math.max(0,l-1);return [`opacity:${Math.min(1,Math.pow(l,1.15)).toFixed(3)};filter:contrast(${(1.5-Math.min(1,l)*.4).toFixed(2)}) brightness(${(1.12-Math.min(1,l)*.1-d*.45).toFixed(2)})`,`opacity:${Math.min(.93,d*1.15).toFixed(3)}`]}
 function devPaper(r,l){const [a,b]=devLook(l);return `<div class="paper" style="aspect-ratio:${PRINTS[r].ratio}"><img class="pic" ${r?pic('img/b17-track-print.jpg'):pic('img/b17-kerb-print.jpg')} alt="" draggable="false" style="${a}"><i style="${b}"></i></div>`}
 function devCard(sc){const u=U(),a=dv(),done=S.devDone;
-  return `<section class="card scale printing">${meta(sc)}<h2>${esc(done?u.devDone:u.dev[a.round])}</h2><div class="dev${done?' lit up':a.msg&&a.lvl?' up':''}" id="dev"><div class="tray">${devPaper(done?1:a.round,done?1:a.msg&&a.msg!=='devNext'?a.lvl:0)}</div></div><div class="speech" id="sp" aria-live="polite">${esc(done?u.devGood:a.msg?u[a.msg]:u.devHi)}</div>${done?nav(D().ui.next,true):`<div class="row">${backBtn()}${skipBtn('dev')}<button class="btn" id="rock">${esc(u.devHold)}</button></div>`}</section>`}
+  return `<section class="card scale printing">${meta(sc)}<h2>${esc(done?u.devDone:u.dev[a.round])}</h2><div class="dev${done?' lit up':a.msg&&a.lvl?' up':''}" id="dev"><div class="tray">${devPaper(done?1:a.round,done?1:a.msg&&a.msg!=='devNext'?a.lvl:0)}</div></div><div class="speech" id="sp" aria-live="polite">${esc(done?u.devGood:a.msg?u[a.msg]:u.devHi)}</div>${done?nav(D().ui.next,true):`<div class="row">${backBtn()}${skipBtn('dev')}<button class="btn" id="rock">${esc(a.fails?u.devNew:u.devIn)}</button></div>`}</section>`}
 let bath=null;
-function devDown(pid){const box=document.getElementById('dev'),a=dv();if(!box||bath||S.devDone)return;
-  box.classList.remove('up');box.classList.add('rock');box.querySelector('.tray').innerHTML=devPaper(a.round,0);document.getElementById('devSkip')?.remove();document.getElementById('rock').classList.add('on');document.getElementById('sp').textContent=U().devWait;
-  bath={box,pid,round:a.round,t0:performance.now(),said:0};requestAnimationFrame(devTick)}
+function devIn(){const box=document.getElementById('dev'),a=dv(),b=document.getElementById('rock');if(!box||bath||S.devDone)return;
+  box.classList.remove('up');box.classList.add('rock');b.classList.add('on');b.textContent=U().devOut;document.getElementById('sp').textContent=U().devWait;
+  bath={box,round:a.round,t0:performance.now(),last:performance.now(),said:0};devTick()}
 const devLvl=()=>Math.min(2,PRINTS[bath.round].lvl((performance.now()-bath.t0)/1000));
-function devTick(){const b=bath;if(!b||b.out)return;if(!b.box.isConnected){bath=null;return}const l=devLvl(),[p,q]=devLook(l),sp=document.getElementById('sp'),ps=b.box.querySelector('.paper').children;
-  ps[0].style.cssText=p;ps[1].style.cssText=q;
-  const say=b.round?(l>.12?1:0):l>.97?3:l>.6?2:l>.2?1:0;if(say>b.said){b.said=say;sp.textContent=b.round?U().devQuiet:U().devSay[say-1]}
-  if(l>=1.95){devUp();return}requestAnimationFrame(devTick)}
-function devUp(){const b=bath;if(!b||b.out)return;const l=devLvl(),a=dv(),w=.05*a.fails;b.out=1;b.box.classList.remove('rock');b.box.classList.add('up');const byK=document.activeElement?.id==='rock';document.getElementById('rock')?.classList.remove('on');
-  setTimeout(()=>{bath=null;const here=b.box.isConnected;if(l<.06){a.msg='';a.lvl=0}else if(l<PRINT_OK[0]-w||l>PRINT_OK[1]+w){a.tries++;a.fails++;a.lvl=l;a.msg=l<1?'devPale':'devDark'}
+function devTick(){const b=bath;if(!b||b.out)return;if(!b.box.isConnected){bath=null;return}
+  // The clock stands still while the notebook or a card is open, or the text is hidden.
+  const now=performance.now();if(app.querySelector('.sheet')||app.classList.contains('peek')||now-b.last>1000)b.t0+=now-b.last;b.last=now;
+  const l=devLvl(),[p,q]=devLook(l),sp=document.getElementById('sp'),ps=b.box.querySelector('.paper').children;ps[0].style.cssText=p;ps[1].style.cssText=q;
+  const say=b.round?(l>.12?1:0):l>.9?3:l>.6?2:l>.2?1:0;if(say>b.said){b.said=say;sp.textContent=b.round?U().devQuiet:U().devSay[say-1];if(say===3)document.getElementById('rock').classList.add('pulse')}
+  if(l>=1.95){devOut();return}requestAnimationFrame(devTick)}
+function devOut(){const b=bath;if(!b||b.out||performance.now()-b.t0<400)return;const l=devLvl(),a=dv(),w=.05*a.fails,k=document.getElementById('rock');b.out=1;b.box.classList.remove('rock');b.box.classList.add('up');const byK=document.activeElement===k;k.classList.remove('on','pulse');
+  setTimeout(()=>{bath=null;if(!b.box.isConnected)return;if(l<PRINT_OK[0]-w||l>PRINT_OK[1]+w){a.tries++;a.fails++;a.lvl=l;a.msg=l<1?'devPale':'devDark'}
     else if(!a.round){a.round=1;a.fails=0;a.lvl=0;a.msg='devNext'}else S.devDone=a.tries;
-    save();if(here){go();if(S.devDone)toast('Pas!');if(byK)document.getElementById(S.devDone?'next':'rock')?.focus({preventScroll:true})}},650)}
-app.addEventListener('pointerdown',e=>{if(e.button||!e.target.closest('#rock,#dev')||app.querySelector('.sheet'))return;e.preventDefault();devDown(e.pointerId)});
-for(const k of ['pointerup','pointercancel'])addEventListener(k,e=>{if(bath&&bath.pid===e.pointerId)devUp()});
+    go();if(S.devDone)toast('Pas!');if(byK)document.getElementById(S.devDone?'next':'rock')?.focus({preventScroll:true})},650)}
+// Acts on the press, so the moment is exact and a long press works too. Arnold's Android phone once took the press without the game hearing it, so a plain click counts as well.
+let devHit=false;const devTap=()=>bath?devOut():devIn(),onDev=e=>e.target.closest('#rock,#dev')&&!app.querySelector('.sheet');
+app.addEventListener('pointerdown',e=>{devHit=false;if(e.button||!onDev(e))return;e.preventDefault();devHit=true;devTap()});
+app.addEventListener('click',e=>{if(!onDev(e))return;if(devHit)devHit=false;else devTap()});
+app.addEventListener('keyup',e=>{if(e.target.id==='rock'&&e.key===' ')e.preventDefault()});
 app.addEventListener('contextmenu',e=>{if(e.target.closest('#rock,#dev'))e.preventDefault()});
-app.addEventListener('keydown',e=>{if(e.target.id==='rock'&&(e.key===' '||e.key==='Enter')){e.preventDefault();if(!e.repeat)devDown('key')}});
-addEventListener('keyup',e=>{if(bath&&bath.pid==='key'&&(e.key===' '||e.key==='Enter')){e.preventDefault();devUp()}});
-addEventListener('blur',()=>devUp());document.addEventListener('visibilitychange',()=>{if(document.hidden)devUp()});
+app.addEventListener('keydown',e=>{if(e.target.id==='rock'&&(e.key===' '||e.key==='Enter')){e.preventDefault();if(!e.repeat)devTap()}});
 // C: an hour alone with the drawer at Rasa. The reader adds the order up from the price card and gives change out of the drawer. Prices are made up; the notes are the 1968 ones (there were no coins).
 // ORDERS: [how many, which price] for each thing, and the note the customer pays with. The customers' words are in ui-text.js, in the same order.
 const PRICE=[['koffie',15],['cake',25],['choc',7.5],['tutti',40],['sundae',60]],ORDERS=[{buy:[[2,0],[2,1]],pay:100},{buy:[[6,2]],pay:100},{buy:[[1,4],[1,2]],pay:100}];

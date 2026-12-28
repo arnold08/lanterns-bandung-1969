@@ -36,6 +36,7 @@ Other helpers:
 - `tests/tfold.js` plays the puyer folding game (storyline E, scene 10) by mouse, touch and keyboard: a neat packet, a loose one that spills, and the fit at four window sizes.
 - `tests/tang.js` plays the angklung game (storyline D, scene 10) by mouse, touch and keyboard: on time, too early, too long, too short and silent, and the fit at four window sizes.
 - `tests/tskip.js` skips each of the six small games in four window sizes: the button is there from the start and fits, the story goes on, and going back opens the game again.
+- `tests/ttouch.js` plays the darkroom game with a finger: taps, long presses, a click alone, and with animations off.
 - `tests/tpictures.js` plays on a slow, failing and hanging connection: stand-ins show, pictures come back by themselves, and every picture named in the game exists.
 - `tests/tswap.js` checks the text that follows an earlier choice (the way to school, Koko's campus, the last words) in both languages.
 - `tests/tlady.js` checks that Bun Bun’s moon lady comes once in every scene 11 dinner, between Koko’s choice and Ci Hwa.
