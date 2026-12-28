@@ -64,13 +64,15 @@ window.STORY = {
       "paras": [
        "In the corner, Mama ran her finger down the buku bon, the credit book, where the neighbours’ debts were written in pencil. “Bu Imas, Rp 40 for last week,” Mama said gently. Bu Imas laughed and promised Friday. It was always Friday.",
        "On the stool beside the till, Papa’s copy of Pikiran Rakyat lay folded open to a headline about the government’s new Five-Year Plan: roads, rice, fertiliser, progress."
-      ]
+      ],
+      "bg": "downstairs"
      },
      {
       "kind": "text",
       "paras": [
        "Cici came down the stairs with her law-school books under one arm, kissed Mama, stole a peanut from the bucket and winked at Alin. “Don’t be late, Alin. Suster Fransiska will make you write lines.”"
-      ]
+      ],
+      "bg": "downstairs"
      },
      {
       "kind": "text",
@@ -8032,14 +8034,16 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Di pojok ruangan, Mama menyusurkan jarinya di sepanjang buku bon, buku hutang para tetangga yang ditulis dengan pensil, supaya bisa dihapus kalau sudah lunas. “Bu Imas, empat puluh rupiah yang minggu kemarin,” katanya lembut. Bu Imas tertawa dan berjanji hari Jumat. Selalu hari Jumat. Kurasa di seluruh Kiaracondong tidak ada hari yang menanggung janji sebanyak hari Jumat."
-      ]
+      ],
+      "bg": "downstairs"
      },
      {
       "kind": "text",
       "paras": [
        "Di bangku dekat laci uang, Pikiran Rakyat milik Papa terlipat di halaman berita tentang Repelita, rencana pembangunan lima tahun yang baru: jalan, beras, pupuk, kemajuan. Papa membaca berita semacam itu setiap pagi, seperti membaca ramalan cuaca, dengan harapan dan sedikit sangsi.",
        "Lalu Cici turun tangga dengan buku-buku sekolah hukum di kepitan lengannya. Ia mencium pipi Mama, mencomot sebutir kacang dari ember, dan mengedipkan mata kepadaku. “Jangan telat, Lin. Nanti Suster Fransiska menyuruhmu menulis seratus kalimat.”"
-      ]
+      ],
+      "bg": "downstairs"
      },
      {
       "kind": "text",
