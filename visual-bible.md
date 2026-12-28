@@ -1674,7 +1674,7 @@ Character references keep faces close, not identical, especially for teenagers a
 
 **Scene 1, breakfast.** **Done:** Arnold’s tall picture (24 December, `references/scene1-breakfast.jpg`) is in the game on the breakfast pages; it replaced his square one (`scene1-breakfast-square.jpg`).
 
-**Scene 1, downstairs.** **Done:** Arnold’s picture of Mama, Papa and Cici (28 December) is in the game on the three pages before breakfast.
+**Scene 1, downstairs.** **Done:** Arnold’s picture of Mama, Papa and Cici by the stairs (28 December, second version) is in the game on the three pages before breakfast.
 
 **Scene 2, leaving the shop.** **Done:** Arnold’s picture (24 December, `references/scene2-shopfront.jpg`) is in the game on the cover and the opening pages. The street picture stays from the transport choice on, because the pins sit on it.
 
