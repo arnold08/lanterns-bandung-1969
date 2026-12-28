@@ -357,9 +357,16 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Then Alin remembered. Cici would not be sleeping in this room any more. She could not imagine the room without Cici’s breathing in it. Cici was already asleep, but Alin lay awake, counting the cracks in the ceiling that she knew by heart. Then she made up her mind.",
+       "Not long after, Cici’s breathing grew slow and even. She was asleep. Then Alin remembered. Cici would not be sleeping in this room any more. Alin could not imagine the room without that breathing in it. She lay awake, counting the cracks in the ceiling that she knew by heart. Then she made up her mind."
+      ],
+      "bg": "ceiling"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "Cici would not leave Bandung empty-handed. Alin would give her a keepsake, something that would remind her of home, of this house, of Alin and the family, every single day, even far away among frozen canals, or windmills in fields of tulips."
-      ]
+      ],
+      "bg": "ceiling2"
      }
     ]
    },
@@ -8369,9 +8376,16 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Lalu, aku teringat lagi. Cici tidak akan tidur di kamar ini lagi. Aku tidak bisa membayangkan kamar ini tanpa suara napas Cici. Dia sudah tidur, tapi aku masih terjaga, menghitung retak-retak di langit-langit yang sudah kuhafal. Lalu, aku membulatkan niat.",
+       "Tidak lama kemudian, napas Cici terdengar pelan dan teratur. Dia sudah tidur. Lalu, aku teringat lagi. Cici tidak akan tidur di kamar ini lagi. Aku tidak bisa membayangkan kamar ini tanpa suara napas itu. Aku masih terjaga, menghitung retak-retak di langit-langit yang sudah kuhafal. Lalu, aku membulatkan niat."
+      ],
+      "bg": "ceiling"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "Cici tidak boleh meninggalkan Bandung dengan tangan kosong. Aku akan memberinya hadiah. Kenang-kenangan. Sesuatu yang akan mengingatkan dia akan kampung halamannya, akan rumah ini, akan aku dan keluarganya, setiap hari. Biarpun dia jauh di sana, di tengah kanal-kanal yang membeku atau kincir-kincir angin di ladang tulip."
-      ]
+      ],
+      "bg": "ceiling2"
      }
     ]
    },

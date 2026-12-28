@@ -146,7 +146,7 @@ Beside Cici’s mattress was a biscuit tin that seemed to have been there since 
 
 Alin giggled into her pillow. It was the silliest thing she had ever heard.
 
-Then Alin remembered. Cici would not be sleeping in this room any more. She could not imagine the room without Cici’s breathing in it. Cici was already asleep, but Alin lay awake, counting the cracks in the ceiling that she knew by heart. Then she made up her mind. Cici would not leave Bandung empty-handed. Alin would give her a keepsake, something that would remind her of home, of this house, of Alin and the family, every single day, even far away among frozen canals, or windmills in fields of tulips.
+Not long after, Cici’s breathing grew slow and even. She was asleep. Then Alin remembered. Cici would not be sleeping in this room any more. Alin could not imagine the room without that breathing in it. She lay awake, counting the cracks in the ceiling that she knew by heart. Then she made up her mind. Cici would not leave Bandung empty-handed. Alin would give her a keepsake, something that would remind her of home, of this house, of Alin and the family, every single day, even far away among frozen canals, or windmills in fields of tulips.
 
 ## Act One branches
 

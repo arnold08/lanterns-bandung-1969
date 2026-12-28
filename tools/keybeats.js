@@ -13,6 +13,7 @@ module.exports=function(STORY){
     if(j){pages.splice(i,1,{...pg,paras:pg.paras.slice(0,j)},{...pg,paras:pg.paras.slice(j)});return i+1}return i}throw new Error('not found: '+w)};
   const set=(pages,a,b,k)=>{for(let i=a;i<b;i++)pages[i].bg=k};
   for(const L in W){const w=W[L],sc=STORY[L].scenes,each=(n,f)=>[['A',sc[n].pages],...Object.entries(sc[n].alt||{})].forEach(([st,p])=>f(p,st));
+    {const p=sc[4].pages,l=p[p.length-1];if(l.paras.length===2)p.splice(p.length-1,1,{...l,paras:[l.paras[0]],bg:'ceiling'},{...l,paras:[l.paras[1]],bg:'ceiling2'})} // Cici is asleep, seen from the ceiling; then closer, on Alin alone
     sc[5].bg='bragawalk';each(5,p=>set(p,start(p,w.window),p.length,'braga')); // the street first; the pen only from the shop window
     each(7,p=>{ // turn the page inside the paragraph at the bemo
       p.forEach((pg,i)=>{if(pg.kind!=='text')return;const j=pg.paras.findIndex(x=>x.indexOf(w.draw)>0);if(j<0)return;const x=pg.paras[j],c=x.indexOf(w.draw);

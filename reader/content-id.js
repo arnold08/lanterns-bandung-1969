@@ -433,7 +433,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Lalu, aku teringat lagi. Cici tidak akan tidur di kamar ini lagi. Aku tidak bisa membayangkan kamar ini tanpa suara napas Cici. Dia sudah tidur, tapi aku masih terjaga, menghitung retak-retak di langit-langit yang sudah kuhafal. Lalu, aku membulatkan niat.",
+      "Tidak lama kemudian, napas Cici terdengar pelan dan teratur. Dia sudah tidur. Lalu, aku teringat lagi. Cici tidak akan tidur di kamar ini lagi. Aku tidak bisa membayangkan kamar ini tanpa suara napas itu. Aku masih terjaga, menghitung retak-retak di langit-langit yang sudah kuhafal. Lalu, aku membulatkan niat.",
       "Cici tidak boleh meninggalkan Bandung dengan tangan kosong. Aku akan memberinya hadiah. Kenang-kenangan. Sesuatu yang akan mengingatkan dia akan kampung halamannya, akan rumah ini, akan aku dan keluarganya, setiap hari. Biarpun dia jauh di sana, di tengah kanal-kanal yang membeku atau kincir-kincir angin di ladang tulip."
      ]
     }
