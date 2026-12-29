@@ -769,7 +769,7 @@ inside a dry-goods shop in Bandung, 1969, morning, crowded with neighbours who a
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png`
 
-**Done:** Arnold’s shop picture is in the game for readers who stay home (`img/pick-home.jpg`, shown from the moment they pick it). Since 29 December 2026 it’s Arnold’s edit in which Alin looks like herself on the stairs (full copy in the project files as `references/scene11-home-alin-retouched.jpg`; Claude removed some white specks).
+**Done:** Arnold’s shop picture is in the game for readers who stay home (`img/pick-home.jpg`, shown from the moment they pick it). Since 29 December 2026 it’s Arnold’s edit in which Alin looks like herself on the stairs with fewer steps, so the staircase matches the picture of Yenny’s visit (full copy in the project files as `references/scene11-home-alin-fewer-steps.jpg`).
 
 **Scene 11, Yenny’s visit (at home).** **Done:** Arnold’s picture of Yenny with her hand on Alin’s forehead (29 December 2026, `img/scene11-yenny-visit.jpg`; full copy in the project files as `references/scene11-yenny-visit.jpg`) is on her two pages after Mama’s ginger tea. Alin wears the same nightdress in both.
 
