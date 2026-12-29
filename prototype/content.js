@@ -2251,7 +2251,7 @@ window.STORY = {
        "With a pencil, Alin thought, it would be all straight lines: the white pole, its long shadow across the yard, row after row of girls as if someone had used a ruler. Only the flag wouldn’t keep still.",
        "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag.",
        "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
-       "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”",
+       "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.",
        "“Not yet,” Cici whispered."
       ],
       "bg": "flag"
@@ -2376,7 +2376,7 @@ window.STORY = {
         "The box camera was in her satchel, against the classroom wall. If they had let her, Alin would have pressed the lever now, with the flag still on its way. In a photograph it would never reach the top.",
         "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag.",
         "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
-        "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”",
+        "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.",
         "“Not yet,” Cici whispered."
        ],
        "bg": "flag"
@@ -2508,7 +2508,7 @@ window.STORY = {
         "You couldn’t hurry dough, the bakers at Rasa always said. But nobody had ever told Alin how to make it wait.",
         "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag.",
         "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
-        "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”",
+        "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.",
         "“Not yet,” Cici whispered."
        ],
        "bg": "flag"
@@ -10524,7 +10524,7 @@ window.STORY = {
        "Kalau digambar dengan pensil, pikirku, semuanya akan jadi garis lurus: tiang putih itu, bayangannya yang panjang melintang di halaman, barisan demi barisan seperti ditarik dengan penggaris. Cuma benderanya yang tidak mau diam.",
        "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu.",
        "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
-       "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum?”",
+       "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum, upacaranya?” Ini pasti Bun Bun.",
        "“Belum,” bisik Cici."
       ],
       "bg": "flag"
@@ -10655,7 +10655,7 @@ window.STORY = {
         "Kamera kotakku ada di dalam tas, tersandar di tembok kelas. Kalau boleh, sekarang juga kutekan tuasnya, selagi bendera masih di tengah jalan. Di dalam foto, bendera itu tidak akan pernah sampai ke puncak.",
         "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu.",
         "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
-        "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum?”",
+        "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum, upacaranya?” Ini pasti Bun Bun.",
         "“Belum,” bisik Cici."
        ],
        "bg": "flag"
@@ -10793,7 +10793,7 @@ window.STORY = {
         "Adonan tidak bisa diburu-buru, begitu kata para tukang roti di Rasa. Tapi tidak ada yang pernah memberitahuku cara menyuruhnya menunggu.",
         "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu.",
         "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
-        "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum?”",
+        "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum, upacaranya?” Ini pasti Bun Bun.",
         "“Belum,” bisik Cici."
        ],
        "bg": "flag"

@@ -447,7 +447,7 @@ Kalau digambar dengan pensil, pikirku, semuanya akan jadi garis lurus: tiang put
 
 Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.
 
-Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum?”
+Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum, upacaranya?” Ini pasti Bun Bun.
 
 “Belum,” bisik Cici.
 
@@ -639,7 +639,7 @@ Kamera kotakku ada di dalam tas, tersandar di tembok kelas. Kalau boleh, sekaran
 
 Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.
 
-Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum?”
+Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum, upacaranya?” Ini pasti Bun Bun.
 
 “Belum,” bisik Cici.
 
@@ -751,7 +751,7 @@ Adonan tidak bisa diburu-buru, begitu kata para tukang roti di Rasa. Tapi tidak 
 
 Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.
 
-Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum?”
+Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum, upacaranya?” Ini pasti Bun Bun.
 
 “Belum,” bisik Cici.
 

@@ -612,7 +612,7 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                        'The box camera was in her satchel, against the classroom wall. If they had let her, Alin would have pressed the lever now, with the flag still on its way. In a photograph it would never reach the top.',
                        '*Slower*, she thought. *Slower.* She wasn’t sure she was still thinking about the flag.',
                        'It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.',
-                       'Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”',
+                       'Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.',
                        '“Not yet,” Cici whispered.',
                        'Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they '
                        'passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As soon as the '
@@ -673,7 +673,7 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                        'You couldn’t hurry dough, the bakers at Rasa always said. But nobody had ever told Alin how to make it wait.',
                        '*Slower*, she thought. *Slower.* She wasn’t sure she was still thinking about the flag.',
                        'It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.',
-                       'Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”',
+                       'Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.',
                        '“Not yet,” Cici whispered.',
                        'Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they '
                        'passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun saluted every '
@@ -952,7 +952,7 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                        'Kamera kotakku ada di dalam tas, tersandar di tembok kelas. Kalau boleh, sekarang juga kutekan tuasnya, selagi bendera masih di tengah jalan. Di dalam foto, bendera itu tidak akan pernah sampai ke puncak.',
                        '*Pelan-pelan*, kataku dalam hati. *Pelan-pelan.* Aku tidak yakin yang kupikirkan masih bendera itu.',
                        'Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.',
-                       'Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum?”',
+                       'Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum, upacaranya?” Ini pasti Bun Bun.',
                        '“Belum,” bisik Cici.',
                        'Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah '
                        'jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga '
@@ -1016,7 +1016,7 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                        'Adonan tidak bisa diburu-buru, begitu kata para tukang roti di Rasa. Tapi tidak ada yang pernah memberitahuku cara menyuruhnya menunggu.',
                        '*Pelan-pelan*, kataku dalam hati. *Pelan-pelan.* Aku tidak yakin yang kupikirkan masih bendera itu.',
                        'Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.',
-                       'Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum?”',
+                       'Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum, upacaranya?” Ini pasti Bun Bun.',
                        '“Belum,” bisik Cici.',
                        'Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah '
                        'jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga '

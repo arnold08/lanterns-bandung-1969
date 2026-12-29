@@ -427,7 +427,7 @@ With a pencil, Alin thought, it would be all straight lines: the white pole, its
 
 It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.
 
-Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”
+Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.
 
 “Not yet,” Cici whispered.
 
@@ -619,7 +619,7 @@ The box camera was in her satchel, against the classroom wall. If they had let h
 
 It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.
 
-Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”
+Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.
 
 “Not yet,” Cici whispered.
 
@@ -731,7 +731,7 @@ You couldn’t hurry dough, the bakers at Rasa always said. But nobody had ever 
 
 It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.
 
-Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished?”
+Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.
 
 “Not yet,” Cici whispered.
 
