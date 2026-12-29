@@ -5071,7 +5071,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Alin nodded. Cici turned the paper over and ran her finger along the squares: Monday, eight o’clock, arithmetic. Tuesday, ten o’clock, singing.",
+       "Alin nodded. Cici turned the paper over and ran her finger along the squares: Monday, nine o’clock, arithmetic. Tuesday, ten o’clock, singing.",
        "“So I’ll know where you are,” she said slowly. “Every hour of the day.”"
       ],
       "when": {
@@ -5092,7 +5092,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "When the guard blew the first whistle, Bun Bun held out his button. “For emergencies,” he said. Then everyone looked at Alin, and Alin had nothing in her hands.",
-       "So she put them round Cici instead. She held on until she could feel Cici’s heart going, and while she held on she slipped the timetable into the pocket of the winter coat over Cici’s arm. Cici felt it. She took it out and unfolded it."
+       "So she put them round Cici instead. She held on until she could feel Cici’s heart going, and while she held on she slipped the timetable, with Mang Ujang on the back, into the pocket of the winter coat over Cici’s arm. Cici felt it. She took it out and unfolded it."
       ],
       "when": {
        "bp5": "hug"
@@ -5112,7 +5112,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Exactly that big,” said Cici. “Lin-Lin, did you draw this?”",
-       "Alin nodded. Cici turned the paper over and ran her finger along the squares: Monday, eight o’clock, arithmetic. Tuesday, ten o’clock, singing."
+       "Alin nodded. Cici turned the paper over and ran her finger along the squares: Monday, nine o’clock, arithmetic. Tuesday, ten o’clock, singing."
       ],
       "when": {
        "bp5": "hug"
@@ -13699,7 +13699,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam delapan, berhitung. Selasa, jam sepuluh, menyanyi.",
+       "Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam sembilan, berhitung. Selasa, jam sepuluh, menyanyi.",
        "“Jadi aku tahu kamu sedang di mana,” katanya pelan. “Setiap jam.”"
       ],
       "when": {
@@ -13720,7 +13720,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Ketika kondektur meniup peluit pertama, Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya. Lalu semua orang menoleh kepadaku, dan tanganku kosong.",
-       "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan jadwal pelajaranku ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan membuka lipatannya."
+       "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan jadwal pelajaranku, yang ada gambar Mang Ujang di baliknya, ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan membuka lipatannya."
       ],
       "when": {
        "bp5": "hug"
@@ -13740,7 +13740,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Persis segede itu,” kata Cici. “Lin-Lin, ini kamu yang gambar?”",
-       "Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam delapan, berhitung. Selasa, jam sepuluh, menyanyi."
+       "Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam sembilan, berhitung. Selasa, jam sepuluh, menyanyi."
       ],
       "when": {
        "bp5": "hug"

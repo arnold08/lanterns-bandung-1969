@@ -1343,7 +1343,7 @@ Cici stroked the tulip on the cover. “It’s lovely,” she said, and opened i
 
 “Exactly that big,” said Cici. “Lin-Lin, did you draw this?”
 
-Alin nodded. Cici turned the paper over and ran her finger along the squares: Monday, eight o’clock, arithmetic. Tuesday, ten o’clock, singing.
+Alin nodded. Cici turned the paper over and ran her finger along the squares: Monday, nine o’clock, arithmetic. Tuesday, ten o’clock, singing.
 
 “So I’ll know where you are,” she said slowly. “Every hour of the day.”
 
@@ -1355,7 +1355,7 @@ Alin hadn’t thought of that. She wished she had.
 
 When the guard blew the first whistle, Bun Bun held out his button. “For emergencies,” he said. Then everyone looked at Alin, and Alin had nothing in her hands.
 
-So she put them round Cici instead. She held on until she could feel Cici’s heart going, and while she held on she slipped the timetable into the pocket of the winter coat over Cici’s arm. Cici felt it. She took it out and unfolded it.
+So she put them round Cici instead. She held on until she could feel Cici’s heart going, and while she held on she slipped the timetable, with Mang Ujang on the back, into the pocket of the winter coat over Cici’s arm. Cici felt it. She took it out and unfolded it.
 
 She looked at the page, and she looked up at the man himself, standing there under the very same cap.
 
@@ -1363,7 +1363,7 @@ She looked at the page, and she looked up at the man himself, standing there und
 
 “Exactly that big,” said Cici. “Lin-Lin, did you draw this?”
 
-Alin nodded. Cici turned the paper over and ran her finger along the squares: Monday, eight o’clock, arithmetic. Tuesday, ten o’clock, singing.
+Alin nodded. Cici turned the paper over and ran her finger along the squares: Monday, nine o’clock, arithmetic. Tuesday, ten o’clock, singing.
 
 “So I’ll know where you are,” she said slowly. “Every hour of the day.”
 

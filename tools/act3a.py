@@ -13,7 +13,7 @@ ACT3A = {}
 moon_en = ("She drew the shop:", "the hall at Santa Angela on the morning of the moon", "the shop on the morning of the moon, with half the street inside it")
 look_en = ["“Is my nose that big?” said Mang Ujang, leaning over her arm.",
   "“Exactly that big,” said Cici. “Lin-Lin, did you draw this?”",
-  "Alin nodded. Cici turned the paper over and ran her finger along the squares: Monday, eight o’clock, arithmetic. Tuesday, ten o’clock, singing.",
+  "Alin nodded. Cici turned the paper over and ran her finger along the squares: Monday, nine o’clock, arithmetic. Tuesday, ten o’clock, singing.",
   "“So I’ll know where you are,” she said slowly. “Every hour of the day.”",
   "Alin hadn’t thought of that. She wished she had.",
   "“Lin-Lin,” said Cici. “Lin-Lin.”"]
@@ -72,7 +72,7 @@ ACT3A['en'] = [
      "Cici stroked the tulip on the cover. “It’s lovely,” she said, and opened it, and there was the timetable. She unfolded it. She looked at the page, and she looked up at the man himself, standing there under the very same cap."] + look_en, DIARY),
   H("The present: a hug"),
   T(["When the guard blew the first whistle, Bun Bun held out his button. “For emergencies,” he said. Then everyone looked at Alin, and Alin had nothing in her hands.",
-     "So she put them round Cici instead. She held on until she could feel Cici’s heart going, and while she held on she slipped the timetable into the pocket of the winter coat over Cici’s arm. Cici felt it. She took it out and unfolded it.",
+     "So she put them round Cici instead. She held on until she could feel Cici’s heart going, and while she held on she slipped the timetable, with Mang Ujang on the back, into the pocket of the winter coat over Cici’s arm. Cici felt it. She took it out and unfolded it.",
      "She looked at the page, and she looked up at the man himself, standing there under the very same cap."] + look_en, HUG),
   H("In every version"),
   M("Then she reached into her handbag", "“*Pas*,” said Cici"),
@@ -127,7 +127,7 @@ ACT3A['en'] = [
 moon_id = ("Kugambar toko: ember-ember", "aula Santa Angela pada pagi orang mendarat di bulan", "toko pada pagi orang mendarat di bulan, dengan separuh tetangga di dalamnya")
 look_id = ["“Hidung Mamang segede itu?” tanya Mang Ujang, melongok dari balik lengan Cici.",
   "“Persis segede itu,” kata Cici. “Lin-Lin, ini kamu yang gambar?”",
-  "Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam delapan, berhitung. Selasa, jam sepuluh, menyanyi.",
+  "Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam sembilan, berhitung. Selasa, jam sepuluh, menyanyi.",
   "“Jadi aku tahu kamu sedang di mana,” katanya pelan. “Setiap jam.”",
   "Aku tidak terpikir sampai ke situ. Coba kalau iya.",
   "“Lin-Lin,” kata Cici. “Lin-Lin.”"]
@@ -187,7 +187,7 @@ ACT3A['id'] = [
      "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan di dalamnya ada jadwal pelajaranku. Ia membuka lipatannya. Ia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis."] + look_id, DIARY),
   H("Hadiahnya: pelukan"),
   T(["Ketika kondektur meniup peluit pertama, Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya. Lalu semua orang menoleh kepadaku, dan tanganku kosong.",
-     "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan jadwal pelajaranku ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan membuka lipatannya.",
+     "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan jadwal pelajaranku, yang ada gambar Mang Ujang di baliknya, ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan membuka lipatannya.",
      "Ia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis."] + look_id, HUG),
   H("Di semua versi"),
   M("Lalu ia merogoh tasnya", "“Pas,” kata Cici"),

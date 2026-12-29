@@ -1379,7 +1379,7 @@ Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia me
 
 “Persis segede itu,” kata Cici. “Lin-Lin, ini kamu yang gambar?”
 
-Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam delapan, berhitung. Selasa, jam sepuluh, menyanyi.
+Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam sembilan, berhitung. Selasa, jam sepuluh, menyanyi.
 
 “Jadi aku tahu kamu sedang di mana,” katanya pelan. “Setiap jam.”
 
@@ -1391,7 +1391,7 @@ Aku tidak terpikir sampai ke situ. Coba kalau iya.
 
 Ketika kondektur meniup peluit pertama, Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya. Lalu semua orang menoleh kepadaku, dan tanganku kosong.
 
-Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan jadwal pelajaranku ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan membuka lipatannya.
+Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan jadwal pelajaranku, yang ada gambar Mang Ujang di baliknya, ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan membuka lipatannya.
 
 Ia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis.
 
@@ -1399,7 +1399,7 @@ Ia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan 
 
 “Persis segede itu,” kata Cici. “Lin-Lin, ini kamu yang gambar?”
 
-Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam delapan, berhitung. Selasa, jam sepuluh, menyanyi.
+Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam sembilan, berhitung. Selasa, jam sepuluh, menyanyi.
 
 “Jadi aku tahu kamu sedang di mana,” katanya pelan. “Setiap jam.”
 
