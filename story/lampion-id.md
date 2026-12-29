@@ -310,7 +310,7 @@ Perasaan itu datang lagi, sunyi seperti toko yang pintunya sudah ditutup. Di bem
 
 Aneh. Aku tidak ingat kapan terakhir kali aku menggambar sesuatu yang tidak disuruh guru.
 
-**◆ Pilihan 3, pilihan besar: Apa dari Pasar Baru yang terus teringat oleh Alin?**
+**◆ Pilihan 3, pilihan besar: Apa yang paling berkesan buat Alin dari Pasar Baru?**
 
 - **Gambarnya sendiri, gambar Mang Ujang. Ia terus menggambar dan terus menabung untuk pena itu (jalur utama, Cerita A)**
 - Bungkusan kedua dari Mang Ujang, untuk toko roti di sebelah studio foto (Cerita B)

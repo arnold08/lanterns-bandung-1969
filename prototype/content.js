@@ -8799,7 +8799,7 @@ window.STORY = {
      },
      {
       "kind": "list",
-      "q": "Apa dari Pasar Baru yang terus teringat olehku?",
+      "q": "Apa yang paling berkesan buatku dari Pasar Baru?",
       "opts": [
        {
         "id": "A",

@@ -30,7 +30,7 @@ CH={
  'bp4':{"kind":"list","q":"Where does Alin spend the morning?","opts":[
   {"id":"hall","key":"A","label":"At school, hoping for the best","hint":"Main path","main":True,"echo":"Alin does up the other buckle and goes to school. Her arithmetic book is inside."},
   {"id":"home","key":"B","label":"At home, close to the radio, with a pretend stomach ache","hint":"","main":False,"echo":"Alin clutches her stomach, and Mama looks at the calendar."}]}},
-'id':{'bp3':{"kind":"list","q":"Apa dari Pasar Baru yang terus teringat olehku?","opts":[
+'id':{'bp3':{"kind":"list","q":"Apa yang paling berkesan buatku dari Pasar Baru?","opts":[
   {"id":"A","key":"A","label":"Gambarku sendiri, gambar Mang Ujang","hint":"Jalur utama","main":True,"echo":"Di bemo aku memandangi gambar itu lagi. Ternyata memang mirip sekali."},
   {"id":"B","key":"B","label":"Bungkusan kedua dari Mang Ujang, untuk toko roti di sebelah studio foto","hint":"","main":False,"written":True,"echo":"Bungkusan kecil itu ada di pangkuanku sepanjang jalan pulang. Jalan Merdeka, sebelah studio foto."},
   {"id":"C","key":"C","label":"Mobil antaran toko kue Rasa yang sedang dimuati rempah di gerbang pasar","hint":"","main":False,"written":True,"echo":"Aku terus teringat mobil krem bertulisan RASA yang dimuati rempah-rempah Mang Ujang."},
