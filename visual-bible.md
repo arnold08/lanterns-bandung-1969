@@ -699,6 +699,8 @@ Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b5
 
 **Done:** Arnold’s veranda picture, after Editor passes for a younger Alin and an empty gate, is in the game as scene 10 on the main path (`img/scene10.jpg`; full copy in the project files as `references/scene10-veranda.jpg`). Storylines B to E keep a placeholder until theirs are made.
 
+**Scene 11, the opening.** **Done:** Arnold’s picture of Alin and the radio on Monday morning (29 December 2026, `img/scene11-morning-news.jpg`; full copy in the project files as `references/scene11-morning-news.jpg`) is on every page before the choice. The school hall now shows only after the reader chooses school.
+
 **Scene 11, the moon (main path).** The school hall, everyone on the floor, the radio on its trolley.
 
 ```
@@ -767,7 +769,9 @@ inside a dry-goods shop in Bandung, 1969, morning, crowded with neighbours who a
 
 Then: `--edit [scene link] https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png https://cdn.midjourney.com/3a86f952-844f-439a-9ccf-136fd4273e4e/0_0.png https://cdn.midjourney.com/a5bd7453-6d8c-43ca-8d08-7efbd210724b/0_1.png`
 
-**Done:** Arnold’s shop picture is in the game for readers who stay home (`img/pick-home.jpg`, shown from the moment they pick it; full copy in the project files as `references/scene11-home.jpg`).
+**Done:** Arnold’s shop picture is in the game for readers who stay home (`img/pick-home.jpg`, shown from the moment they pick it). Since 29 December 2026 it’s Arnold’s edit in which Alin looks like herself on the stairs (full copy in the project files as `references/scene11-home-alin-retouched.jpg`; Claude removed some white specks).
+
+**Scene 11, Yenny’s visit (at home).** **Done:** Arnold’s picture of Yenny with her hand on Alin’s forehead (29 December 2026, `img/scene11-yenny-visit.jpg`; full copy in the project files as `references/scene11-yenny-visit.jpg`) is on her two pages after Mama’s ginger tea. Alin wears the same nightdress in both.
 
 **Replaced (24 December):** the coins are now banknotes; see “Scenes 11 and 12: three new pictures”.
 

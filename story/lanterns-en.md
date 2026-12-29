@@ -342,14 +342,24 @@ They were halfway down the hill from Dago before Alin noticed. Oma Lies hadn’t
 
 ### 11. The moon
 
-On Monday morning, the twenty-first of July, the whole world was waiting for a man to step onto the moon. In Bandung it would happen just before ten o’clock, when Alin should be sitting in class.
+On Saturday, three men were on their way to the moon. There was hardly anything about it in the newspaper, and on Jalan Kiaracondong, anyone who knew had heard it from Papa.
 
-**◆ Branch point 4: Where does Alin hear the moon landing?**
+At night, when the shop was shut, he turned the dial until he found Radio Australia, and in the morning he told everyone who came in for rice. Whether two of them would really land on Monday, not even Papa could say.
 
-- **In the school hall at Santa Angela**
-- At home, pretending to be sick, around the shop radio with half the street
+At school, Yenny asked Suster Fransiska whether they would be allowed to listen. “They haven’t landed yet,” said Suster Fransiska. “On Monday we have arithmetic.”
 
-Just before ten, Suster Fransiska wheeled a radio into the school hall on a trolley. The whole school sat on the floor in rows, girls in white blouses, sisters along the walls.
+On Monday morning, the twenty-first of July, breakfast was over and the others had already gone downstairs. Alin was buckling her satchel when the music on the radio stopped and the news came on. Two men had landed on the moon in the night, while Bandung slept.
+
+Now they were sitting inside their little ship, and nobody had opened the door. They would climb out that morning, said the newsreader. He didn’t say when.
+
+Alin stood still, with one buckle undone. Yenny would already be on her way to school. If Alin went too, they would probably both miss it. If she stayed at home, at least one of them would be there when it happened. But there was no way to ask Yenny.
+
+**◆ Branch point 4: Where does Alin spend the morning?**
+
+- **At school, hoping for the best**
+- At home, close to the radio, with a pretend stomach ache
+
+Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley.
 
 The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent.
 
@@ -461,11 +471,11 @@ Branch point 4 now comes at the start of scene 11. Picking an option off the mai
 
 ### Branch point 4: At home for the moon landing
 
-*At home, pretending to be sick, around the shop radio with half the street*
+*At home, close to the radio, with a pretend stomach ache*
 
-Alin woke up with a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else.
+Alin put her satchel down again. She had a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else.
 
-By half past nine the shop was full, and nobody was buying anything. Papa had set the radio on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold *bajigur* in the evenings squeezed in among the sacks. Alin sat on the stairs in her nightdress and forgot to look sick.
+By half past nine the shop was full, and nobody was buying anything. Papa had carried the radio down and set it on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold *bajigur* in the evenings squeezed in among the sacks. Alin sat on the stairs, back in her nightdress, and forgot to look sick.
 
 * * *
 
@@ -476,6 +486,14 @@ Alin thought of Cici. If a man could go to the moon and talk to the Earth, then 
 * * *
 
 Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop. Neither of them said another word about it.
+
+A little after one, Yenny came running into the shop, out of breath.
+
+“I heard it!” they both said.
+
+“Suster brought a radio into the hall,” said Yenny. Then she put her hand on Alin’s forehead, like a doctor. “You’re not ill at all.”
+
+“I knew you’d notice,” said Alin. “But I wanted to be able to tell you about it, in case you missed it.”
 
 At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space.
 
@@ -491,7 +509,7 @@ Later, in the back of Oma Lies’s sketchbook, she drew the shop as it had been 
 
 It was the first page of something, though she didn’t know it yet.
 
-In storylines B to E, the ginger tea ends differently. “Neither of them said another word about it” becomes:
+In storylines B to E, “Neither of them said another word about it” is left out. Instead, after Yenny’s visit:
 
 By half past three she was tying her shoes, ready to leave for Sumber Waras. “Better in time for work, I see,” said Mama, without looking up from the credit book.
 

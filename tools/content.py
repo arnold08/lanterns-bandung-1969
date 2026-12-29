@@ -364,8 +364,7 @@ ACT1_BRANCHES = {
 
 
 # Act Two: moon choice moved to the start of scene 11, the "at home" branch, and Storyline E's Act Two scenes.
-ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the whole world was waiting for a man to step onto the moon. In Bandung it would happen just before ten o’clock, when Alin should '
-                      'be sitting in class.',
+ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the moon. There was hardly anything about it in the newspaper, and on Jalan Kiaracondong, anyone who knew had heard it from Papa.\n\nAt night, when the shop was shut, he turned the dial until he found Radio Australia, and in the morning he told everyone who came in for rice. Whether two of them would really land on Monday, not even Papa could say.\n\nAt school, Yenny asked Suster Fransiska whether they would be allowed to listen. “They haven’t landed yet,” said Suster Fransiska. “On Monday we have arithmetic.”\n\nOn Monday morning, the twenty-first of July, breakfast was over and the others had already gone downstairs. Alin was buckling her satchel when the music on the radio stopped and the news came on. Two men had landed on the moon in the night, while Bandung slept.\n\nNow they were sitting inside their little ship, and nobody had opened the door. They would climb out that morning, said the newsreader. He didn’t say when.\n\nAlin stood still, with one buckle undone. Yenny would already be on her way to school. If Alin went too, they would probably both miss it. If she stayed at home, at least one of them would be there when it happened. But there was no way to ask Yenny.',
         'dinner': {'open': 'Alin turned to Koko. “You could build a rocket like that,” she said.',
                    'open_alt': 'At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.',
                    'koko': ['“An aeroplane, maybe. They teach that at ITB.”'],
@@ -383,8 +382,7 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                             ['scholar',
                              '“You could go on studying. You could be a professor.”',
                              '“Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while.']]},
-        'moon_hall_lead': 'Just before ten, Suster Fransiska wheeled a radio into the school hall on a trolley. The whole school sat on the floor in rows, girls in white blouses, sisters along the '
-                          'walls.',
+        'moon_hall_lead': 'Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley.',
         # the school option's own moment: Yenny in the courtyard, with a job on the moon for Alin on each storyline
         'gate': {'open': 'Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled. '
                          '“I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”',
@@ -395,11 +393,11 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                           'D': 'Yenny didn’t even have to think. “You bring the music. It’ll be very quiet up there.”',
                           'E': 'Yenny didn’t even have to think. “You’ll run the apotek. Somebody has to count the pills.”'},
                  'end': 'They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”'},
-        'home': [['Alin woke up with a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the '
+        'home': [['Alin put her satchel down again. She had a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the '
                   'calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else.',
-                  'By half past nine the shop was full, and nobody was buying anything. Papa had set the radio on the counter between the rice and the red beans and turned it up as far as it would '
+                  'By half past nine the shop was full, and nobody was buying anything. Papa had carried the radio down and set it on the counter between the rice and the red beans and turned it up as far as it would '
                   'go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold '
-                  '*bajigur* in the evenings squeezed in among the sacks. Alin sat on the stairs in her nightdress and forgot to look sick.'],
+                  '*bajigur* in the evenings squeezed in among the sacks. Alin sat on the stairs, back in her nightdress, and forgot to look sick.'],
                  ['The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the '
                   'moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat.',
                   'Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really '
@@ -685,12 +683,13 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                        'a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made '
                        'the wooden puppets fight and weep and sing, doing every voice himself. When Cepot came on, the red-faced clown who made fun of everyone, even the gods, he haggled with a '
                        'market seller over the price of one egg, and lost. “He’s worse than Ko Awan,” Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat.']]),
+        # at home: Yenny stops at the shop after school, between Mama's tea and the afternoon (every storyline)
+        'home_yenny': [['A little after one, Yenny came running into the shop, out of breath.', '“I heard it!” they both said.', '“Suster brought a radio into the hall,” said Yenny. Then she put her hand on Alin’s forehead, like a doctor. “You’re not ill at all.”'], ['“I knew you’d notice,” said Alin. “But I wanted to be able to tell you about it, in case you missed it.”']],
         'home_tea': {'work': ['Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop.',
                               'By half past three she was tying her shoes, ready to leave for {place}. “Better in time for work, I see,” said Mama, without looking up from the credit book.'],
                      'D': ['Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop.',
                            'By half past three she was tying her shoes. “Better in time for Padasuka, I see,” said Mama, without looking up from the credit book.']}},
- 'id': {'moon_setup': 'Senin pagi, tanggal dua puluh satu Juli, seluruh dunia menunggu seorang manusia menginjakkan kakinya di bulan. Di Bandung, kejadiannya sebentar sebelum jam sepuluh pagi, waktu '
-                      'aku seharusnya duduk di kelas.',
+ 'id': {'moon_setup': 'Hari Sabtu, tiga orang sedang dalam perjalanan ke bulan. Di koran hampir tidak ada beritanya, dan di Jalan Kiaracondong, yang tahu pasti mendengarnya dari Papa.\n\nMalam-malam, sesudah toko tutup, Papa memutar tombol radio sampai ketemu Radio Australia, lalu paginya ia bercerita kepada setiap orang yang datang membeli beras. Tapi apakah hari Senin dua dari mereka benar-benar akan mendarat, Papa pun tidak tahu.\n\nDi sekolah, Yenny bertanya kepada Suster Fransiska apakah kami boleh ikut mendengarkan. “Mendarat saja belum,” kata Suster Fransiska. “Hari Senin kita berhitung.”\n\nSenin pagi, tanggal dua puluh satu Juli, sarapan sudah selesai dan yang lain sudah turun. Aku sedang mengancingkan tas sekolah waktu musik di radio berhenti dan warta berita dimulai. Dua orang sudah mendarat di bulan tadi malam, waktu Bandung masih tidur.\n\nSekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, ia tidak bilang.\n\nAku berdiri diam, tasku baru terkancing sebelah. Yenny pasti sudah di jalan ke sekolah. Kalau aku berangkat juga, bisa-bisa kami berdua tidak kebagian. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny.',
         'dinner': {'open': 'Aku menoleh ke Koko. “Koko bisa bikin roket seperti itu,” kataku.',
                    'open_alt': 'Waktu makan malam, semua orang masih membicarakan bulan. “Koko bisa bikin roket seperti itu,” kataku kepada Koko.',
                    'koko': ['“Pesawat, mungkin. Di ITB ada kuliahnya.”'],
@@ -711,8 +710,7 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                             ['scholar',
                              '“Ci Hwa bisa kuliah terus. Bisa jadi profesor.”',
                              '“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama.']]},
-        'moon_hall_lead': 'Sebentar sebelum jam sepuluh, Suster Fransiska mendorong sebuah radio di atas troli ke aula sekolah. Seluruh murid duduk di lantai, berbaris rapi dalam blus putih, dan '
-                          'para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga.',
+        'moon_hall_lead': 'Sebentar sebelum jam sepuluh, di tengah pelajaran berhitung, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku terjepit di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli.',
         # the school option's own moment: Yenny in the courtyard, with a job on the moon for Alin on each storyline
         'gate': {'open': 'Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat. '
                          '“Aku bakal jadi dokter pertama di bulan,” katanya. “Rumah sakitku nanti jendelanya besar-besar, supaya semua pasien bisa melihat Bumi dari tempat tidur.”',
@@ -723,11 +721,11 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                           'D': 'Yenny tidak perlu berpikir lagi. “Kamu yang bawa musik. Di sana pasti sepi sekali.”',
                           'E': 'Yenny tidak perlu berpikir lagi. “Kamu yang mengurus apoteknya. Harus ada yang menghitung pilnya.”'},
                  'end': 'Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”'},
-        'home': [['Pagi itu aku bangun dengan sakit perut. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu '
+        'home': [['Tasku kuletakkan lagi. Perutku sakit. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu '
                   'memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi.',
-                  'Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa menaruh radio di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. '
+                  'Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa membawa radio turun dan menaruhnya di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. '
                   'Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual *bajigur* yang biasa '
-                  'lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga dengan baju tidur, sampai lupa pura-pura sakit.'],
+                  'lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga, sudah ganti baju tidur lagi, sampai lupa pura-pura sakit.'],
                  ['Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan '
                   'kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam '
                   'bahasa Sunda. Tukang becak itu membuka capingnya.',
@@ -1030,6 +1028,8 @@ ACT2 = {'en': {'moon_setup': 'On Monday morning, the twenty-first of July, the w
                        'membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua '
                        'orang, bahkan para dewa, ia menawar harga sebutir telur dengan seorang pedagang pasar, dan kalah. “Dia lebih payah daripada Ko Awan,” bisik Bun Bun, cukup keras sampai Koko '
                        'mendengar, dan Koko mendorongnya jatuh dari tikar.']]),
+        # at home: Yenny stops at the shop after school, between Mama's tea and the afternoon (every storyline)
+        'home_yenny': [['Lewat jam satu, Yenny berlari masuk ke toko, napasnya terengah-engah.', '“Aku dengar!” kata kami berbarengan.', '“Suster bawa radio ke aula,” kata Yenny. Lalu ia menempelkan tangannya di dahiku, seperti dokter. “Kamu tidak sakit, ah.”'], ['“Aku tahu kamu pasti tahu,” kataku. “Tapi aku ingin bisa menceritakannya kepadamu, siapa tahu kamu tidak sempat dengar.”']],
         'home_tea': {'work': ['Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir.',
                               'Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke {place}. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon.'],
                      'D': ['Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir.',

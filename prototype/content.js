@@ -1071,31 +1071,61 @@ window.STORY = {
    {
     "eyebrow": "Scene 11 of 17 · The moon",
     "title": "Scene 11: The moon",
-    "bg": "hall",
+    "bg": "news",
     "slot": null,
     "pages": [
      {
       "kind": "text",
       "paras": [
-       "On Monday morning, the twenty-first of July, the whole world was waiting for a man to step onto the moon. In Bandung it would happen just before ten o’clock, when Alin should be sitting in class."
+       "On Saturday, three men were on their way to the moon. There was hardly anything about it in the newspaper, and on Jalan Kiaracondong, anyone who knew had heard it from Papa."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "At night, when the shop was shut, he turned the dial until he found Radio Australia, and in the morning he told everyone who came in for rice. Whether two of them would really land on Monday, not even Papa could say."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "At school, Yenny asked Suster Fransiska whether they would be allowed to listen. “They haven’t landed yet,” said Suster Fransiska. “On Monday we have arithmetic.”"
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "On Monday morning, the twenty-first of July, breakfast was over and the others had already gone downstairs. Alin was buckling her satchel when the music on the radio stopped and the news came on. Two men had landed on the moon in the night, while Bandung slept."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Now they were sitting inside their little ship, and nobody had opened the door. They would climb out that morning, said the newsreader. He didn’t say when."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Alin stood still, with one buckle undone. Yenny would already be on her way to school. If Alin went too, they would probably both miss it. If she stayed at home, at least one of them would be there when it happened. But there was no way to ask Yenny."
       ]
      },
      {
       "kind": "list",
-      "q": "Where does Alin hear the moon landing?",
+      "q": "Where does Alin spend the morning?",
       "opts": [
        {
         "id": "hall",
         "key": "A",
-        "label": "In the school hall at Santa Angela",
+        "label": "At school, hoping for the best",
         "hint": "Main path",
         "main": true,
-        "echo": "Alin goes to school and sits on the hall floor, squashed between Yenny and the window."
+        "echo": "Alin does up the other buckle and goes to school. Her arithmetic book is inside."
        },
        {
         "id": "home",
         "key": "B",
-        "label": "At home, pretending to be sick, around the shop radio with half the street",
+        "label": "At home, close to the radio, with a pretend stomach ache",
         "hint": "",
         "main": false,
         "echo": "Alin clutches her stomach, and Mama looks at the calendar."
@@ -1105,15 +1135,23 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Just before ten, Suster Fransiska wheeled a radio into the school hall on a trolley. The whole school sat on the floor in rows, girls in white blouses, sisters along the walls.",
+       "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley."
+      ],
+      "bg": "hall"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
-      ]
+      ],
+      "bg": "hall"
      },
      {
       "kind": "text",
       "paras": [
        "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain."
-      ]
+      ],
+      "bg": "hall"
      },
      {
       "kind": "text",
@@ -1143,14 +1181,16 @@ window.STORY = {
       "paras": [
        "After school, in the back of Oma Lies’s sketchbook, she drew the hall: rows of girls, the radio on its trolley, Suster Fransiska with her hands pressed together. Under it she wrote: 21 Juli 1969. Cici, this is where I was when they walked on the moon."
       ],
-      "sketch": "hall"
+      "sketch": "hall",
+      "bg": "hall"
      },
      {
       "kind": "text",
       "paras": [
        "It was the first page of something, though she didn’t know it yet."
       ],
-      "sketch": "hall"
+      "sketch": "hall",
+      "bg": "hall"
      },
      {
       "kind": "text",
@@ -1279,25 +1319,55 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "On Monday morning, the twenty-first of July, the whole world was waiting for a man to step onto the moon. In Bandung it would happen just before ten o’clock, when Alin should be sitting in class."
+        "On Saturday, three men were on their way to the moon. There was hardly anything about it in the newspaper, and on Jalan Kiaracondong, anyone who knew had heard it from Papa."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "At night, when the shop was shut, he turned the dial until he found Radio Australia, and in the morning he told everyone who came in for rice. Whether two of them would really land on Monday, not even Papa could say."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "At school, Yenny asked Suster Fransiska whether they would be allowed to listen. “They haven’t landed yet,” said Suster Fransiska. “On Monday we have arithmetic.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "On Monday morning, the twenty-first of July, breakfast was over and the others had already gone downstairs. Alin was buckling her satchel when the music on the radio stopped and the news came on. Two men had landed on the moon in the night, while Bandung slept."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Now they were sitting inside their little ship, and nobody had opened the door. They would climb out that morning, said the newsreader. He didn’t say when."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin stood still, with one buckle undone. Yenny would already be on her way to school. If Alin went too, they would probably both miss it. If she stayed at home, at least one of them would be there when it happened. But there was no way to ask Yenny."
        ]
       },
       {
        "kind": "list",
-       "q": "Where does Alin hear the moon landing?",
+       "q": "Where does Alin spend the morning?",
        "opts": [
         {
          "id": "hall",
          "key": "A",
-         "label": "In the school hall at Santa Angela",
+         "label": "At school, hoping for the best",
          "hint": "Main path",
          "main": true,
-         "echo": "Alin goes to school and sits on the hall floor, squashed between Yenny and the window."
+         "echo": "Alin does up the other buckle and goes to school. Her arithmetic book is inside."
         },
         {
          "id": "home",
          "key": "B",
-         "label": "At home, pretending to be sick, around the shop radio with half the street",
+         "label": "At home, close to the radio, with a pretend stomach ache",
          "hint": "",
          "main": false,
          "echo": "Alin clutches her stomach, and Mama looks at the calendar."
@@ -1307,21 +1377,30 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Just before ten, Suster Fransiska wheeled a radio into the school hall on a trolley. The whole school sat on the floor in rows, girls in white blouses, sisters along the walls.",
+        "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley."
+       ],
+       "bg": "hall"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
        "paras": [
         "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
        "paras": [
         "Alin had the box camera with her that day; she had carried it everywhere for a week. When the broadcast ended, nobody moved at first, as if the moon might hear them get up. She lifted the camera, looked down into the little window, and found them all there: the radio, and every face turned towards it. She held her breath and pressed the lever."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
@@ -1472,25 +1551,55 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "On Monday morning, the twenty-first of July, the whole world was waiting for a man to step onto the moon. In Bandung it would happen just before ten o’clock, when Alin should be sitting in class."
+        "On Saturday, three men were on their way to the moon. There was hardly anything about it in the newspaper, and on Jalan Kiaracondong, anyone who knew had heard it from Papa."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "At night, when the shop was shut, he turned the dial until he found Radio Australia, and in the morning he told everyone who came in for rice. Whether two of them would really land on Monday, not even Papa could say."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "At school, Yenny asked Suster Fransiska whether they would be allowed to listen. “They haven’t landed yet,” said Suster Fransiska. “On Monday we have arithmetic.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "On Monday morning, the twenty-first of July, breakfast was over and the others had already gone downstairs. Alin was buckling her satchel when the music on the radio stopped and the news came on. Two men had landed on the moon in the night, while Bandung slept."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Now they were sitting inside their little ship, and nobody had opened the door. They would climb out that morning, said the newsreader. He didn’t say when."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin stood still, with one buckle undone. Yenny would already be on her way to school. If Alin went too, they would probably both miss it. If she stayed at home, at least one of them would be there when it happened. But there was no way to ask Yenny."
        ]
       },
       {
        "kind": "list",
-       "q": "Where does Alin hear the moon landing?",
+       "q": "Where does Alin spend the morning?",
        "opts": [
         {
          "id": "hall",
          "key": "A",
-         "label": "In the school hall at Santa Angela",
+         "label": "At school, hoping for the best",
          "hint": "Main path",
          "main": true,
-         "echo": "Alin goes to school and sits on the hall floor, squashed between Yenny and the window."
+         "echo": "Alin does up the other buckle and goes to school. Her arithmetic book is inside."
         },
         {
          "id": "home",
          "key": "B",
-         "label": "At home, pretending to be sick, around the shop radio with half the street",
+         "label": "At home, close to the radio, with a pretend stomach ache",
          "hint": "",
          "main": false,
          "echo": "Alin clutches her stomach, and Mama looks at the calendar."
@@ -1500,15 +1609,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Just before ten, Suster Fransiska wheeled a radio into the school hall on a trolley. The whole school sat on the floor in rows, girls in white blouses, sisters along the walls.",
+        "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley."
+       ],
+       "bg": "hall"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
        "paras": [
         "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
@@ -1659,25 +1776,55 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "On Monday morning, the twenty-first of July, the whole world was waiting for a man to step onto the moon. In Bandung it would happen just before ten o’clock, when Alin should be sitting in class."
+        "On Saturday, three men were on their way to the moon. There was hardly anything about it in the newspaper, and on Jalan Kiaracondong, anyone who knew had heard it from Papa."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "At night, when the shop was shut, he turned the dial until he found Radio Australia, and in the morning he told everyone who came in for rice. Whether two of them would really land on Monday, not even Papa could say."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "At school, Yenny asked Suster Fransiska whether they would be allowed to listen. “They haven’t landed yet,” said Suster Fransiska. “On Monday we have arithmetic.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "On Monday morning, the twenty-first of July, breakfast was over and the others had already gone downstairs. Alin was buckling her satchel when the music on the radio stopped and the news came on. Two men had landed on the moon in the night, while Bandung slept."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Now they were sitting inside their little ship, and nobody had opened the door. They would climb out that morning, said the newsreader. He didn’t say when."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin stood still, with one buckle undone. Yenny would already be on her way to school. If Alin went too, they would probably both miss it. If she stayed at home, at least one of them would be there when it happened. But there was no way to ask Yenny."
        ]
       },
       {
        "kind": "list",
-       "q": "Where does Alin hear the moon landing?",
+       "q": "Where does Alin spend the morning?",
        "opts": [
         {
          "id": "hall",
          "key": "A",
-         "label": "In the school hall at Santa Angela",
+         "label": "At school, hoping for the best",
          "hint": "Main path",
          "main": true,
-         "echo": "Alin goes to school and sits on the hall floor, squashed between Yenny and the window."
+         "echo": "Alin does up the other buckle and goes to school. Her arithmetic book is inside."
         },
         {
          "id": "home",
          "key": "B",
-         "label": "At home, pretending to be sick, around the shop radio with half the street",
+         "label": "At home, close to the radio, with a pretend stomach ache",
          "hint": "",
          "main": false,
          "echo": "Alin clutches her stomach, and Mama looks at the calendar."
@@ -1687,15 +1834,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Just before ten, Suster Fransiska wheeled a radio into the school hall on a trolley. The whole school sat on the floor in rows, girls in white blouses, sisters along the walls.",
+        "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley."
+       ],
+       "bg": "hall"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
        "paras": [
         "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
@@ -1852,25 +2007,55 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "On Monday morning, the twenty-first of July, the whole world was waiting for a man to step onto the moon. In Bandung it would happen just before ten o’clock, when Alin should be sitting in class."
+        "On Saturday, three men were on their way to the moon. There was hardly anything about it in the newspaper, and on Jalan Kiaracondong, anyone who knew had heard it from Papa."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "At night, when the shop was shut, he turned the dial until he found Radio Australia, and in the morning he told everyone who came in for rice. Whether two of them would really land on Monday, not even Papa could say."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "At school, Yenny asked Suster Fransiska whether they would be allowed to listen. “They haven’t landed yet,” said Suster Fransiska. “On Monday we have arithmetic.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "On Monday morning, the twenty-first of July, breakfast was over and the others had already gone downstairs. Alin was buckling her satchel when the music on the radio stopped and the news came on. Two men had landed on the moon in the night, while Bandung slept."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Now they were sitting inside their little ship, and nobody had opened the door. They would climb out that morning, said the newsreader. He didn’t say when."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin stood still, with one buckle undone. Yenny would already be on her way to school. If Alin went too, they would probably both miss it. If she stayed at home, at least one of them would be there when it happened. But there was no way to ask Yenny."
        ]
       },
       {
        "kind": "list",
-       "q": "Where does Alin hear the moon landing?",
+       "q": "Where does Alin spend the morning?",
        "opts": [
         {
          "id": "hall",
          "key": "A",
-         "label": "In the school hall at Santa Angela",
+         "label": "At school, hoping for the best",
          "hint": "Main path",
          "main": true,
-         "echo": "Alin goes to school and sits on the hall floor, squashed between Yenny and the window."
+         "echo": "Alin does up the other buckle and goes to school. Her arithmetic book is inside."
         },
         {
          "id": "home",
          "key": "B",
-         "label": "At home, pretending to be sick, around the shop radio with half the street",
+         "label": "At home, close to the radio, with a pretend stomach ache",
          "hint": "",
          "main": false,
          "echo": "Alin clutches her stomach, and Mama looks at the calendar."
@@ -1880,15 +2065,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Just before ten, Suster Fransiska wheeled a radio into the school hall on a trolley. The whole school sat on the floor in rows, girls in white blouses, sisters along the walls.",
+        "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley."
+       ],
+       "bg": "hall"
+      },
+      {
+       "kind": "text",
+       "paras": [
         "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
        "paras": [
         "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
@@ -9151,31 +9344,61 @@ window.STORY = {
    {
     "eyebrow": "Adegan 11 dari 17 · Bulan",
     "title": "Adegan 11: Bulan",
-    "bg": "hall",
+    "bg": "news",
     "slot": null,
     "pages": [
      {
       "kind": "text",
       "paras": [
-       "Senin pagi, tanggal dua puluh satu Juli, seluruh dunia menunggu seorang manusia menginjakkan kakinya di bulan. Di Bandung, kejadiannya sebentar sebelum jam sepuluh pagi, waktu aku seharusnya duduk di kelas."
+       "Hari Sabtu, tiga orang sedang dalam perjalanan ke bulan. Di koran hampir tidak ada beritanya, dan di Jalan Kiaracondong, yang tahu pasti mendengarnya dari Papa."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Malam-malam, sesudah toko tutup, Papa memutar tombol radio sampai ketemu Radio Australia, lalu paginya ia bercerita kepada setiap orang yang datang membeli beras. Tapi apakah hari Senin dua dari mereka benar-benar akan mendarat, Papa pun tidak tahu."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah kami boleh ikut mendengarkan. “Mendarat saja belum,” kata Suster Fransiska. “Hari Senin kita berhitung.”"
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Senin pagi, tanggal dua puluh satu Juli, sarapan sudah selesai dan yang lain sudah turun. Aku sedang mengancingkan tas sekolah waktu musik di radio berhenti dan warta berita dimulai. Dua orang sudah mendarat di bulan tadi malam, waktu Bandung masih tidur."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, ia tidak bilang."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Aku berdiri diam, tasku baru terkancing sebelah. Yenny pasti sudah di jalan ke sekolah. Kalau aku berangkat juga, bisa-bisa kami berdua tidak kebagian. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny."
       ]
      },
      {
       "kind": "list",
-      "q": "Di mana aku mendengar pendaratan di bulan?",
+      "q": "Di mana aku pagi itu?",
       "opts": [
        {
         "id": "hall",
         "key": "A",
-        "label": "Di aula sekolah Santa Angela",
+        "label": "Di sekolah, siapa tahu boleh dengar",
         "hint": "Jalur utama",
         "main": true,
-        "echo": "Aku berangkat ke sekolah dan duduk di lantai aula, terjepit di antara Yenny dan jendela."
+        "echo": "Kukancingkan yang sebelah lagi, lalu aku berangkat ke sekolah. Buku berhitungku ada di dalamnya."
        },
        {
         "id": "home",
         "key": "B",
-        "label": "Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga",
+        "label": "Di rumah, dekat radio, pura-pura sakit perut",
         "hint": "",
         "main": false,
         "echo": "Aku memegangi perut, dan Mama melirik kalender."
@@ -9185,20 +9408,23 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Sebentar sebelum jam sepuluh, Suster Fransiska mendorong sebuah radio di atas troli ke aula sekolah. Seluruh murid duduk di lantai, berbaris rapi dalam blus putih, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga."
-      ]
+       "Sebentar sebelum jam sepuluh, di tengah pelajaran berhitung, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku terjepit di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
+      ],
+      "bg": "hall"
      },
      {
       "kind": "text",
       "paras": [
        "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Seseorang menerjemahkan. Lalu suara dari bulan itu terdengar, dan aula mendadak sunyi senyap. Bahkan Yenny, yang tidak pernah bisa diam lebih dari satu menit, menahan napas."
-      ]
+      ],
+      "bg": "hall"
      },
      {
       "kind": "text",
       "paras": [
        "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin."
-      ]
+      ],
+      "bg": "hall"
      },
      {
       "kind": "text",
@@ -9228,14 +9454,16 @@ window.STORY = {
       "paras": [
        "Sepulang sekolah, di halaman belakang buku sketsa Oma Lies, aku menggambar aula itu: barisan anak perempuan, radio di atas troli, Suster Fransiska dengan kedua tangan tertangkup. Di bawahnya kutulis: 21 Juli 1969. Ci, di sinilah aku waktu orang berjalan di bulan."
       ],
-      "sketch": "hall"
+      "sketch": "hall",
+      "bg": "hall"
      },
      {
       "kind": "text",
       "paras": [
        "Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu. Halaman pertama memang jarang tahu dirinya halaman pertama."
       ],
-      "sketch": "hall"
+      "sketch": "hall",
+      "bg": "hall"
      },
      {
       "kind": "text",
@@ -9364,25 +9592,55 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Senin pagi, tanggal dua puluh satu Juli, seluruh dunia menunggu seorang manusia menginjakkan kakinya di bulan. Di Bandung, kejadiannya sebentar sebelum jam sepuluh pagi, waktu aku seharusnya duduk di kelas."
+        "Hari Sabtu, tiga orang sedang dalam perjalanan ke bulan. Di koran hampir tidak ada beritanya, dan di Jalan Kiaracondong, yang tahu pasti mendengarnya dari Papa."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Malam-malam, sesudah toko tutup, Papa memutar tombol radio sampai ketemu Radio Australia, lalu paginya ia bercerita kepada setiap orang yang datang membeli beras. Tapi apakah hari Senin dua dari mereka benar-benar akan mendarat, Papa pun tidak tahu."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah kami boleh ikut mendengarkan. “Mendarat saja belum,” kata Suster Fransiska. “Hari Senin kita berhitung.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Senin pagi, tanggal dua puluh satu Juli, sarapan sudah selesai dan yang lain sudah turun. Aku sedang mengancingkan tas sekolah waktu musik di radio berhenti dan warta berita dimulai. Dua orang sudah mendarat di bulan tadi malam, waktu Bandung masih tidur."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, ia tidak bilang."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Aku berdiri diam, tasku baru terkancing sebelah. Yenny pasti sudah di jalan ke sekolah. Kalau aku berangkat juga, bisa-bisa kami berdua tidak kebagian. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny."
        ]
       },
       {
        "kind": "list",
-       "q": "Di mana aku mendengar pendaratan di bulan?",
+       "q": "Di mana aku pagi itu?",
        "opts": [
         {
          "id": "hall",
          "key": "A",
-         "label": "Di aula sekolah Santa Angela",
+         "label": "Di sekolah, siapa tahu boleh dengar",
          "hint": "Jalur utama",
          "main": true,
-         "echo": "Aku berangkat ke sekolah dan duduk di lantai aula, terjepit di antara Yenny dan jendela."
+         "echo": "Kukancingkan yang sebelah lagi, lalu aku berangkat ke sekolah. Buku berhitungku ada di dalamnya."
         },
         {
          "id": "home",
          "key": "B",
-         "label": "Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga",
+         "label": "Di rumah, dekat radio, pura-pura sakit perut",
          "hint": "",
          "main": false,
          "echo": "Aku memegangi perut, dan Mama melirik kalender."
@@ -9392,26 +9650,30 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sebentar sebelum jam sepuluh, Suster Fransiska mendorong sebuah radio di atas troli ke aula sekolah. Seluruh murid duduk di lantai, berbaris rapi dalam blus putih, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga."
-       ]
+        "Sebentar sebelum jam sepuluh, di tengah pelajaran berhitung, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku terjepit di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
        "paras": [
         "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Seseorang menerjemahkan. Lalu suara dari bulan itu terdengar, dan aula mendadak sunyi senyap. Bahkan Yenny, yang tidak pernah bisa diam lebih dari satu menit, menahan napas."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
        "paras": [
         "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
        "paras": [
         "Hari itu kamera kotak itu ada di tasku; sudah seminggu aku membawanya ke mana-mana. Waktu siarannya selesai, mula-mula tak ada yang bergerak, seolah-olah bulan bisa mendengar kalau kami berdiri. Kuangkat kamera itu, kulihat ke jendela kecilnya, dan semua ada di sana: radio itu, dan setiap wajah yang menghadap ke arahnya. Kutahan napas dan kutekan tuasnya."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
@@ -9562,25 +9824,55 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Senin pagi, tanggal dua puluh satu Juli, seluruh dunia menunggu seorang manusia menginjakkan kakinya di bulan. Di Bandung, kejadiannya sebentar sebelum jam sepuluh pagi, waktu aku seharusnya duduk di kelas."
+        "Hari Sabtu, tiga orang sedang dalam perjalanan ke bulan. Di koran hampir tidak ada beritanya, dan di Jalan Kiaracondong, yang tahu pasti mendengarnya dari Papa."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Malam-malam, sesudah toko tutup, Papa memutar tombol radio sampai ketemu Radio Australia, lalu paginya ia bercerita kepada setiap orang yang datang membeli beras. Tapi apakah hari Senin dua dari mereka benar-benar akan mendarat, Papa pun tidak tahu."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah kami boleh ikut mendengarkan. “Mendarat saja belum,” kata Suster Fransiska. “Hari Senin kita berhitung.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Senin pagi, tanggal dua puluh satu Juli, sarapan sudah selesai dan yang lain sudah turun. Aku sedang mengancingkan tas sekolah waktu musik di radio berhenti dan warta berita dimulai. Dua orang sudah mendarat di bulan tadi malam, waktu Bandung masih tidur."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, ia tidak bilang."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Aku berdiri diam, tasku baru terkancing sebelah. Yenny pasti sudah di jalan ke sekolah. Kalau aku berangkat juga, bisa-bisa kami berdua tidak kebagian. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny."
        ]
       },
       {
        "kind": "list",
-       "q": "Di mana aku mendengar pendaratan di bulan?",
+       "q": "Di mana aku pagi itu?",
        "opts": [
         {
          "id": "hall",
          "key": "A",
-         "label": "Di aula sekolah Santa Angela",
+         "label": "Di sekolah, siapa tahu boleh dengar",
          "hint": "Jalur utama",
          "main": true,
-         "echo": "Aku berangkat ke sekolah dan duduk di lantai aula, terjepit di antara Yenny dan jendela."
+         "echo": "Kukancingkan yang sebelah lagi, lalu aku berangkat ke sekolah. Buku berhitungku ada di dalamnya."
         },
         {
          "id": "home",
          "key": "B",
-         "label": "Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga",
+         "label": "Di rumah, dekat radio, pura-pura sakit perut",
          "hint": "",
          "main": false,
          "echo": "Aku memegangi perut, dan Mama melirik kalender."
@@ -9590,20 +9882,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sebentar sebelum jam sepuluh, Suster Fransiska mendorong sebuah radio di atas troli ke aula sekolah. Seluruh murid duduk di lantai, berbaris rapi dalam blus putih, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga."
-       ]
+        "Sebentar sebelum jam sepuluh, di tengah pelajaran berhitung, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku terjepit di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
        "paras": [
         "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Seseorang menerjemahkan. Lalu suara dari bulan itu terdengar, dan aula mendadak sunyi senyap. Bahkan Yenny, yang tidak pernah bisa diam lebih dari satu menit, menahan napas."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
        "paras": [
         "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
@@ -9754,25 +10049,55 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Senin pagi, tanggal dua puluh satu Juli, seluruh dunia menunggu seorang manusia menginjakkan kakinya di bulan. Di Bandung, kejadiannya sebentar sebelum jam sepuluh pagi, waktu aku seharusnya duduk di kelas."
+        "Hari Sabtu, tiga orang sedang dalam perjalanan ke bulan. Di koran hampir tidak ada beritanya, dan di Jalan Kiaracondong, yang tahu pasti mendengarnya dari Papa."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Malam-malam, sesudah toko tutup, Papa memutar tombol radio sampai ketemu Radio Australia, lalu paginya ia bercerita kepada setiap orang yang datang membeli beras. Tapi apakah hari Senin dua dari mereka benar-benar akan mendarat, Papa pun tidak tahu."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah kami boleh ikut mendengarkan. “Mendarat saja belum,” kata Suster Fransiska. “Hari Senin kita berhitung.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Senin pagi, tanggal dua puluh satu Juli, sarapan sudah selesai dan yang lain sudah turun. Aku sedang mengancingkan tas sekolah waktu musik di radio berhenti dan warta berita dimulai. Dua orang sudah mendarat di bulan tadi malam, waktu Bandung masih tidur."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, ia tidak bilang."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Aku berdiri diam, tasku baru terkancing sebelah. Yenny pasti sudah di jalan ke sekolah. Kalau aku berangkat juga, bisa-bisa kami berdua tidak kebagian. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny."
        ]
       },
       {
        "kind": "list",
-       "q": "Di mana aku mendengar pendaratan di bulan?",
+       "q": "Di mana aku pagi itu?",
        "opts": [
         {
          "id": "hall",
          "key": "A",
-         "label": "Di aula sekolah Santa Angela",
+         "label": "Di sekolah, siapa tahu boleh dengar",
          "hint": "Jalur utama",
          "main": true,
-         "echo": "Aku berangkat ke sekolah dan duduk di lantai aula, terjepit di antara Yenny dan jendela."
+         "echo": "Kukancingkan yang sebelah lagi, lalu aku berangkat ke sekolah. Buku berhitungku ada di dalamnya."
         },
         {
          "id": "home",
          "key": "B",
-         "label": "Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga",
+         "label": "Di rumah, dekat radio, pura-pura sakit perut",
          "hint": "",
          "main": false,
          "echo": "Aku memegangi perut, dan Mama melirik kalender."
@@ -9782,20 +10107,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sebentar sebelum jam sepuluh, Suster Fransiska mendorong sebuah radio di atas troli ke aula sekolah. Seluruh murid duduk di lantai, berbaris rapi dalam blus putih, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga."
-       ]
+        "Sebentar sebelum jam sepuluh, di tengah pelajaran berhitung, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku terjepit di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
        "paras": [
         "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Seseorang menerjemahkan. Lalu suara dari bulan itu terdengar, dan aula mendadak sunyi senyap. Bahkan Yenny, yang tidak pernah bisa diam lebih dari satu menit, menahan napas."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
        "paras": [
         "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
@@ -9952,25 +10280,55 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Senin pagi, tanggal dua puluh satu Juli, seluruh dunia menunggu seorang manusia menginjakkan kakinya di bulan. Di Bandung, kejadiannya sebentar sebelum jam sepuluh pagi, waktu aku seharusnya duduk di kelas."
+        "Hari Sabtu, tiga orang sedang dalam perjalanan ke bulan. Di koran hampir tidak ada beritanya, dan di Jalan Kiaracondong, yang tahu pasti mendengarnya dari Papa."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Malam-malam, sesudah toko tutup, Papa memutar tombol radio sampai ketemu Radio Australia, lalu paginya ia bercerita kepada setiap orang yang datang membeli beras. Tapi apakah hari Senin dua dari mereka benar-benar akan mendarat, Papa pun tidak tahu."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah kami boleh ikut mendengarkan. “Mendarat saja belum,” kata Suster Fransiska. “Hari Senin kita berhitung.”"
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Senin pagi, tanggal dua puluh satu Juli, sarapan sudah selesai dan yang lain sudah turun. Aku sedang mengancingkan tas sekolah waktu musik di radio berhenti dan warta berita dimulai. Dua orang sudah mendarat di bulan tadi malam, waktu Bandung masih tidur."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, ia tidak bilang."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Aku berdiri diam, tasku baru terkancing sebelah. Yenny pasti sudah di jalan ke sekolah. Kalau aku berangkat juga, bisa-bisa kami berdua tidak kebagian. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny."
        ]
       },
       {
        "kind": "list",
-       "q": "Di mana aku mendengar pendaratan di bulan?",
+       "q": "Di mana aku pagi itu?",
        "opts": [
         {
          "id": "hall",
          "key": "A",
-         "label": "Di aula sekolah Santa Angela",
+         "label": "Di sekolah, siapa tahu boleh dengar",
          "hint": "Jalur utama",
          "main": true,
-         "echo": "Aku berangkat ke sekolah dan duduk di lantai aula, terjepit di antara Yenny dan jendela."
+         "echo": "Kukancingkan yang sebelah lagi, lalu aku berangkat ke sekolah. Buku berhitungku ada di dalamnya."
         },
         {
          "id": "home",
          "key": "B",
-         "label": "Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga",
+         "label": "Di rumah, dekat radio, pura-pura sakit perut",
          "hint": "",
          "main": false,
          "echo": "Aku memegangi perut, dan Mama melirik kalender."
@@ -9980,20 +10338,23 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sebentar sebelum jam sepuluh, Suster Fransiska mendorong sebuah radio di atas troli ke aula sekolah. Seluruh murid duduk di lantai, berbaris rapi dalam blus putih, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga."
-       ]
+        "Sebentar sebelum jam sepuluh, di tengah pelajaran berhitung, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku terjepit di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
        "paras": [
         "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Seseorang menerjemahkan. Lalu suara dari bulan itu terdengar, dan aula mendadak sunyi senyap. Bahkan Yenny, yang tidak pernah bisa diam lebih dari satu menit, menahan napas."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
        "paras": [
         "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin."
-       ]
+       ],
+       "bg": "hall"
       },
       {
        "kind": "text",
@@ -16786,10 +17147,10 @@ window.BRANCHES = {
     "rejoin": "12",
     "pages": [
      [
-      "Alin woke up with a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else."
+      "Alin put her satchel down again. She had a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else."
      ],
      [
-      "By half past nine the shop was full, and nobody was buying anything. Papa had set the radio on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs in her nightdress and forgot to look sick."
+      "By half past nine the shop was full, and nobody was buying anything. Papa had carried the radio down and set it on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs, back in her nightdress, and forgot to look sick."
      ],
      [
       "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
@@ -16800,6 +17161,22 @@ window.BRANCHES = {
      [
       "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop. Neither of them said another word about it."
      ],
+     {
+      "kind": "text",
+      "paras": [
+       "A little after one, Yenny came running into the shop, out of breath.",
+       "“I heard it!” they both said.",
+       "“Suster brought a radio into the hall,” said Yenny. Then she put her hand on Alin’s forehead, like a doctor. “You’re not ill at all.”"
+      ],
+      "bg": "visit"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“I knew you’d notice,” said Alin. “But I wanted to be able to tell you about it, in case you missed it.”"
+      ],
+      "bg": "visit"
+     },
      {
       "kind": "text",
       "paras": [
@@ -16939,10 +17316,10 @@ window.BRANCHES = {
     "alt": {
      "B": [
       [
-       "Alin woke up with a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else."
+       "Alin put her satchel down again. She had a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else."
       ],
       [
-       "By half past nine the shop was full, and nobody was buying anything. Papa had set the radio on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs in her nightdress and forgot to look sick."
+       "By half past nine the shop was full, and nobody was buying anything. Papa had carried the radio down and set it on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs, back in her nightdress, and forgot to look sick."
       ],
       [
        "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
@@ -16954,9 +17331,31 @@ window.BRANCHES = {
        "Alin had the box camera with her that day; she had carried it everywhere for a week. When the broadcast ended, nobody moved at first, as if the moon might hear them get up. She lifted the camera, looked down into the little window, and found them all there: the radio, and every face turned towards it. She held her breath and pressed the lever."
       ],
       [
-       "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop.",
-       "By half past three she was tying her shoes, ready to leave for Seni Abadi. “Better in time for work, I see,” said Mama, without looking up from the credit book."
+       "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop."
       ],
+      {
+       "kind": "text",
+       "paras": [
+        "A little after one, Yenny came running into the shop, out of breath.",
+        "“I heard it!” they both said.",
+        "“Suster brought a radio into the hall,” said Yenny. Then she put her hand on Alin’s forehead, like a doctor. “You’re not ill at all.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“I knew you’d notice,” said Alin. “But I wanted to be able to tell you about it, in case you missed it.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "By half past three she was tying her shoes, ready to leave for Seni Abadi. “Better in time for work, I see,” said Mama, without looking up from the credit book."
+       ],
+       "bg": "downstairs"
+      },
       [
        "At four o’clock she was in the darkroom at Seni Abadi. Pak Harun stood beside her while she rocked the tray, and they watched the faces come up out of the paper one by one, still listening.",
        "“Your best one yet,” said Pak Harun."
@@ -17073,10 +17472,10 @@ window.BRANCHES = {
      ],
      "C": [
       [
-       "Alin woke up with a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else."
+       "Alin put her satchel down again. She had a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else."
       ],
       [
-       "By half past nine the shop was full, and nobody was buying anything. Papa had set the radio on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs in her nightdress and forgot to look sick."
+       "By half past nine the shop was full, and nobody was buying anything. Papa had carried the radio down and set it on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs, back in her nightdress, and forgot to look sick."
       ],
       [
        "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
@@ -17085,9 +17484,31 @@ window.BRANCHES = {
        "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain."
       ],
       [
-       "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop.",
-       "By half past three she was tying her shoes, ready to leave for Rasa. “Better in time for work, I see,” said Mama, without looking up from the credit book."
+       "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop."
       ],
+      {
+       "kind": "text",
+       "paras": [
+        "A little after one, Yenny came running into the shop, out of breath.",
+        "“I heard it!” they both said.",
+        "“Suster brought a radio into the hall,” said Yenny. Then she put her hand on Alin’s forehead, like a doctor. “You’re not ill at all.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“I knew you’d notice,” said Alin. “But I wanted to be able to tell you about it, in case you missed it.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "By half past three she was tying her shoes, ready to leave for Rasa. “Better in time for work, I see,” said Mama, without looking up from the credit book."
+       ],
+       "bg": "downstairs"
+      },
       [
        "At four o’clock Alin was behind the counter at Rasa when the radio on the shelf played it all again: the crackle, the long silence, the voice. The two Dutch ladies put down their forks. The students stopped arguing. Nobody touched their ice cream. It melted slowly in the tall glasses, and nobody minded."
       ],
@@ -17204,10 +17625,10 @@ window.BRANCHES = {
      ],
      "D": [
       [
-       "Alin woke up with a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else."
+       "Alin put her satchel down again. She had a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else."
       ],
       [
-       "By half past nine the shop was full, and nobody was buying anything. Papa had set the radio on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs in her nightdress and forgot to look sick."
+       "By half past nine the shop was full, and nobody was buying anything. Papa had carried the radio down and set it on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs, back in her nightdress, and forgot to look sick."
       ],
       [
        "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
@@ -17216,9 +17637,31 @@ window.BRANCHES = {
        "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain."
       ],
       [
-       "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop.",
-       "By half past three she was tying her shoes. “Better in time for Padasuka, I see,” said Mama, without looking up from the credit book."
+       "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop."
       ],
+      {
+       "kind": "text",
+       "paras": [
+        "A little after one, Yenny came running into the shop, out of breath.",
+        "“I heard it!” they both said.",
+        "“Suster brought a radio into the hall,” said Yenny. Then she put her hand on Alin’s forehead, like a doctor. “You’re not ill at all.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“I knew you’d notice,” said Alin. “But I wanted to be able to tell you about it, in case you missed it.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "By half past three she was tying her shoes. “Better in time for Padasuka, I see,” said Mama, without looking up from the credit book."
+       ],
+       "bg": "downstairs"
+      },
       [
        "Late that afternoon Alin took Bun Bun to Padasuka. She had a feeling everyone would be there, and they were. Mang Udjo had put a radio on the bench in the shelter, and at four o’clock it played the whole broadcast again: the crackle, the long silence, the voice."
       ],
@@ -17337,10 +17780,10 @@ window.BRANCHES = {
      ],
      "E": [
       [
-       "Alin woke up with a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else."
+       "Alin put her satchel down again. She had a stomach ache. At least, that was what she told Mama, holding her middle and speaking in a small voice. Mama looked at her for a long moment, then at the calendar on the wall, where Papa had circled the date in red. “Stay home, then,” she said. “Rest.” She didn’t ask anything else."
       ],
       [
-       "By half past nine the shop was full, and nobody was buying anything. Papa had set the radio on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs in her nightdress and forgot to look sick."
+       "By half past nine the shop was full, and nobody was buying anything. Papa had carried the radio down and set it on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs, back in her nightdress, and forgot to look sick."
       ],
       [
        "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
@@ -17349,9 +17792,31 @@ window.BRANCHES = {
        "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain."
       ],
       [
-       "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop.",
-       "By half past three she was tying her shoes, ready to leave for Sumber Waras. “Better in time for work, I see,” said Mama, without looking up from the credit book."
+       "Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop."
       ],
+      {
+       "kind": "text",
+       "paras": [
+        "A little after one, Yenny came running into the shop, out of breath.",
+        "“I heard it!” they both said.",
+        "“Suster brought a radio into the hall,” said Yenny. Then she put her hand on Alin’s forehead, like a doctor. “You’re not ill at all.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“I knew you’d notice,” said Alin. “But I wanted to be able to tell you about it, in case you missed it.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "By half past three she was tying her shoes, ready to leave for Sumber Waras. “Better in time for work, I see,” said Mama, without looking up from the credit book."
+       ],
+       "bg": "downstairs"
+      },
       [
        "At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter. “Ongelooflijk,” he murmured, to no one in particular. Alin didn’t ask."
       ],
@@ -17469,19 +17934,19 @@ window.BRANCHES = {
     },
     "bg": {
      "E": [
-      5,
+      8,
       "e11home"
      ],
      "B": [
-      6,
+      9,
       "b11"
      ],
      "C": [
-      5,
+      8,
       "c11"
      ],
      "D": [
-      5,
+      8,
       "d11"
      ]
     }
@@ -17628,10 +18093,10 @@ window.BRANCHES = {
     "rejoin": "12",
     "pages": [
      [
-      "Pagi itu aku bangun dengan sakit perut. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
+      "Tasku kuletakkan lagi. Perutku sakit. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
      ],
      [
-      "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa menaruh radio di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga dengan baju tidur, sampai lupa pura-pura sakit."
+      "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa membawa radio turun dan menaruhnya di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga, sudah ganti baju tidur lagi, sampai lupa pura-pura sakit."
      ],
      [
       "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
@@ -17642,6 +18107,22 @@ window.BRANCHES = {
      [
       "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir. Tidak ada di antara kami yang membahasnya lagi."
      ],
+     {
+      "kind": "text",
+      "paras": [
+       "Lewat jam satu, Yenny berlari masuk ke toko, napasnya terengah-engah.",
+       "“Aku dengar!” kata kami berbarengan.",
+       "“Suster bawa radio ke aula,” kata Yenny. Lalu ia menempelkan tangannya di dahiku, seperti dokter. “Kamu tidak sakit, ah.”"
+      ],
+      "bg": "visit"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "“Aku tahu kamu pasti tahu,” kataku. “Tapi aku ingin bisa menceritakannya kepadamu, siapa tahu kamu tidak sempat dengar.”"
+      ],
+      "bg": "visit"
+     },
      {
       "kind": "text",
       "paras": [
@@ -17781,10 +18262,10 @@ window.BRANCHES = {
     "alt": {
      "B": [
       [
-       "Pagi itu aku bangun dengan sakit perut. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
+       "Tasku kuletakkan lagi. Perutku sakit. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
       ],
       [
-       "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa menaruh radio di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga dengan baju tidur, sampai lupa pura-pura sakit."
+       "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa membawa radio turun dan menaruhnya di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga, sudah ganti baju tidur lagi, sampai lupa pura-pura sakit."
       ],
       [
        "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
@@ -17796,9 +18277,31 @@ window.BRANCHES = {
        "Hari itu kamera kotak itu ada di tasku; sudah seminggu aku membawanya ke mana-mana. Waktu siarannya selesai, mula-mula tak ada yang bergerak, seolah-olah bulan bisa mendengar kalau kami berdiri. Kuangkat kamera itu, kulihat ke jendela kecilnya, dan semua ada di sana: radio itu, dan setiap wajah yang menghadap ke arahnya. Kutahan napas dan kutekan tuasnya."
       ],
       [
-       "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir.",
-       "Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke Seni Abadi. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
+       "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir."
       ],
+      {
+       "kind": "text",
+       "paras": [
+        "Lewat jam satu, Yenny berlari masuk ke toko, napasnya terengah-engah.",
+        "“Aku dengar!” kata kami berbarengan.",
+        "“Suster bawa radio ke aula,” kata Yenny. Lalu ia menempelkan tangannya di dahiku, seperti dokter. “Kamu tidak sakit, ah.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Aku tahu kamu pasti tahu,” kataku. “Tapi aku ingin bisa menceritakannya kepadamu, siapa tahu kamu tidak sempat dengar.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke Seni Abadi. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
+       ],
+       "bg": "downstairs"
+      },
       [
        "Jam empat sore aku sudah di kamar gelap Seni Abadi. Pak Harun berdiri di sampingku sementara aku menggoyang baki, dan kami melihat wajah-wajah itu muncul dari kertas satu per satu, masih mendengarkan.",
        "“Ini fotomu yang paling bagus,” kata Pak Harun."
@@ -17915,10 +18418,10 @@ window.BRANCHES = {
      ],
      "C": [
       [
-       "Pagi itu aku bangun dengan sakit perut. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
+       "Tasku kuletakkan lagi. Perutku sakit. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
       ],
       [
-       "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa menaruh radio di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga dengan baju tidur, sampai lupa pura-pura sakit."
+       "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa membawa radio turun dan menaruhnya di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga, sudah ganti baju tidur lagi, sampai lupa pura-pura sakit."
       ],
       [
        "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
@@ -17927,9 +18430,31 @@ window.BRANCHES = {
        "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin."
       ],
       [
-       "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir.",
-       "Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke Rasa. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
+       "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir."
       ],
+      {
+       "kind": "text",
+       "paras": [
+        "Lewat jam satu, Yenny berlari masuk ke toko, napasnya terengah-engah.",
+        "“Aku dengar!” kata kami berbarengan.",
+        "“Suster bawa radio ke aula,” kata Yenny. Lalu ia menempelkan tangannya di dahiku, seperti dokter. “Kamu tidak sakit, ah.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Aku tahu kamu pasti tahu,” kataku. “Tapi aku ingin bisa menceritakannya kepadamu, siapa tahu kamu tidak sempat dengar.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke Rasa. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
+       ],
+       "bg": "downstairs"
+      },
       [
        "Jam empat sore aku sedang di balik meja Rasa ketika radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Dua nyonya Belanda meletakkan garpu mereka. Para mahasiswa berhenti berdebat. Tak ada yang menyentuh es krimnya. Es krim itu meleleh pelan-pelan di gelas-gelas tinggi, dan tak ada yang keberatan."
       ],
@@ -18046,10 +18571,10 @@ window.BRANCHES = {
      ],
      "D": [
       [
-       "Pagi itu aku bangun dengan sakit perut. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
+       "Tasku kuletakkan lagi. Perutku sakit. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
       ],
       [
-       "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa menaruh radio di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga dengan baju tidur, sampai lupa pura-pura sakit."
+       "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa membawa radio turun dan menaruhnya di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga, sudah ganti baju tidur lagi, sampai lupa pura-pura sakit."
       ],
       [
        "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
@@ -18058,9 +18583,31 @@ window.BRANCHES = {
        "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin."
       ],
       [
-       "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir.",
-       "Setengah empat aku sudah mengikat tali sepatu. “Sembuhnya pas waktu ke Padasuka, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
+       "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir."
       ],
+      {
+       "kind": "text",
+       "paras": [
+        "Lewat jam satu, Yenny berlari masuk ke toko, napasnya terengah-engah.",
+        "“Aku dengar!” kata kami berbarengan.",
+        "“Suster bawa radio ke aula,” kata Yenny. Lalu ia menempelkan tangannya di dahiku, seperti dokter. “Kamu tidak sakit, ah.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Aku tahu kamu pasti tahu,” kataku. “Tapi aku ingin bisa menceritakannya kepadamu, siapa tahu kamu tidak sempat dengar.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Setengah empat aku sudah mengikat tali sepatu. “Sembuhnya pas waktu ke Padasuka, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
+       ],
+       "bg": "downstairs"
+      },
       [
        "Sore itu aku membawa Bun Bun ke Padasuka. Rasanya semua orang pasti ada di sana, dan memang benar. Mang Udjo menaruh radio di bangku di dalam saung, dan jam empat radio itu memutar seluruh siaran sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu."
       ],
@@ -18179,10 +18726,10 @@ window.BRANCHES = {
      ],
      "E": [
       [
-       "Pagi itu aku bangun dengan sakit perut. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
+       "Tasku kuletakkan lagi. Perutku sakit. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
       ],
       [
-       "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa menaruh radio di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga dengan baju tidur, sampai lupa pura-pura sakit."
+       "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa membawa radio turun dan menaruhnya di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga, sudah ganti baju tidur lagi, sampai lupa pura-pura sakit."
       ],
       [
        "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
@@ -18191,9 +18738,31 @@ window.BRANCHES = {
        "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin."
       ],
       [
-       "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir.",
-       "Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke Sumber Waras. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
+       "Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir."
       ],
+      {
+       "kind": "text",
+       "paras": [
+        "Lewat jam satu, Yenny berlari masuk ke toko, napasnya terengah-engah.",
+        "“Aku dengar!” kata kami berbarengan.",
+        "“Suster bawa radio ke aula,” kata Yenny. Lalu ia menempelkan tangannya di dahiku, seperti dokter. “Kamu tidak sakit, ah.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "“Aku tahu kamu pasti tahu,” kataku. “Tapi aku ingin bisa menceritakannya kepadamu, siapa tahu kamu tidak sempat dengar.”"
+       ],
+       "bg": "visit"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke Sumber Waras. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
+       ],
+       "bg": "downstairs"
+      },
       [
        "Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang laki-laki berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja. “Ongelooflijk,” gumamnya, entah kepada siapa. Aku tidak bertanya."
       ],
@@ -18311,19 +18880,19 @@ window.BRANCHES = {
     },
     "bg": {
      "E": [
-      5,
+      8,
       "e11home"
      ],
      "B": [
-      6,
+      9,
       "b11"
      ],
      "C": [
-      5,
+      8,
       "c11"
      ],
      "D": [
-      5,
+      8,
       "d11"
      ]
     }

@@ -18,7 +18,7 @@ def chunk(paras,maxc=430):
         cur.append(p)
     if cur: pages.append(cur)
     return pages
-def tp(pages): return [{"kind":"text","paras":[strip(x) for x in pg]} for pg in pages]
+def tp(pages,bg=None): return [{"kind":"text","paras":[strip(x) for x in pg],**({"bg":bg} if bg else {})} for pg in pages]
 def rc(groups): return [c for g in groups for c in chunk(g)]
 CH={
 'en':{'bp3':{"kind":"list","q":"What from Pasar Baru stays in Alin’s mind?","opts":[
@@ -27,18 +27,18 @@ CH={
   {"id":"C","key":"C","label":"A Rasa bakery van loading spices at the market gate","hint":"","main":False,"written":True,"echo":"Alin keeps thinking of the cream van with RASA on its side, being loaded with Mang Ujang’s spices."},
   {"id":"D","key":"D","label":"Children playing angklung outside a bamboo stall","hint":"","main":False,"written":True,"echo":"The sound of bamboo follows Alin home, from the stall where the children were playing angklung."},
   {"id":"E","key":"E","label":"The apotek next to the market, where a pharmacist is patiently explaining a prescription to an old woman","hint":"","main":False,"written":True,"echo":"Alin keeps thinking of the pharmacist, explaining it slowly, twice over."}]},
- 'bp4':{"kind":"list","q":"Where does Alin hear the moon landing?","opts":[
-  {"id":"hall","key":"A","label":"In the school hall at Santa Angela","hint":"Main path","main":True,"echo":"Alin goes to school and sits on the hall floor, squashed between Yenny and the window."},
-  {"id":"home","key":"B","label":"At home, pretending to be sick, around the shop radio with half the street","hint":"","main":False,"echo":"Alin clutches her stomach, and Mama looks at the calendar."}]}},
+ 'bp4':{"kind":"list","q":"Where does Alin spend the morning?","opts":[
+  {"id":"hall","key":"A","label":"At school, hoping for the best","hint":"Main path","main":True,"echo":"Alin does up the other buckle and goes to school. Her arithmetic book is inside."},
+  {"id":"home","key":"B","label":"At home, close to the radio, with a pretend stomach ache","hint":"","main":False,"echo":"Alin clutches her stomach, and Mama looks at the calendar."}]}},
 'id':{'bp3':{"kind":"list","q":"Apa dari Pasar Baru yang terus teringat olehku?","opts":[
   {"id":"A","key":"A","label":"Gambarku sendiri, gambar Mang Ujang","hint":"Jalur utama","main":True,"echo":"Di bemo aku memandangi gambar itu lagi. Ternyata memang mirip sekali."},
   {"id":"B","key":"B","label":"Bungkusan kedua dari Mang Ujang, untuk toko roti di sebelah studio foto","hint":"","main":False,"written":True,"echo":"Bungkusan kecil itu ada di pangkuanku sepanjang jalan pulang. Jalan Merdeka, sebelah studio foto."},
   {"id":"C","key":"C","label":"Mobil antaran toko kue Rasa yang sedang dimuati rempah di gerbang pasar","hint":"","main":False,"written":True,"echo":"Aku terus teringat mobil krem bertulisan RASA yang dimuati rempah-rempah Mang Ujang."},
   {"id":"D","key":"D","label":"Anak-anak bermain angklung di depan sebuah lapak bambu","hint":"","main":False,"written":True,"echo":"Bunyi bambu itu mengikutiku sampai ke rumah, dari lapak tempat anak-anak bermain angklung."},
   {"id":"E","key":"E","label":"Apotek di sebelah pasar, tempat seorang apoteker dengan sabar menjelaskan resep kepada seorang nenek","hint":"","main":False,"written":True,"echo":"Aku terus teringat apoteker itu, yang menjelaskan pelan-pelan, dua kali."}]},
- 'bp4':{"kind":"list","q":"Di mana aku mendengar pendaratan di bulan?","opts":[
-  {"id":"hall","key":"A","label":"Di aula sekolah Santa Angela","hint":"Jalur utama","main":True,"echo":"Aku berangkat ke sekolah dan duduk di lantai aula, terjepit di antara Yenny dan jendela."},
-  {"id":"home","key":"B","label":"Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga","hint":"","main":False,"echo":"Aku memegangi perut, dan Mama melirik kalender."}]}}}
+ 'bp4':{"kind":"list","q":"Di mana aku pagi itu?","opts":[
+  {"id":"hall","key":"A","label":"Di sekolah, siapa tahu boleh dengar","hint":"Jalur utama","main":True,"echo":"Kukancingkan yang sebelah lagi, lalu aku berangkat ke sekolah. Buku berhitungku ada di dalamnya."},
+  {"id":"home","key":"B","label":"Di rumah, dekat radio, pura-pura sakit perut","hint":"","main":False,"echo":"Aku memegangi perut, dan Mama melirik kalender."}]}}}
 DONE={'braga','store','pasar','bike','veranda','hall','piggy'}
 ALTBG={9:'street',10:'title'}  # storylines B-E keep the old picture until theirs is made
 CODAPIC={'E':'e11','B':'b11','C':'c11','D':'d11'}  # scene 11 codas with their own picture
@@ -147,16 +147,18 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
         out.append(sc)
     NEW[L]=out
     hs=[x for g in a['home'] for x in g]; k,ht=withdinner(hs,L,a)
-    home=[[strip(x) for x in pg] for pg in rc(a['home'][:-1])+chunk(hs[sum(map(len,a['home'][:-1])):k])]+[p if p.get('bg') or p.get('sketch') else p['paras'] for p in withsketch(ht,L,'shop')]
+    yn=tp(a['home_yenny'],'visit')  # Yenny's visit has its own picture
+    home=[[strip(x) for x in pg] for pg in rc(a['home'][:-1])+chunk(hs[sum(map(len,a['home'][:-1])):k])]+yn+[p if p.get('bg') or p.get('sketch') else p['paras'] for p in withsketch(ht,L,'shop')]
     hp=rc(a['home'][:-1])+[[a['home'][-1][0]]]
     # B to E: Mama notices Alin is well again in time to go out; in B the photograph is taken before the tea
     def homealt(S):
         c=rc(a[S+'11_coda']); tea=[[x.replace('{place}',WORK.get(S,'')) for x in a['home_tea']['D' if S=='D' else 'work']]]; n=1 if S=='B' else 0
-        return [[strip(x) for x in pg] for pg in hp[:-1]+c[:n]+tea+c[n:]]
+        st=lambda pgs:[[strip(x) for x in pg] for pg in pgs]
+        return st(hp[:-1]+c[:n]+[tea[0][:1]])+yn+tp([tea[0][1:]],'downstairs')+st(c[n:])  # half past three: Mama at the credit book, in scene 1's corner picture
     alts={S:homealt(S) for S in 'BCDE'}
     # a storyline's coda keeps its own picture on the stay-home branch too: [first coda page, picture]
     coda={S:rc(a[S+'11_coda']) for S in CODAPIC}
-    cbg={S:[len(hp)+next((j for j,pg in enumerate(coda[S]) if S not in CODAFROM or any(CODAFROM[S][L] in x for x in pg)),0),CODAHOME.get(S,k)] for S,k in CODAPIC.items()}
+    cbg={S:[len(hp)+len(yn)+1+next((j for j,pg in enumerate(coda[S]) if S not in CODAFROM or any(CODAFROM[S][L] in x for x in pg)),0),CODAHOME.get(S,k)] for S,k in CODAPIC.items()}
     for v in alts.values(): v+=dinner(a,True)
     BR[L]={'bp4':{'home':{'rejoin':'12','pages':home,'alt':alts,'bg':cbg}}}
 json.dump({'scenes':NEW,'branches':BR,'epilogue':runpy.run_path('epi.py')['EPILOGUE_REFLECTIONS']},open('act2proto.json','w'),ensure_ascii=False,indent=1)

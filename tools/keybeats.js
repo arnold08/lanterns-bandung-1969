@@ -1,4 +1,4 @@
-// Puts the key-beat pictures (scenes 6, 8, 12, 13, 15, 16 and 17) on their pages, in both languages and on all five storylines.
+// Puts the key-beat pictures (scenes 6, 8, 11, 12, 13, 15, 16 and 17) on their pages, in both languages and on all five storylines.
 // Pages are found by their words, so it also works after a rebuild; running it twice changes nothing.
 //   node keybeats.js <game folder>/content.js      (merge.js runs it at the end)
 const fs=require('fs'),vm=require('vm');
@@ -19,6 +19,8 @@ module.exports=function(STORY){
       p.forEach((pg,i)=>{if(pg.kind!=='text')return;const j=pg.paras.findIndex(x=>x.indexOf(w.draw)>0);if(j<0)return;const x=pg.paras[j],c=x.indexOf(w.draw);
         p.splice(i,1,{...pg,paras:[...pg.paras.slice(0,j),x.slice(0,c).trim()]},{...pg,paras:[x.slice(c),...pg.paras.slice(j+1)]})});
       const a=start(p,w.draw);set(p,a,p.findIndex(x=>x.opts),'drawing')});
+    each(10,p=>{const q=p.findIndex(x=>x.opts);p.splice(0,q,...p.slice(0,q).flatMap(g=>g.paras.map(x=>({...g,paras:[x]}))))}); // the opening: one paragraph a page, so nothing scrolls on small phones
+    sc[10].bg='news';each(10,p=>{for(let i=p.findIndex(x=>x.opts)+1;i<p.length;i++)if(!p[i].bg)p[i].bg='hall'}); // the hall only once the reader has chosen school; before that, Alin hears the morning news
     sc[11].bg='river';each(11,(p,st)=>{const f=start(p,w.flag);if(st==='A')set(p,0,f,'river');set(p,f,start(p,w.pawai),'flag')}); // the drawing path opens on the deliveries by the river; then the flag-raising, before the procession
     each(11,p=>{const y=start(p,w.wayang);start(p,w.nights);const b=start(p,w.laundry);set(p,y,y+1,'wayang');set(p,y+(p[y+1].bg==='wayang2'?2:1),b,'savings');
       const x=p[y].paras[0],c=['a flask of tea. ','termos teh. '].map(t=>x.indexOf(t)<0?-1:x.indexOf(t)+t.length).find(i=>i>0); // the stage first, then the family's faces

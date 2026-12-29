@@ -362,14 +362,24 @@ Baru di tengah turunan aku sadar. Oma Lies tidak bilang aku sebagus Cici.
 
 ### 11. Bulan
 
-Senin pagi, tanggal dua puluh satu Juli, seluruh dunia menunggu seorang manusia menginjakkan kakinya di bulan. Di Bandung, kejadiannya sebentar sebelum jam sepuluh pagi, waktu aku seharusnya duduk di kelas.
+Hari Sabtu, tiga orang sedang dalam perjalanan ke bulan. Di koran hampir tidak ada beritanya, dan di Jalan Kiaracondong, yang tahu pasti mendengarnya dari Papa.
 
-**◆ Pilihan 4: Di mana Alin mendengar pendaratan di bulan?**
+Malam-malam, sesudah toko tutup, Papa memutar tombol radio sampai ketemu Radio Australia, lalu paginya ia bercerita kepada setiap orang yang datang membeli beras. Tapi apakah hari Senin dua dari mereka benar-benar akan mendarat, Papa pun tidak tahu.
 
-- **Di aula sekolah Santa Angela**
-- Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga
+Di sekolah, Yenny bertanya kepada Suster Fransiska apakah kami boleh ikut mendengarkan. “Mendarat saja belum,” kata Suster Fransiska. “Hari Senin kita berhitung.”
 
-Sebentar sebelum jam sepuluh, Suster Fransiska mendorong sebuah radio di atas troli ke aula sekolah. Seluruh murid duduk di lantai, berbaris rapi dalam blus putih, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga.
+Senin pagi, tanggal dua puluh satu Juli, sarapan sudah selesai dan yang lain sudah turun. Aku sedang mengancingkan tas sekolah waktu musik di radio berhenti dan warta berita dimulai. Dua orang sudah mendarat di bulan tadi malam, waktu Bandung masih tidur.
+
+Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, ia tidak bilang.
+
+Aku berdiri diam, tasku baru terkancing sebelah. Yenny pasti sudah di jalan ke sekolah. Kalau aku berangkat juga, bisa-bisa kami berdua tidak kebagian. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny.
+
+**◆ Pilihan 4: Di mana aku pagi itu?**
+
+- **Di sekolah, siapa tahu boleh dengar**
+- Di rumah, dekat radio, pura-pura sakit perut
+
+Sebentar sebelum jam sepuluh, di tengah pelajaran berhitung, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku terjepit di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli.
 
 Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Seseorang menerjemahkan. Lalu suara dari bulan itu terdengar, dan aula mendadak sunyi senyap. Bahkan Yenny, yang tidak pernah bisa diam lebih dari satu menit, menahan napas.
 
@@ -481,11 +491,11 @@ Pilihan 4 sekarang ada di awal adegan 11. Pilihan di luar jalur utama menggantik
 
 ### Pilihan 4: Di rumah waktu pendaratan di bulan
 
-*Di rumah, pura-pura sakit, berkerumun di depan radio toko bersama separuh tetangga*
+*Di rumah, dekat radio, pura-pura sakit perut*
 
-Pagi itu aku bangun dengan sakit perut. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi.
+Tasku kuletakkan lagi. Perutku sakit. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi.
 
-Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa menaruh radio di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual *bajigur* yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga dengan baju tidur, sampai lupa pura-pura sakit.
+Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa membawa radio turun dan menaruhnya di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual *bajigur* yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga, sudah ganti baju tidur lagi, sampai lupa pura-pura sakit.
 
 * * *
 
@@ -496,6 +506,14 @@ Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, ber
 * * *
 
 Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir. Tidak ada di antara kami yang membahasnya lagi.
+
+Lewat jam satu, Yenny berlari masuk ke toko, napasnya terengah-engah.
+
+“Aku dengar!” kata kami berbarengan.
+
+“Suster bawa radio ke aula,” kata Yenny. Lalu ia menempelkan tangannya di dahiku, seperti dokter. “Kamu tidak sakit, ah.”
+
+“Aku tahu kamu pasti tahu,” kataku. “Tapi aku ingin bisa menceritakannya kepadamu, siapa tahu kamu tidak sempat dengar.”
 
 Waktu makan malam, Bun Bun ingin tahu apakah Indonesia nanti juga punya sesuatu di luar angkasa.
 
@@ -511,7 +529,7 @@ Malamnya, di halaman belakang buku sketsa Oma Lies, aku menggambar toko kami pag
 
 Gambar itu adalah halaman pertama dari sesuatu. Waktu itu aku belum tahu.
 
-Di alur B sampai E, akhir bagian teh jahe berbeda. “Tidak ada di antara kami yang membahasnya lagi” menjadi:
+Di alur B sampai E, “Tidak ada di antara kami yang membahasnya lagi” tidak ada. Gantinya, sesudah kunjungan Yenny:
 
 Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke Sumber Waras. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon.
 
