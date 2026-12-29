@@ -31,7 +31,7 @@ window.LANTERNS = {
      "kind": "text",
      "paras": [
       "Kalau ada yang bertanya aroma masa kecilku, jawabannya bukan masakan Mama. Aroma masa kecilku adalah karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang.",
-      "Pagi itu aku berdiri di belakang meja, sudah lengkap dengan blus seragam sekolah, tertutup celemek supaya tidak kotor. Ibu Imas, langganan setia kami, mau beli kacang hijau untuk masak. Dia tinggal hanya dua rumah dari kami. Aku timbang kacang hijau pesanannya. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang."
+      "Pagi itu aku berdiri di belakang meja, sudah lengkap dengan blus seragam sekolah, tertutup celemek supaya tidak kotor. Ibu Imas, tetangga dua rumah dari kami, mau beli kacang hijau. Aku timbang pesanannya. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang."
      ]
     },
     {
@@ -52,14 +52,13 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang ujung kirinya, menutup aksara Tionghoa yang dulu ada di situ, sehingga yang tersisa hanya TOKO HALIM dengan huruf yang dicat rapi. Tapi cat itu tidak pernah benar-benar menang. Kalau kamu berdiri di tempat yang tepat dan matahari datang dari sudut tertentu, huruf-huruf lama itu masih samar terlihat, seperti bekas telapak tangan di kaca jendela. Aku suka mencarinya, penasaran seperti apa tampaknya toko kita dengan papan nama Tionghoanya."
+      "Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang ujung kirinya, menutup aksara Tionghoa yang dulu ada di situ, sehingga yang tersisa hanya TOKO HALIM dengan huruf yang dicat rapi. Tapi cat itu tidak pernah benar-benar menang. Kalau kamu berdiri di tempat yang tepat dan matahari datang dari sudut tertentu, huruf-huruf lama itu masih samar terlihat, seperti bekas telapak tangan di kaca jendela. Aku suka mencarinya."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Di rumah tidak ada yang menyinggungnya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” kata Mama.",
-      "Ada hal-hal yang tidak kami diskusikan di rumah. Bukan karena tidak penting, tapi karena terlalu penting."
+      "Di rumah tidak ada yang menyinggungnya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” kata Mama."
      ]
     },
     {
@@ -71,14 +70,14 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Di bangku dekat laci uang, Pikiran Rakyat milik Papa terlipat di halaman berita tentang Repelita, rencana pembangunan lima tahun yang baru: jalan, beras, pupuk, kemajuan. Papa membaca berita semacam itu setiap pagi, seperti membaca ramalan cuaca, dengan harapan dan sedikit sangsi.",
+      "Di bangku dekat laci uang tergeletak Pikiran Rakyat milik Papa. Papa membacanya setiap pagi, seperti membaca ramalan cuaca. Repelita, Pepera, IGGI, dan banyak istilah lain seperti itu yang dia tekuni.",
       "Lalu Cici turun tangga dengan buku-buku sekolah hukum di kepitan lengannya. Ia mencium pipi Mama, mencomot sebutir kacang dari ember, dan mengedipkan mata kepadaku. “Jangan telat, Lin. Nanti Suster Fransiska menyuruhmu menulis seratus kalimat.”"
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Di lantai atas, sarapan berjalan seperti biasa, artinya seperti pasar kecil. Ci Hwa sudah rapi dengan rompi merah anak SMA, dan daftar minggu ini sudah ia tempelkan di dinding: siapa menyapu toko, siapa mengambil air, siapa mengantar Bun Bun ke sekolah. Ia mencocokkan rantang bekal dengan daftar itu satu per satu, bibirnya bergerak tanpa suara. Ci Hwa percaya pada daftar seperti Papa percaya pada timbangannya."
+      "Di lantai atas, sarapan berjalan seperti biasa, artinya seperti pasar kecil. Ci Hwa sudah rapi dengan rompi merah anak SMA, dan daftar minggu ini sudah ia tempelkan di dinding: siapa menyapu toko, siapa mengambil air, siapa mengantar Bun Bun ke sekolah. Ci Hwa percaya pada daftar seperti Papa percaya pada timbangannya."
      ]
     },
     {
@@ -90,17 +89,17 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok, seperti seorang suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura tersedak, lengkap dengan kaki menendang-nendang. Koko menelan bagiannya tanpa mengangkat mata dari gembok. “Cuci tangan,” tambahku. “Koko, gembok itu sudah diutak-atik dari subuh.”",
-      "Minyak ikan itu rasanya unik, dan sepertinya tidak semua anak di Bandung suka. Tapi aku suka memegang sendoknya dan menyuapi kakak-adikku. Menolong orang-orang untuk hidup sehat rasanya menenangkan, seperti sebuah panggilan hidup."
+      "Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok, seperti seorang suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura tersedak, lengkap dengan kaki menendang-nendang. “Cuci tangan,” tambahku. “Koko, gembok itu sudah diutak-atik dari subuh.”",
+      "Aku suka memegang sendoknya dan menyuapi kakak-adikku. Menolong orang-orang untuk hidup sehat rasanya menenangkan, seperti sebuah panggilan hidup."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Lalu Cici berseru dari bawah tangga, “Ayo, semua. Telat,” dan semua serentak bergerak. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah tertanam sedari dulu.",
+      "Lalu Cici berseru dari bawah tangga, “Ayo, semua. Telat,” dan semua serentak bergerak.",
       "Sebelum sarapan, Cici sudah naik ke atap atas toko untuk menyiram bunga-bunganya: ada melati, dua pohon mawar, sederet krisan di kaleng-kaleng biskuit bekas, dan sebatang anggrek pemberian Mama bertahun-tahun lalu.",
       "Cici merawat bunga-bunga itu seperti dia merawat kami semua di bawah. Dia tahu apa yang diperlukan masing-masing, sebelum ada yang sempat layu. Selama ada Cici, tidak ada yang perlu khawatir soal apa pun. Aku pun tidak pernah.",
-      "Mama sudah menanam bunga di belakang toko sejak sebelum kami lahir, dan Cici mewarisi bakat berkebunnya. Apa saja yang dia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin tangan dia. Diam-diam pula aku pikir, sepertinya tidak."
+      "Cici mewarisi tangan dingin Mama. Apa saja yang dia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin tangan dia. Diam-diam pula aku pikir, sepertinya tidak."
      ]
     }
    ],
@@ -339,8 +338,7 @@ window.LANTERNS = {
        "id": "o1",
        "key": "B",
        "label": "Bertanya keras-keras, “Terus siapa yang bantu Mama mengurus rumah?”",
-       "hint": "",
-       "main": false,
+       "hint": "main": false,
        "echo": "Kata-kata itu keluar sebelum sempat kutahan, dan seluruh meja menoleh kepadaku.",
        "branch": [
         [
@@ -362,8 +360,7 @@ window.LANTERNS = {
        "id": "o2",
        "key": "C",
        "label": "Meninggalkan meja dan naik ke atap",
-       "hint": "",
-       "main": false,
+       "hint": "main": false,
        "echo": "Aku naik ke atap, ke tempat bunga-bunga Cici.",
        "branch": [
         [

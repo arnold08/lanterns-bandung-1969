@@ -33,7 +33,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Alin stood behind the counter, already in her school blouse, with an apron over the top to keep it clean. Bu Imas, one of their most loyal customers, lived only two doors down, and she wanted mung beans for her cooking. Alin weighed them out. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled."
+       "Alin stood behind the counter, already in her school blouse, with an apron over the top to keep it clean. Bu Imas from two doors down wanted mung beans, and Alin weighed them out. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled."
       ]
      },
      {
@@ -55,7 +55,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door.",
+       "Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them.",
        "Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said."
       ]
      },
@@ -63,7 +63,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "In the corner, Mama ran her finger down the buku bon, the credit book, where the neighbours’ debts were written in pencil. “Bu Imas, Rp 40 for last week,” Mama said gently. Bu Imas laughed and promised Friday. It was always Friday.",
-       "On the stool beside the till, Papa’s copy of Pikiran Rakyat lay folded open to a headline about the government’s new Five-Year Plan: roads, rice, fertiliser, progress."
+       "On the stool beside the till lay Papa’s copy of Pikiran Rakyat. He read it every morning, like a weather forecast. Repelita, Pepera, IGGI, and plenty of other terms like that: he studied them all."
       ],
       "bg": "downstairs"
      },
@@ -77,7 +77,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Upstairs, breakfast ran the way it always did. Ci Hwa, already buttoned into the red vest the senior girls wore to school, had pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school. She was checking the lunch tins against it, one by one."
+       "Upstairs, breakfast ran the way it always did. Ci Hwa, already buttoned into the red vest the senior girls wore to school, had pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school."
       ],
       "bg": "breakfast"
      },
@@ -98,8 +98,8 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. Koko swallowed his without looking up from the padlock. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Cod liver oil had an unusual taste, and not every child in Bandung liked it, but Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
-       "Then Cici called up the stairs, “Ayo, everyone. Late,” and everybody moved at once. When Cici spoke, they all listened, as if it had been planted in them long ago."
+       "Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
+       "Then Cici called up the stairs, “Ayo, everyone. Late,” and everybody moved at once."
       ],
       "bg": "breakfast"
      },
@@ -114,7 +114,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Mama had grown flowers behind the shop since before any of the children were born. Cici had her hands for it, and anything she planted grew. Secretly Alin hoped her own hands were as good. Secretly she thought they probably weren’t."
+       "Cici had Mama’s hands for it, and anything she planted grew. Secretly Alin hoped her own hands were as good. Secretly she thought they probably weren’t."
       ],
       "bg": "flowers"
      }
@@ -391,7 +391,15 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Cici bought two scoops of ice cream at Sumber Hidangan, the old bakery that the Dutch had called Het Snoephuis, the sweet house. They ate slowly, watching the street. In the window of a record shop opposite, a hand-painted poster announced Halo Bandung, the new record by The Rollies, a local band. Four young men with shaggy hair grinned out from it. Cici hummed something and pretended she wasn’t."
+       "Cici bought two scoops of ice cream at Sumber Hidangan, the old bakery that the Dutch had called Het Snoephuis, the sweet house. They ate slowly, watching the street."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "The record shop opposite was playing a song, and Cici hummed along.",
+       "The Rollies. It felt good to see a Bandung band doing so well with their new record.",
+       "Alin hummed along too, round and round, until she realised that Cici had already stopped."
       ]
      },
      {
@@ -552,7 +560,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "They wobbled up Jalan Dago in the late afternoon, Alin on the carrier with the basket of pandan leaves and palm sugar on her knees. On the way they passed Gedung Sate, with its little tiered roof that looked like satay on a stick. Koko had to stand on the pedals near the ITB gates, where students with long hair and guitars were sitting on the wall, strumming a Beatles song and passing around a dog-eared copy of Aktuil, the music magazine. A banner on the fence was half torn down; she could only read the word MAHASISWA, students."
+       "They wobbled up Jalan Dago in the late afternoon, Alin on the carrier with the basket of pandan leaves and palm sugar on her knees. On the way they passed Gedung Sate, with its little tiered roof that looked like satay on a stick. Koko had to stand on the pedals near the ITB gates, where students with long hair and guitars were sitting on the wall, strumming a Beatles song and passing around a dog-eared copy of Aktuil, the music magazine."
       ]
      },
      {
@@ -566,12 +574,6 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Engineering. Then maybe Germany. Pak Guru says Aachen is the best place in Europe for engines. If Ci Maggie can go to Holland…” He didn’t look back, and he said it so quietly she almost missed it. “Everyone has to go somewhere, Alin.”"
-      ]
-     },
-     {
-      "kind": "text",
-      "paras": [
-       "Alin listened to the students’ guitars fading behind them. Four years ago, Papa said, a band had gone to prison for playing songs like that. Now boys sang them on a university wall in broad daylight, and nobody even looked round."
       ]
      },
      {
@@ -967,7 +969,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "One Sunday in July they stayed after dark, because a family in the kampung below the yard was holding a wayang golek for their son’s circumcision, and everyone was invited. Koko came on his bicycle to fetch them and stayed too. The dalang sat cross-legged behind a stage of banana trunks, with the gamelan behind him, and made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun sat at the very front. He didn’t care about the princes or the giants. He cared about Cepot, the red-faced clown with the big grin, who made fun of everybody, even the gods, in Sundanese so quick and rude that the grown-ups hid their laughter behind their hands."
+        "One Sunday in July, a family in the kampung below the yard held a wayang golek, and everyone was invited. Bun Bun sat at the very front. He didn’t care about the princes, the giants, or even the story. He only had eyes for Cepot, the red-faced puppet with the big grin. Cepot was usually a servant and a joker, who loved teasing everybody, from the common people to the gods."
        ]
       },
       {
@@ -1005,25 +1007,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "One afternoon he took down a squat bottle of white tablets and shook it so that they rattled. “Kina,” he said. “Quinine, for fever. Made right here in Bandung, at the factory on Jalan Pajajaran, since before I was born.” He turned the bottle round so she could read the label, then frowned at a letter on the counter. “And every few years the factory’s letters come with a new name at the top. The government is always tidying something. The tablets stay the same. That’s the important thing.”"
+        "One afternoon he took down a squat bottle of white tablets and shook it so that they rattled. “Kina,” he said. “Quinine, for fever. It used to be our most important medicine for malaria. Made right here in Bandung, at the factory on Jalan Pajajaran, since before I was born.” He turned the bottle round so she could read the label, then frowned at a letter on the counter. “And every few years the factory’s letters come with a new name at the top. The government is always tidying something. The tablets stay the same. That’s the important thing.”"
        ]
       },
       {
        "kind": "text",
        "paras": [
         "“And never,” said Pak Hendra, tapping the counter once for every word, “ever guess a dose. If you are not sure, you ask. If I am not here, you wait. Medicine that is guessed is not medicine. It is luck.”"
-       ]
-      },
-      {
-       "kind": "text",
-       "paras": [
-        "The next week he sent her to Jalan Asia Afrika with a note, to collect a box of those same tablets from the big pharmacy on the corner. It was a long, low white building with a decorated parapet along the top, a red-tiled roof behind it, and tall shop windows under a canopy on curly iron brackets. She climbed the two dark tiled steps and pushed open one of the tall glass doors. Inside, the counter was twice as long as Pak Hendra’s, and three pharmacists in white coats moved behind it without hurrying."
-       ]
-      },
-      {
-       "kind": "text",
-       "paras": [
-        "“Rathkamp,” said Pak Hendra when she came back, as if she had asked. “That’s where I learned, when I wasn’t much older than your Koko. Sweeping, like you. Folding, like you. My father knew people there. That’s how a boy like me got a broom.” Whatever the sign over the door said now, he still called it Rathkamp, and Alin decided she would too."
        ]
       },
       {
@@ -2259,14 +2249,14 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Alin looked up at its little tiered roof and remembered riding past it on the back of Koko’s bicycle, with the basket of pandan leaves in her lap. It still looked like satay on a stick. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and that night Alin drew the two of them side by side. Underneath she wrote: Where will you be next seventeenth, Ci? She didn’t know the answer. She only knew it wouldn’t be here."
+       "Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and that night Alin drew the two of them side by side. Underneath she wrote: Where will you be next seventeenth, Ci? She didn’t know the answer. She only knew it wouldn’t be here."
       ],
       "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
-       "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea."
+       "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a wayang golek, with music that went on all night. The whole family went, even Mama, with a mat and a flask of tea."
       ],
       "bg": "wayang"
      },
@@ -2280,14 +2270,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer."
-      ],
-      "bg": "savings"
-     },
-     {
-      "kind": "text",
-      "paras": [
-       "Every night, while Cici was up on the roof with her flowers, she spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+       "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
       ],
       "bg": "savings"
      },
@@ -2351,7 +2334,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. Lately he called her Teh Alin, like the Sundanese kids down the street, because he knew it drove her mad. Tonight it was Ci Alin, which meant he was serious. “I want to be in it.” And before she could stop him he smashed it on the floor."
+       "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. “I want to be in it.” And before she could stop him he smashed it on the floor."
       ],
       "bg": "piggy"
      },
@@ -2397,14 +2380,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As soon as the procession broke up, she ran back along the kerb with the box camera and found Bun Bun still saluting, as solemn as a general, though the last line had gone, with Cici beside him holding the little paper flag she had bought him. On the back of that print Alin wrote: Where will you be next seventeenth, Ci?"
+        "Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. As soon as the procession broke up, she ran back along the kerb with the box camera and found Bun Bun still saluting, as solemn as a general, though the last line had gone, with Cici beside him holding the little paper flag she had bought him. On the back of that print Alin wrote: Where will you be next seventeenth, Ci?"
        ],
        "bg": "b12"
       },
       {
        "kind": "text",
        "paras": [
-        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea."
+        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a wayang golek, with music that went on all night. The whole family went, even Mama, with a mat and a flask of tea."
        ],
        "bg": "wayang"
       },
@@ -2418,14 +2401,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer."
-       ],
-       "bg": "savings"
-      },
-      {
-       "kind": "text",
-       "paras": [
-        "Every night, while Cici was up on the roof with her flowers, she spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+        "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
        ],
        "bg": "savings"
       },
@@ -2489,7 +2465,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. Lately he called her Teh Alin, like the Sundanese kids down the street, because he knew it drove her mad. Tonight it was Ci Alin, which meant he was serious. “I want to be in it.” And before she could stop him he smashed it on the floor."
+        "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. “I want to be in it.” And before she could stop him he smashed it on the floor."
        ],
        "bg": "piggy"
       },
@@ -2542,14 +2518,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own wages, and wrote it in the book. That night, at the back of her sales book, she wrote: Where will you be next seventeenth, Ci?"
+        "Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own wages, and wrote it in the book. That night, at the back of her sales book, she wrote: Where will you be next seventeenth, Ci?"
        ],
        "bg": "c12"
       },
       {
        "kind": "text",
        "paras": [
-        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea."
+        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a wayang golek, with music that went on all night. The whole family went, even Mama, with a mat and a flask of tea."
        ],
        "bg": "wayang"
       },
@@ -2563,14 +2539,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer."
-       ],
-       "bg": "savings"
-      },
-      {
-       "kind": "text",
-       "paras": [
-        "Every night, while Cici was up on the roof with her flowers, she spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+        "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
        ],
        "bg": "savings"
       },
@@ -2634,7 +2603,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. Lately he called her Teh Alin, like the Sundanese kids down the street, because he knew it drove her mad. Tonight it was Ci Alin, which meant he was serious. “I want to be in it.” And before she could stop him he smashed it on the floor."
+        "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. “I want to be in it.” And before she could stop him he smashed it on the floor."
        ],
        "bg": "piggy"
       },
@@ -2687,7 +2656,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As they passed, she heard Bun Bun on the kerb humming Manuk Dadali at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and saluted."
+        "Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. As they passed, she heard Bun Bun on the kerb humming Manuk Dadali at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and saluted."
        ],
        "bg": "d12"
       },
@@ -2701,7 +2670,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea."
+        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a wayang golek, with music that went on all night. The whole family went, even Mama, with a mat and a flask of tea."
        ],
        "bg": "wayang"
       },
@@ -2715,14 +2684,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer."
-       ],
-       "bg": "savings"
-      },
-      {
-       "kind": "text",
-       "paras": [
-        "Every night, while Cici was up on the roof with her flowers, she spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+        "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
        ],
        "bg": "savings"
       },
@@ -2786,7 +2748,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. Lately he called her Teh Alin, like the Sundanese kids down the street, because he knew it drove her mad. Tonight it was Ci Alin, which meant he was serious. “I want to be in it.” And before she could stop him he smashed it on the floor."
+        "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. “I want to be in it.” And before she could stop him he smashed it on the floor."
        ],
        "bg": "piggy"
       },
@@ -2861,14 +2823,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun, fully recovered, saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: Where will you be next seventeenth, Ci? Wherever it is, wrap up warm."
+        "Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. Bun Bun, fully recovered, saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: Where will you be next seventeenth, Ci? Wherever it is, wrap up warm."
        ],
        "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
-        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a wayang golek, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea."
+        "Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a wayang golek, with music that went on all night. The whole family went, even Mama, with a mat and a flask of tea."
        ],
        "bg": "wayang"
       },
@@ -2882,14 +2844,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer."
-       ],
-       "bg": "savings"
-      },
-      {
-       "kind": "text",
-       "paras": [
-        "Every night, while Cici was up on the roof with her flowers, she spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+        "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
        ],
        "bg": "savings"
       },
@@ -2953,7 +2908,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. Lately he called her Teh Alin, like the Sundanese kids down the street, because he knew it drove her mad. Tonight it was Ci Alin, which meant he was serious. “I want to be in it.” And before she could stop him he smashed it on the floor."
+        "One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. “I want to be in it.” And before she could stop him he smashed it on the floor."
        ],
        "bg": "piggy"
       },
@@ -5281,10 +5236,19 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly.",
-       "On the way home, a small plane droned low over the rooftops towards the airfield at Andir, where Papa said a handful of engineers were already building aircraft of their own. Papa stopped on the pavement to watch it, shading his eyes."
+       "Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly."
       ],
       "bg": "track"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "On the way home, a small plane droned low over the rooftops towards the airfield at Andir, where Papa said a handful of engineers were already building aircraft of their own. Papa stopped on the pavement to watch it, shading his eyes."
+      ],
+      "bg": "track",
+      "when": {
+       "koko": "plane"
+      }
      },
      {
       "kind": "text",
@@ -5292,7 +5256,10 @@ window.STORY = {
        "“One day,” he said, “Indonesians will build big aeroplanes, passenger planes, right here in Bandung. And the whole city will come out to watch the first one fly.”",
        "Bun Bun asked if he could be the pilot. Papa said only if he promised not to tell jokes in the cockpit."
       ],
-      "bg": "track"
+      "bg": "track",
+      "when": {
+       "koko": "plane"
+      }
      }
     ],
     "only": [
@@ -5604,10 +5571,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly.",
-        "On the way home, a small plane droned low over the rooftops towards the airfield at Andir, where Papa said a handful of engineers were already building aircraft of their own. Papa stopped on the pavement to watch it, shading his eyes."
+        "Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly."
        ],
        "bg": "track"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "On the way home, a small plane droned low over the rooftops towards the airfield at Andir, where Papa said a handful of engineers were already building aircraft of their own. Papa stopped on the pavement to watch it, shading his eyes."
+       ],
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       },
       {
        "kind": "text",
@@ -5615,7 +5591,10 @@ window.STORY = {
         "“One day,” he said, “Indonesians will build big aeroplanes, passenger planes, right here in Bandung. And the whole city will come out to watch the first one fly.”",
         "Bun Bun asked if he could be the pilot. Papa said only if he promised not to tell jokes in the cockpit."
        ],
-       "bg": "track"
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       }
      ],
      "C": [
@@ -5919,10 +5898,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly.",
-        "On the way home, a small plane droned low over the rooftops towards the airfield at Andir, where Papa said a handful of engineers were already building aircraft of their own. Papa stopped on the pavement to watch it, shading his eyes."
+        "Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly."
        ],
        "bg": "track"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "On the way home, a small plane droned low over the rooftops towards the airfield at Andir, where Papa said a handful of engineers were already building aircraft of their own. Papa stopped on the pavement to watch it, shading his eyes."
+       ],
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       },
       {
        "kind": "text",
@@ -5930,7 +5918,10 @@ window.STORY = {
         "“One day,” he said, “Indonesians will build big aeroplanes, passenger planes, right here in Bandung. And the whole city will come out to watch the first one fly.”",
         "Bun Bun asked if he could be the pilot. Papa said only if he promised not to tell jokes in the cockpit."
        ],
-       "bg": "track"
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       }
      ],
      "D": [
@@ -6249,10 +6240,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly.",
-        "On the way home, a small plane droned low over the rooftops towards the airfield at Andir, where Papa said a handful of engineers were already building aircraft of their own. Papa stopped on the pavement to watch it, shading his eyes."
+        "Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly."
        ],
        "bg": "track"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "On the way home, a small plane droned low over the rooftops towards the airfield at Andir, where Papa said a handful of engineers were already building aircraft of their own. Papa stopped on the pavement to watch it, shading his eyes."
+       ],
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       },
       {
        "kind": "text",
@@ -6260,7 +6260,10 @@ window.STORY = {
         "“One day,” he said, “Indonesians will build big aeroplanes, passenger planes, right here in Bandung. And the whole city will come out to watch the first one fly.”",
         "Bun Bun asked if he could be the pilot. Papa said only if he promised not to tell jokes in the cockpit."
        ],
-       "bg": "track"
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       }
      ],
      "E": [
@@ -6515,10 +6518,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly.",
-        "On the way home, a small plane droned low over the rooftops towards the airfield at Andir, where Papa said a handful of engineers were already building aircraft of their own. Papa stopped on the pavement to watch it, shading his eyes."
+        "Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly."
        ],
        "bg": "track"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "On the way home, a small plane droned low over the rooftops towards the airfield at Andir, where Papa said a handful of engineers were already building aircraft of their own. Papa stopped on the pavement to watch it, shading his eyes."
+       ],
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       },
       {
        "kind": "text",
@@ -6526,7 +6538,10 @@ window.STORY = {
         "“One day,” he said, “Indonesians will build big aeroplanes, passenger planes, right here in Bandung. And the whole city will come out to watch the first one fly.”",
         "Bun Bun asked if he could be the pilot. Papa said only if he promised not to tell jokes in the cockpit."
        ],
-       "bg": "track"
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       }
      ]
     },
@@ -8262,7 +8277,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Kalau ada yang bertanya aroma masa kecilku, jawabannya bukan masakan Mama. Aroma masa kecilku adalah karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang.",
-       "Pagi itu aku berdiri di belakang meja, sudah lengkap dengan blus seragam sekolah, tertutup celemek supaya tidak kotor. Ibu Imas, langganan setia kami, mau beli kacang hijau untuk masak. Dia tinggal hanya dua rumah dari kami. Aku timbang kacang hijau pesanannya. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang."
+       "Pagi itu aku berdiri di belakang meja, sudah lengkap dengan blus seragam sekolah, tertutup celemek supaya tidak kotor. Ibu Imas, tetangga dua rumah dari kami, mau beli kacang hijau. Aku timbang pesanannya. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang."
       ]
      },
      {
@@ -8286,14 +8301,13 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang ujung kirinya, menutup aksara Tionghoa yang dulu ada di situ, sehingga yang tersisa hanya TOKO HALIM dengan huruf yang dicat rapi. Tapi cat itu tidak pernah benar-benar menang. Kalau kamu berdiri di tempat yang tepat dan matahari datang dari sudut tertentu, huruf-huruf lama itu masih samar terlihat, seperti bekas telapak tangan di kaca jendela. Aku suka mencarinya, penasaran seperti apa tampaknya toko kita dengan papan nama Tionghoanya."
+       "Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang ujung kirinya, menutup aksara Tionghoa yang dulu ada di situ, sehingga yang tersisa hanya TOKO HALIM dengan huruf yang dicat rapi. Tapi cat itu tidak pernah benar-benar menang. Kalau kamu berdiri di tempat yang tepat dan matahari datang dari sudut tertentu, huruf-huruf lama itu masih samar terlihat, seperti bekas telapak tangan di kaca jendela. Aku suka mencarinya."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Di rumah tidak ada yang menyinggungnya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” kata Mama.",
-       "Ada hal-hal yang tidak kami diskusikan di rumah. Bukan karena tidak penting, tapi karena terlalu penting."
+       "Di rumah tidak ada yang menyinggungnya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” kata Mama."
       ]
      },
      {
@@ -8306,7 +8320,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Di bangku dekat laci uang, Pikiran Rakyat milik Papa terlipat di halaman berita tentang Repelita, rencana pembangunan lima tahun yang baru: jalan, beras, pupuk, kemajuan. Papa membaca berita semacam itu setiap pagi, seperti membaca ramalan cuaca, dengan harapan dan sedikit sangsi.",
+       "Di bangku dekat laci uang tergeletak Pikiran Rakyat milik Papa. Papa membacanya setiap pagi, seperti membaca ramalan cuaca. Repelita, Pepera, IGGI, dan banyak istilah lain seperti itu yang dia tekuni.",
        "Lalu Cici turun tangga dengan buku-buku sekolah hukum di kepitan lengannya. Ia mencium pipi Mama, mencomot sebutir kacang dari ember, dan mengedipkan mata kepadaku. “Jangan telat, Lin. Nanti Suster Fransiska menyuruhmu menulis seratus kalimat.”"
       ],
       "bg": "downstairs"
@@ -8321,7 +8335,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Ia mencocokkan rantang bekal dengan daftar itu satu per satu, bibirnya bergerak tanpa suara. Ci Hwa percaya pada daftar seperti Papa percaya pada timbangannya."
+       "Ci Hwa percaya pada daftar seperti Papa percaya pada timbangannya."
       ],
       "bg": "breakfast"
      },
@@ -8349,15 +8363,15 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Koko menelan bagiannya tanpa mengangkat mata dari gembok. “Cuci tangan,” tambahku. “Koko, gembok itu sudah diutak-atik dari subuh.”",
-       "Minyak ikan itu rasanya unik, dan sepertinya tidak semua anak di Bandung suka. Tapi aku suka memegang sendoknya dan menyuapi kakak-adikku. Menolong orang-orang untuk hidup sehat rasanya menenangkan, seperti sebuah panggilan hidup."
+       "“Cuci tangan,” tambahku. “Koko, gembok itu sudah diutak-atik dari subuh.”",
+       "Aku suka memegang sendoknya dan menyuapi kakak-adikku. Menolong orang-orang untuk hidup sehat rasanya menenangkan, seperti sebuah panggilan hidup."
       ],
       "bg": "breakfast"
      },
      {
       "kind": "text",
       "paras": [
-       "Lalu Cici berseru dari bawah tangga, “Ayo, semua. Telat,” dan semua serentak bergerak. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah tertanam sedari dulu."
+       "Lalu Cici berseru dari bawah tangga, “Ayo, semua. Telat,” dan semua serentak bergerak."
       ],
       "bg": "breakfast"
      },
@@ -8372,7 +8386,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Mama sudah menanam bunga di belakang toko sejak sebelum kami lahir, dan Cici mewarisi bakat berkebunnya. Apa saja yang dia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin tangan dia. Diam-diam pula aku pikir, sepertinya tidak."
+       "Cici mewarisi tangan dingin Mama. Apa saja yang dia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin tangan dia. Diam-diam pula aku pikir, sepertinya tidak."
       ],
       "bg": "flowers"
      }
@@ -8674,7 +8688,9 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Di etalase toko piringan hitam di seberang ada poster lukisan tangan: Halo Bandung, piringan hitam baru The Rollies, band asli Bandung. Empat pemuda berambut gondrong menyeringai dari poster itu. Cici menyenandungkan sesuatu, lalu pura-pura tidak. Aku pura-pura tidak dengar. Begitulah kami bersaudara: saling menjaga rahasia kecil yang sebetulnya bukan rahasia."
+       "Toko piringan hitam di seberang sedang memutar lagu. Cici ikut bersenandung.",
+       "The Rollies. Ada rasa bangga melihat band Bandung sesukses mereka dengan album barunya.",
+       "Aku ikut bersenandung, berulang-ulang, sampai aku sadar Cici sudah selesai."
       ]
      },
      {
@@ -8865,7 +8881,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Kami menanjak Jalan Dago dengan sepeda yang oleng-oleng, aku di boncengan memangku keranjang berisi daun pandan dan gula aren. Pohon-pohon di kiri-kanan jalan begitu tinggi sampai ujungnya bertemu di atas kepala kami, dan cahaya sore jatuh lewat sela-sela daunnya seperti uang receh yang ditaburkan. Kami melewati Gedung Sate dengan atap bertingkatnya yang ujungnya mirip tusuk sate. Dekat gerbang ITB, Koko harus berdiri di atas pedal. Di tembok, mahasiswa-mahasiswa berambut gondrong duduk sambil memetik gitar, menyanyikan lagu The Beatles dan mengedarkan majalah musik Aktuil yang sudah lecek. Spanduk di pagar sudah setengah robek. Aku hanya bisa membaca satu kata: MAHASISWA."
+       "Kami menanjak Jalan Dago dengan sepeda yang oleng-oleng, aku di boncengan memangku keranjang berisi daun pandan dan gula aren. Pohon-pohon di kiri-kanan jalan begitu tinggi sampai ujungnya bertemu di atas kepala kami, dan cahaya sore jatuh lewat sela-sela daunnya seperti uang receh yang ditaburkan. Kami melewati Gedung Sate dengan atap bertingkatnya yang ujungnya mirip tusuk sate. Dekat gerbang ITB, Koko harus berdiri di atas pedal. Di tembok, mahasiswa-mahasiswa berambut gondrong duduk sambil memetik gitar, menyanyikan lagu The Beatles dan mengedarkan majalah musik Aktuil yang sudah lecek."
       ]
      },
      {
@@ -8885,12 +8901,6 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Aku memandangi punggung kakakku, kemejanya yang basah oleh keringat, raket yang bergoyang di antara bahunya. Selama ini kukira isi kepala Koko hanya gembok, mesin, dan kok bulu tangkis. Ternyata ada Jerman juga. Barangkali setiap orang di rumah kami diam-diam menyimpan kaleng biskuitnya sendiri, dan hanya aku yang belum tahu harus mengisi punyaku dengan apa."
-      ]
-     },
-     {
-      "kind": "text",
-      "paras": [
-       "Suara gitar para mahasiswa makin lama makin jauh di belakang kami. Empat tahun lalu, kata Papa, ada band yang dipenjara karena memainkan lagu-lagu seperti itu. Sekarang anak-anak muda menyanyikannya di tembok kampus, siang bolong, dan tidak ada yang menoleh. Zaman, kata Papa, kadang berubah seperti cuaca Bandung: pelan-pelan, lalu tiba-tiba."
       ]
      },
      {
@@ -9305,7 +9315,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Suatu Minggu di bulan Juli kami tinggal sampai malam, karena sebuah keluarga di kampung di bawah halaman itu sedang mengadakan wayang golek untuk sunatan anaknya, dan semua orang diundang. Koko datang bersepeda untuk menjemput kami dan akhirnya ikut menonton. Dalangnya duduk bersila di balik panggung dari batang pisang, dengan gamelan di belakangnya, dan membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Bun Bun duduk paling depan. Ia tidak peduli pada para pangeran atau para raksasa. Yang ia pedulikan cuma Cepot, si badut bermuka merah yang senyumnya lebar, yang mengolok-olok semua orang, bahkan para dewa, dalam bahasa Sunda yang begitu cepat dan kurang ajar sampai orang-orang dewasa menutupi tawa mereka dengan tangan."
+        "Suatu Minggu di bulan Juli, ada keluarga di kampung di bawah halaman itu yang mengadakan wayang golek. Semua orang diundang. Bun Bun duduk paling depan. Dia tidak peduli pada pangeran, raksasa, atau bahkan ceritanya. Yang dia perhatikan cuma si Cepot, wayang bermuka merah bersenyum lebar. Biasanya dia berperan sebagai pelayan yang suka melucu, yang senang meledek semua orang, dari rakyat jelata sampai batara dewa."
        ]
       },
       {
@@ -9343,25 +9353,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Suatu sore ia menurunkan sebuah botol pendek berisi tablet putih dan mengguncangnya sampai berderak. “Kina,” katanya. “Untuk demam. Dibuat di sini, di Bandung, di pabrik di Jalan Pajajaran, sejak sebelum saya lahir.” Ia memutar botol itu supaya aku bisa membaca labelnya, lalu mengerutkan dahi melihat sepucuk surat di atas meja. “Dan setiap beberapa tahun, surat dari pabrik itu datang dengan nama baru di kepalanya. Pemerintah selalu saja membereskan sesuatu. Tabletnya tetap sama. Itu yang penting.”"
+        "Suatu sore ia menurunkan sebuah botol pendek berisi tablet putih dan mengguncangnya sampai berderak. “Kina,” katanya. “Untuk demam. Dulu ini obat malaria kita yang paling penting. Dibuat di sini, di Bandung, di pabrik di Jalan Pajajaran, sejak sebelum saya lahir.” Ia memutar botol itu supaya aku bisa membaca labelnya, lalu mengerutkan dahi melihat sepucuk surat di atas meja. “Dan setiap beberapa tahun, surat dari pabrik itu datang dengan nama baru di kepalanya. Pemerintah selalu saja membereskan sesuatu. Tabletnya tetap sama. Itu yang penting.”"
        ]
       },
       {
        "kind": "text",
        "paras": [
         "“Dan jangan pernah,” kata Pak Hendra, mengetuk meja sekali untuk setiap kata, “sekali-kali menebak takaran. Kalau tidak yakin, tanya. Kalau saya tidak ada, tunggu. Obat yang ditebak-tebak bukan obat. Itu untung-untungan.”"
-       ]
-      },
-      {
-       "kind": "text",
-       "paras": [
-        "Minggu berikutnya ia menyuruhku ke Jalan Asia Afrika membawa sepucuk surat, untuk mengambil sekotak tablet yang sama dari apotek besar di sudut jalan. Gedungnya panjang, rendah, dan putih, dengan pagar hias di sepanjang atasnya, genteng merah di belakangnya, dan jendela-jendela toko yang tinggi di bawah kanopi bertopang besi berukir. Aku menaiki dua anak tangga berubin gelap dan mendorong salah satu pintu kacanya yang tinggi. Di dalam, mejanya dua kali lebih panjang daripada meja Pak Hendra, dan tiga apoteker berjas putih bergerak di baliknya tanpa terburu-buru."
-       ]
-      },
-      {
-       "kind": "text",
-       "paras": [
-        "“Rathkamp,” kata Pak Hendra waktu aku kembali, seolah-olah aku bertanya. “Di situ saya belajar, waktu umur saya tidak jauh dari kokomu sekarang. Menyapu, seperti kamu. Melipat, seperti kamu. Ayah saya kenal orang-orang di sana. Karena itulah anak seperti saya bisa dapat sapu di situ.” Apa pun tulisan di atas pintunya sekarang, ia tetap menyebutnya Rathkamp, dan aku memutuskan untuk ikut menyebutnya begitu."
        ]
       },
       {
@@ -10597,14 +10595,14 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Sesudah itu barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus mereka yang paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Aku mendongak ke atap bertingkatnya dan teringat waktu melewatinya di boncengan sepeda Koko, memangku keranjang daun pandan. Ujungnya masih saja mirip tusuk sate. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: Tujuh belasan tahun depan, Cici di mana? Aku tidak tahu jawabannya. Aku hanya tahu, bukan di sini."
+       "Sesudah itu barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: Tujuh belasan tahun depan, Cici di mana? Aku tidak tahu jawabannya. Aku hanya tahu, bukan di sini."
       ],
       "bg": "d12"
      },
      {
       "kind": "text",
       "paras": [
-       "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
+       "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung di bawah untaian bola lampu untuk wayang golek, dan gamelannya berbunyi semalam suntuk. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
       ],
       "bg": "wayang"
      },
@@ -10614,13 +10612,6 @@ window.STORY = {
        "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun sudah tertidur di pangkuan Koko sebelum perang pertama, tapi ia terbangun setiap kali Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Cici tertawa mendengar semua lelucon dalam bahasa Sunda, dan aku memperhatikannya tertawa, berusaha mengingat persis seperti apa rupanya."
       ],
       "bg": "wayang2"
-     },
-     {
-      "kind": "text",
-      "paras": [
-       "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun."
-      ],
-      "bg": "savings"
      },
      {
       "kind": "text",
@@ -10689,7 +10680,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. Akhir-akhir ini ia suka memanggilku “Teh Alin”, seperti anak-anak Sunda di ujung jalan, karena ia tahu itu membuatku jengkel. Malam ini ia memanggilku “Ci Alin”. Berarti ia sungguh-sungguh. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
+       "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
       ],
       "bg": "piggy"
      },
@@ -10735,14 +10726,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Begitu barisan bubar, aku berlari kembali menyusuri pinggir jalan dengan kamera kotakku, dan kudapati Bun Bun masih memberi hormat, khidmat seperti seorang jenderal, padahal barisan terakhir sudah lewat, dengan Cici di sebelahnya memegang bendera kertas kecil yang dibelikannya. Di balik foto itu kutulis: Di mana Cici tujuh belasan tahun depan?"
+        "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku di barisan ketiga. Begitu barisan bubar, aku berlari kembali menyusuri pinggir jalan dengan kamera kotakku, dan kudapati Bun Bun masih memberi hormat, khidmat seperti seorang jenderal, padahal barisan terakhir sudah lewat, dengan Cici di sebelahnya memegang bendera kertas kecil yang dibelikannya. Di balik foto itu kutulis: Di mana Cici tujuh belasan tahun depan?"
        ],
        "bg": "b12"
       },
       {
        "kind": "text",
        "paras": [
-        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
+        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung di bawah untaian bola lampu untuk wayang golek, dan gamelannya berbunyi semalam suntuk. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
        ],
        "bg": "wayang"
       },
@@ -10752,13 +10743,6 @@ window.STORY = {
         "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan, dan waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, Cici tertawa begitu keras sampai harus berpegangan pada Koko. Kuangkat kameraku dan kutekan tuasnya. Dua hari kemudian, di kamar gelap, foto itu muncul hampir hitam semua, kecuali sebuah bola lampu dan lengkung putih samar sebuah senyum. Tetap kusimpan. Aku tahu senyum siapa itu."
        ],
        "bg": "wayang2"
-      },
-      {
-       "kind": "text",
-       "paras": [
-        "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun."
-       ],
-       "bg": "savings"
       },
       {
        "kind": "text",
@@ -10827,7 +10811,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. Akhir-akhir ini ia suka memanggilku “Teh Alin”, seperti anak-anak Sunda di ujung jalan, karena ia tahu itu membuatku jengkel. Malam ini ia memanggilku “Ci Alin”. Berarti ia sungguh-sungguh. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
+        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
        ],
        "bg": "piggy"
       },
@@ -10880,14 +10864,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Bun Bun menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil, dan aku membelikan mereka berdua kue kecil bersalut gula merah putih dari Rasa dengan upahku sendiri, lalu kucatat di buku. Malamnya, di halaman belakang buku penjualanku, kutulis: Di mana Cici tujuh belasan tahun depan?"
+        "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku di barisan ketiga. Bun Bun menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil, dan aku membelikan mereka berdua kue kecil bersalut gula merah putih dari Rasa dengan upahku sendiri, lalu kucatat di buku. Malamnya, di halaman belakang buku penjualanku, kutulis: Di mana Cici tujuh belasan tahun depan?"
        ],
        "bg": "c12"
       },
       {
        "kind": "text",
        "paras": [
-        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
+        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung di bawah untaian bola lampu untuk wayang golek, dan gamelannya berbunyi semalam suntuk. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
        ],
        "bg": "wayang"
       },
@@ -10897,13 +10881,6 @@ window.STORY = {
         "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, ia menawar harga sebutir telur dengan seorang pedagang pasar, dan kalah. “Dia lebih payah daripada Ko Awan,” bisik Bun Bun, cukup keras sampai Koko mendengar, dan Koko mendorongnya jatuh dari tikar."
        ],
        "bg": "wayang2"
-      },
-      {
-       "kind": "text",
-       "paras": [
-        "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun."
-       ],
-       "bg": "savings"
       },
       {
        "kind": "text",
@@ -10972,7 +10949,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. Akhir-akhir ini ia suka memanggilku “Teh Alin”, seperti anak-anak Sunda di ujung jalan, karena ia tahu itu membuatku jengkel. Malam ini ia memanggilku “Ci Alin”. Berarti ia sungguh-sungguh. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
+        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
        ],
        "bg": "piggy"
       },
@@ -11025,7 +11002,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Waktu barisan kami lewat, kudengar Bun Bun di pinggir jalan menyenandungkan Manuk Dadali keras-keras, padahal Cici berdiri tepat di sebelahnya. Sepanjang jalan aku melotot ke arahnya. Ia nyengir lalu memberi hormat."
+        "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku di barisan ketiga. Waktu barisan kami lewat, kudengar Bun Bun di pinggir jalan menyenandungkan Manuk Dadali keras-keras, padahal Cici berdiri tepat di sebelahnya. Sepanjang jalan aku melotot ke arahnya. Ia nyengir lalu memberi hormat."
        ],
        "bg": "d12"
       },
@@ -11039,7 +11016,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
+        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung di bawah untaian bola lampu untuk wayang golek, dan gamelannya berbunyi semalam suntuk. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
        ],
        "bg": "wayang"
       },
@@ -11049,13 +11026,6 @@ window.STORY = {
         "Kali ini Bun Bun sudah hafal lelucon Cepot sebelum Cepot mengucapkannya, dan ia ikut mengucapkannya dengan suara yang sama cempreng dan kurang ajarnya, sampai ibu-ibu di depan kami menoleh dan melotot. Cici memandanginya dengan heran. “Kamu belajar dari mana?” “Rahasia,” kata Bun Bun, dan aku mencubitnya."
        ],
        "bg": "wayang2"
-      },
-      {
-       "kind": "text",
-       "paras": [
-        "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun."
-       ],
-       "bg": "savings"
       },
       {
        "kind": "text",
@@ -11124,7 +11094,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. Akhir-akhir ini ia suka memanggilku “Teh Alin”, seperti anak-anak Sunda di ujung jalan, karena ia tahu itu membuatku jengkel. Malam ini ia memanggilku “Ci Alin”. Berarti ia sungguh-sungguh. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
+        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
        ],
        "bg": "piggy"
       },
@@ -11199,14 +11169,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Bun Bun, yang sudah sembuh benar, menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil. Malamnya, di buku catatan obatku, aku menulis: Di mana Cici tujuh belasan tahun depan? Di mana pun itu, jangan lupa pakai baju hangat."
+        "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku di barisan ketiga. Bun Bun, yang sudah sembuh benar, menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil. Malamnya, di buku catatan obatku, aku menulis: Di mana Cici tujuh belasan tahun depan? Di mana pun itu, jangan lupa pakai baju hangat."
        ],
        "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
-        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan wayang golek, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
+        "Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung di bawah untaian bola lampu untuk wayang golek, dan gamelannya berbunyi semalam suntuk. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
        ],
        "bg": "wayang"
       },
@@ -11216,13 +11186,6 @@ window.STORY = {
         "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun mengumumkan bahwa pasien yang sudah sembuh boleh begadang, dan ia bertahan sampai Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Lalu ia tertawa begitu keras sampai aku mengukur suhunya sekali lagi, untuk berjaga-jaga."
        ],
        "bg": "wayang2"
-      },
-      {
-       "kind": "text",
-       "paras": [
-        "Kucatat setiap antaran di buku, seperti pesan Papa. Deretan angka lima rupiah itu makin lama makin panjang, seperti barisan semut Bun Bun."
-       ],
-       "bg": "savings"
       },
       {
        "kind": "text",
@@ -11291,7 +11254,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. Akhir-akhir ini ia suka memanggilku “Teh Alin”, seperti anak-anak Sunda di ujung jalan, karena ia tahu itu membuatku jengkel. Malam ini ia memanggilku “Ci Alin”. Berarti ia sungguh-sungguh. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
+        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
        ],
        "bg": "piggy"
       },
@@ -13913,7 +13876,10 @@ window.STORY = {
       "paras": [
        "Dalam perjalanan pulang, sebuah pesawat kecil menderu rendah di atas atap-atap rumah menuju lapangan terbang Andir, tempat, kata Papa, segelintir insinyur sudah mulai membuat pesawat sendiri. Papa berhenti di trotoar untuk melihatnya, tangannya menaungi mata."
       ],
-      "bg": "track"
+      "bg": "track",
+      "when": {
+       "koko": "plane"
+      }
      },
      {
       "kind": "text",
@@ -13921,7 +13887,10 @@ window.STORY = {
        "“Suatu hari,” katanya, “orang Indonesia akan membuat pesawat besar, pesawat penumpang, di sini, di Bandung. Dan seluruh kota akan keluar untuk menonton yang pertama terbang.”",
        "Bun Bun bertanya apa ia boleh jadi pilotnya. Kata Papa boleh, asal ia berjanji tidak melucu di kokpit. Bun Bun berjanji. Tidak ada seorang pun dari kami yang percaya."
       ],
-      "bg": "track"
+      "bg": "track",
+      "when": {
+       "koko": "plane"
+      }
      }
     ],
     "only": [
@@ -14243,7 +14212,10 @@ window.STORY = {
        "paras": [
         "Dalam perjalanan pulang, sebuah pesawat kecil menderu rendah di atas atap-atap rumah menuju lapangan terbang Andir, tempat, kata Papa, segelintir insinyur sudah mulai membuat pesawat sendiri. Papa berhenti di trotoar untuk melihatnya, tangannya menaungi mata."
        ],
-       "bg": "track"
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       },
       {
        "kind": "text",
@@ -14251,7 +14223,10 @@ window.STORY = {
         "“Suatu hari,” katanya, “orang Indonesia akan membuat pesawat besar, pesawat penumpang, di sini, di Bandung. Dan seluruh kota akan keluar untuk menonton yang pertama terbang.”",
         "Bun Bun bertanya apa ia boleh jadi pilotnya. Kata Papa boleh, asal ia berjanji tidak melucu di kokpit. Bun Bun berjanji. Tidak ada seorang pun dari kami yang percaya."
        ],
-       "bg": "track"
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       }
      ],
      "C": [
@@ -14573,7 +14548,10 @@ window.STORY = {
        "paras": [
         "Dalam perjalanan pulang, sebuah pesawat kecil menderu rendah di atas atap-atap rumah menuju lapangan terbang Andir, tempat, kata Papa, segelintir insinyur sudah mulai membuat pesawat sendiri. Papa berhenti di trotoar untuk melihatnya, tangannya menaungi mata."
        ],
-       "bg": "track"
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       },
       {
        "kind": "text",
@@ -14581,7 +14559,10 @@ window.STORY = {
         "“Suatu hari,” katanya, “orang Indonesia akan membuat pesawat besar, pesawat penumpang, di sini, di Bandung. Dan seluruh kota akan keluar untuk menonton yang pertama terbang.”",
         "Bun Bun bertanya apa ia boleh jadi pilotnya. Kata Papa boleh, asal ia berjanji tidak melucu di kokpit. Bun Bun berjanji. Tidak ada seorang pun dari kami yang percaya."
        ],
-       "bg": "track"
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       }
      ],
      "D": [
@@ -14910,7 +14891,10 @@ window.STORY = {
        "paras": [
         "Dalam perjalanan pulang, sebuah pesawat kecil menderu rendah di atas atap-atap rumah menuju lapangan terbang Andir, tempat, kata Papa, segelintir insinyur sudah mulai membuat pesawat sendiri. Papa berhenti di trotoar untuk melihatnya, tangannya menaungi mata."
        ],
-       "bg": "track"
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       },
       {
        "kind": "text",
@@ -14918,7 +14902,10 @@ window.STORY = {
         "“Suatu hari,” katanya, “orang Indonesia akan membuat pesawat besar, pesawat penumpang, di sini, di Bandung. Dan seluruh kota akan keluar untuk menonton yang pertama terbang.”",
         "Bun Bun bertanya apa ia boleh jadi pilotnya. Kata Papa boleh, asal ia berjanji tidak melucu di kokpit. Bun Bun berjanji. Tidak ada seorang pun dari kami yang percaya."
        ],
-       "bg": "track"
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       }
      ],
      "E": [
@@ -15189,7 +15176,10 @@ window.STORY = {
        "paras": [
         "Dalam perjalanan pulang, sebuah pesawat kecil menderu rendah di atas atap-atap rumah menuju lapangan terbang Andir, tempat, kata Papa, segelintir insinyur sudah mulai membuat pesawat sendiri. Papa berhenti di trotoar untuk melihatnya, tangannya menaungi mata."
        ],
-       "bg": "track"
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       },
       {
        "kind": "text",
@@ -15197,7 +15187,10 @@ window.STORY = {
         "“Suatu hari,” katanya, “orang Indonesia akan membuat pesawat besar, pesawat penumpang, di sini, di Bandung. Dan seluruh kota akan keluar untuk menonton yang pertama terbang.”",
         "Bun Bun bertanya apa ia boleh jadi pilotnya. Kata Papa boleh, asal ia berjanji tidak melucu di kokpit. Bun Bun berjanji. Tidak ada seorang pun dari kami yang percaya."
        ],
-       "bg": "track"
+       "bg": "track",
+       "when": {
+        "koko": "plane"
+       }
       }
      ]
     },

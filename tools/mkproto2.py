@@ -54,8 +54,8 @@ def papa9(paras):
     k=next((i for i,x in enumerate(paras) if x.startswith(PAPA9)),None)
     return tp(chunk(paras)) if k is None else tp(chunk(paras[:k]))+[dict(p,bg='store2') for p in tp(chunk(paras[k:]))]
 BGS={6:'braga',7:'store',8:'pasar',9:'bike',10:'veranda',11:'hall',12:'piggy'}
-cfg={'en':(R+'story/lanterns-en.md','## Act Two: The Gift','## Act Two branches','Scene {n} of 17 · {t}','Scene {n}: {t}','Nobody was really leaving forever.','She wrote every delivery in the book, as Papa had said.'),
-     'id':(R+'story/lampion-id.md','## Hadiah\n','## Cabang Hadiah','Adegan {n} dari 17 · {t}','Adegan {n}: {t}','Tidak ada yang benar-benar pergi untuk selamanya.','Kucatat setiap antaran di buku, seperti pesan Papa.')}
+cfg={'en':(R+'story/lanterns-en.md','## Act Two: The Gift','## Act Two branches','Scene {n} of 17 · {t}','Scene {n}: {t}','Nobody was really leaving forever.','Every night, while Cici was up on the roof with her flowers'),
+     'id':(R+'story/lampion-id.md','## Hadiah\n','## Cabang Hadiah','Adegan {n} dari 17 · {t}','Adegan {n}: {t}','Tidak ada yang benar-benar pergi untuk selamanya.','Setiap malam, selagi Cici di atap')}
 def dinner(a,alt=False):  # the moon-night dinner in every version of scene 11: Koko and Alin's answer, Bun Bun's moon lady (two pages), then Ci Hwa and Alin's answer
     d=a['dinner']; t=lambda ps,**k:{"kind":"text","paras":[strip(x) for x in ps],"bg":"dinner",**k}
     ask=lambda bp,q,os:{"kind":"list","bp":bp,"bg":"dinner","q":q,"opts":[{"id":o[0],"key":k,"label":o[1],"hint":"","main":False,"written":True,"echo":o[2]} for k,o in zip('ABC',os)]}

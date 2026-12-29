@@ -1,5 +1,5 @@
-WEN="Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea."
-WID="Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
+WEN="Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a *wayang golek*, with music that went on all night. The whole family went, even Mama, with a mat and a flask of tea."
+WID="Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung di bawah untaian bola lampu untuk *wayang golek*, dan gamelannya berbunyi semalam suntuk. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh."
 C={"en":{
 "head":"### Storyline C: The bakery (Act Two)",
 "hook":"*A Rasa bakery van loading spices at the market gate*",
@@ -37,10 +37,10 @@ C={"en":{
 "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
 "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.",
 "“Not yet,” Cici whispered.",
-"Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own wages, and wrote it in the book. That night, at the back of her sales book, she wrote: *Where will you be next seventeenth, Ci?*",
+"Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own wages, and wrote it in the book. That night, at the back of her sales book, she wrote: *Where will you be next seventeenth, Ci?*",
 WEN+" The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. When Cepot came on, the red-faced clown who made fun of everyone, even the gods, he haggled with a market seller over the price of one egg, and lost. “He’s worse than Ko Awan,” Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat."]]),
 "lead11":"As the main path, including branch point 4 (school hall or home), up to “Nobody was really leaving forever.” The rest of the scene becomes:",
-"rejoin":"Then as the main path, from “She wrote every delivery in the book, as Papa had said” to the end of scene 12.",
+"rejoin":"Then as the main path, from “Every night, while Cici was up on the roof with her flowers” to the end of scene 12.",
 },
 "id":{
 "head":"### Cerita C: Toko Kue (Hadiah)",
@@ -79,10 +79,10 @@ WEN+" The *dalang* made the wooden puppets fight and weep and sing, doing every 
 "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
 "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum, upacaranya?” Ini pasti Bun Bun.",
 "“Belum,” bisik Cici.",
-"Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga ikut berdandan. Bun Bun menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil, dan aku membelikan mereka berdua kue kecil bersalut gula merah putih dari Rasa dengan upahku sendiri, lalu kucatat di buku. Malamnya, di halaman belakang buku penjualanku, kutulis: *Di mana Cici tujuh belasan tahun depan?*",
+"Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku di barisan ketiga. Bun Bun menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil, dan aku membelikan mereka berdua kue kecil bersalut gula merah putih dari Rasa dengan upahku sendiri, lalu kucatat di buku. Malamnya, di halaman belakang buku penjualanku, kutulis: *Di mana Cici tujuh belasan tahun depan?*",
 WID+" Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, ia menawar harga sebutir telur dengan seorang pedagang pasar, dan kalah. “Dia lebih payah daripada Ko Awan,” bisik Bun Bun, cukup keras sampai Koko mendengar, dan Koko mendorongnya jatuh dari tikar."]]),
 "lead11":"Sama dengan jalur utama, termasuk Pilihan 4 (aula sekolah atau di rumah), sampai “Tidak ada yang benar-benar pergi untuk selamanya.” Sisa adegannya menjadi:",
-"rejoin":"Lalu sama dengan jalur utama, dari “Kucatat setiap antaran di buku, seperti pesan Papa” sampai akhir adegan 12.",
+"rejoin":"Lalu sama dengan jalur utama, dari “Setiap malam, selagi Cici di atap” sampai akhir adegan 12.",
 }}
 def md(L):
     d=C[L]; o=[d["head"],d["hook"],d["intro"]]

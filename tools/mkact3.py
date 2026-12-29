@@ -62,7 +62,7 @@ for L,c in CFG.items():
                     a=find(p['first']); b=find(p['last'],a); ps=main[a:b+1]
                     assert not any(x.startswith(('**◆','- ','#')) for x in ps),(L,p['first'])
                     game(ps)
-                    if not p.get('when'): md+=[c['one' if a==b else 'many'].format(a=quote(ps[0]),b=quote(ps[-1])),'']
+                    if not p.get('when') or p.get('cond'): x=c['one' if a==b else 'many'].format(a=quote(ps[0]),b=quote(ps[-1])); md+=[x[:-2]+' ('+p['cond']+').*' if p.get('cond') else x,'']
                 elif k=='sub':
                     x=main[find(p['first'])]; assert x.count(p['old'])==1
                     add([x.replace(p['old'],p['new'])]); md+=[c['chg'].format(a=quote(x),o=p['old'],w=p['cond']),'','*'+p['new']+'*','']

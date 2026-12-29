@@ -29,7 +29,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Alin stood behind the counter, already in her school blouse, with an apron over the top to keep it clean. Bu Imas, one of their most loyal customers, lived only two doors down, and she wanted mung beans for her cooking. Alin weighed them out. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.",
+      "Alin stood behind the counter, already in her school blouse, with an apron over the top to keep it clean. Bu Imas from two doors down wanted mung beans, and Alin weighed them out. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.",
       "“Pas,” she said. Exact.",
       "“Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Imas said in Sundanese. Alin stopped short. Being compared to Cici was the highest praise there was. “Thank you,” was all she said."
      ]
@@ -43,7 +43,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door.",
+      "Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them.",
       "Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said."
      ]
     },
@@ -51,14 +51,14 @@ window.LANTERNS = {
      "kind": "text",
      "paras": [
       "In the corner, Mama ran her finger down the buku bon, the credit book, where the neighbours’ debts were written in pencil. “Bu Imas, Rp 40 for last week,” Mama said gently. Bu Imas laughed and promised Friday. It was always Friday.",
-      "On the stool beside the till, Papa’s copy of Pikiran Rakyat lay folded open to a headline about the government’s new Five-Year Plan: roads, rice, fertiliser, progress."
+      "On the stool beside the till lay Papa’s copy of Pikiran Rakyat. He read it every morning, like a weather forecast. Repelita, Pepera, IGGI, and plenty of other terms like that: he studied them all."
      ]
     },
     {
      "kind": "text",
      "paras": [
       "Cici came down the stairs with her law-school books under one arm, kissed Mama, stole a peanut from the bucket and winked at Alin. “Don’t be late, Alin. Suster Fransiska will make you write lines.”",
-      "Upstairs, breakfast ran the way it always did. Ci Hwa, already buttoned into the red vest the senior girls wore to school, had pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school. She was checking the lunch tins against it, one by one."
+      "Upstairs, breakfast ran the way it always did. Ci Hwa, already buttoned into the red vest the senior girls wore to school, had pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school."
      ]
     },
     {
@@ -70,8 +70,8 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. Koko swallowed his without looking up from the padlock. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Cod liver oil had an unusual taste, and not every child in Bandung liked it, but Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
-      "Then Cici called up the stairs, “Ayo, everyone. Late,” and everybody moved at once. When Cici spoke, they all listened, as if it had been planted in them long ago."
+      "Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
+      "Then Cici called up the stairs, “Ayo, everyone. Late,” and everybody moved at once."
      ]
     },
     {
@@ -79,7 +79,7 @@ window.LANTERNS = {
      "paras": [
       "Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago.",
       "Cici looked after them the way she looked after all of them downstairs. She knew what each one needed before it began to droop. With Cici there, nobody had to worry about anything. Alin never had.",
-      "Mama had grown flowers behind the shop since before any of the children were born. Cici had her hands for it, and anything she planted grew. Secretly Alin hoped her own hands were as good. Secretly she thought they probably weren’t."
+      "Cici had Mama’s hands for it, and anything she planted grew. Secretly Alin hoped her own hands were as good. Secretly she thought they probably weren’t."
      ]
     }
    ],
@@ -307,8 +307,7 @@ window.LANTERNS = {
        "id": "o1",
        "key": "B",
        "label": "Ask loudly, “But who will help Mama with the house?”",
-       "hint": "",
-       "main": false,
+       "hint": "main": false,
        "echo": "The words are out before she can stop them, and the whole table turns to look.",
        "branch": [
         [
@@ -330,8 +329,7 @@ window.LANTERNS = {
        "id": "o2",
        "key": "C",
        "label": "Leave the table and go up to the roof",
-       "hint": "",
-       "main": false,
+       "hint": "main": false,
        "echo": "Alin goes up to the roof, where Cici’s flowers are.",
        "branch": [
         [

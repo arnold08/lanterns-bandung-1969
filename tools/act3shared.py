@@ -22,7 +22,7 @@ def pen_box(L): return next(p for p in parts(L, 16) if p['k'] == 'main' and p['f
 def goodbye(L, after=()):
     ps = parts(L, 16)
     a = next(i for i, p in enumerate(ps) if p['k'] == 'main' and p['first'].startswith(('“And water', '“Terus siram')))
-    return ps[a:-1] + list(after) + ps[-1:]
+    return ps[a:-2] + list(after) + ps[-2:]  # the last two: Mama and the bow, then Papa and the plane
 PHOTO = {'en': ("Inside was a photograph.", "Under her arm was a sketchbook with a marbled cover, worn soft at the corners."),
          'id': ("Di dalamnya ada selembar foto.", "Di kepitan lengannya ada buku sketsa bersampul marmer, sudut-sudutnya sudah lembut karena sering dipegang.")}
 def photo(L, new, when, cond): return SUB(*PHOTO[L], new, when, 'leiden', cond)

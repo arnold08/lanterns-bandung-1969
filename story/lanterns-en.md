@@ -40,7 +40,7 @@ Scenes are numbered so branches can rejoin the main path at fixed moments: the a
 
 Toko Halim was always the first shop awake on Jalan Kiaracondong. By six o’clock sharp its shutters were folded back, and the dawn light crept in and spread across the buckets: rice in three grades, red beans, mung beans, peanuts with their papery skins, dried chillies, candlenuts, star anise. The whole shop smelled of sacks and spices.
 
-Alin stood behind the counter, already in her school blouse, with an apron over the top to keep it clean. Bu Imas, one of their most loyal customers, lived only two doors down, and she wanted mung beans for her cooking. Alin weighed them out. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.
+Alin stood behind the counter, already in her school blouse, with an apron over the top to keep it clean. Bu Imas from two doors down wanted mung beans, and Alin weighed them out. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.
 
 “Pas,” she said. Exact.
 
@@ -48,23 +48,23 @@ Alin stood behind the counter, already in her school blouse, with an apron over 
 
 The scale was older than Alin. The story went that Engkong had bought it from a trader who had since gone home to Holland, for three sacks of sugar and a promise that was never called in. Papa never said the story was true, but he never said it wasn’t, and in the Halim family that was how a story became true.
 
-Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door. Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said.
+Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them. Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said.
 
-In the corner, Mama ran her finger down the *buku bon*, the credit book, where the neighbours’ debts were written in pencil. “Bu Imas, Rp 40 for last week,” Mama said gently. Bu Imas laughed and promised Friday. It was always Friday. On the stool beside the till, Papa’s copy of *Pikiran Rakyat* lay folded open to a headline about the government’s new Five-Year Plan: roads, rice, fertiliser, progress.
+In the corner, Mama ran her finger down the *buku bon*, the credit book, where the neighbours’ debts were written in pencil. “Bu Imas, Rp 40 for last week,” Mama said gently. Bu Imas laughed and promised Friday. It was always Friday. On the stool beside the till lay Papa’s copy of *Pikiran Rakyat*. He read it every morning, like a weather forecast. Repelita, Pepera, IGGI, and plenty of other terms like that: he studied them all.
 
 Cici came down the stairs with her law-school books under one arm, kissed Mama, stole a peanut from the bucket and winked at Alin. “Don’t be late, Alin. Suster Fransiska will make you write lines.”
 
-Upstairs, breakfast ran the way it always did. Ci Hwa, already buttoned into the red vest the senior girls wore to school, had pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school. She was checking the lunch tins against it, one by one. Koko sat at the end of the table, saying nothing, eating rice with one hand and turning a broken padlock over in the other. He frowned at it as though it had just said something rude. Bun Bun put Papa’s reading glasses on the end of his nose, held up a newspaper upside down and said “Hmm. Hmm. Prices,” in Papa’s deepest voice. Even Koko snorted into his rice.
+Upstairs, breakfast ran the way it always did. Ci Hwa, already buttoned into the red vest the senior girls wore to school, had pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school. Koko sat at the end of the table, saying nothing, eating rice with one hand and turning a broken padlock over in the other. He frowned at it as though it had just said something rude. Bun Bun put Papa’s reading glasses on the end of his nose, held up a newspaper upside down and said “Hmm. Hmm. Prices,” in Papa’s deepest voice. Even Koko snorted into his rice.
 
-Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. Koko swallowed his without looking up from the padlock. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Cod liver oil had an unusual taste, and not every child in Bandung liked it, but Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.
+Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.
 
-Then Cici called up the stairs, “*Ayo*, everyone. Late,” and everybody moved at once. When Cici spoke, they all listened, as if it had been planted in them long ago.
+Then Cici called up the stairs, “*Ayo*, everyone. Late,” and everybody moved at once.
 
 Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago.
 
 Cici looked after them the way she looked after all of them downstairs. She knew what each one needed before it began to droop. With Cici there, nobody had to worry about anything. Alin never had.
 
-Mama had grown flowers behind the shop since before any of the children were born. Cici had her hands for it, and anything she planted grew. Secretly Alin hoped her own hands were as good. Secretly she thought they probably weren’t.
+Cici had Mama’s hands for it, and anything she planted grew. Secretly Alin hoped her own hands were as good. Secretly she thought they probably weren’t.
 
 ### 2. The way to school
 
@@ -264,7 +264,13 @@ On Saturday afternoon Cici took Alin to Jalan Braga, just the two of them. “A 
 
 Braga was not as grand as it had been in Papa’s stories. In the old days, Papa said, the Dutch had called Bandung the Paris of Java, and Braga was its heart, where ladies strolled in hats and white gloves. The hats were gone now, but the shop windows were still tall and the awnings were still up. On the corner a white building curved like a wave, with a tower as slim as a pencil. If Alin narrowed her eyes a little, she could still see Paris.
 
-Cici bought two scoops of ice cream at Sumber Hidangan, the old bakery that the Dutch had called Het Snoephuis, the sweet house. They ate slowly, watching the street. In the window of a record shop opposite, a hand-painted poster announced *Halo Bandung*, the new record by The Rollies, a local band. Four young men with shaggy hair grinned out from it. Cici hummed something and pretended she wasn’t.
+Cici bought two scoops of ice cream at Sumber Hidangan, the old bakery that the Dutch had called Het Snoephuis, the sweet house. They ate slowly, watching the street.
+
+The record shop opposite was playing a song, and Cici hummed along.
+
+The Rollies. It felt good to see a Bandung band doing so well with their new record.
+
+Alin hummed along too, round and round, until she realised that Cici had already stopped.
 
 On the walk back, Alin stopped at a stationer’s window. On a square of green velvet lay a fountain pen, black with a silver clip, the kind a real lawyer would sign real papers with. A little card gave the price. It was more than three months of her pocket money.
 
@@ -314,15 +320,13 @@ The next order was for Oma Lies in Dago, at the top of the hill, too far for a b
 
 “I’ll take you,” Koko said. “I’ve got badminton anyway.” It was the most he had said all week. He practised at a club near Dago, and his racquet was already strapped across his back like a sword. “Hold the basket. Don’t wriggle.”
 
-They wobbled up Jalan Dago in the late afternoon, Alin on the carrier with the basket of pandan leaves and palm sugar on her knees. On the way they passed Gedung Sate, with its little tiered roof that looked like satay on a stick. Koko had to stand on the pedals near the ITB gates, where students with long hair and guitars were sitting on the wall, strumming a Beatles song and passing around a dog-eared copy of *Aktuil*, the music magazine. A banner on the fence was half torn down; she could only read the word *MAHASISWA*, students.
+They wobbled up Jalan Dago in the late afternoon, Alin on the carrier with the basket of pandan leaves and palm sugar on her knees. On the way they passed Gedung Sate, with its little tiered roof that looked like satay on a stick. Koko had to stand on the pedals near the ITB gates, where students with long hair and guitars were sitting on the wall, strumming a Beatles song and passing around a dog-eared copy of *Aktuil*, the music magazine.
 
 “One day,” Koko panted, “I’ll study there.”
 
 “You?”
 
 “Engineering. Then maybe Germany. Pak Guru says Aachen is the best place in Europe for engines. If Ci Maggie can go to Holland…” He didn’t look back, and he said it so quietly she almost missed it. “Everyone has to go somewhere, Alin.”
-
-Alin listened to the students’ guitars fading behind them. Four years ago, Papa said, a band had gone to prison for playing songs like that. Now boys sang them on a university wall in broad daylight, and nobody even looked round.
 
 At the top of the hill Koko jumped off, unstrapped his racquet and swung it once, the way he did before every match. Alin asked what he practised so hard for, when there were no medals. “Badminton isn’t even in the Olympics,” he said. Then, after a while: “One day it will be. And we’ll win.”
 
@@ -431,13 +435,11 @@ Then came the silence for the heroes. The whole yard bowed its head. From the ot
 
 “Not yet,” Cici whispered.
 
-Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Alin looked up at its little tiered roof and remembered riding past it on the back of Koko’s bicycle, with the basket of pandan leaves in her lap. It still looked like satay on a stick. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and that night Alin drew the two of them side by side. Underneath she wrote: *Where will you be next seventeenth, Ci?* She didn’t know the answer. She only knew it wouldn’t be here.
+Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and that night Alin drew the two of them side by side. Underneath she wrote: *Where will you be next seventeenth, Ci?* She didn’t know the answer. She only knew it wouldn’t be here.
 
-Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun fell asleep on Koko’s lap before the first battle, but he woke up every time Cepot came on, the red-faced clown who made fun of everyone, even the gods. Cici laughed at all the Sundanese jokes, and Alin watched her laughing and tried to remember exactly how it looked.
+Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a *wayang golek*, with music that went on all night. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun fell asleep on Koko’s lap before the first battle, but he woke up every time Cepot came on, the red-faced clown who made fun of everyone, even the gods. Cici laughed at all the Sundanese jokes, and Alin watched her laughing and tried to remember exactly how it looked.
 
-She wrote every delivery in the book, as Papa had said. The column of five-rupiah entries grew longer and longer.
-
-Every night, while Cici was up on the roof with her flowers, she spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times.
+Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times.
 
 “Your Engkong had a story,” he said. “There was a farmer in his village who couldn’t wait for his rice to grow. So one night he went out to the field and pulled every seedling up a little, to help them along.” He leaned on the door frame. “In the morning they were all dead.”
 
@@ -457,7 +459,7 @@ Ci Hwa smoothed a pillowcase flat. “I wrote ‘teacher’, because that’s wh
 
 She said it simply, the way she read out tomorrow’s list. Alin didn’t know what to say, so she helped her fold the rest.
 
-One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. Lately he called her *Teh Alin*, like the Sundanese kids down the street, because he knew it drove her mad. Tonight it was *Ci Alin*, which meant he was serious. “I want to be in it.” And before she could stop him he smashed it on the floor.
+One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. “I want to be in it.” And before she could stop him he smashed it on the floor.
 
 Rp 37 and a button.
 
@@ -625,11 +627,11 @@ Then came the silence for the heroes. The whole yard bowed its head. From the ot
 
 “Not yet,” Cici whispered.
 
-Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As soon as the procession broke up, she ran back along the kerb with the box camera and found Bun Bun still saluting, as solemn as a general, though the last line had gone, with Cici beside him holding the little paper flag she had bought him. On the back of that print Alin wrote: *Where will you be next seventeenth, Ci?*
+Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. As soon as the procession broke up, she ran back along the kerb with the box camera and found Bun Bun still saluting, as solemn as a general, though the last line had gone, with Cici beside him holding the little paper flag she had bought him. On the back of that print Alin wrote: *Where will you be next seventeenth, Ci?*
 
-Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself, and when Cepot came on, the red-faced clown who made fun of everyone, even the gods, Cici laughed so hard she had to hold on to Koko. Alin lifted the camera and pressed the lever. Two days later, in the darkroom, the photograph came up almost completely black, except for one light bulb and the faint white curve of somebody’s smile. She kept it anyway. She knew whose smile it was.
+Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a *wayang golek*, with music that went on all night. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself, and when Cepot came on, the red-faced clown who made fun of everyone, even the gods, Cici laughed so hard she had to hold on to Koko. Alin lifted the camera and pressed the lever. Two days later, in the darkroom, the photograph came up almost completely black, except for one light bulb and the faint white curve of somebody’s smile. She kept it anyway. She knew whose smile it was.
 
-Then as the main path, from “She wrote every delivery in the book, as Papa had said” to the end of scene 12.
+Then as the main path, from “Every night, while Cici was up on the roof with her flowers” to the end of scene 12.
 
 ### Storyline C: The bakery (Act Two)
 
@@ -737,11 +739,11 @@ Then came the silence for the heroes. The whole yard bowed its head. From the ot
 
 “Not yet,” Cici whispered.
 
-Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own wages, and wrote it in the book. That night, at the back of her sales book, she wrote: *Where will you be next seventeenth, Ci?*
+Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own wages, and wrote it in the book. That night, at the back of her sales book, she wrote: *Where will you be next seventeenth, Ci?*
 
-Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. When Cepot came on, the red-faced clown who made fun of everyone, even the gods, he haggled with a market seller over the price of one egg, and lost. “He’s worse than Ko Awan,” Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat.
+Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a *wayang golek*, with music that went on all night. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. When Cepot came on, the red-faced clown who made fun of everyone, even the gods, he haggled with a market seller over the price of one egg, and lost. “He’s worse than Ko Awan,” Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat.
 
-Then as the main path, from “She wrote every delivery in the book, as Papa had said” to the end of scene 12.
+Then as the main path, from “Every night, while Cici was up on the roof with her flowers” to the end of scene 12.
 
 ### Storyline D: The angklung (Act Two)
 
@@ -789,7 +791,7 @@ All the way home on the bemo, Alin thought about it. For weeks she had been tryi
 
 Bun Bun, meanwhile, amazed everyone. He was given the smallest angklung in the yard, which played the highest note, and he held it as seriously as a soldier holds a rifle. He never came in early. He never came in late. When his note came he shook it with his whole body and his eyes squeezed shut, and the other children started cheering every time he played.
 
-One Sunday in July they stayed after dark, because a family in the kampung below the yard was holding a *wayang golek* for their son’s circumcision, and everyone was invited. Koko came on his bicycle to fetch them and stayed too. The *dalang* sat cross-legged behind a stage of banana trunks, with the gamelan behind him, and made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun sat at the very front. He didn’t care about the princes or the giants. He cared about Cepot, the red-faced clown with the big grin, who made fun of everybody, even the gods, in Sundanese so quick and rude that the grown-ups hid their laughter behind their hands.
+One Sunday in July, a family in the kampung below the yard held a *wayang golek*, and everyone was invited. Bun Bun sat at the very front. He didn’t care about the princes, the giants, or even the story. He only had eyes for Cepot, the red-faced puppet with the big grin. Cepot was usually a servant and a joker, who loved teasing everybody, from the common people to the gods.
 
 * * *
 
@@ -849,13 +851,13 @@ Then came the silence for the heroes. The whole yard bowed its head. From the ot
 
 “Not yet,” said Bun Bun, and hummed it again until his breath ran out.
 
-Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As they passed, she heard Bun Bun on the kerb humming *Manuk Dadali* at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and saluted.
+Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. As they passed, she heard Bun Bun on the kerb humming *Manuk Dadali* at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and saluted.
 
 That night, in her exercise book of numbers, Alin wrote: *Where will you be next seventeenth, Ci? Wherever it is, I want you to hear this song.*
 
-Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. This time Bun Bun knew Cepot’s jokes before Cepot made them, and said them along with him in the same rude, squeaky voice, until the woman in front turned round to stare. Cici looked at him in astonishment. “Where did you learn that?” “Secret,” said Bun Bun, and Alin pinched him.
+Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a *wayang golek*, with music that went on all night. The whole family went, even Mama, with a mat and a flask of tea. This time Bun Bun knew Cepot’s jokes before Cepot made them, and said them along with him in the same rude, squeaky voice, until the woman in front turned round to stare. Cici looked at him in astonishment. “Where did you learn that?” “Secret,” said Bun Bun, and Alin pinched him.
 
-Then as the main path, from “She wrote every delivery in the book, as Papa had said” to the end of scene 12.
+Then as the main path, from “Every night, while Cici was up on the roof with her flowers” to the end of scene 12.
 
 ### Storyline E: The apotek (Act Two)
 
@@ -901,13 +903,9 @@ It was not simple. On the first afternoon Alin folded forty packets and spilled 
 
 He taught her to read the labels. *Aqua destillata* was only water. *Acidum acetylsalicylicum* was the aspirin Mama took for headaches. Some bottles had red labels and lived on the top shelf, and those she was never to touch.
 
-One afternoon he took down a squat bottle of white tablets and shook it so that they rattled. “*Kina*,” he said. “Quinine, for fever. Made right here in Bandung, at the factory on Jalan Pajajaran, since before I was born.” He turned the bottle round so she could read the label, then frowned at a letter on the counter. “And every few years the factory’s letters come with a new name at the top. The government is always tidying something. The tablets stay the same. That’s the important thing.”
+One afternoon he took down a squat bottle of white tablets and shook it so that they rattled. “*Kina*,” he said. “Quinine, for fever. It used to be our most important medicine for malaria. Made right here in Bandung, at the factory on Jalan Pajajaran, since before I was born.” He turned the bottle round so she could read the label, then frowned at a letter on the counter. “And every few years the factory’s letters come with a new name at the top. The government is always tidying something. The tablets stay the same. That’s the important thing.”
 
 “And never,” said Pak Hendra, tapping the counter once for every word, “ever guess a dose. If you are not sure, you ask. If I am not here, you wait. Medicine that is guessed is not medicine. It is luck.”
-
-The next week he sent her to Jalan Asia Afrika with a note, to collect a box of those same tablets from the big pharmacy on the corner. It was a long, low white building with a decorated parapet along the top, a red-tiled roof behind it, and tall shop windows under a canopy on curly iron brackets. She climbed the two dark tiled steps and pushed open one of the tall glass doors. Inside, the counter was twice as long as Pak Hendra’s, and three pharmacists in white coats moved behind it without hurrying.
-
-“Rathkamp,” said Pak Hendra when she came back, as if she had asked. “That’s where I learned, when I wasn’t much older than your Koko. Sweeping, like you. Folding, like you. My father knew people there. That’s how a boy like me got a broom.” Whatever the sign over the door said now, he still called it Rathkamp, and Alin decided she would too.
 
 * * *
 
@@ -979,11 +977,11 @@ Then came the silence for the heroes. The whole yard bowed its head. From the ot
 
 “Shh,” whispered Cici. “It isn’t finished yet.”
 
-Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun, fully recovered, saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: *Where will you be next seventeenth, Ci? Wherever it is, wrap up warm.*
+Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. Bun Bun, fully recovered, saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: *Where will you be next seventeenth, Ci? Wherever it is, wrap up warm.*
 
-Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun announced that patients who had recovered were allowed to stay up, and he lasted until Cepot came on, the red-faced clown who made fun of everyone, even the gods. Then he laughed so hard that Alin took his temperature again, just in case.
+Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a *wayang golek*, with music that went on all night. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun announced that patients who had recovered were allowed to stay up, and he lasted until Cepot came on, the red-faced clown who made fun of everyone, even the gods. Then he laughed so hard that Alin took his temperature again, just in case.
 
-Then as the main path, from “She wrote every delivery in the book, as Papa had said” to the end of scene 12.
+Then as the main path, from “Every night, while Cici was up on the roof with her flowers” to the end of scene 12.
 
 ## Act Three: The Departure
 
@@ -1118,6 +1116,8 @@ The train pulled out. Cici leaned from the window with the sketchbook held up ag
 Mama watched the empty track for a long time. “A bow doesn’t go anywhere,” she said at last. “It stays where it is, and it bends. That’s its job. The arrow’s job is to fly further than the bow ever could.” She put her hand on Alin’s head. “One day you’ll fly too. Don’t keep looking back to see if we’re still standing. We will be.”
 
 Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly.
+
+*Only if Alin told Koko “Then an aeroplane. A real one, made here” at the moon-night dinner:*
 
 On the way home, a small plane droned low over the rooftops towards the airfield at Andir, where Papa said a handful of engineers were already building aircraft of their own. Papa stopped on the pavement to watch it, shading his eyes.
 
@@ -1397,7 +1397,9 @@ The train began to move, and Alin found that she had no words left at all. So sh
 
 **In every version**
 
-*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Bun Bun asked if he could”.*
+*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Alin thought of Ci Hwa folding”.*
+
+*As the main path, from “On the way home, a small” to the paragraph beginning “Bun Bun asked if he could” (only if Alin told Koko “Then an aeroplane” at the moon-night dinner).*
 
 #### 17. Cita-citaku
 
@@ -1675,7 +1677,9 @@ Now she stepped back until she had them all in the little window: Papa, Mama, Ci
 
 She held her breath and pressed the lever.
 
-*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Bun Bun asked if he could”.*
+*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Alin thought of Ci Hwa folding”.*
+
+*As the main path, from “On the way home, a small” to the paragraph beginning “Bun Bun asked if he could” (only if Alin told Koko “Then an aeroplane” at the moon-night dinner).*
 
 #### 17. Cita-citaku
 
@@ -1971,7 +1975,9 @@ The train began to move, and Alin found that she had no words left at all. So sh
 
 **In every version**
 
-*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Bun Bun asked if he could”.*
+*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Alin thought of Ci Hwa folding”.*
+
+*As the main path, from “On the way home, a small” to the paragraph beginning “Bun Bun asked if he could” (only if Alin told Koko “Then an aeroplane” at the moon-night dinner).*
 
 #### 17. Cita-citaku
 
@@ -2265,7 +2271,9 @@ Behind them the children had started the song again. Nobody had told them to. Th
 
 Behind them the children had started the song again. Nobody had told them to. They played until the train was quite gone.
 
-*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Bun Bun asked if he could”.*
+*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Alin thought of Ci Hwa folding”.*
+
+*As the main path, from “On the way home, a small” to the paragraph beginning “Bun Bun asked if he could” (only if Alin told Koko “Then an aeroplane” at the moon-night dinner).*
 
 #### 17. Cita-citaku
 
@@ -2537,7 +2545,9 @@ The train began to move, and Alin found that she had no words left at all. So sh
 
 **In every version**
 
-*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Bun Bun asked if he could”.*
+*As the main path, from “Mama watched the empty track for” to the paragraph beginning “Alin thought of Ci Hwa folding”.*
+
+*As the main path, from “On the way home, a small” to the paragraph beginning “Bun Bun asked if he could” (only if Alin told Koko “Then an aeroplane” at the moon-night dinner).*
 
 #### 17. Cita-citaku
 

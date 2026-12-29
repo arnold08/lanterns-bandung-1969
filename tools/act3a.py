@@ -3,7 +3,7 @@
 #   scene `md=False`   the story files already hold the whole scene on the main path
 #   Q(..., None, ...)  the choice is already in the main path
 import runpy
-globals().update({k:v for k,v in runpy.run_path('act3e.py').items() if k in ('M','T','first_word','SUB','Q','H','DIARY','HUG','night_en','night_id','sleep_id')})
+globals().update({k:v for k,v in runpy.run_path('act3e.py').items() if k in ('M','T','first_word','SUB','PLANE','Q','H','DIARY','HUG','night_en','night_id','sleep_id')})
 SK = {'bp5': 'sketchbook'}
 both = lambda a, b: dict(a, **b)
 WRITE, CANALS, RUN = {'bp6': 'write'}, {'bp6': 'canals'}, {'bp6': 'run'}
@@ -90,7 +90,8 @@ ACT3A['en'] = [
   H("She says nothing and runs"),
   T(["The train began to move, and Alin found that she had no words left at all. So she ran. She ran beside the window with Cici’s hand stretched out above her, past the porters and the baskets and the last lamp, until the platform stopped and she had to. She stood there with her chest burning until the train was only a sound. Then she walked back to the others, and nobody asked her anything."], RUN),
   H("In every version"),
-  M("Mama watched the empty track", "Bun Bun asked if he could be the pilot"),
+  M("Mama watched the empty track", "Alin thought of Ci Hwa"),
+  M("On the way home, a small plane", "Bun Bun asked if he could be the pilot", when=PLANE, cond="only if Alin told Koko “Then an aeroplane” at the moon-night dinner"),
  ]),
  dict(n=17, t="Cita-citaku", bg='shop', parts=[
   M("In September the rains", "“No,” said Mama"),
@@ -205,7 +206,8 @@ ACT3A['id'] = [
   H("Aku tidak berkata apa-apa, dan berlari"),
   T(["Kereta mulai bergerak, dan ternyata aku tidak punya kata-kata lagi. Jadi aku berlari. Aku berlari di samping jendela, tangan Cici terulur di atasku, melewati kuli-kuli angkut dan keranjang-keranjang dan lampu yang terakhir, sampai peronnya habis dan aku terpaksa berhenti. Aku berdiri di situ dengan dada terbakar sampai kereta itu tinggal suara. Lalu aku berjalan kembali ke keluargaku, dan tidak ada yang bertanya apa-apa."], RUN),
   H("Di semua versi"),
-  M("Lama Mama memandangi rel", "Bun Bun bertanya apa ia boleh"),
+  M("Lama Mama memandangi rel", "Aku teringat Ci Hwa"),
+  M("Dalam perjalanan pulang, sebuah pesawat kecil", "Bun Bun bertanya apa ia boleh", when=PLANE, cond="hanya kalau malam itu aku bilang kepada Koko “Kalau begitu, pesawat”"),
  ]),
  dict(n=17, t="Cita-citaku", bg='shop', parts=[
   M("Bulan September hujan", "Dua kata."),

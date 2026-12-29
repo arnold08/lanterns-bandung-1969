@@ -8,21 +8,21 @@ EN = [
       slot="Picture to come: Toko Halim at six in the morning, Alin at the scale",
       pages=[
   ["Toko Halim was always the first shop awake on Jalan Kiaracondong. By six o’clock sharp its shutters were folded back, and the dawn light crept in and spread across the buckets: rice in three grades, red beans, mung beans, peanuts with their papery skins, dried chillies, candlenuts, star anise. The whole shop smelled of sacks and spices."],
-  ["Alin stood behind the counter, already in her school blouse, with an apron over the top to keep it clean. Bu Imas, one of their most loyal customers, lived only two doors down, and she wanted mung beans for her cooking. Alin weighed them out. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.",
+  ["Alin stood behind the counter, already in her school blouse, with an apron over the top to keep it clean. Bu Imas from two doors down wanted mung beans, and Alin weighed them out. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.",
    "“Pas,” she said. Exact.",
    "“Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Imas said in Sundanese. Alin stopped short. Being compared to Cici was the highest praise there was. “Thank you,” was all she said."],
   ["The scale was older than Alin. The story went that Engkong had bought it from a trader who had since gone home to Holland, for three sacks of sugar and a promise that was never called in. Papa never said the story was true, but he never said it wasn’t, and in the Halim family that was how a story became true."],
-  ["Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them, and to wonder how the shop had looked with its Chinese name above the door.",
+  ["Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them.",
    "Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said."],
   ["In the corner, Mama ran her finger down the buku bon, the credit book, where the neighbours’ debts were written in pencil. “Bu Imas, Rp 40 for last week,” Mama said gently. Bu Imas laughed and promised Friday. It was always Friday.",
-   "On the stool beside the till, Papa’s copy of Pikiran Rakyat lay folded open to a headline about the government’s new Five-Year Plan: roads, rice, fertiliser, progress."],
+   "On the stool beside the till lay Papa’s copy of Pikiran Rakyat. He read it every morning, like a weather forecast. Repelita, Pepera, IGGI, and plenty of other terms like that: he studied them all."],
   ["Cici came down the stairs with her law-school books under one arm, kissed Mama, stole a peanut from the bucket and winked at Alin. “Don’t be late, Alin. Suster Fransiska will make you write lines.”",
-   "Upstairs, breakfast ran the way it always did. Ci Hwa, already buttoned into the red vest the senior girls wore to school, had pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school. She was checking the lunch tins against it, one by one."],
+   "Upstairs, breakfast ran the way it always did. Ci Hwa, already buttoned into the red vest the senior girls wore to school, had pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school."],
   ["Koko sat at the end of the table, saying nothing, eating rice with one hand and turning a broken padlock over in the other. He frowned at it as though it had just said something rude. Bun Bun put Papa’s reading glasses on the end of his nose, held up a newspaper upside down and said “Hmm. Hmm. Prices,” in Papa’s deepest voice. Even Koko snorted into his rice."],
-  ["Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. Koko swallowed his without looking up from the padlock. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Cod liver oil had an unusual taste, and not every child in Bandung liked it, but Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
-   "Then Cici called up the stairs, “Ayo, everyone. Late,” and everybody moved at once. When Cici spoke, they all listened, as if it had been planted in them long ago."],
+  ["Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
+   "Then Cici called up the stairs, “Ayo, everyone. Late,” and everybody moved at once."],
   ["Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago.", "Cici looked after them the way she looked after all of them downstairs. She knew what each one needed before it began to droop. With Cici there, nobody had to worry about anything. Alin never had.",
-   "Mama had grown flowers behind the shop since before any of the children were born. Cici had her hands for it, and anything she planted grew. Secretly Alin hoped her own hands were as good. Secretly she thought they probably weren’t."],
+   "Cici had Mama’s hands for it, and anything she planted grew. Secretly Alin hoped her own hands were as good. Secretly she thought they probably weren’t."],
  ]),
  dict(file="Act1-S2", eyebrow="Scene 2 of 17 · The way to school", title="Scene 2: The way to school", img=IMG2,
       img_alt="Early morning on a Bandung street in 1969: Yenny waving close by, an orange-and-cream bemo stopped at the kerb, a becak and a cyclist further down the road.",
@@ -88,26 +88,25 @@ ID = [
   ["Toko Halim selalu bangun paling pagi di seluruh Jalan Kiaracondong.",
    "Jam enam tepat, pintu-pintu lipatnya sudah didorong ke samping, berderak seperti orang tua yang menggeliat, dan cahaya fajar menyelusup dan menyebar ke atas ember-ember di depan meja. Beras tiga macam, dari yang pera sampai yang pulen. Kacang merah, kacang hijau, kacang tanah yang kulitnya rontok kalau disentuh. Cabe merah, kemiri, bunga lawang yang bentuknya seperti bintang kecil."],
   ["Kalau ada yang bertanya aroma masa kecilku, jawabannya bukan masakan Mama. Aroma masa kecilku adalah karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang.",
-   "Pagi itu aku berdiri di belakang meja, sudah lengkap dengan blus seragam sekolah, tertutup celemek supaya tidak kotor. Ibu Imas, langganan setia kami, mau beli kacang hijau untuk masak. Dia tinggal hanya dua rumah dari kami. Aku timbang kacang hijau pesanannya. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang."],
+   "Pagi itu aku berdiri di belakang meja, sudah lengkap dengan blus seragam sekolah, tertutup celemek supaya tidak kotor. Ibu Imas, tetangga dua rumah dari kami, mau beli kacang hijau. Aku timbang pesanannya. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang."],
   ["“Pas,” kataku.",
    "“Euleuh, Neng Alin,” kata Bu Imas, mengintip jarum itu seakan tidak percaya. “Tangan kamu sudah cekatan kaya Neng Maggie.”",
    "Aku tertegun. Disamakan dengan Cici adalah pujian tertinggi.",
    "“Terima kasih,” jawabku singkat."],
   ["Timbangan itu lebih tua daripada aku. Konon Engkong membelinya dari pedagang yang sudah pulang ke Negeri Belanda. Dia tukar dengan tiga karung gula dan sebuah janji yang tidak pernah ditagih. Papa tidak pernah membenarkan cerita itu, tapi juga tidak pernah membantahnya, dan di keluarga kami begitulah sebuah cerita menjadi benar."],
-  ["Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang ujung kirinya, menutup aksara Tionghoa yang dulu ada di situ, sehingga yang tersisa hanya TOKO HALIM dengan huruf yang dicat rapi. Tapi cat itu tidak pernah benar-benar menang. Kalau kamu berdiri di tempat yang tepat dan matahari datang dari sudut tertentu, huruf-huruf lama itu masih samar terlihat, seperti bekas telapak tangan di kaca jendela. Aku suka mencarinya, penasaran seperti apa tampaknya toko kita dengan papan nama Tionghoanya."],
-  ["Di rumah tidak ada yang menyinggungnya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” kata Mama.",
-   "Ada hal-hal yang tidak kami diskusikan di rumah. Bukan karena tidak penting, tapi karena terlalu penting."],
+  ["Di atas pintu tergantung papan nama toko. Dua tahun lalu Papa mengecat ulang ujung kirinya, menutup aksara Tionghoa yang dulu ada di situ, sehingga yang tersisa hanya TOKO HALIM dengan huruf yang dicat rapi. Tapi cat itu tidak pernah benar-benar menang. Kalau kamu berdiri di tempat yang tepat dan matahari datang dari sudut tertentu, huruf-huruf lama itu masih samar terlihat, seperti bekas telapak tangan di kaca jendela. Aku suka mencarinya."],
+  ["Di rumah tidak ada yang menyinggungnya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” kata Mama."],
   ["Di pojok ruangan, Mama menyusurkan jarinya di sepanjang buku bon, buku hutang para tetangga yang ditulis dengan pensil, supaya bisa dihapus kalau sudah lunas. “Bu Imas, empat puluh rupiah yang minggu kemarin,” katanya lembut. Bu Imas tertawa dan berjanji hari Jumat. Selalu hari Jumat. Kurasa di seluruh Kiaracondong tidak ada hari yang menanggung janji sebanyak hari Jumat."],
-  ["Di bangku dekat laci uang, Pikiran Rakyat milik Papa terlipat di halaman berita tentang Repelita, rencana pembangunan lima tahun yang baru: jalan, beras, pupuk, kemajuan. Papa membaca berita semacam itu setiap pagi, seperti membaca ramalan cuaca, dengan harapan dan sedikit sangsi.",
+  ["Di bangku dekat laci uang tergeletak Pikiran Rakyat milik Papa. Papa membacanya setiap pagi, seperti membaca ramalan cuaca. Repelita, Pepera, IGGI, dan banyak istilah lain seperti itu yang dia tekuni.",
    "Lalu Cici turun tangga dengan buku-buku sekolah hukum di kepitan lengannya. Ia mencium pipi Mama, mencomot sebutir kacang dari ember, dan mengedipkan mata kepadaku. “Jangan telat, Lin. Nanti Suster Fransiska menyuruhmu menulis seratus kalimat.”"],
-  ["Di lantai atas, sarapan berjalan seperti biasa, artinya seperti pasar kecil. Ci Hwa sudah rapi dengan rompi merah anak SMA, dan daftar minggu ini sudah ia tempelkan di dinding: siapa menyapu toko, siapa mengambil air, siapa mengantar Bun Bun ke sekolah. Ia mencocokkan rantang bekal dengan daftar itu satu per satu, bibirnya bergerak tanpa suara. Ci Hwa percaya pada daftar seperti Papa percaya pada timbangannya."],
+  ["Di lantai atas, sarapan berjalan seperti biasa, artinya seperti pasar kecil. Ci Hwa sudah rapi dengan rompi merah anak SMA, dan daftar minggu ini sudah ia tempelkan di dinding: siapa menyapu toko, siapa mengambil air, siapa mengantar Bun Bun ke sekolah. Ci Hwa percaya pada daftar seperti Papa percaya pada timbangannya."],
   ["Koko duduk di ujung meja, makan nasi dengan satu tangan sementara tangan satunya membolak-balik sebuah gembok rusak. Ia mengerutkan dahi ke arah gembok itu seolah-olah gembok itu baru bilang sesuatu yang kurang sopan. Bun Bun memasang kacamata baca Papa di ujung hidungnya, mengangkat koran terbalik, dan berkata “Hm. Hm. Harga-harga,” dengan suara Papa yang paling berat. Bahkan Koko pun mendengus ke dalam nasinya."],
-  ["Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok, seperti seorang suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura tersedak, lengkap dengan kaki menendang-nendang. Koko menelan bagiannya tanpa mengangkat mata dari gembok. “Cuci tangan,” tambahku. “Koko, gembok itu sudah diutak-atik dari subuh.”",
-   "Minyak ikan itu rasanya unik, dan sepertinya tidak semua anak di Bandung suka. Tapi aku suka memegang sendoknya dan menyuapi kakak-adikku. Menolong orang-orang untuk hidup sehat rasanya menenangkan, seperti sebuah panggilan hidup."],
-  ["Lalu Cici berseru dari bawah tangga, “Ayo, semua. Telat,” dan semua serentak bergerak. Kalau Cici bicara, kita semua mendengarkan. Seperti sudah tertanam sedari dulu.",
+  ["Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok, seperti seorang suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura tersedak, lengkap dengan kaki menendang-nendang. “Cuci tangan,” tambahku. “Koko, gembok itu sudah diutak-atik dari subuh.”",
+   "Aku suka memegang sendoknya dan menyuapi kakak-adikku. Menolong orang-orang untuk hidup sehat rasanya menenangkan, seperti sebuah panggilan hidup."],
+  ["Lalu Cici berseru dari bawah tangga, “Ayo, semua. Telat,” dan semua serentak bergerak.",
    "Sebelum sarapan, Cici sudah naik ke atap atas toko untuk menyiram bunga-bunganya: ada melati, dua pohon mawar, sederet krisan di kaleng-kaleng biskuit bekas, dan sebatang anggrek pemberian Mama bertahun-tahun lalu.",
    "Cici merawat bunga-bunga itu seperti dia merawat kami semua di bawah. Dia tahu apa yang diperlukan masing-masing, sebelum ada yang sempat layu. Selama ada Cici, tidak ada yang perlu khawatir soal apa pun. Aku pun tidak pernah.",
-   "Mama sudah menanam bunga di belakang toko sejak sebelum kami lahir, dan Cici mewarisi bakat berkebunnya. Apa saja yang dia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin tangan dia. Diam-diam pula aku pikir, sepertinya tidak."],
+   "Cici mewarisi tangan dingin Mama. Apa saja yang dia tanam pasti tumbuh. Diam-diam aku berharap tanganku juga sedingin tangan dia. Diam-diam pula aku pikir, sepertinya tidak."],
  ]),
  dict(file="Act1-S2-id", eyebrow="Adegan 2 dari 17 · Sekolah", title="Adegan 2: Sekolah", img=IMG2,
       img_alt="Pagi di sebuah jalan di Bandung tahun 1969: Yenny melambai dari dekat, bemo oranye-krem berhenti di pinggir jalan, sebuah becak dan pesepeda di kejauhan.",
@@ -438,16 +437,12 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                   'he said. By Friday she could fold them with her eyes half shut, and not a grain escaped.'],
                  ['He taught her to read the labels. *Aqua destillata* was only water. *Acidum acetylsalicylicum* was the aspirin Mama took for headaches. Some bottles had red labels and lived on '
                   'the top shelf, and those she was never to touch.',
-                  'One afternoon he took down a squat bottle of white tablets and shook it so that they rattled. “*Kina*,” he said. “Quinine, for fever. Made right here in Bandung, at the factory on '
-                  'Jalan Pajajaran, since before I was born.” He turned the bottle round so she could read the label, then frowned at a letter on the counter. “And every few years the factory’s '
-                  'letters come with a new name at the top. The government is always tidying something. The tablets stay the same. That’s the important thing.”',
+                  'One afternoon he took down a squat bottle of white tablets and shook it so that they rattled. “*Kina*,” he said. “Quinine, for fever. It used to be our most important medicine '
+                  'for malaria. Made right here in Bandung, at the factory on Jalan Pajajaran, since before I was born.” He turned the bottle round so she could read the label, then frowned at a '
+                  'letter on the counter. “And every few years the factory’s letters come with a new name at the top. The government is always tidying something. The tablets stay the same. That’s '
+                  'the important thing.”',
                   '“And never,” said Pak Hendra, tapping the counter once for every word, “ever guess a dose. If you are not sure, you ask. If I am not here, you wait. Medicine that is guessed is '
-                  'not medicine. It is luck.”',
-                  'The next week he sent her to Jalan Asia Afrika with a note, to collect a box of those same tablets from the big pharmacy on the corner. It was a long, low white building with a '
-                  'decorated parapet along the top, a red-tiled roof behind it, and tall shop windows under a canopy on curly iron brackets. She climbed the two dark tiled steps and pushed open one '
-                  'of the tall glass doors. Inside, the counter was twice as long as Pak Hendra’s, and three pharmacists in white coats moved behind it without hurrying.',
-                  '“Rathkamp,” said Pak Hendra when she came back, as if she had asked. “That’s where I learned, when I wasn’t much older than your Koko. Sweeping, like you. Folding, like you. My '
-                  'father knew people there. That’s how a boy like me got a broom.” Whatever the sign over the door said now, he still called it Rathkamp, and Alin decided she would too.'],
+                  'not medicine. It is luck.”'],
                  ['A few days later he watched her come in from a delivery and go straight to the basin at the back to scrub her hands before she touched the counter. He said nothing. But the next '
                   'afternoon there was a clean towel on the hook, with a paper label pinned to it in his small, careful capitals: ALIN.',
                   'It was the first thing anyone had labelled with her name that wasn’t a school book.',
@@ -478,15 +473,14 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                        'Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence came a sneeze, the very last of Bun Bun’s cold, so loud that the birds flew up off the roof.',
                        '“Sorry, heroes,” said a small voice.',
                        '“Shh,” whispered Cici. “It isn’t finished yet.”',
-                       'Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they '
-                       'passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun, fully '
-                       'recovered, saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: *Where will you be '
-                       'next seventeenth, Ci? Wherever it is, wrap up warm.*',
-                       'Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for '
-                       'a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made '
-                       'the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun announced that patients who had recovered were allowed to stay up, and he lasted until Cepot '
-                       'came on, the red-faced clown who made fun of everyone, even the gods. Then he laughed so hard that Alin took his temperature again, just in case.']]),
-        'E12_rejoin': 'She wrote every delivery in the book, as Papa had said.',
+                       'Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. Bun Bun, fully recovered, saluted every line from the kerb, as '
+                       'solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: *Where will you be next seventeenth, Ci? Wherever it is, wrap up '
+                       'warm.*',
+                       'Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a *wayang golek*, with music '
+                       'that went on all night. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. '
+                       'Bun Bun announced that patients who had recovered were allowed to stay up, and he lasted until Cepot came on, the red-faced clown who made fun of everyone, even the gods. Then '
+                       'he laughed so hard that Alin took his temperature again, just in case.']]),
+        'E12_rejoin': 'Every night, while Cici was up on the roof with her flowers',
         'D9': ('9. The bamboo card',
                [['She had heard it while she waited for the bemo. The sound came from a stall just outside the market gate, where bamboo was stacked up like firewood. Three children, none of them '
                  'bigger than Bun Bun, stood in a ragged row shaking angklung. Each held a frame of bamboo tubes, and each frame, when it was shaken, gave out a single hollow, rattling note, like '
@@ -521,10 +515,9 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                  ['Bun Bun, meanwhile, amazed everyone. He was given the smallest angklung in the yard, which played the highest note, and he held it as seriously as a soldier holds a rifle. He '
                   'never came in early. He never came in late. When his note came he shook it with his whole body and his eyes squeezed shut, and the other children started cheering every time he '
                   'played.',
-                  'One Sunday in July they stayed after dark, because a family in the kampung below the yard was holding a *wayang golek* for their son’s circumcision, and everyone was invited. Koko '
-                  'came on his bicycle to fetch them and stayed too. The *dalang* sat cross-legged behind a stage of banana trunks, with the gamelan behind him, and made the wooden puppets fight and '
-                  'weep and sing, doing every voice himself. Bun Bun sat at the very front. He didn’t care about the princes or the giants. He cared about Cepot, the red-faced clown with the big '
-                  'grin, who made fun of everybody, even the gods, in Sundanese so quick and rude that the grown-ups hid their laughter behind their hands.'],
+                  'One Sunday in July, a family in the kampung below the yard held a *wayang golek*, and everyone was invited. Bun Bun sat at the very front. He didn’t care about the princes, the '
+                  'giants, or even the story. He only had eyes for Cepot, the red-faced puppet with the big grin. Cepot was usually a servant and a joker, who loved teasing everybody, from the '
+                  'common people to the gods.'],
                  ['At the next rehearsal Bun Bun did Cepot’s voice between every song, and Mang Udjo laughed so hard he had to sit down. Then, still in Cepot’s voice, Bun Bun told everyone that his '
                   'sister was going to Holland and that he was going to play for her at the station. This was news to Alin.',
                   '“Is that true?” asked Mang Udjo. Alin opened her mouth to say no. Then she looked at the row of children with their bamboo, and the idea arrived all at once, whole, like a note '
@@ -549,19 +542,17 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                        'Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice hummed the last note of the song, a little late and perfectly in tune.',
                        '“Bun Bun,” whispered Cici. “It’s finished.”',
                        '“Not yet,” said Bun Bun, and hummed it again until his breath ran out.',
-                       'Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they '
-                       'passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As they passed, she '
-                       'heard Bun Bun on the kerb humming *Manuk Dadali* at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and '
-                       'saluted.',
+                       'Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. As they passed, she heard Bun Bun on the kerb humming *Manuk '
+                       'Dadali* at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and saluted.',
                        'That night, in her exercise book of numbers, Alin wrote: *Where will you be next seventeenth, Ci? Wherever it is, I want you to hear this song.*',
-                       'Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for '
-                       'a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. This time Bun Bun '
-                       'knew Cepot’s jokes before Cepot made them, and said them along with him in the same rude, squeaky voice, until the woman in front turned round to stare. Cici looked at him in '
-                       'astonishment. “Where did you learn that?” “Secret,” said Bun Bun, and Alin pinched him.']]),
-        'wayang_main': 'Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for '
-                       'a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made '
-                       'the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun fell asleep on Koko’s lap before the first battle, but he woke up every time Cepot came on, the '
-                       'red-faced clown who made fun of everyone, even the gods. Cici laughed at all the Sundanese jokes, and Alin watched her laughing and tried to remember exactly how it looked.',
+                       'Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a *wayang golek*, with music '
+                       'that went on all night. The whole family went, even Mama, with a mat and a flask of tea. This time Bun Bun knew Cepot’s jokes before Cepot made them, and said them along with '
+                       'him in the same rude, squeaky voice, until the woman in front turned round to stare. Cici looked at him in astonishment. “Where did you learn that?” “Secret,” said Bun Bun, and '
+                       'Alin pinched him.']]),
+        'wayang_main': 'Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a *wayang golek*, with music '
+                       'that went on all night. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. '
+                       'Bun Bun fell asleep on Koko’s lap before the first battle, but he woke up every time Cepot came on, the red-faced clown who made fun of everyone, even the gods. Cici laughed at '
+                       'all the Sundanese jokes, and Alin watched her laughing and tried to remember exactly how it looked.',
         'B9': ('9. Seni Abadi',
                [['Before she left, Mang Ujang had pressed a second, smaller parcel into her hands. “White pepper for the bakery on Jalan Merdeka, next to the photo studio. You go past it on the way '
                  'to school, eh? Save an old man his legs.”',
@@ -614,15 +605,14 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                        'It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.',
                        'Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.',
                        '“Not yet,” Cici whispered.',
-                       'Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they '
-                       'passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. As soon as the '
-                       'procession broke up, she ran back along the kerb with the box camera and found Bun Bun still saluting, as solemn as a general, though the last line had gone, with Cici beside '
-                       'him holding the little paper flag she had bought him. On the back of that print Alin wrote: *Where will you be next seventeenth, Ci?*',
-                       'Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for '
-                       'a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made '
-                       'the wooden puppets fight and weep and sing, doing every voice himself, and when Cepot came on, the red-faced clown who made fun of everyone, even the gods, Cici laughed so '
-                       'hard she had to hold on to Koko. Alin lifted the camera and pressed the lever. Two days later, in the darkroom, the photograph came up almost completely black, except for one '
-                       'light bulb and the faint white curve of somebody’s smile. She kept it anyway. She knew whose smile it was.']]),
+                       'Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. As soon as the procession broke up, she ran back along the kerb '
+                       'with the box camera and found Bun Bun still saluting, as solemn as a general, though the last line had gone, with Cici beside him holding the little paper flag she had bought '
+                       'him. On the back of that print Alin wrote: *Where will you be next seventeenth, Ci?*',
+                       'Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a *wayang golek*, with music '
+                       'that went on all night. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself, '
+                       'and when Cepot came on, the red-faced clown who made fun of everyone, even the gods, Cici laughed so hard she had to hold on to Koko. Alin lifted the camera and pressed the '
+                       'lever. Two days later, in the darkroom, the photograph came up almost completely black, except for one light bulb and the faint white curve of somebody’s smile. She kept it '
+                       'anyway. She knew whose smile it was.']]),
         'C9': ('9. Rasa',
                [['At the market gate, before the bemo came, a delivery van was being loaded, a square cream van with *RASA* painted on the side in curly red letters. Two men were heaving sacks of '
                  'sugar into the back, and on top of them went a crate of Mang Ujang’s nutmeg and cinnamon, tied up in his brown paper and string. A girl not much older than Alin stood beside it in '
@@ -675,14 +665,13 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                        'It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.',
                        'Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.',
                        '“Not yet,” Cici whispered.',
-                       'Afterwards the school processions marched past the Alun-alun to drums and trumpets, the Santa Angela girls in their whitest blouses under their school vests, yellow for the juniors and red for the seniors, with Alin in the third row. Somewhere along the way they '
-                       'passed Gedung Sate, white as ever behind its long lawn, with red-and-white flags all along the fence, as if the building had dressed up for the day too. Bun Bun saluted every '
-                       'line from the kerb, as solemn as a general. Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own '
-                       'wages, and wrote it in the book. That night, at the back of her sales book, she wrote: *Where will you be next seventeenth, Ci?*',
-                       'Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage of planks and banana trunks under a string of light bulbs for '
-                       'a *wayang golek*, and the music went on from nine o’clock until the call to prayer at dawn. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made '
-                       'the wooden puppets fight and weep and sing, doing every voice himself. When Cepot came on, the red-faced clown who made fun of everyone, even the gods, he haggled with a '
-                       'market seller over the price of one egg, and lost. “He’s worse than Ko Awan,” Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat.']]),
+                       'Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. Bun Bun saluted every line from the kerb, as solemn as a general. '
+                       'Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own wages, and wrote it in the book. That night, at the '
+                       'back of her sales book, she wrote: *Where will you be next seventeenth, Ci?*',
+                       'Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a *wayang golek*, with music '
+                       'that went on all night. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. '
+                       'When Cepot came on, the red-faced clown who made fun of everyone, even the gods, he haggled with a market seller over the price of one egg, and lost. “He’s worse than Ko Awan,” '
+                       'Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat.']]),
         # at home: Yenny stops at the shop after school, between Mama's tea and the afternoon (every storyline)
         'home_yenny': [['A little after one, Yenny came running into the shop, out of breath.', '“I heard it!” they both said.', '“Suster brought a radio into the hall,” said Yenny. Then she put her hand on Alin’s forehead, like a doctor. “You’re not ill at all.”'], ['“I knew you’d notice,” said Alin. “But I wanted to be able to tell you about it, in case you missed it.”']],
         'home_tea': {'work': ['Afterwards Mama brought her a glass of warm ginger tea. “For your stomach,” she said, and the corner of her mouth twitched. Alin drank every drop.',
@@ -769,18 +758,12 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                   'menyimpan rahasia,” katanya. Hari Jumat aku sudah bisa melipat sambil setengah memejamkan mata, dan tidak ada sebutir pun yang lolos.'],
                  ['Ia mengajariku membaca label. *Aqua destillata* ternyata cuma air. *Acidum acetylsalicylicum* adalah aspirin yang diminum Mama kalau sakit kepala. Ada botol-botol berlabel merah '
                   'yang tinggal di rak paling atas, dan botol-botol itu tidak boleh kusentuh sama sekali.',
-                  'Suatu sore ia menurunkan sebuah botol pendek berisi tablet putih dan mengguncangnya sampai berderak. “*Kina*,” katanya. “Untuk demam. Dibuat di sini, di Bandung, di pabrik di '
-                  'Jalan Pajajaran, sejak sebelum saya lahir.” Ia memutar botol itu supaya aku bisa membaca labelnya, lalu mengerutkan dahi melihat sepucuk surat di atas meja. “Dan setiap beberapa '
-                  'tahun, surat dari pabrik itu datang dengan nama baru di kepalanya. Pemerintah selalu saja membereskan sesuatu. Tabletnya tetap sama. Itu yang penting.”',
+                  'Suatu sore ia menurunkan sebuah botol pendek berisi tablet putih dan mengguncangnya sampai berderak. “*Kina*,” katanya. “Untuk demam. Dulu ini obat malaria kita yang paling '
+                  'penting. Dibuat di sini, di Bandung, di pabrik di Jalan Pajajaran, sejak sebelum saya lahir.” Ia memutar botol itu supaya aku bisa membaca labelnya, lalu mengerutkan dahi '
+                  'melihat sepucuk surat di atas meja. “Dan setiap beberapa tahun, surat dari pabrik itu datang dengan nama baru di kepalanya. Pemerintah selalu saja membereskan sesuatu. Tabletnya '
+                  'tetap sama. Itu yang penting.”',
                   '“Dan jangan pernah,” kata Pak Hendra, mengetuk meja sekali untuk setiap kata, “sekali-kali menebak takaran. Kalau tidak yakin, tanya. Kalau saya tidak ada, tunggu. Obat yang '
-                  'ditebak-tebak bukan obat. Itu untung-untungan.”',
-                  'Minggu berikutnya ia menyuruhku ke Jalan Asia Afrika membawa sepucuk surat, untuk mengambil sekotak tablet yang sama dari apotek besar di sudut jalan. Gedungnya panjang, rendah, '
-                  'dan putih, dengan pagar hias di sepanjang atasnya, genteng merah di belakangnya, dan jendela-jendela toko yang tinggi di bawah kanopi bertopang besi berukir. Aku menaiki dua anak '
-                  'tangga berubin gelap dan mendorong salah satu pintu kacanya yang tinggi. Di dalam, mejanya dua kali lebih panjang daripada meja Pak Hendra, dan tiga apoteker berjas putih bergerak '
-                  'di baliknya tanpa terburu-buru.',
-                  '“Rathkamp,” kata Pak Hendra waktu aku kembali, seolah-olah aku bertanya. “Di situ saya belajar, waktu umur saya tidak jauh dari kokomu sekarang. Menyapu, seperti kamu. Melipat, '
-                  'seperti kamu. Ayah saya kenal orang-orang di sana. Karena itulah anak seperti saya bisa dapat sapu di situ.” Apa pun tulisan di atas pintunya sekarang, ia tetap menyebutnya '
-                  'Rathkamp, dan aku memutuskan untuk ikut menyebutnya begitu.'],
+                  'ditebak-tebak bukan obat. Itu untung-untungan.”'],
                  ['Beberapa hari kemudian ia melihatku pulang dari mengantar obat dan langsung ke bak cuci di belakang untuk menggosok tangan sebelum menyentuh meja. Ia tidak berkata apa-apa. Tapi '
                   'sore berikutnya ada handuk bersih di gantungan, dengan label kertas yang disematkan, ditulis dengan huruf kapitalnya yang kecil dan rapi: ALIN.',
                   'Itu barang pertama yang diberi label namaku, selain buku sekolah.',
@@ -812,15 +795,13 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                        'Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar bersin, sisa terakhir masuk angin Bun Bun, begitu keras sampai burung-burung di atap beterbangan.',
                        '“Maaf, Pahlawan,” kata sebuah suara kecil.',
                        '“Sst,” bisik Cici. “Belum selesai.”',
-                       'Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah '
-                       'jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga '
-                       'ikut berdandan. Bun Bun, yang sudah sembuh benar, menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil. '
-                       'Malamnya, di buku catatan obatku, aku menulis: *Di mana Cici tujuh belasan tahun depan? Di mana pun itu, jangan lupa pakai baju hangat.*',
-                       'Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu '
-                       'untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya '
-                       'membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun mengumumkan bahwa pasien yang sudah sembuh boleh '
-                       'begadang, dan ia bertahan sampai Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Lalu ia tertawa begitu keras sampai aku mengukur '
-                       'suhunya sekali lagi, untuk berjaga-jaga.']]),
+                       'Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku di barisan ketiga. Bun Bun, yang sudah sembuh benar, menghormat setiap barisan '
+                       'dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil. Malamnya, di buku catatan obatku, aku menulis: *Di mana Cici tujuh belasan tahun '
+                       'depan? Di mana pun itu, jangan lupa pakai baju hangat.*',
+                       'Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung di bawah untaian bola lampu untuk *wayang golek*, dan '
+                       'gamelannya berbunyi semalam suntuk. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan '
+                       'bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun mengumumkan bahwa pasien yang sudah sembuh boleh begadang, dan ia bertahan sampai Cepot muncul, si badut bermuka '
+                       'merah yang mengolok-olok semua orang, bahkan para dewa. Lalu ia tertawa begitu keras sampai aku mengukur suhunya sekali lagi, untuk berjaga-jaga.']]),
         'E12_rejoin': None,
         'D9': ('9. Kartu Bambu',
                [['Aku mendengarnya waktu menunggu bemo. Bunyi itu datang dari sebuah lapak di luar gerbang pasar, tempat bambu ditumpuk seperti kayu bakar. Tiga anak, tak satu pun lebih besar dari '
@@ -857,11 +838,9 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                  ['Sementara itu, Bun Bun membuat semua orang tercengang. Ia diberi angklung paling kecil di halaman itu, yang nadanya paling tinggi, dan ia memegangnya seserius tentara memegang '
                   'senapan. Ia tidak pernah masuk terlalu cepat. Tidak pernah juga terlambat. Kalau gilirannya tiba, ia menggoyangnya dengan seluruh badan sambil memejamkan mata rapat-rapat, sampai '
                   'anak-anak lain bersorak setiap kali ia bermain.',
-                  'Suatu Minggu di bulan Juli kami tinggal sampai malam, karena sebuah keluarga di kampung di bawah halaman itu sedang mengadakan *wayang golek* untuk sunatan anaknya, dan semua '
-                  'orang diundang. Koko datang bersepeda untuk menjemput kami dan akhirnya ikut menonton. Dalangnya duduk bersila di balik panggung dari batang pisang, dengan gamelan di belakangnya, '
-                  'dan membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Bun Bun duduk paling depan. Ia tidak peduli pada para pangeran atau '
-                  'para raksasa. Yang ia pedulikan cuma Cepot, si badut bermuka merah yang senyumnya lebar, yang mengolok-olok semua orang, bahkan para dewa, dalam bahasa Sunda yang begitu cepat dan '
-                  'kurang ajar sampai orang-orang dewasa menutupi tawa mereka dengan tangan.'],
+                  'Suatu Minggu di bulan Juli, ada keluarga di kampung di bawah halaman itu yang mengadakan *wayang golek*. Semua orang diundang. Bun Bun duduk paling depan. Dia tidak peduli pada '
+                  'pangeran, raksasa, atau bahkan ceritanya. Yang dia perhatikan cuma si Cepot, wayang bermuka merah bersenyum lebar. Biasanya dia berperan sebagai pelayan yang suka melucu, yang '
+                  'senang meledek semua orang, dari rakyat jelata sampai batara dewa.'],
                  ['Di latihan berikutnya Bun Bun menirukan suara Cepot di sela setiap lagu, dan Mang Udjo tertawa sampai harus duduk. Lalu, masih dengan suara Cepot, Bun Bun bercerita kepada semua '
                   'orang bahwa kakaknya akan pergi ke Belanda dan bahwa ia akan bermain untuknya di stasiun. Aku sendiri baru dengar.',
                   '“Betul begitu?” tanya Mang Udjo. Aku sudah membuka mulut untuk bilang tidak. Lalu kulihat deretan anak dengan bambu mereka, dan gagasan itu datang sekaligus, utuh, seperti nada '
@@ -886,20 +865,18 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                        'Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar, sebuah suara kecil menyenandungkan nada terakhir lagu itu, sedikit terlambat, tapi tepat sekali nadanya.',
                        '“Bun Bun,” bisik Cici, “lagunya sudah selesai.”',
                        '“Belum,” kata Bun Bun, lalu menyenandungkannya sekali lagi sampai napasnya habis.',
-                       'Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah '
-                       'jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga '
-                       'ikut berdandan. Waktu barisan kami lewat, kudengar Bun Bun di pinggir jalan menyenandungkan *Manuk Dadali* keras-keras, padahal Cici berdiri tepat di sebelahnya. Sepanjang '
-                       'jalan aku melotot ke arahnya. Ia nyengir lalu memberi hormat.',
+                       'Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku di barisan ketiga. Waktu barisan kami lewat, kudengar Bun Bun di pinggir jalan '
+                       'menyenandungkan *Manuk Dadali* keras-keras, padahal Cici berdiri tepat di sebelahnya. Sepanjang jalan aku melotot ke arahnya. Ia nyengir lalu memberi hormat.',
                        'Malam itu, di buku tulis angkaku, kutulis: *Di mana Cici tujuh belasan tahun depan? Di mana pun itu, aku ingin Cici mendengar lagu ini.*',
-                       'Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu '
-                       'untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Kali ini '
-                       'Bun Bun sudah hafal lelucon Cepot sebelum Cepot mengucapkannya, dan ia ikut mengucapkannya dengan suara yang sama cempreng dan kurang ajarnya, sampai ibu-ibu di depan kami '
-                       'menoleh dan melotot. Cici memandanginya dengan heran. “Kamu belajar dari mana?” “Rahasia,” kata Bun Bun, dan aku mencubitnya.']]),
-        'wayang_main': 'Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu '
-                       'untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya '
-                       'membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun sudah tertidur di pangkuan Koko sebelum perang pertama, '
-                       'tapi ia terbangun setiap kali Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Cici tertawa mendengar semua lelucon dalam bahasa Sunda, '
-                       'dan aku memperhatikannya tertawa, berusaha mengingat persis seperti apa rupanya.',
+                       'Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung di bawah untaian bola lampu untuk *wayang golek*, dan '
+                       'gamelannya berbunyi semalam suntuk. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Kali ini Bun Bun sudah hafal lelucon Cepot sebelum Cepot mengucapkannya, '
+                       'dan ia ikut mengucapkannya dengan suara yang sama cempreng dan kurang ajarnya, sampai ibu-ibu di depan kami menoleh dan melotot. Cici memandanginya dengan heran. “Kamu belajar '
+                       'dari mana?” “Rahasia,” kata Bun Bun, dan aku mencubitnya.']]),
+        'wayang_main': 'Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung di bawah untaian bola lampu untuk *wayang golek*, dan '
+                       'gamelannya berbunyi semalam suntuk. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan '
+                       'bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun sudah tertidur di pangkuan Koko sebelum perang pertama, tapi ia terbangun setiap kali Cepot muncul, si badut '
+                       'bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Cici tertawa mendengar semua lelucon dalam bahasa Sunda, dan aku memperhatikannya tertawa, berusaha mengingat '
+                       'persis seperti apa rupanya.',
         'B9': ('9. Seni Abadi',
                [['Sebelum aku pergi, Mang Ujang sudah menyelipkan bungkusan kedua yang lebih kecil ke tanganku. “Lada putih buat toko roti di Jalan Merdeka, sebelah studio foto. Neng lewat situ '
                  'kalau ke sekolah, kan? Kasihan kaki orang tua ini.”',
@@ -954,16 +931,14 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                        'Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.',
                        'Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum, upacaranya?” Ini pasti Bun Bun.',
                        '“Belum,” bisik Cici.',
-                       'Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah '
-                       'jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga '
-                       'ikut berdandan. Begitu barisan bubar, aku berlari kembali menyusuri pinggir jalan dengan kamera kotakku, dan kudapati Bun Bun masih memberi hormat, khidmat seperti seorang '
-                       'jenderal, padahal barisan terakhir sudah lewat, dengan Cici di sebelahnya memegang bendera kertas kecil yang dibelikannya. Di balik foto itu kutulis: *Di mana Cici tujuh '
-                       'belasan tahun depan?*',
-                       'Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu '
-                       'untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya '
-                       'membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan, dan waktu Cepot muncul, si badut bermuka merah yang mengolok-olok '
-                       'semua orang, bahkan para dewa, Cici tertawa begitu keras sampai harus berpegangan pada Koko. Kuangkat kameraku dan kutekan tuasnya. Dua hari kemudian, di kamar gelap, foto '
-                       'itu muncul hampir hitam semua, kecuali sebuah bola lampu dan lengkung putih samar sebuah senyum. Tetap kusimpan. Aku tahu senyum siapa itu.']]),
+                       'Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku di barisan ketiga. Begitu barisan bubar, aku berlari kembali menyusuri pinggir '
+                       'jalan dengan kamera kotakku, dan kudapati Bun Bun masih memberi hormat, khidmat seperti seorang jenderal, padahal barisan terakhir sudah lewat, dengan Cici di sebelahnya '
+                       'memegang bendera kertas kecil yang dibelikannya. Di balik foto itu kutulis: *Di mana Cici tujuh belasan tahun depan?*',
+                       'Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung di bawah untaian bola lampu untuk *wayang golek*, dan '
+                       'gamelannya berbunyi semalam suntuk. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan '
+                       'bernyanyi, semua suaranya ia sendiri yang bawakan, dan waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, Cici tertawa begitu keras '
+                       'sampai harus berpegangan pada Koko. Kuangkat kameraku dan kutekan tuasnya. Dua hari kemudian, di kamar gelap, foto itu muncul hampir hitam semua, kecuali sebuah bola lampu dan '
+                       'lengkung putih samar sebuah senyum. Tetap kusimpan. Aku tahu senyum siapa itu.']]),
         'C9': ('9. Rasa',
                [['Di gerbang pasar, sebelum bemoku datang, ada mobil antaran yang sedang dimuati, mobil boks persegi berwarna krem dengan tulisan *RASA* berhuruf merah meliuk-liuk di sampingnya. Dua '
                  'orang lelaki mengangkat karung-karung gula ke bagian belakangnya, dan di atasnya ditaruh sepeti pala dan kayu manis Mang Ujang, terbungkus kertas cokelat dan tali khasnya. Seorang '
@@ -1018,16 +993,13 @@ ACT2 = {'en': {'moon_setup': 'On Saturday, three men were on their way to the mo
                        'Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.',
                        'Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum, upacaranya?” Ini pasti Bun Bun.',
                        '“Belum,” bisik Cici.',
-                       'Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Anak-anak Santa Angela memakai blus paling putih dengan rompi sekolah, kuning untuk SMP dan merah untuk SMA. Aku di barisan ketiga. Di tengah '
-                       'jalan kami melewati Gedung Sate, putih seperti biasa di balik halamannya yang luas, dengan bendera merah putih berjajar di sepanjang pagarnya, seolah-olah gedung itu juga '
-                       'ikut berdandan. Bun Bun menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil, dan aku membelikan mereka '
-                       'berdua kue kecil bersalut gula merah putih dari Rasa dengan upahku sendiri, lalu kucatat di buku. Malamnya, di halaman belakang buku penjualanku, kutulis: *Di mana Cici tujuh '
-                       'belasan tahun depan?*',
-                       'Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung dari papan dan batang pisang di bawah untaian bola lampu '
-                       'untuk pertunjukan *wayang golek*, dan gamelan berbunyi dari jam sembilan malam sampai azan subuh. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya '
-                       'membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua '
-                       'orang, bahkan para dewa, ia menawar harga sebutir telur dengan seorang pedagang pasar, dan kalah. “Dia lebih payah daripada Ko Awan,” bisik Bun Bun, cukup keras sampai Koko '
-                       'mendengar, dan Koko mendorongnya jatuh dari tikar.']]),
+                       'Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku di barisan ketiga. Bun Bun menghormat setiap barisan dari pinggir jalan, '
+                       'khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil, dan aku membelikan mereka berdua kue kecil bersalut gula merah putih dari Rasa dengan upahku sendiri, '
+                       'lalu kucatat di buku. Malamnya, di halaman belakang buku penjualanku, kutulis: *Di mana Cici tujuh belasan tahun depan?*',
+                       'Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung di bawah untaian bola lampu untuk *wayang golek*, dan '
+                       'gamelannya berbunyi semalam suntuk. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan '
+                       'bernyanyi, semua suaranya ia sendiri yang bawakan. Waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, ia menawar harga sebutir telur '
+                       'dengan seorang pedagang pasar, dan kalah. “Dia lebih payah daripada Ko Awan,” bisik Bun Bun, cukup keras sampai Koko mendengar, dan Koko mendorongnya jatuh dari tikar.']]),
         # at home: Yenny stops at the shop after school, between Mama's tea and the afternoon (every storyline)
         'home_yenny': [['Lewat jam satu, Yenny berlari masuk ke toko, napasnya terengah-engah.', '“Aku dengar!” kata kami berbarengan.', '“Suster bawa radio ke aula,” kata Yenny. Lalu ia menempelkan tangannya di dahiku, seperti dokter. “Kamu tidak sakit, ah.”'], ['“Aku tahu kamu pasti tahu,” kataku. “Tapi aku ingin bisa menceritakannya kepadamu, siapa tahu kamu tidak sempat dengar.”']],
         'home_tea': {'work': ['Sesudahnya Mama membawakanku segelas teh jahe hangat. “Buat perutmu,” katanya, dan sudut bibirnya bergerak sedikit. Kuhabiskan tehnya sampai tetes terakhir.',

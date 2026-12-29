@@ -27,7 +27,7 @@ out+=pages_md(e['home'])+['Rejoins at *12. Bun Bun’s piggy bank*.','',
 for k in ['E9','E10']:
     t,pg=e[k]; out+=['#### '+t,'']+pages_md(pg)
 out+=['#### 11. The moon','','As the main path, including branch point 4 (school hall or home), up to “Nobody was really leaving forever.” The rest of the scene becomes:','']+pages_md(e['E11_coda'])
-t,pg=e['E12_open']; out+=['#### '+t,'']+pages_md(pg)+['Then as the main path, from “She wrote every delivery in the book, as Papa had said” to the end of scene 12.','']
+t,pg=e['E12_open']; out+=['#### '+t,'']+pages_md(pg)+['Then as the main path, from “Every night, while Cici was up on the roof with her flowers” to the end of scene 12.','']
 anchor='\n## Act Three: The Departure\n'; assert s.count(anchor)==1
 s=s.replace(anchor,'\n'+'\n'.join(out)+anchor)
 s=s.replace('| 4 | 11. The moon | School hall (main); at home around the shop radio | 12 |','| 4 | Start of 11. The moon | School hall (main); at home around the shop radio (written, see Act Two branches) | 12 |')
@@ -49,7 +49,7 @@ out+=pages_md(d['home'])+['Kembali ke *12. Celengan Bun Bun*.','',
 for k in ['E9','E10']:
     t,pg=d[k]; out+=['#### '+t,'']+pages_md(pg)
 out+=['#### 11. Bulan','','Sama dengan jalur utama, termasuk Pilihan 4 (aula sekolah atau di rumah), sampai “Tidak ada yang benar-benar pergi untuk selamanya.” Sisa adegannya menjadi:','']+pages_md(d['E11_coda'])
-t,pg=d['E12_open']; out+=['#### '+t,'']+pages_md(pg)+['Lalu sama dengan jalur utama, dari “Kucatat setiap antaran di buku, seperti pesan Papa” sampai akhir adegan 12.','']
+t,pg=d['E12_open']; out+=['#### '+t,'']+pages_md(pg)+['Lalu sama dengan jalur utama, dari “Setiap malam, selagi Cici di atap” sampai akhir adegan 12.','']
 anchor='\n## Panah\n'; assert s.count(anchor)==1
 s=s.replace(anchor,'\n'+'\n'.join(out)+anchor)
 open(f,'w',encoding='utf-8').write(s)

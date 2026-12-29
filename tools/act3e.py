@@ -6,7 +6,8 @@
 #                           `essay` is the shorter card text for the game: first the classroom, then the pages that show Alin’s essay sheet
 #   SUB(first, old, new, when)  one main-path paragraph with a change in it; `cond` says when, for the story files
 #   Q(...)                  a choice; H(text) a heading that only the story files show
-def M(first, last=None, bg=None, when=None, essay=None): return dict(k='main', first=first, last=last or first, bg=bg, when=when, essay=essay)
+def M(first, last=None, bg=None, when=None, essay=None, cond=None): return dict(k='main', first=first, last=last or first, bg=bg, when=when, essay=essay, cond=cond)
+PLANE = {'koko': 'plane'}  # Papa and the small plane after the station: only if Alin said "Then an aeroplane" to Koko at the dinner in scene 11
 def T(paras, when=None, bg=None, essay=None, md=True): return dict(k='text', paras=paras, when=when, bg=bg, essay=essay, md=md)
 def SUB(first, old, new, when=None, bg=None, cond=None): return dict(k='sub', first=first, old=old, new=new, when=when, bg=bg, cond=cond)
 def Q(bp, md, q, opts): return dict(k='choice', bp=bp, md=md, q=q, opts=opts)
@@ -120,7 +121,8 @@ ACT3E['en'] = [
   H("She says nothing and runs"),
   T(["The train began to move, and Alin found that she had no words left at all. So she ran. She ran beside the window with Cici’s hand stretched out above her, past the porters and the baskets and the last lamp, until the platform stopped and she had to. She stood there with her chest burning until the train was only a sound. Then she walked back to the others, and nobody asked her anything."], RUN),
   H("In every version"),
-  M("Mama watched the empty track", "Bun Bun asked if he could be the pilot"),
+  M("Mama watched the empty track", "Alin thought of Ci Hwa"),
+  M("On the way home, a small plane", "Bun Bun asked if he could be the pilot", when=PLANE, cond="only if Alin told Koko “Then an aeroplane” at the moon-night dinner"),
  ]),
  dict(n=17, t="Cita-citaku", bg='shop', parts=[
   M("In September the rains", "“No,” said Mama"),
@@ -266,7 +268,8 @@ ACT3E['id'] = [
   H("Aku tidak berkata apa-apa, dan berlari"),
   T(["Kereta mulai bergerak, dan ternyata aku tidak punya kata-kata lagi. Jadi aku berlari. Aku berlari di samping jendela, tangan Cici terulur di atasku, melewati kuli-kuli angkut dan keranjang-keranjang dan lampu yang terakhir, sampai peronnya habis dan aku terpaksa berhenti. Aku berdiri di situ dengan dada terbakar sampai kereta itu tinggal suara. Lalu aku berjalan kembali ke keluargaku, dan tidak ada yang bertanya apa-apa."], RUN),
   H("Di semua versi"),
-  M("Lama Mama memandangi rel", "Bun Bun bertanya apa ia boleh"),
+  M("Lama Mama memandangi rel", "Aku teringat Ci Hwa"),
+  M("Dalam perjalanan pulang, sebuah pesawat kecil", "Bun Bun bertanya apa ia boleh", when=PLANE, cond="hanya kalau malam itu aku bilang kepada Koko “Kalau begitu, pesawat”"),
  ]),
  dict(n=17, t="Cita-citaku", bg='shop', parts=[
   M("Bulan September hujan", "Dua kata."),
