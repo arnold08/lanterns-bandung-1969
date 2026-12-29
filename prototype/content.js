@@ -2302,8 +2302,21 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light.",
-       "The secret did not stay secret for long. Koko worked it out from the delivery book, the way he worked out everything, and told Bun Bun about the money. Alin was furious. She and Koko had a fight on the stairs, in whispers, so that Cici wouldn’t hear."
+       "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light."
+      ],
+      "bg": "savings"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "So far only Papa knew about Alin’s mission for Cici. But no secret lived long in that house; the walls were too thin and there were too many people inside them. Koko took one look at the delivery book and knew, the way he worked out everything. Then, on purpose or not, he mentioned it to Bun Bun. And once Bun Bun knew something, everyone knew."
+      ],
+      "bg": "savings"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Alin’s face went hot. She cornered Koko on the stairs on his way up. She wanted to shout, but it had to be whispers, so that Cici wouldn’t hear, and those stairs were like a church bell: anything said on them rang through the whole house. Being furious in a whisper was exhausting. All of it had to be squeezed into one very small voice."
       ],
       "bg": "savings"
      },
@@ -2427,8 +2440,21 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light.",
-        "The secret did not stay secret for long. Koko worked it out from the delivery book, the way he worked out everything, and told Bun Bun about the money. Alin was furious. She and Koko had a fight on the stairs, in whispers, so that Cici wouldn’t hear."
+        "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light."
+       ],
+       "bg": "savings"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "So far only Papa knew about Alin’s mission for Cici. But no secret lived long in that house; the walls were too thin and there were too many people inside them. Koko took one look at the delivery book and knew, the way he worked out everything. Then, on purpose or not, he mentioned it to Bun Bun. And once Bun Bun knew something, everyone knew."
+       ],
+       "bg": "savings"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin’s face went hot. She cornered Koko on the stairs on his way up. She wanted to shout, but it had to be whispers, so that Cici wouldn’t hear, and those stairs were like a church bell: anything said on them rang through the whole house. Being furious in a whisper was exhausting. All of it had to be squeezed into one very small voice."
        ],
        "bg": "savings"
       },
@@ -2559,8 +2585,21 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light.",
-        "The secret did not stay secret for long. Koko worked it out from the delivery book, the way he worked out everything, and told Bun Bun about the money. Alin was furious. She and Koko had a fight on the stairs, in whispers, so that Cici wouldn’t hear."
+        "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light."
+       ],
+       "bg": "savings"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "So far only Papa knew about Alin’s mission for Cici. But no secret lived long in that house; the walls were too thin and there were too many people inside them. Koko took one look at the delivery book and knew, the way he worked out everything. Then, on purpose or not, he mentioned it to Bun Bun. And once Bun Bun knew something, everyone knew."
+       ],
+       "bg": "savings"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin’s face went hot. She cornered Koko on the stairs on his way up. She wanted to shout, but it had to be whispers, so that Cici wouldn’t hear, and those stairs were like a church bell: anything said on them rang through the whole house. Being furious in a whisper was exhausting. All of it had to be squeezed into one very small voice."
        ],
        "bg": "savings"
       },
@@ -2698,8 +2737,21 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light.",
-        "The secret did not stay secret for long. Koko worked it out from the delivery book, the way he worked out everything, and told Bun Bun about the money. Alin was furious. She and Koko had a fight on the stairs, in whispers, so that Cici wouldn’t hear."
+        "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light."
+       ],
+       "bg": "savings"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "So far only Papa knew about Alin’s mission for Cici. But no secret lived long in that house; the walls were too thin and there were too many people inside them. Koko took one look at the delivery book and knew, the way he worked out everything. Then, on purpose or not, he mentioned it to Bun Bun. And once Bun Bun knew something, everyone knew."
+       ],
+       "bg": "savings"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin’s face went hot. She cornered Koko on the stairs on his way up. She wanted to shout, but it had to be whispers, so that Cici wouldn’t hear, and those stairs were like a church bell: anything said on them rang through the whole house. Being furious in a whisper was exhausting. All of it had to be squeezed into one very small voice."
        ],
        "bg": "savings"
       },
@@ -2852,8 +2904,21 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light.",
-        "The secret did not stay secret for long. Koko worked it out from the delivery book, the way he worked out everything, and told Bun Bun about the money. Alin was furious. She and Koko had a fight on the stairs, in whispers, so that Cici wouldn’t hear."
+        "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light."
+       ],
+       "bg": "savings"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "So far only Papa knew about Alin’s mission for Cici. But no secret lived long in that house; the walls were too thin and there were too many people inside them. Koko took one look at the delivery book and knew, the way he worked out everything. Then, on purpose or not, he mentioned it to Bun Bun. And once Bun Bun knew something, everyone knew."
+       ],
+       "bg": "savings"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Alin’s face went hot. She cornered Koko on the stairs on his way up. She wanted to shout, but it had to be whispers, so that Cici wouldn’t hear, and those stairs were like a church bell: anything said on them rang through the whole house. Being furious in a whisper was exhausting. All of it had to be squeezed into one very small voice."
        ],
        "bg": "savings"
       },
@@ -10582,7 +10647,14 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Rahasia itu tidak lama jadi rahasia. Di rumah kami tidak ada rahasia yang berumur panjang: dindingnya terlalu tipis dan penghuninya terlalu banyak. Koko menebaknya dari buku antaran, seperti caranya menebak segala hal, lalu memberi tahu Bun Bun soal uang itu. Aku marah besar. Aku dan Koko bertengkar di tangga sambil berbisik-bisik, supaya Cici tidak dengar. Bertengkar sambil berbisik itu melelahkan sekali. Semua kemarahan harus dijejalkan ke dalam suara yang kecil."
+       "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Kalau Bun Bun tahu, semua orang pasti tahu."
+      ],
+      "bg": "savings"
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku langsung todong Koko di tangga waktu dia mau naik. Mau marah, tapi musti bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
       ],
       "bg": "savings"
      },
@@ -10713,7 +10785,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Rahasia itu tidak lama jadi rahasia. Di rumah kami tidak ada rahasia yang berumur panjang: dindingnya terlalu tipis dan penghuninya terlalu banyak. Koko menebaknya dari buku antaran, seperti caranya menebak segala hal, lalu memberi tahu Bun Bun soal uang itu. Aku marah besar. Aku dan Koko bertengkar di tangga sambil berbisik-bisik, supaya Cici tidak dengar. Bertengkar sambil berbisik itu melelahkan sekali. Semua kemarahan harus dijejalkan ke dalam suara yang kecil."
+        "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Kalau Bun Bun tahu, semua orang pasti tahu."
+       ],
+       "bg": "savings"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku langsung todong Koko di tangga waktu dia mau naik. Mau marah, tapi musti bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
        ],
        "bg": "savings"
       },
@@ -10851,7 +10930,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Rahasia itu tidak lama jadi rahasia. Di rumah kami tidak ada rahasia yang berumur panjang: dindingnya terlalu tipis dan penghuninya terlalu banyak. Koko menebaknya dari buku antaran, seperti caranya menebak segala hal, lalu memberi tahu Bun Bun soal uang itu. Aku marah besar. Aku dan Koko bertengkar di tangga sambil berbisik-bisik, supaya Cici tidak dengar. Bertengkar sambil berbisik itu melelahkan sekali. Semua kemarahan harus dijejalkan ke dalam suara yang kecil."
+        "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Kalau Bun Bun tahu, semua orang pasti tahu."
+       ],
+       "bg": "savings"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku langsung todong Koko di tangga waktu dia mau naik. Mau marah, tapi musti bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
        ],
        "bg": "savings"
       },
@@ -10996,7 +11082,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Rahasia itu tidak lama jadi rahasia. Di rumah kami tidak ada rahasia yang berumur panjang: dindingnya terlalu tipis dan penghuninya terlalu banyak. Koko menebaknya dari buku antaran, seperti caranya menebak segala hal, lalu memberi tahu Bun Bun soal uang itu. Aku marah besar. Aku dan Koko bertengkar di tangga sambil berbisik-bisik, supaya Cici tidak dengar. Bertengkar sambil berbisik itu melelahkan sekali. Semua kemarahan harus dijejalkan ke dalam suara yang kecil."
+        "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Kalau Bun Bun tahu, semua orang pasti tahu."
+       ],
+       "bg": "savings"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku langsung todong Koko di tangga waktu dia mau naik. Mau marah, tapi musti bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
        ],
        "bg": "savings"
       },
@@ -11156,7 +11249,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Rahasia itu tidak lama jadi rahasia. Di rumah kami tidak ada rahasia yang berumur panjang: dindingnya terlalu tipis dan penghuninya terlalu banyak. Koko menebaknya dari buku antaran, seperti caranya menebak segala hal, lalu memberi tahu Bun Bun soal uang itu. Aku marah besar. Aku dan Koko bertengkar di tangga sambil berbisik-bisik, supaya Cici tidak dengar. Bertengkar sambil berbisik itu melelahkan sekali. Semua kemarahan harus dijejalkan ke dalam suara yang kecil."
+        "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Kalau Bun Bun tahu, semua orang pasti tahu."
+       ],
+       "bg": "savings"
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku langsung todong Koko di tangga waktu dia mau naik. Mau marah, tapi musti bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
        ],
        "bg": "savings"
       },

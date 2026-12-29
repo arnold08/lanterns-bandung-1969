@@ -445,7 +445,9 @@ Alin looked at the notes.
 
 “You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light.
 
-The secret did not stay secret for long. Koko worked it out from the delivery book, the way he worked out everything, and told Bun Bun about the money. Alin was furious. She and Koko had a fight on the stairs, in whispers, so that Cici wouldn’t hear.
+So far only Papa knew about Alin’s mission for Cici. But no secret lived long in that house; the walls were too thin and there were too many people inside them. Koko took one look at the delivery book and knew, the way he worked out everything. Then, on purpose or not, he mentioned it to Bun Bun. And once Bun Bun knew something, everyone knew.
+
+Alin’s face went hot. She cornered Koko on the stairs on his way up. She wanted to shout, but it had to be whispers, so that Cici wouldn’t hear, and those stairs were like a church bell: anything said on them rang through the whole house. Being furious in a whisper was exhausting. All of it had to be squeezed into one very small voice.
 
 Ci Hwa stopped it. She sat them both on the bottom step and heard each side without interrupting. “Ko Awan, you shouldn’t have told,” she said. “Alin, he only did the sums because he wanted to help. Now we’re all in it, so we do it properly.” By the next morning there was a new list in her neat handwriting: who would keep Cici busy on Saturdays, where the delivery money would be hidden, and who would make sure everyone got to the station on time.
 

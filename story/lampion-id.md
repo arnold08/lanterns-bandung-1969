@@ -465,7 +465,9 @@ Aku memandangi uangku.
 
 “Yang mau tumbuh tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu ia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam.
 
-Rahasia itu tidak lama jadi rahasia. Di rumah kami tidak ada rahasia yang berumur panjang: dindingnya terlalu tipis dan penghuninya terlalu banyak. Koko menebaknya dari buku antaran, seperti caranya menebak segala hal, lalu memberi tahu Bun Bun soal uang itu. Aku marah besar. Aku dan Koko bertengkar di tangga sambil berbisik-bisik, supaya Cici tidak dengar. Bertengkar sambil berbisik itu melelahkan sekali. Semua kemarahan harus dijejalkan ke dalam suara yang kecil.
+Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Kalau Bun Bun tahu, semua orang pasti tahu.
+
+Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku langsung todong Koko di tangga waktu dia mau naik. Mau marah, tapi musti bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil.
 
 Ci Hwa yang melerai. Ia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya ia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu.
 
