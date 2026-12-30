@@ -5652,7 +5652,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "The platform smelled of coal smoke and kue and rain. A boy in a white apron came running down it, holding a cake box flat in front of him with both hands. “Halim?” he panted. “From Rasa.”",
-        "Alin knew the folds. They were hers. On the lid, in pencil, somebody had written: On the house. Don’t get used to it."
+        "Alin knew the folds. They were hers. On the lid, in pencil, somebody had written: On the house, because it doesn’t happen every day."
        ]
       },
       {
@@ -6078,7 +6078,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“My note was sol,” she read. “Which one was that, just now?”",
+        "“My note is sol,” she read. “Which one was that, just now?”",
         "“The one after fa,” said Alin."
        ],
        "when": {
@@ -6097,7 +6097,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“My note was sol,” she read. “Which one was that, just now?”",
+        "“My note is sol,” she read. “Which one was that, just now?”",
         "“The one after fa,” said Alin."
        ],
        "when": {
@@ -11218,7 +11218,7 @@ window.STORY = {
        "paras": [
         "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintasi jalan.",
         "Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan Indonesia Raya. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.",
-        "Anak di sebelahku mulai oleng. Matahari sudah menyengat, dan mungkin dia belum sarapan. Dengan tangan kiriku kupegang bagian belakang rompinya. Aku ajak dia duduk di pinggir, sambil kubopong di pundakku.",
+        "Anak di sebelahku mulai oleng. Matahari sudah menyengat, dan mungkin dia belum sarapan. Dengan tangan kiriku kupegang bagian belakang rompinya. Aku ajak dia duduk di pinggir, sambil kupapah di pundakku.",
         "“Pelan-pelan saja, kita ke pinggir, yuk,” bisikku. Pelan-pelan. Pelan-pelan. Andai hal-hal lain juga bisa berjalan lebih pelan. Bulan ini sudah Agustus.",
         "Bendera itu sampai di puncak satu baris terlalu cepat. Semua anak terus bernyanyi sampai lagunya selesai. Aku ambilkan teh manis untuk temanku dan aku titipkan dia ke tim P3K sambil aku kembali ke barisan.",
         "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar bersin, sisa terakhir masuk angin Bun Bun, begitu keras sampai burung-burung di atap beterbangan.",
@@ -11654,7 +11654,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Kutarik foto itu dan kudekatkan ke cahaya lampu. Bun Bun memberi hormat kepada jalan yang sudah kosong, dan di sebelahnya Cici memegang bendera kertas kecil.",
-        "“Sekian lama kamu menyapu kamar gelap orang itu,” kata Koko, “terus yang mau kamu kasih cuma pena?” Ia menghabiskan bandreknya. “Kalau yang itu, tidak ada orang lain di dunia yang bisa kasih.”"
+        "“Sekian lama kamu menyapu kamar gelap orang itu,” kata Koko, “terus yang mau kamu kasih cuma pena?” Dia menghabiskan bandreknya. “Kalau yang itu, tidak ada orang lain di dunia yang bisa kasih.”"
        ]
       },
       {
@@ -11727,7 +11727,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Ditariknya buku itu, lalu dibukanya halaman demi halaman di bawah lampu: apa yang laku dan apa yang tidak, pada hari apa, dan kapan hujan. “Kamu mencatat semuanya supaya tidak ada yang lupa,” katanya. Lalu ia berhenti. “Ci Maggie bisa masak?”",
+        "Ditariknya buku itu, lalu dibukanya halaman demi halaman di bawah lampu: apa yang laku dan apa yang tidak, pada hari apa, dan kapan hujan. “Kamu mencatat semuanya supaya tidak ada yang lupa,” katanya. Lalu dia berhenti. “Ci Maggie bisa masak?”",
         "Kami berpandangan."
        ]
       },
@@ -11740,7 +11740,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Koko menghabiskan bandreknya. Di bagian belakang buku itu masih ada dua puluh halaman kosong. Ia mengetuk halaman yang pertama. “Kalau yang itu, tidak ada orang lain di dunia yang bisa kasih,” katanya.",
+        "Koko menghabiskan bandreknya. Di bagian belakang buku itu masih ada dua puluh halaman kosong. Dia mengetuk halaman yang pertama. “Kalau yang itu, tidak ada orang lain di dunia yang bisa kasih,” katanya.",
         "Aku memandangi halaman kosong itu lama sekali."
        ]
       },
@@ -11821,7 +11821,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Kubalik kartu itu. Nadaku sol. Aku masuk tepat waktu. Aku memandanginya lama sekali."
+        "Kubalik kartu itu. Nadaku sol. Aku selalu pas masuknya. Aku memandanginya lama sekali."
        ]
       },
       {
@@ -11889,7 +11889,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Aku membuka mulut, lalu menutupnya lagi.",
-        "“Waktu Bun Bun sakit, kamu catat panasnya dua kali sehari,” kata Koko. “Pakai jam segala.” Ia menghabiskan bandreknya. “Kalau yang itu, tidak ada orang lain di dunia yang bisa kasih.”"
+        "“Waktu Bun Bun sakit, kamu catat panasnya dua kali sehari,” kata Koko. “Pakai jam segala.” Dia menghabiskan bandreknya. “Kalau yang itu, tidak ada orang lain di dunia yang bisa kasih.”"
        ]
       },
       {
@@ -12162,7 +12162,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Lama Mama memandangi uang itu. Ia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, ia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
+       "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
       ],
       "when": {
        "bp5": "hug"
@@ -12362,7 +12362,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Baju buat apa?” tanya Cici.",
-        "Bun Bun melihat Ci Hwa. Ia melihat nasinya. “Buat kalau aku sudah jadi jenderal,” katanya, lalu memberi hormat dengan sendok, begitu mantap sampai sebutir nasi menempel di dahinya. Cici tertawa. Di seberang meja, Ci Hwa mulai bernapas lagi."
+        "Bun Bun melihat Ci Hwa. Dia melihat nasinya. “Buat kalau aku sudah jadi jenderal,” katanya, lalu memberi hormat dengan sendok, begitu mantap sampai sebutir nasi menempel di dahinya. Cici tertawa. Di seberang meja, Ci Hwa mulai bernapas lagi."
        ],
        "when": {
         "bp5": "portrait"
@@ -12393,7 +12393,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Seumur hidup dia menggambar rumah, dan sekali pun tidak pernah melihat ke kamera. Jadi Oma punya empat puluh foto orang yang sedang bahagia.” Oma Lies menutup kalengnya. “Kerjakan apa yang kamu cintai, Lientje. Di foto pasti kelihatan.”"
+        "“Seumur hidup dia menggambar rumah, dan sekali pun tidak pernah melihat ke kamera. Jadi Oma punya empat puluh foto orang yang sedang bahagia.” Oma Lies menutup kalengnya. “Kerjakan apa yang kamu suka, Lientje. Di foto pasti kelihatan.”"
        ],
        "when": {
         "bp5": "portrait"
@@ -12443,7 +12443,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Hari Rabu, jam empat lewat lima, Cici masuk ke Seni Abadi dengan rambut dijepit rapi untuk foto kartu mahasiswa. Lalu ia berhenti."
+        "Hari Rabu, jam empat lewat lima, Cici masuk ke Seni Abadi dengan rambut dijepit rapi untuk foto kartu mahasiswa. Lalu dia berhenti."
        ],
        "when": {
         "bp5": "portrait"
@@ -12471,7 +12471,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Ia menangis sepanjang jalan ke bangku. Ia masih menangis waktu Mama menyeka pipinya dengan saputangan dan Pak Harun menggeser lampu-lampunya.",
+        "Dia menangis sepanjang jalan ke bangku. Dia masih menangis waktu Mama menyeka pipinya dengan saputangan dan Pak Harun menggeser lampu-lampunya.",
         "“Ci Maggie,” kata Bun Bun dengan galak, “kamera cuma suka orang yang serius.”"
        ],
        "when": {
@@ -12594,7 +12594,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lama Mama memandangi uang itu. Ia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, ia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
+        "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -12790,7 +12790,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Jadi kami duduk di beranda dan menulis bahasa Belanda di balik setiap kartu. Santan perlu tiga baris, karena kelapanya harus dijelaskan dulu.",
-        "Sampai di kata secukupnya, Oma Lies berhenti. “Kami tidak punya kata untuk itu,” katanya. Ia memikirkannya sampai segelas teh habis. Lalu ia menulis: Vraag het je moeder. Tanyakan kepada ibumu."
+        "Sampai di kata secukupnya, Oma Lies berhenti. “Kami tidak punya kata untuk itu,” katanya. Dia memikirkannya sampai segelas teh habis. Lalu dia menulis: Vraag het je moeder. Tanyakan kepada ibumu."
        ],
        "when": {
         "bp5": "recipes"
@@ -12800,7 +12800,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Empat puluh tahun masakan Oma tidak enak, dan suami Oma selalu menghabiskannya, karena Oma memasak sambil bernyanyi,” kata Oma Lies, lalu meniup remah-remah dari kaleng itu. “Kerjakan apa yang kamu cintai, Lientje. Orang bisa merasakannya.”"
+        "“Empat puluh tahun masakan Oma tidak enak, dan suami Oma selalu menghabiskannya, karena Oma memasak sambil bernyanyi,” kata Oma Lies, lalu meniup remah-remah dari kaleng itu. “Kerjakan apa yang kamu suka, Lientje. Orang bisa merasakannya.”"
        ],
        "when": {
         "bp5": "recipes"
@@ -12931,7 +12931,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lama Mama memandangi uang itu. Ia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, ia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
+        "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -13007,7 +13007,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Hari Minggu kuajak Ci Hwa ke Padasuka. Ci Hwa berdiri di tengah halaman dan menghitung. Dua belas anak. Dua belas angklung. Dua bemo, asal tidak ada yang mengembuskan napas.",
-        "“Tidak mungkin bisa,” katanya, lalu ia mengeluarkan pensilnya."
+        "“Tidak mungkin bisa,” katanya, lalu dia mengeluarkan pensilnya."
        ]
       },
       {
@@ -13019,7 +13019,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Mang Udjo membacanya dua kali, dengan penuh hormat. Hari itu ada tamu, jadi ia sendiri tidak bisa ikut. “Tapi mereka bisa,” katanya, sambil menepuk rak yang paling dekat, seolah-olah angklung-angklung itu juga anak-anaknya. “Kalau lagunya sudah selesai, antar mereka pulang.”"
+        "Mang Udjo membacanya dua kali, dengan penuh hormat. Hari itu ada tamu, jadi dia sendiri tidak bisa ikut. “Tapi mereka bisa,” katanya, sambil menepuk rak yang paling dekat, seolah-olah angklung-angklung itu juga anak-anaknya. “Kalau lagunya sudah selesai, antar mereka pulang.”"
        ]
       },
       {
@@ -13035,7 +13035,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Yang ini,” katanya. Ia menghitung uangku, lalu mengembalikan dua lembar. “Buat bemo.”"
+        "“Yang ini,” katanya. Dia menghitung uangku, lalu mengembalikan dua lembar. “Buat bemo.”"
        ],
        "when": {
         "bp5": "sol"
@@ -13067,7 +13067,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Sudah, Oma. Nadanya cuma satu. Sisanya ada di teman-teman saya.”",
-        "Oma Lies tertawa sampai biskuit-biskuit di kalengnya ikut bergetar. Lalu ia mengulurkan tangan, meminta angklung itu, dan menggoyangnya sendiri, pelan sekali, sambil memiringkan kepala."
+        "Oma Lies tertawa sampai biskuit-biskuit di kalengnya ikut bergetar. Lalu dia mengulurkan tangan, meminta angklung itu, dan menggoyangnya sendiri, pelan sekali, sambil memiringkan kepala."
        ],
        "when": {
         "bp5": "sol"
@@ -13077,7 +13077,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Empat puluh tahun Oma main piano sendirian, dengan semua nadanya lengkap,” katanya. “Tidak pernah sebagus itu.” Ia mengembalikan angklungku. “Kerjakan apa yang kamu cintai, Lientje. Dan kerjakan bersama orang lain. Yang itu Oma terlambat tahu.”"
+        "“Empat puluh tahun Oma main piano sendirian, dengan semua nadanya lengkap,” katanya. “Tidak pernah sebagus itu.” Dia mengembalikan angklungku. “Kerjakan apa yang kamu suka, Lientje. Dan kerjakan bersama orang lain. Yang itu Oma terlambat tahu.”"
        ],
        "when": {
         "bp5": "sol"
@@ -13196,7 +13196,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Paginya kukeluarkan kartu bambu itu dari tas. Di satu sisi, tulisan yang dibakar dengan huruf-huruf rapi: Angklung · Padasuka. Di sisi lainnya, tulisan pensilku: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu.",
+        "Paginya kukeluarkan kartu bambu itu dari tas. Di satu sisi, tulisan yang dibakar dengan huruf-huruf rapi: Angklung · Padasuka. Di sisi lainnya, tulisan pensilku: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku selalu pas masuknya.",
         "Dari dulu memang untuk Cici kutulis. Kuselipkan kartu itu di antara dua halaman pertama buku harian."
        ],
        "when": {
@@ -13218,7 +13218,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lama Mama memandangi uang itu. Ia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, ia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
+        "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -13258,7 +13258,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Paginya kukeluarkan kartu bambu itu dari tas. Di satu sisi, tulisan yang dibakar dengan huruf-huruf rapi: Angklung · Padasuka. Di sisi lainnya, tulisan pensilku: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu.",
+        "Paginya kukeluarkan kartu bambu itu dari tas. Di satu sisi, tulisan yang dibakar dengan huruf-huruf rapi: Angklung · Padasuka. Di sisi lainnya, tulisan pensilku: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku selalu pas masuknya.",
         "Dari dulu memang untuk Cici kutulis. Kumasukkan kartu itu ke saku, kusimpan untuk di stasiun."
        ],
        "when": {
@@ -13309,7 +13309,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pak Hendra membacanya dengan pensil di tangan. Dua barang dari rak paling atas dicoretnya. Vitamin ditambahkannya. “Plester,” katanya. “Sepatu baru, jalannya panjang-panjang.” Lalu ia menghitung harganya sampai ke sen terakhir dan membiarkanku membayar. Aku berdiri sedikit lebih tegak, justru karena ia tidak memberikannya cuma-cuma."
+        "Pak Hendra membacanya dengan pensil di tangan. Dua barang dari rak paling atas dicoretnya. Vitamin ditambahkannya. “Plester,” katanya. “Sepatu baru, jalannya panjang-panjang.” Lalu dia menghitung harganya sampai ke sen terakhir dan membiarkanku membayar. Aku berdiri sedikit lebih tegak, justru karena dia tidak memberikannya cuma-cuma."
        ],
        "when": {
         "bp5": "tin"
@@ -13338,7 +13338,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Ia memakai kacamatanya, dan kami duduk di beranda mengerjakan labelnya berdua, bahasa Indonesia tulisanku di atas, bahasa Belanda Oma Lies di bawahnya."
+        "Dia memakai kacamatanya, dan kami duduk di beranda mengerjakan labelnya berdua, bahasa Indonesia tulisanku di atas, bahasa Belanda Oma Lies di bawahnya."
        ],
        "when": {
         "bp5": "tin"
@@ -13349,7 +13349,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Sampai di minyak kayu putih, Oma Lies tertawa. “Kajapoetolie. Yang ini mereka sudah punya, Lientje. Saking sukanya, katanya pun mereka bawa pulang.”",
-        "Waktu label terakhir sudah kering, ia memegang tanganku sebentar dan memandangi bekas tinta di jari-jariku."
+        "Waktu label terakhir sudah kering, dia memegang tanganku sebentar dan memandangi bekas tinta di jari-jariku."
        ],
        "when": {
         "bp5": "tin"
@@ -13359,7 +13359,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Suami Oma menggambar rumah, dan orang bilang, wah, seniman. Padahal dia cuma ingin semua orang tidak kehujanan. Kerjakan apa yang kamu cintai, Lientje. Hampir selalu ada orangnya di ujung sana.”"
+        "“Suami Oma menggambar rumah, dan orang bilang, wah, seniman. Padahal dia cuma ingin semua orang tidak kehujanan. Kerjakan apa yang kamu suka, Lientje. Hampir selalu ada orangnya di ujung sana.”"
        ],
        "when": {
         "bp5": "tin"
@@ -13409,7 +13409,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pak Hendra berhenti menggerus. “Heimwee,” katanya, seperti membaca label yang sudah tua sekali. Ia menyusuri rak-raknya dengan mata, sampai ke ujung, lalu kembali lagi. “Di sini tidak ada. Di mana-mana juga tidak ada.” Ia mengambil alunya lagi. “Yang manis-manis menolong. Dan surat.”"
+        "Pak Hendra berhenti menggerus. “Heimwee,” katanya, seperti membaca label yang sudah tua sekali. Dia menyusuri rak-raknya dengan mata, sampai ke ujung, lalu kembali lagi. “Di sini tidak ada. Di mana-mana juga tidak ada.” Dia mengambil alunya lagi. “Yang manis-manis menolong. Dan surat.”"
        ],
        "when": {
         "bp5": "tin"
@@ -13530,7 +13530,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lama Mama memandangi uang itu. Ia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, ia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
+        "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -13704,7 +13704,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Ketika kondektur meniup peluit pertama, kusodorkan buku harian itu ke tangan Cici. Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya.",
-       "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan di dalamnya ada jadwal pelajaranku. Ia membuka lipatannya. Dia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis."
+       "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu dia membukanya, dan di dalamnya ada jadwal pelajaranku. Dia membuka lipatannya. Dia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis."
       ],
       "when": {
        "bp5": "diary"
@@ -13744,7 +13744,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Ketika kondektur meniup peluit pertama, Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya. Lalu semua orang menoleh kepadaku, dan tanganku kosong.",
-       "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan jadwal pelajaranku, yang ada gambar Mang Ujang di baliknya, ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan membuka lipatannya."
+       "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan jadwal pelajaranku, yang ada gambar Mang Ujang di baliknya, ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Dia mengeluarkannya dan membuka lipatannya."
       ],
       "when": {
        "bp5": "hug"
@@ -13901,7 +13901,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”",
-       "Cici tertawa begitu mendadak sampai cegukan. Ia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
+       "Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
       ],
       "when": {
        "bp6": "canals"
@@ -13986,7 +13986,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Peron berbau asap batu bara, kue basah, dan hujan. Di leherku tergantung kamera kotak yang butut itu. Pak Harun meminjamkannya untuk hari ini, dan di rolnya tinggal satu foto. “Satu rol isinya delapan,” katanya, “dan kamu sudah pakai tujuh. Jadi kamu harus memilih.”",
+        "Peron itu berbau asap batu bara, kue basah, dan hujan. Di leherku tergantung kamera kotak yang butut itu. Pak Harun meminjamkannya untuk hari ini, dan di rolnya tinggal satu foto. “Satu rol isinya delapan,” katanya, “dan kamu sudah pakai tujuh. Jadi kamu harus memilih.”",
         "“Foto aku sama kopernya,” kata Bun Bun, dengan muka seperti orang sedang mengangkat rumah. “Sekarang. Ayo, sekarang. Sudah belum?”"
        ]
       },
@@ -14000,7 +14000,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Ketika kondektur meniup peluit pertama, kusodorkan bungkusan itu ke tangan Cici.",
-        "Cici membuka talinya. Kami semua ada di situ, di satu bangku, terguncang-guncang karena tertawa, dan di tengah-tengahnya Cici sendiri, menangis. Ia tertawa begitu keras sampai hampir menangis lagi."
+        "Cici membuka talinya. Kami semua ada di situ, di satu bangku, terguncang-guncang karena tertawa, dan di tengah-tengahnya Cici sendiri, menangis. Dia tertawa begitu keras sampai hampir menangis lagi."
        ],
        "when": {
         "bp5": "portrait"
@@ -14010,7 +14010,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Mukaku jelek sekali,” katanya.",
-        "“Memang,” kata Bun Bun bangga. Ia mengulurkan kancingnya. “Buat keadaan darurat.”"
+        "“Memang,” kata Bun Bun bangga. Dia mengulurkan kancingnya. “Buat keadaan darurat.”"
        ],
        "when": {
         "bp5": "portrait"
@@ -14019,7 +14019,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Cici menyusuri bangku itu pelan-pelan, wajah demi wajah, seperti orang menghitung. Di Papa ia berhenti. Dari semua foto yang kami punya, tidak ada satu pun yang pernah menangkap Papa sedang tertawa. Cici menutup mulut dengan tangannya dan menoleh ke Papa, dan Papa menatap atap stasiun lekat-lekat.",
+        "Cici menyusuri bangku itu pelan-pelan, wajah demi wajah, seperti orang menghitung. Di Papa dia berhenti. Dari semua foto yang kami punya, tidak ada satu pun yang pernah menangkap Papa sedang tertawa. Cici menutup mulut dengan tangannya dan menoleh ke Papa, dan Papa menatap atap stasiun lekat-lekat.",
         "“Tujuh,” kata Cici. “Lengkap.”"
        ],
        "when": {
@@ -14041,7 +14041,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Ketika kondektur meniup peluit pertama, kusodorkan buku harian itu ke tangan Cici. Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya.",
-        "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan foto itu meluncur ke telapak tangannya: seorang anak memberi hormat kepada jalan yang kosong, dan Cici sendiri di sebelahnya, tertawa."
+        "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu dia membukanya, dan foto itu meluncur ke telapak tangannya: seorang anak memberi hormat kepada jalan yang kosong, dan Cici sendiri di sebelahnya, tertawa."
        ],
        "when": {
         "bp5": "diary"
@@ -14059,7 +14059,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan foto itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya: seorang anak memberi hormat kepada jalan yang kosong, dan Cici sendiri di sebelahnya, tertawa."
+        "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan foto itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Dia mengeluarkannya: seorang anak memberi hormat kepada jalan yang kosong, dan Cici sendiri di sebelahnya, tertawa."
        ],
        "when": {
         "bp5": "hug"
@@ -14069,7 +14069,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Kapan kamu ambil foto ini?” Cici membaliknya dan membaca tulisan di belakangnya. Di mana Cici tujuh belasan tahun depan?",
-        "Beberapa saat ia tidak menjawab. “Di tempat yang tidak ada pawainya,” katanya kemudian. “Terpaksa aku hormat sendirian.”"
+        "Beberapa saat dia tidak menjawab. “Di tempat yang tidak ada pawainya,” katanya kemudian. “Terpaksa aku hormat sendirian.”"
        ],
        "when": {
         "bp5": "diary"
@@ -14089,7 +14089,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Kapan kamu ambil foto ini?” Cici membaliknya dan membaca tulisan di belakangnya. Di mana Cici tujuh belasan tahun depan?",
-        "Beberapa saat ia tidak menjawab. “Di tempat yang tidak ada pawainya,” katanya kemudian. “Terpaksa aku hormat sendirian.”"
+        "Beberapa saat dia tidak menjawab. “Di tempat yang tidak ada pawainya,” katanya kemudian. “Terpaksa aku hormat sendirian.”"
        ],
        "when": {
         "bp5": "hug"
@@ -14206,7 +14206,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”",
-        "Cici tertawa begitu mendadak sampai cegukan. Ia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
+        "Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
        ],
        "when": {
         "bp6": "canals"
@@ -14239,7 +14239,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Kamera itu masih tergantung di leherku, dengan satu fotonya. Sepanjang peron tadi ia memukul-mukul dadaku, dan tidak sekali pun aku teringat untuk mengangkatnya."
+        "Kamera itu masih tergantung di leherku, dengan satu fotonya. Sepanjang peron tadi dia memukul-mukul dadaku, dan tidak sekali pun aku teringat untuk mengangkatnya."
        ],
        "when": {
         "bp6": "run"
@@ -14314,8 +14314,8 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Peron berbau asap batu bara, kue basah, dan hujan. Seorang anak laki-laki bercelemek putih datang berlari-lari, kedua tangannya memegang kotak kue supaya tetap datar. “Halim?” tanyanya terengah-engah. “Dari Rasa.”",
-        "Aku kenal lipatan kotak itu. Itu lipatanku. Di tutupnya ada tulisan pensil: Gratis. Jangan jadi kebiasaan."
+        "Peron itu berbau asap batu bara, kue basah, dan hujan. Seorang anak laki-laki bercelemek putih datang berlari-lari, kedua tangannya memegang kotak kue supaya tetap datar. “Halim?” tanyanya terengah-engah. “Dari Rasa.”",
+        "Aku kenal lipatan kotak itu. Itu lipatanku. Di tutupnya ada tulisan pensil: Gratis, karena peristiwa langka."
        ]
       },
       {
@@ -14341,7 +14341,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Ketika kondektur meniup peluit pertama, kusodorkan kaleng itu ke tangan Cici.",
-        "Cici memandangi kincir anginnya, lalu membuka tutupnya. Ia mengambil selembar kartu dan membaliknya. “Vraag het je moeder,” bacanya, lalu ia menoleh ke Mama."
+        "Cici memandangi kincir anginnya, lalu membuka tutupnya. Dia mengambil selembar kartu dan membaliknya. “Vraag het je moeder,” bacanya, lalu dia menoleh ke Mama."
        ],
        "when": {
         "bp5": "recipes"
@@ -14369,8 +14369,8 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Cici menemukan kancing itu dan tertawa. Ia menemukan bolu kukus: Tutupnya jangan dibuka. Tunggu. Lalu ia sampai di kartu kue keranjang, membaca baris pertamanya, dan menutup mulut dengan tangannya.",
-        "Papa melongok, ikut membaca. “Di sana boleh dibuka,” katanya, pelan sekali. “Pintunya.” Lalu ia menatap atap stasiun lekat-lekat."
+        "Cici menemukan kancing itu dan tertawa. Dia menemukan bolu kukus: Tutupnya jangan dibuka. Tunggu. Lalu dia sampai di kartu kue keranjang, membaca baris pertamanya, dan menutup mulut dengan tangannya.",
+        "Papa melongok, ikut membaca. “Di sana boleh dibuka,” katanya, pelan sekali. “Pintunya.” Lalu dia menatap atap stasiun lekat-lekat."
        ],
        "when": {
         "bp5": "recipes"
@@ -14390,7 +14390,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Ketika kondektur meniup peluit pertama, kusodorkan buku harian itu ke tangan Cici. Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya.",
-        "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan kartu itu meluncur ke telapak tangannya. Ia kenal kertas cokelat itu. Ia membacanya dari atas sampai bawah, sampai ke kata Tunggu."
+        "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu dia membukanya, dan kartu itu meluncur ke telapak tangannya. Dia kenal kertas cokelat itu. Dia membacanya dari atas sampai bawah, sampai ke kata Tunggu."
        ],
        "when": {
         "bp5": "diary"
@@ -14408,7 +14408,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan kartu itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan membacanya dari atas sampai bawah, sampai ke kata Tunggu."
+        "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan kartu itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Dia mengeluarkannya dan membacanya dari atas sampai bawah, sampai ke kata Tunggu."
        ],
        "when": {
         "bp5": "hug"
@@ -14573,7 +14573,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”",
-        "Cici tertawa begitu mendadak sampai cegukan. Ia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
+        "Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
        ],
        "when": {
         "bp6": "canals"
@@ -14650,7 +14650,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Peron berbau asap batu bara, kue basah, dan hujan. Di ujungnya, di balik gunungan keranjang, berdiri dua belas anak dengan dua belas handuk yang membungkus dua belas benda yang tidak boleh berbunyi. Ci Hwa melewati mereka sambil membawa daftarnya, dan sama sekali tidak menoleh. Dari situ aku tahu semuanya beres.",
+        "Peron itu berbau asap batu bara, kue basah, dan hujan. Di ujungnya, di balik gunungan keranjang, berdiri dua belas anak dengan dua belas handuk yang membungkus dua belas benda yang tidak boleh berbunyi. Ci Hwa melewati mereka sambil membawa daftarnya, dan sama sekali tidak menoleh. Dari situ aku tahu semuanya beres.",
         "Ada yang berbunyi."
        ]
       },
@@ -14658,7 +14658,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Bunyi apa itu?” tanya Cici.",
-        "“Bunyi apa?” kata Koko, lalu ia batuk-batuk lama sekali."
+        "“Bunyi apa?” kata Koko, lalu dia batuk-batuk lama sekali."
        ]
       },
       {
@@ -14723,7 +14723,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Nada terakhirnya masih ada di atas sana waktu kusodorkan buku harian itu ke tangan Cici. Bun Bun, yang sudah jadi Bun Bun lagi, mengulurkan kancingnya. “Buat keadaan darurat,” katanya.",
-        "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan selembar bambu tipis meluncur ke telapak tangannya. Ia membaliknya dan membaca tulisan di belakangnya."
+        "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu dia membukanya, dan selembar bambu tipis meluncur ke telapak tangannya. Dia membaliknya dan membaca tulisan di belakangnya."
        ],
        "when": {
         "bp5": "diary"
@@ -14741,7 +14741,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan kartu bambu itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya, membaliknya, dan membaca tulisan di belakangnya."
+        "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan kartu bambu itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Dia mengeluarkannya, membaliknya, dan membaca tulisan di belakangnya."
        ],
        "when": {
         "bp5": "hug"
@@ -14886,7 +14886,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”",
-        "Cici tertawa begitu mendadak sampai cegukan. Ia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
+        "Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
        ],
        "when": {
         "bp6": "canals"
@@ -15000,7 +15000,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Calon dokter. Syalnya dipakai. Sarapan setiap hari. Jangan main sepatu es sebelum lihat orang lain dulu.” Ia menggandeng lenganku. “Dan kalau nanti aku sudah punya rumah sakit, di Bandung sini, Alin yang urus apoteknya. Sudah diputuskan.”",
+        "“Calon dokter. Syalnya dipakai. Sarapan setiap hari. Jangan main sepatu es sebelum lihat orang lain dulu.” Dia menggandeng lenganku. “Dan kalau nanti aku sudah punya rumah sakit, di Bandung sini, Alin yang urus apoteknya. Sudah diputuskan.”",
         "“Aku belum ditanya,” kataku. Tapi aku tidak bilang tidak."
        ]
       },
@@ -15016,7 +15016,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Cici memandangi kincir anginnya, lalu membuka tutupnya. Ia membaca labelnya satu per satu, tulisan tanganku yang paling rapi: untuk masuk angin, untuk kaki lecet, untuk batuk. Ia membaca label Bun Bun dan tertawa. Ia mengambil bungkusan kertas cokelat itu, melihat tulisan siapa di situ, lalu menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun lekat-lekat, mengerjap-ngerjap kuat."
+        "Cici memandangi kincir anginnya, lalu membuka tutupnya. Dia membaca labelnya satu per satu, tulisan tanganku yang paling rapi: untuk masuk angin, untuk kaki lecet, untuk batuk. Dia membaca label Bun Bun dan tertawa. Dia mengambil bungkusan kertas cokelat itu, melihat tulisan siapa di situ, lalu menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun lekat-lekat, mengerjap-ngerjap kuat."
        ],
        "when": {
         "bp5": "tin"
@@ -15026,7 +15026,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lalu ia menemukan bungkus-bungkus itu, tiga puluh matahari dan tiga puluh bulan.",
+        "Lalu dia menemukan bungkus-bungkus itu, tiga puluh matahari dan tiga puluh bulan.",
         "“Satu pagi, satu malam,” bacanya. Suaranya goyah. “Kalau aku perlu dua?”"
        ],
        "when": {
@@ -15047,7 +15047,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Ketika kondektur meniup peluit pertama, kusodorkan buku harian itu ke tangan Cici. Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya.",
-        "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan bungkus kecil itu meluncur ke telapak tangannya. Ia memandangi mataharinya. Ia kenal lipatan itu. Waktu itu separuh Kiaracondong sudah kenal lipatan itu."
+        "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu dia membukanya, dan bungkus kecil itu meluncur ke telapak tangannya. Dia memandangi mataharinya. Dia kenal lipatan itu. Waktu itu separuh Kiaracondong sudah kenal lipatan itu."
        ],
        "when": {
         "bp5": "diary"
@@ -15077,7 +15077,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Ketika kondektur meniup peluit pertama, Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya. Lalu semua orang menoleh kepadaku, dan tanganku kosong.",
-        "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan bungkus kecil itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan memandangi mataharinya."
+        "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan bungkus kecil itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Dia mengeluarkannya dan memandangi mataharinya."
        ],
        "when": {
         "bp5": "hug"
@@ -15201,7 +15201,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”",
-        "Cici tertawa begitu mendadak sampai cegukan. Ia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
+        "Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
        ],
        "when": {
         "bp6": "canals"
@@ -15639,7 +15639,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Karanganku kubawa ke Seni Abadi di dalam tas. Pak Harun membaca kedua halamannya di bawah lampu merah, dekat sekali dengan hidungnya.",
-        "“Supaya tidak ada yang lupa,” katanya. Ia mengambil jepitan bambu dari pakunya, menaruhnya di tanganku, lalu pergi berdiri di pojok, persis di pojok tempat aku berdiri pada sore pertama."
+        "“Supaya tidak ada yang lupa,” katanya. Dia mengambil jepitan bambu dari pakunya, menaruhnya di tanganku, lalu pergi berdiri di pojok, persis di pojok tempat aku berdiri pada sore pertama."
        ],
        "bg": "b10"
       },
@@ -15665,7 +15665,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Lima orang muncul dari kertas itu, dilihat dari belakang: Papa, Mama, Ci Hwa, Koko, dan Bun Bun dengan tangan yang masih terangkat. Tidak kelihatan satu wajah pun. Memang tidak perlu.",
-        "Pak Harun keluar dari pojoknya dan membungkuk di atas baki. Ia diam begitu lama sampai keran menetes sebelas kali."
+        "Pak Harun keluar dari pojoknya dan membungkuk di atas baki. Dia diam begitu lama sampai keran menetes sebelas kali."
        ],
        "bg": "trackprint"
       },
@@ -15845,15 +15845,15 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Theresia. Yuliana. Alin. Bu Bos. Beberapa bibi tua pasti bilang Ah Lian. “Belum kuputuskan,” kataku.",
-        "Papa meletakkan sumpitnya. Ia memandangku, lalu memandang ke arah depan rumah, ke tempat papan nama itu. “Tidak usah buru-buru,” katanya."
+        "Papa meletakkan sumpitnya. Dia memandangku, lalu memandang ke arah depan rumah, ke tempat papan nama itu. “Tidak usah buru-buru,” katanya."
        ],
        "bg": "dusk69"
       },
       {
        "kind": "text",
        "paras": [
-        "Bu Wati membaca karanganku sambil berdiri, di sela dua pembeli. Ia mengambil pensil dari balik telinganya, menambahkan satu koma, dan mengembalikannya.",
-        "“Papan nama itu cuma cat,” katanya. Lalu ia menarik laci di bawah meja, laci uang, yang selama ini tidak pernah disentuh siapa pun selain Bu Wati. “Yang ini baru namanya toko. Satu jam. Saya di belakang.”"
+        "Bu Wati membaca karanganku sambil berdiri, di sela dua pembeli. Dia mengambil pensil dari balik telinganya, menambahkan satu koma, dan mengembalikannya.",
+        "“Papan nama itu cuma cat,” katanya. Lalu dia menarik laci di bawah meja, laci uang, yang selama ini tidak pernah disentuh siapa pun selain Bu Wati. “Yang ini baru namanya toko. Satu jam. Saya di belakang.”"
        ],
        "bg": "c10"
       },
@@ -15887,7 +15887,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Papa memandangi gelasnya, lalu gelas Mama, dan sesaat ia bukan papa siapa-siapa. Lalu Mama mengambil sendoknya dan menggeser kursinya ke sebelah Papa."
+        "Papa memandangi gelasnya, lalu gelas Mama, dan sesaat dia bukan papa siapa-siapa. Lalu Mama mengambil sendoknya dan menggeser kursinya ke sebelah Papa."
        ],
        "bg": "icecreams"
       },
@@ -16072,7 +16072,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Mang Udjo membaca karanganku sambil duduk di tepi saung, dua-dua halamannya. Ia tidak berkata apa-apa soal itu. Ia hanya membawakan aku anak paling baru di halaman itu, yang menggoyang angklungnya seperti ada semut di dalamnya."
+        "Mang Udjo membaca karanganku sambil duduk di tepi saung, dua-dua halamannya. Dia tidak berkata apa-apa soal itu. Dia hanya membawakan aku anak paling baru di halaman itu, yang menggoyang angklungnya seperti ada semut di dalamnya."
        ],
        "bg": "d10"
       },
@@ -16278,7 +16278,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Karanganku kubawa ke Sumber Waras di dalam tas. Pak Hendra membaca kedua halamannya sambil berdiri. Lalu ia melepas kacamatanya dan mengelapnya, padahal tidak kotor, dan menggeser timbangan kuningan kecil itu dari sisi mejanya ke sisiku.",
+        "Karanganku kubawa ke Sumber Waras di dalam tas. Pak Hendra membaca kedua halamannya sambil berdiri. Lalu dia melepas kacamatanya dan mengelapnya, padahal tidak kotor, dan menggeser timbangan kuningan kecil itu dari sisi mejanya ke sisiku.",
         "“Gula susu dulu,” katanya. “Sampai saya bilang boleh. Satu gram.”"
        ],
        "bg": "e10"
@@ -16876,7 +16876,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah tidak terhitung lagi anak yang kuajari sejak itu, dan kepada setiap anak kukatakan hal yang sama: dengarkan dulu, baru goyang. Tapi kalau ada yang bertanya kapan aku mulai menjadi guru musik, jawabanku selalu sama: di gerbang Pasar Baru, waktu tiga anak kecil memainkan Burung Kakatua, kira-kira begitulah."
+        "Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah tidak terhitung lagi anak yang kuajari sejak itu, dan kepada setiap anak kukatakan hal yang sama: dengarkan dulu, baru goyang. Tapi kalau ada yang bertanya kapan aku mulai menjadi guru musik, jawabanku selalu sama: di gerbang Pasar Baru, waktu tiga anak kecil memainkan Burung Kakatua, kurang lebih."
        ],
        "bg": "roof"
       },

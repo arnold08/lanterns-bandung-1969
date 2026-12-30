@@ -1895,7 +1895,7 @@ Shutters didn’t open by themselves. Alin pulled the lamp closer, and wrote the
 
 The platform smelled of coal smoke and *kue* and rain. A boy in a white apron came running down it, holding a cake box flat in front of him with both hands. “Halim?” he panted. “From Rasa.”
 
-Alin knew the folds. They were hers. On the lid, in pencil, somebody had written: *On the house. Don’t get used to it.*
+Alin knew the folds. They were hers. On the lid, in pencil, somebody had written: *On the house, because it doesn’t happen every day.*
 
 “Who is it from?” asked Cici.
 
@@ -2233,7 +2233,7 @@ So she put them round Cici instead. She held on until she could feel Cici’s he
 
 **With the diary, and with the hug**
 
-“*My note was sol*,” she read. “Which one was that, just now?”
+“*My note is sol*,” she read. “Which one was that, just now?”
 
 “The one after *fa*,” said Alin.
 

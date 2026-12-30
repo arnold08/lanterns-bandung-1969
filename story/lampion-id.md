@@ -993,7 +993,7 @@ Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di seti
 
 Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan *Indonesia Raya*. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.
 
-Anak di sebelahku mulai oleng. Matahari sudah menyengat, dan mungkin dia belum sarapan. Dengan tangan kiriku kupegang bagian belakang rompinya. Aku ajak dia duduk di pinggir, sambil kubopong di pundakku.
+Anak di sebelahku mulai oleng. Matahari sudah menyengat, dan mungkin dia belum sarapan. Dengan tangan kiriku kupegang bagian belakang rompinya. Aku ajak dia duduk di pinggir, sambil kupapah di pundakku.
 
 “Pelan-pelan saja, kita ke pinggir, yuk,” bisikku. *Pelan-pelan*. *Pelan-pelan.* Andai hal-hal lain juga bisa berjalan lebih pelan. Bulan ini sudah Agustus.
 
@@ -1351,7 +1351,7 @@ Mula-mula kuhitung tiga puluh tujuh rupiah untuk Bun Bun. Lalu kubuka ikatan sap
 
 “Buat toko,” kataku. “Buat gula, atau uang sekolah. Yang mana saja yang perlu.”
 
-Lama Mama memandangi uang itu. Ia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, ia menulis *Alin*. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama.
+Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis *Alin*. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama.
 
 Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana.
 
@@ -1381,7 +1381,7 @@ Kuraut pensilku, lalu kutulis baris pertama.
 
 Ketika kondektur meniup peluit pertama, kusodorkan buku harian itu ke tangan Cici. Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya.
 
-Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan di dalamnya ada jadwal pelajaranku. Ia membuka lipatannya. Dia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis.
+Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu dia membukanya, dan di dalamnya ada jadwal pelajaranku. Dia membuka lipatannya. Dia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis.
 
 “Hidung Mamang segede itu?” tanya Mang Ujang, melongok dari balik lengan Cici.
 
@@ -1399,7 +1399,7 @@ Aku tidak terpikir sampai ke situ. Coba kalau iya.
 
 Ketika kondektur meniup peluit pertama, Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya. Lalu semua orang menoleh kepadaku, dan tanganku kosong.
 
-Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan jadwal pelajaranku, yang ada gambar Mang Ujang di baliknya, ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan membuka lipatannya.
+Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan jadwal pelajaranku, yang ada gambar Mang Ujang di baliknya, ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Dia mengeluarkannya dan membuka lipatannya.
 
 Dia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis.
 
@@ -1433,7 +1433,7 @@ Kereta mulai bergerak. Cici mencondongkan badan dari jendela, melambai dengan ke
 
 “Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”
 
-Cici tertawa begitu mendadak sampai cegukan. Ia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah.
+Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah.
 
 **Aku tidak berkata apa-apa, dan berlari**
 
@@ -1513,7 +1513,7 @@ Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar g
 
 Kutarik foto itu dan kudekatkan ke cahaya lampu. Bun Bun memberi hormat kepada jalan yang sudah kosong, dan di sebelahnya Cici memegang bendera kertas kecil.
 
-“Sekian lama kamu menyapu kamar gelap orang itu,” kata Koko, “terus yang mau kamu kasih cuma *pena*?” Ia menghabiskan bandreknya. “Kalau yang *itu*, tidak ada orang lain di dunia yang bisa kasih.”
+“Sekian lama kamu menyapu kamar gelap orang itu,” kata Koko, “terus yang mau kamu kasih cuma *pena*?” Dia menghabiskan bandreknya. “Kalau yang *itu*, tidak ada orang lain di dunia yang bisa kasih.”
 
 Aku memandangi foto itu lama sekali. Isinya dua orang. Seharusnya tujuh.
 
@@ -1547,7 +1547,7 @@ Tidak ada yang berani bernapas.
 
 “Baju buat apa?” tanya Cici.
 
-Bun Bun melihat Ci Hwa. Ia melihat nasinya. “Buat kalau aku sudah jadi jenderal,” katanya, lalu memberi hormat dengan sendok, begitu mantap sampai sebutir nasi menempel di dahinya. Cici tertawa. Di seberang meja, Ci Hwa mulai bernapas lagi.
+Bun Bun melihat Ci Hwa. Dia melihat nasinya. “Buat kalau aku sudah jadi jenderal,” katanya, lalu memberi hormat dengan sendok, begitu mantap sampai sebutir nasi menempel di dahinya. Cici tertawa. Di seberang meja, Ci Hwa mulai bernapas lagi.
 
 Hari Selasa ada antaran ke Dago, ke rumah nyonya tua yang kebunnya penuh hortensia. Oma Lies menyimpan foto-fotonya di kaleng biskuit bergambar kincir angin. Begitu mendengar ada acara apa hari Rabu, kaleng itu sudah terbuka di pangkuannya sebelum bungkusanku sempat kuletakkan.
 
@@ -1555,7 +1555,7 @@ Ada satu foto yang tidak di dalam kaleng. Foto itu tergantung di dekat pintu, da
 
 Oma Lies mengeluarkannya dari bingkai dan menaruhnya di kaleng, bersama yang lain. “Suami Oma tidak pernah suka sendirian di dinding,” katanya, lalu bingkai kosong itu digesernya ke arahku. “Yang ini biar pergi jauh.”
 
-“Seumur hidup dia menggambar rumah, dan sekali pun tidak pernah melihat ke kamera. Jadi Oma punya empat puluh foto orang yang sedang bahagia.” Oma Lies menutup kalengnya. “Kerjakan apa yang kamu cintai, Lientje. Di foto pasti kelihatan.”
+“Seumur hidup dia menggambar rumah, dan sekali pun tidak pernah melihat ke kamera. Jadi Oma punya empat puluh foto orang yang sedang bahagia.” Oma Lies menutup kalengnya. “Kerjakan apa yang kamu suka, Lientje. Di foto pasti kelihatan.”
 
 Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana.
 
@@ -1563,7 +1563,7 @@ Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita ber
 
 *Bun Bun: jangan ngomong apa-apa*, begitu bunyi daftar Ci Hwa. Seharusnya namaku ditulis juga di situ. Tinggal satu hari, kataku kepada diriku sendiri dalam gelap. Satu hari saja.
 
-Hari Rabu, jam empat lewat lima, Cici masuk ke Seni Abadi dengan rambut dijepit rapi untuk foto kartu mahasiswa. Lalu ia berhenti.
+Hari Rabu, jam empat lewat lima, Cici masuk ke Seni Abadi dengan rambut dijepit rapi untuk foto kartu mahasiswa. Lalu dia berhenti.
 
 Di depan tirai lukis ada sebuah bangku, dan di bangku itu duduk seluruh keluarganya. Papa dengan kemeja terbaiknya, duduk tegak seperti sedang ditimbang. Mama dengan kebaya paling bagus. Ci Hwa, daftarnya masih di tangan. Bun Bun, rambutnya disisir basah. Dan aku, dengan satu tangan menjaga tempat yang masih kosong.
 
@@ -1571,7 +1571,7 @@ Di depan tirai lukis ada sebuah bangku, dan di bangku itu duduk seluruh keluarga
 
 Cici membuka mulut mau tertawa, dan tangisnya pecah.
 
-Ia menangis sepanjang jalan ke bangku. Ia masih menangis waktu Mama menyeka pipinya dengan saputangan dan Pak Harun menggeser lampu-lampunya.
+Dia menangis sepanjang jalan ke bangku. Dia masih menangis waktu Mama menyeka pipinya dengan saputangan dan Pak Harun menggeser lampu-lampunya.
 
 “Ci Maggie,” kata Bun Bun dengan galak, “kamera cuma suka orang yang serius.”
 
@@ -1605,7 +1605,7 @@ Mula-mula kuhitung tiga puluh tujuh rupiah untuk Bun Bun. Lalu kubuka ikatan sap
 
 “Buat toko,” kataku. “Buat gula, atau uang sekolah. Yang mana saja yang perlu.”
 
-Lama Mama memandangi uang itu. Ia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, ia menulis *Alin*. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama.
+Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis *Alin*. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama.
 
 Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana.
 
@@ -1629,7 +1629,7 @@ Kuambil pensilku, dan kutulis.
 
 *Sama dengan jalur utama, dari “Seluruh keluarga ikut ke stasiun: Papa” sampai paragraf yang dimulai dengan “Engkong tidak pernah bilang, kata Papa”.*
 
-Peron berbau asap batu bara, kue basah, dan hujan. Di leherku tergantung kamera kotak yang butut itu. Pak Harun meminjamkannya untuk hari ini, dan di rolnya tinggal satu foto. “Satu rol isinya delapan,” katanya, “dan kamu sudah pakai tujuh. Jadi kamu harus memilih.”
+Peron itu berbau asap batu bara, kue basah, dan hujan. Di leherku tergantung kamera kotak yang butut itu. Pak Harun meminjamkannya untuk hari ini, dan di rolnya tinggal satu foto. “Satu rol isinya delapan,” katanya, “dan kamu sudah pakai tujuh. Jadi kamu harus memilih.”
 
 “Foto aku sama kopernya,” kata Bun Bun, dengan muka seperti orang sedang mengangkat rumah. “Sekarang. Ayo, sekarang. Sudah belum?”
 
@@ -1639,13 +1639,13 @@ Peron berbau asap batu bara, kue basah, dan hujan. Di leherku tergantung kamera 
 
 Ketika kondektur meniup peluit pertama, kusodorkan bungkusan itu ke tangan Cici.
 
-Cici membuka talinya. Kami semua ada di situ, di satu bangku, terguncang-guncang karena tertawa, dan di tengah-tengahnya Cici sendiri, menangis. Ia tertawa begitu keras sampai hampir menangis lagi.
+Cici membuka talinya. Kami semua ada di situ, di satu bangku, terguncang-guncang karena tertawa, dan di tengah-tengahnya Cici sendiri, menangis. Dia tertawa begitu keras sampai hampir menangis lagi.
 
 “Mukaku jelek sekali,” katanya.
 
-“Memang,” kata Bun Bun bangga. Ia mengulurkan kancingnya. “Buat keadaan darurat.”
+“Memang,” kata Bun Bun bangga. Dia mengulurkan kancingnya. “Buat keadaan darurat.”
 
-Cici menyusuri bangku itu pelan-pelan, wajah demi wajah, seperti orang menghitung. Di Papa ia berhenti. Dari semua foto yang kami punya, tidak ada satu pun yang pernah menangkap Papa sedang tertawa. Cici menutup mulut dengan tangannya dan menoleh ke Papa, dan Papa menatap atap stasiun lekat-lekat.
+Cici menyusuri bangku itu pelan-pelan, wajah demi wajah, seperti orang menghitung. Di Papa dia berhenti. Dari semua foto yang kami punya, tidak ada satu pun yang pernah menangkap Papa sedang tertawa. Cici menutup mulut dengan tangannya dan menoleh ke Papa, dan Papa menatap atap stasiun lekat-lekat.
 
 “Tujuh,” kata Cici. “Lengkap.”
 
@@ -1657,19 +1657,19 @@ Cici menyusuri bangku itu pelan-pelan, wajah demi wajah, seperti orang menghitun
 
 Ketika kondektur meniup peluit pertama, kusodorkan buku harian itu ke tangan Cici. Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya.
 
-Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan foto itu meluncur ke telapak tangannya: seorang anak memberi hormat kepada jalan yang kosong, dan Cici sendiri di sebelahnya, tertawa.
+Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu dia membukanya, dan foto itu meluncur ke telapak tangannya: seorang anak memberi hormat kepada jalan yang kosong, dan Cici sendiri di sebelahnya, tertawa.
 
 **Hadiahnya: pelukan**
 
 Ketika kondektur meniup peluit pertama, Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya. Lalu semua orang menoleh kepadaku, dan tanganku kosong.
 
-Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan foto itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya: seorang anak memberi hormat kepada jalan yang kosong, dan Cici sendiri di sebelahnya, tertawa.
+Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan foto itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Dia mengeluarkannya: seorang anak memberi hormat kepada jalan yang kosong, dan Cici sendiri di sebelahnya, tertawa.
 
 **Dengan buku harian, dan dengan pelukan**
 
 “Kapan kamu ambil foto ini?” Cici membaliknya dan membaca tulisan di belakangnya. *Di mana Cici tujuh belasan tahun depan?*
 
-Beberapa saat ia tidak menjawab. “Di tempat yang tidak ada pawainya,” katanya kemudian. “Terpaksa aku hormat sendirian.”
+Beberapa saat dia tidak menjawab. “Di tempat yang tidak ada pawainya,” katanya kemudian. “Terpaksa aku hormat sendirian.”
 
 Bun Bun merapatkan kakinya dan memberi hormat. Cici membalasnya.
 
@@ -1707,7 +1707,7 @@ Kereta mulai bergerak. Cici mencondongkan badan dari jendela, melambai, sampai y
 
 “Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”
 
-Cici tertawa begitu mendadak sampai cegukan. Ia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah.
+Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah.
 
 **Aku tidak berkata apa-apa, dan berlari**
 
@@ -1721,7 +1721,7 @@ Kamera itu masih tergantung di leherku, dengan satu fotonya. Tadi sempat kuangka
 
 **Kameranya, kalau aku berlari**
 
-Kamera itu masih tergantung di leherku, dengan satu fotonya. Sepanjang peron tadi ia memukul-mukul dadaku, dan tidak sekali pun aku teringat untuk mengangkatnya.
+Kamera itu masih tergantung di leherku, dengan satu fotonya. Sepanjang peron tadi dia memukul-mukul dadaku, dan tidak sekali pun aku teringat untuk mengangkatnya.
 
 **Di semua versi**
 
@@ -1759,7 +1759,7 @@ Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti 
 
 Karanganku kubawa ke Seni Abadi di dalam tas. Pak Harun membaca kedua halamannya di bawah lampu merah, dekat sekali dengan hidungnya.
 
-“Supaya tidak ada yang lupa,” katanya. Ia mengambil jepitan bambu dari pakunya, menaruhnya di tanganku, lalu pergi berdiri di pojok, persis di pojok tempat aku berdiri pada sore pertama.
+“Supaya tidak ada yang lupa,” katanya. Dia mengambil jepitan bambu dari pakunya, menaruhnya di tanganku, lalu pergi berdiri di pojok, persis di pojok tempat aku berdiri pada sore pertama.
 
 “Saya tidak akan menyentuh apa-apa,” katanya.
 
@@ -1767,7 +1767,7 @@ Ada satu foto yang belum berani kucetak. Sejak dari stasiun, ke mana-mana kubawa
 
 Lima orang muncul dari kertas itu, dilihat dari belakang: Papa, Mama, Ci Hwa, Koko, dan Bun Bun dengan tangan yang masih terangkat. Tidak kelihatan satu wajah pun. Memang tidak perlu.
 
-Pak Harun keluar dari pojoknya dan membungkuk di atas baki. Ia diam begitu lama sampai keran menetes sebelas kali.
+Pak Harun keluar dari pojoknya dan membungkuk di atas baki. Dia diam begitu lama sampai keran menetes sebelas kali.
 
 “Yang itu,” katanya, “masuk etalase.”
 
@@ -1837,13 +1837,13 @@ Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah ribuan orang yan
 
 Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Solusi kamu kurang tepat,” katanya akhirnya. “Lin,” lanjutnya, “pena seperti itu pasti banyak di Belanda. Bahkan pena khusus ahli hukum.” Dia menyenggol tasku dengan kakinya. Ujung buku penjualanku menyembul dari dalamnya.
 
-Ditariknya buku itu, lalu dibukanya halaman demi halaman di bawah lampu: apa yang laku dan apa yang tidak, pada hari apa, dan kapan hujan. “Kamu mencatat semuanya supaya tidak ada yang lupa,” katanya. Lalu ia berhenti. “Ci Maggie bisa masak?”
+Ditariknya buku itu, lalu dibukanya halaman demi halaman di bawah lampu: apa yang laku dan apa yang tidak, pada hari apa, dan kapan hujan. “Kamu mencatat semuanya supaya tidak ada yang lupa,” katanya. Lalu dia berhenti. “Ci Maggie bisa masak?”
 
 Kami berpandangan.
 
 “Pernah masak telur, gosong,” kataku. “Padahal telur rebus.”
 
-Koko menghabiskan bandreknya. Di bagian belakang buku itu masih ada dua puluh halaman kosong. Ia mengetuk halaman yang pertama. “Kalau yang *itu*, tidak ada orang lain di dunia yang bisa kasih,” katanya.
+Koko menghabiskan bandreknya. Di bagian belakang buku itu masih ada dua puluh halaman kosong. Dia mengetuk halaman yang pertama. “Kalau yang *itu*, tidak ada orang lain di dunia yang bisa kasih,” katanya.
 
 Aku memandangi halaman kosong itu lama sekali.
 
@@ -1893,9 +1893,9 @@ Untuk tempatnya, Oma Lies mengambil sebuah kaleng bergambar kincir angin di tutu
 
 Jadi kami duduk di beranda dan menulis bahasa Belanda di balik setiap kartu. Santan perlu tiga baris, karena kelapanya harus dijelaskan dulu.
 
-Sampai di kata *secukupnya*, Oma Lies berhenti. “Kami tidak punya kata untuk itu,” katanya. Ia memikirkannya sampai segelas teh habis. Lalu ia menulis: *Vraag het je moeder.* Tanyakan kepada ibumu.
+Sampai di kata *secukupnya*, Oma Lies berhenti. “Kami tidak punya kata untuk itu,” katanya. Dia memikirkannya sampai segelas teh habis. Lalu dia menulis: *Vraag het je moeder.* Tanyakan kepada ibumu.
 
-“Empat puluh tahun masakan Oma tidak enak, dan suami Oma selalu menghabiskannya, karena Oma memasak sambil bernyanyi,” kata Oma Lies, lalu meniup remah-remah dari kaleng itu. “Kerjakan apa yang kamu cintai, Lientje. Orang bisa merasakannya.”
+“Empat puluh tahun masakan Oma tidak enak, dan suami Oma selalu menghabiskannya, karena Oma memasak sambil bernyanyi,” kata Oma Lies, lalu meniup remah-remah dari kaleng itu. “Kerjakan apa yang kamu suka, Lientje. Orang bisa merasakannya.”
 
 Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana.
 
@@ -1923,7 +1923,7 @@ Mula-mula kuhitung tiga puluh tujuh rupiah untuk Bun Bun. Lalu kubuka ikatan sap
 
 “Buat toko,” kataku. “Buat gula, atau uang sekolah. Yang mana saja yang perlu.”
 
-Lama Mama memandangi uang itu. Ia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, ia menulis *Alin*. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama.
+Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis *Alin*. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama.
 
 Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana.
 
@@ -1945,9 +1945,9 @@ Pintu toko tidak pernah terbuka sendiri. Kudekatkan lampu, lalu kutulis kata per
 
 *Sama dengan jalur utama, dari “Seluruh keluarga ikut ke stasiun: Papa” sampai paragraf yang dimulai dengan “Engkong tidak pernah bilang, kata Papa”.*
 
-Peron berbau asap batu bara, kue basah, dan hujan. Seorang anak laki-laki bercelemek putih datang berlari-lari, kedua tangannya memegang kotak kue supaya tetap datar. “Halim?” tanyanya terengah-engah. “Dari Rasa.”
+Peron itu berbau asap batu bara, kue basah, dan hujan. Seorang anak laki-laki bercelemek putih datang berlari-lari, kedua tangannya memegang kotak kue supaya tetap datar. “Halim?” tanyanya terengah-engah. “Dari Rasa.”
 
-Aku kenal lipatan kotak itu. Itu lipatanku. Di tutupnya ada tulisan pensil: *Gratis. Jangan jadi kebiasaan.*
+Aku kenal lipatan kotak itu. Itu lipatanku. Di tutupnya ada tulisan pensil: *Gratis, karena peristiwa langka.*
 
 “Dari siapa?” tanya Cici.
 
@@ -1961,7 +1961,7 @@ Isinya tujuh butir cokelat, seorang satu. Kami memakannya tanpa berkata apa-apa.
 
 Ketika kondektur meniup peluit pertama, kusodorkan kaleng itu ke tangan Cici.
 
-Cici memandangi kincir anginnya, lalu membuka tutupnya. Ia mengambil selembar kartu dan membaliknya. “*Vraag het je moeder*,” bacanya, lalu ia menoleh ke Mama.
+Cici memandangi kincir anginnya, lalu membuka tutupnya. Dia mengambil selembar kartu dan membaliknya. “*Vraag het je moeder*,” bacanya, lalu dia menoleh ke Mama.
 
 “Mama tidak pernah pakai takaran,” kata Mama.
 
@@ -1969,9 +1969,9 @@ Cici memandangi kincir anginnya, lalu membuka tutupnya. Ia mengambil selembar ka
 
 “Aku tahu,” kataku. “Makanya di situ kutulis berapa menit.”
 
-Cici menemukan kancing itu dan tertawa. Ia menemukan bolu kukus: *Tutupnya jangan dibuka. Tunggu.* Lalu ia sampai di kartu kue keranjang, membaca baris pertamanya, dan menutup mulut dengan tangannya.
+Cici menemukan kancing itu dan tertawa. Dia menemukan bolu kukus: *Tutupnya jangan dibuka. Tunggu.* Lalu dia sampai di kartu kue keranjang, membaca baris pertamanya, dan menutup mulut dengan tangannya.
 
-Papa melongok, ikut membaca. “Di sana boleh dibuka,” katanya, pelan sekali. “Pintunya.” Lalu ia menatap atap stasiun lekat-lekat.
+Papa melongok, ikut membaca. “Di sana boleh dibuka,” katanya, pelan sekali. “Pintunya.” Lalu dia menatap atap stasiun lekat-lekat.
 
 “Lin-Lin,” kata Cici. “Lin-Lin.”
 
@@ -1979,13 +1979,13 @@ Papa melongok, ikut membaca. “Di sana boleh dibuka,” katanya, pelan sekali. 
 
 Ketika kondektur meniup peluit pertama, kusodorkan buku harian itu ke tangan Cici. Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya.
 
-Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan kartu itu meluncur ke telapak tangannya. Ia kenal kertas cokelat itu. Ia membacanya dari atas sampai bawah, sampai ke kata *Tunggu*.
+Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu dia membukanya, dan kartu itu meluncur ke telapak tangannya. Dia kenal kertas cokelat itu. Dia membacanya dari atas sampai bawah, sampai ke kata *Tunggu*.
 
 **Hadiahnya: pelukan**
 
 Ketika kondektur meniup peluit pertama, Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya. Lalu semua orang menoleh kepadaku, dan tanganku kosong.
 
-Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan kartu itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan membacanya dari atas sampai bawah, sampai ke kata *Tunggu*.
+Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan kartu itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Dia mengeluarkannya dan membacanya dari atas sampai bawah, sampai ke kata *Tunggu*.
 
 **Dengan buku harian, dan dengan pelukan**
 
@@ -2031,7 +2031,7 @@ Kereta mulai bergerak. Cici mencondongkan badan dari jendela, melambai, sampai y
 
 “Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”
 
-Cici tertawa begitu mendadak sampai cegukan. Ia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah.
+Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah.
 
 **Aku tidak berkata apa-apa, dan berlari**
 
@@ -2065,11 +2065,11 @@ Kubacakan karanganku waktu makan malam.
 
 Theresia. Yuliana. Alin. *Bu Bos*. Beberapa bibi tua pasti bilang Ah Lian. “Belum kuputuskan,” kataku.
 
-Papa meletakkan sumpitnya. Ia memandangku, lalu memandang ke arah depan rumah, ke tempat papan nama itu. “Tidak usah buru-buru,” katanya.
+Papa meletakkan sumpitnya. Dia memandangku, lalu memandang ke arah depan rumah, ke tempat papan nama itu. “Tidak usah buru-buru,” katanya.
 
-Bu Wati membaca karanganku sambil berdiri, di sela dua pembeli. Ia mengambil pensil dari balik telinganya, menambahkan satu koma, dan mengembalikannya.
+Bu Wati membaca karanganku sambil berdiri, di sela dua pembeli. Dia mengambil pensil dari balik telinganya, menambahkan satu koma, dan mengembalikannya.
 
-“Papan nama itu cuma cat,” katanya. Lalu ia menarik laci di bawah meja, laci uang, yang selama ini tidak pernah disentuh siapa pun selain Bu Wati. “Yang *ini* baru namanya toko. Satu jam. Saya di belakang.”
+“Papan nama itu cuma cat,” katanya. Lalu dia menarik laci di bawah meja, laci uang, yang selama ini tidak pernah disentuh siapa pun selain Bu Wati. “Yang *ini* baru namanya toko. Satu jam. Saya di belakang.”
 
 Waktu Bu Wati kembali, isi laci itu dihitungnya. Lalu dihitungnya sekali lagi, lebih pelan, seperti Papa membaca buku penjualan waktu itu.
 
@@ -2081,7 +2081,7 @@ Sabtu sore kuajak Papa dan Mama ke Jalan Tamblong. Kusuruh mereka duduk di meja 
 
 “Dua,” kataku, dan kumasukkan upahku sendiri ke dalam laci.
 
-Papa memandangi gelasnya, lalu gelas Mama, dan sesaat ia bukan papa siapa-siapa. Lalu Mama mengambil sendoknya dan menggeser kursinya ke sebelah Papa.
+Papa memandangi gelasnya, lalu gelas Mama, dan sesaat dia bukan papa siapa-siapa. Lalu Mama mengambil sendoknya dan menggeser kursinya ke sebelah Papa.
 
 Mereka makan yang pertama berdua, pelan-pelan, sampai ke dasar gelas. Yang kedua mencair, dan tidak ada yang keberatan.
 
@@ -2157,7 +2157,7 @@ Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar g
 
 Koko menghabiskan bandreknya. “Satu lagu utuh,” katanya. “Kalau yang *itu*, tidak ada orang lain di dunia yang bisa kasih.”
 
-Kubalik kartu itu. *Nadaku sol. Aku masuk tepat waktu.* Aku memandanginya lama sekali.
+Kubalik kartu itu. *Nadaku sol. Aku selalu pas masuknya.* Aku memandanginya lama sekali.
 
 **◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan ide hadiahnya?**
 
@@ -2169,11 +2169,11 @@ Kubalik kartu itu. *Nadaku sol. Aku masuk tepat waktu.* Aku memandanginya lama s
 
 Hari Minggu kuajak Ci Hwa ke Padasuka. Ci Hwa berdiri di tengah halaman dan menghitung. Dua belas anak. Dua belas angklung. Dua bemo, asal tidak ada yang mengembuskan napas.
 
-“Tidak mungkin bisa,” katanya, lalu ia mengeluarkan pensilnya.
+“Tidak mungkin bisa,” katanya, lalu dia mengeluarkan pensilnya.
 
 Waktu teh diedarkan, daftarnya sudah jadi. *Siapa menggandeng siapa. Siapa yang harus ke kamar kecil dulu sebelum berangkat. Tidak ada yang boleh menggoyang apa pun sebelum kusuruh.*
 
-Mang Udjo membacanya dua kali, dengan penuh hormat. Hari itu ada tamu, jadi ia sendiri tidak bisa ikut. “Tapi mereka bisa,” katanya, sambil menepuk rak yang paling dekat, seolah-olah angklung-angklung itu juga anak-anaknya. “Kalau lagunya sudah selesai, antar mereka pulang.”
+Mang Udjo membacanya dua kali, dengan penuh hormat. Hari itu ada tamu, jadi dia sendiri tidak bisa ikut. “Tapi mereka bisa,” katanya, sambil menepuk rak yang paling dekat, seolah-olah angklung-angklung itu juga anak-anaknya. “Kalau lagunya sudah selesai, antar mereka pulang.”
 
 **Kalau aku membeli angklung**
 
@@ -2181,7 +2181,7 @@ Lalu kubuka ikatan saputanganku. “Yang ini tidak saya bayar pakai sapu, Pak,�
 
 Mang Udjo mengambil satu dari rak, menggoyangnya, mendengarkan, lalu menggantungnya lagi. Yang kedua begitu juga. Yang ketiga digoyangnya dua kali.
 
-“Yang ini,” katanya. Ia menghitung uangku, lalu mengembalikan dua lembar. “Buat bemo.”
+“Yang ini,” katanya. Dia menghitung uangku, lalu mengembalikan dua lembar. “Buat bemo.”
 
 Di rumah, angklung itu bisa tersenggol siapa saja. Jadi hari Selasa kubawa ikut ke Dago, bersama bungkusan pesanan Oma Lies. Biskuitnya sudah siap di meja, di dalam kaleng bergambar kincir angin.
 
@@ -2193,9 +2193,9 @@ Oma Lies menunggu. “Lalu?”
 
 “Sudah, Oma. Nadanya cuma satu. Sisanya ada di teman-teman saya.”
 
-Oma Lies tertawa sampai biskuit-biskuit di kalengnya ikut bergetar. Lalu ia mengulurkan tangan, meminta angklung itu, dan menggoyangnya sendiri, pelan sekali, sambil memiringkan kepala.
+Oma Lies tertawa sampai biskuit-biskuit di kalengnya ikut bergetar. Lalu dia mengulurkan tangan, meminta angklung itu, dan menggoyangnya sendiri, pelan sekali, sambil memiringkan kepala.
 
-“Empat puluh tahun Oma main piano sendirian, dengan semua nadanya lengkap,” katanya. “Tidak pernah sebagus itu.” Ia mengembalikan angklungku. “Kerjakan apa yang kamu cintai, Lientje. Dan kerjakan bersama orang lain. Yang itu Oma terlambat tahu.”
+“Empat puluh tahun Oma main piano sendirian, dengan semua nadanya lengkap,” katanya. “Tidak pernah sebagus itu.” Dia mengembalikan angklungku. “Kerjakan apa yang kamu suka, Lientje. Dan kerjakan bersama orang lain. Yang itu Oma terlambat tahu.”
 
 Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana.
 
@@ -2215,7 +2215,7 @@ Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yan
 
 Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat.
 
-Paginya kukeluarkan kartu bambu itu dari tas. Di satu sisi, tulisan yang dibakar dengan huruf-huruf rapi: *Angklung · Padasuka*. Di sisi lainnya, tulisan pensilku: *21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu.*
+Paginya kukeluarkan kartu bambu itu dari tas. Di satu sisi, tulisan yang dibakar dengan huruf-huruf rapi: *Angklung · Padasuka*. Di sisi lainnya, tulisan pensilku: *21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku selalu pas masuknya.*
 
 Dari dulu memang untuk Cici kutulis. Kuselipkan kartu itu di antara dua halaman pertama buku harian.
 
@@ -2225,13 +2225,13 @@ Mula-mula kuhitung tiga puluh tujuh rupiah untuk Bun Bun. Lalu kubuka ikatan sap
 
 “Buat toko,” kataku. “Buat gula, atau uang sekolah. Yang mana saja yang perlu.”
 
-Lama Mama memandangi uang itu. Ia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, ia menulis *Alin*. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama.
+Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis *Alin*. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama.
 
 Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana.
 
 Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat.
 
-Paginya kukeluarkan kartu bambu itu dari tas. Di satu sisi, tulisan yang dibakar dengan huruf-huruf rapi: *Angklung · Padasuka*. Di sisi lainnya, tulisan pensilku: *21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu.*
+Paginya kukeluarkan kartu bambu itu dari tas. Di satu sisi, tulisan yang dibakar dengan huruf-huruf rapi: *Angklung · Padasuka*. Di sisi lainnya, tulisan pensilku: *21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku selalu pas masuknya.*
 
 Dari dulu memang untuk Cici kutulis. Kumasukkan kartu itu ke saku, kusimpan untuk di stasiun.
 
@@ -2249,13 +2249,13 @@ Sesudah itu giliranku, dan kuambil pensilku.
 
 *Sama dengan jalur utama, dari “Seluruh keluarga ikut ke stasiun: Papa” sampai paragraf yang dimulai dengan “Engkong tidak pernah bilang, kata Papa”.*
 
-Peron berbau asap batu bara, kue basah, dan hujan. Di ujungnya, di balik gunungan keranjang, berdiri dua belas anak dengan dua belas handuk yang membungkus dua belas benda yang tidak boleh berbunyi. Ci Hwa melewati mereka sambil membawa daftarnya, dan sama sekali tidak menoleh. Dari situ aku tahu semuanya beres.
+Peron itu berbau asap batu bara, kue basah, dan hujan. Di ujungnya, di balik gunungan keranjang, berdiri dua belas anak dengan dua belas handuk yang membungkus dua belas benda yang tidak boleh berbunyi. Ci Hwa melewati mereka sambil membawa daftarnya, dan sama sekali tidak menoleh. Dari situ aku tahu semuanya beres.
 
 Ada yang berbunyi.
 
 “Bunyi apa itu?” tanya Cici.
 
-“Bunyi apa?” kata Koko, lalu ia batuk-batuk lama sekali.
+“Bunyi apa?” kata Koko, lalu dia batuk-batuk lama sekali.
 
 Ketika kondektur meniup peluit pertama, Bun Bun naik ke atas koper yang paling besar.
 
@@ -2287,13 +2287,13 @@ Cici menggoyangnya sekali: *sol*, bergetar dan bergema, sendirian.
 
 Nada terakhirnya masih ada di atas sana waktu kusodorkan buku harian itu ke tangan Cici. Bun Bun, yang sudah jadi Bun Bun lagi, mengulurkan kancingnya. “Buat keadaan darurat,” katanya.
 
-Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan selembar bambu tipis meluncur ke telapak tangannya. Ia membaliknya dan membaca tulisan di belakangnya.
+Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu dia membukanya, dan selembar bambu tipis meluncur ke telapak tangannya. Dia membaliknya dan membaca tulisan di belakangnya.
 
 **Hadiahnya: pelukan**
 
 Nada terakhirnya masih ada di atas sana waktu Bun Bun, yang sudah jadi Bun Bun lagi, mengulurkan kancingnya. “Buat keadaan darurat,” katanya. Lalu semua orang menoleh kepadaku, dan tanganku kosong.
 
-Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan kartu bambu itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya, membaliknya, dan membaca tulisan di belakangnya.
+Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan kartu bambu itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Dia mengeluarkannya, membaliknya, dan membaca tulisan di belakangnya.
 
 **Dengan buku harian, dan dengan pelukan**
 
@@ -2335,7 +2335,7 @@ Kereta mulai bergerak. Cici mencondongkan badan dari jendela, melambai, sampai y
 
 “Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”
 
-Cici tertawa begitu mendadak sampai cegukan. Ia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah.
+Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah.
 
 **Aku tidak berkata apa-apa, dan berlari**
 
@@ -2373,7 +2373,7 @@ Hari Minggu berikutnya bemoku tertahan hujan, dan waktu aku sampai di ujung gang
 
 “Tempat Teteh memang selalu kami kosongkan,” kata anak perempuan yang memegang *fa*, seolah-olah itu sudah jelas. Seseorang menaruh sebuah *sol* di tanganku, dan di putaran berikutnya aku masuk tepat waktu.
 
-Mang Udjo membaca karanganku sambil duduk di tepi saung, dua-dua halamannya. Ia tidak berkata apa-apa soal itu. Ia hanya membawakan aku anak paling baru di halaman itu, yang menggoyang angklungnya seperti ada semut di dalamnya.
+Mang Udjo membaca karanganku sambil duduk di tepi saung, dua-dua halamannya. Dia tidak berkata apa-apa soal itu. Dia hanya membawakan aku anak paling baru di halaman itu, yang menggoyang angklungnya seperti ada semut di dalamnya.
 
 Aku berjongkok dan menepuk bahunya. “Kamu terlalu terburu-buru,” kataku. “Tunggu temanmu. Nadamu sesudah nadanya. Dengarkan dulu, baru goyang.”
 
@@ -2435,7 +2435,7 @@ Umurku hampir tujuh belas tahun, tahun terakhirku di Santa Angela. Di meja ada b
 
 *Paragraf “Foto Cici di Floriade itu masih kusimpan sampai sekarang” menjadi:*
 
-Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah tidak terhitung lagi anak yang kuajari sejak itu, dan kepada setiap anak kukatakan hal yang sama: dengarkan dulu, baru goyang. Tapi kalau ada yang bertanya kapan aku mulai menjadi guru musik, jawabanku selalu sama: di gerbang Pasar Baru, waktu tiga anak kecil memainkan *Burung Kakatua*, kira-kira begitulah.
+Foto Cici di Floriade itu masih kusimpan sampai sekarang. Sudah tidak terhitung lagi anak yang kuajari sejak itu, dan kepada setiap anak kukatakan hal yang sama: dengarkan dulu, baru goyang. Tapi kalau ada yang bertanya kapan aku mulai menjadi guru musik, jawabanku selalu sama: di gerbang Pasar Baru, waktu tiga anak kecil memainkan *Burung Kakatua*, kurang lebih.
 
 *Sama dengan jalur utama, dari “Nah, sebelum kamu menutup buku ini” sampai paragraf yang dimulai dengan “Dan suatu hari, ketika kamu hampir”.*
 
@@ -2453,7 +2453,7 @@ Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar g
 
 Aku membuka mulut, lalu menutupnya lagi.
 
-“Waktu Bun Bun sakit, kamu catat panasnya dua kali sehari,” kata Koko. “Pakai jam segala.” Ia menghabiskan bandreknya. “Kalau yang *itu*, tidak ada orang lain di dunia yang bisa kasih.”
+“Waktu Bun Bun sakit, kamu catat panasnya dua kali sehari,” kata Koko. “Pakai jam segala.” Dia menghabiskan bandreknya. “Kalau yang *itu*, tidak ada orang lain di dunia yang bisa kasih.”
 
 Aku memandangi buku catatan itu lama sekali. Di sekeliling kami Alun-alun terus berdengung: tukang parkir bersiul, anak-anak berlarian, seseorang menawar harga jagung. Dan di tengah semua itu, kakakku yang paling pendiam baru saja mengucapkan kalimat paling penting yang pernah kudengar darinya.
 
@@ -2469,7 +2469,7 @@ Aku memandangi buku catatan itu lama sekali. Di sekeliling kami Alun-alun terus 
 
 Hari Senin sepulang sekolah, kuletakkan selembar halaman dari buku catatanku di atas meja Sumber Waras. Di bagian atasnya sudah kutulis: *Yang diperlukan orang di negeri dingin.*
 
-Pak Hendra membacanya dengan pensil di tangan. Dua barang dari rak paling atas dicoretnya. Vitamin ditambahkannya. “Plester,” katanya. “Sepatu baru, jalannya panjang-panjang.” Lalu ia menghitung harganya sampai ke sen terakhir dan membiarkanku membayar. Aku berdiri sedikit lebih tegak, justru karena ia tidak memberikannya cuma-cuma.
+Pak Hendra membacanya dengan pensil di tangan. Dua barang dari rak paling atas dicoretnya. Vitamin ditambahkannya. “Plester,” katanya. “Sepatu baru, jalannya panjang-panjang.” Lalu dia menghitung harganya sampai ke sen terakhir dan membiarkanku membayar. Aku berdiri sedikit lebih tegak, justru karena dia tidak memberikannya cuma-cuma.
 
 Sore itu ada antaran ke Dago, permen batuk untuk Oma Lies. Oma Lies ingin tahu semuanya: siapa yang sakit, siapa yang mau pergi, dan apa saja isi kalengnya.
 
@@ -2477,13 +2477,13 @@ Sore itu ada antaran ke Dago, permen batuk untuk Oma Lies. Oma Lies ingin tahu s
 
 Oma Lies membuka lemari dan kembali membawa sebuah kaleng bergambar kincir angin di tutupnya. “Dulu adik Oma mengirim biskuit pakai ini, sebelum perang. Datangnya dari sana. Biar saja sekarang pulang ke sana.”
 
-Ia memakai kacamatanya, dan kami duduk di beranda mengerjakan labelnya berdua, bahasa Indonesia tulisanku di atas, bahasa Belanda Oma Lies di bawahnya.
+Dia memakai kacamatanya, dan kami duduk di beranda mengerjakan labelnya berdua, bahasa Indonesia tulisanku di atas, bahasa Belanda Oma Lies di bawahnya.
 
 Sampai di *minyak kayu putih*, Oma Lies tertawa. “*Kajapoetolie*. Yang ini mereka sudah punya, Lientje. Saking sukanya, katanya pun mereka bawa pulang.”
 
-Waktu label terakhir sudah kering, ia memegang tanganku sebentar dan memandangi bekas tinta di jari-jariku.
+Waktu label terakhir sudah kering, dia memegang tanganku sebentar dan memandangi bekas tinta di jari-jariku.
 
-“Suami Oma menggambar rumah, dan orang bilang, wah, seniman. Padahal dia cuma ingin semua orang tidak kehujanan. Kerjakan apa yang kamu cintai, Lientje. Hampir selalu ada orangnya di ujung sana.”
+“Suami Oma menggambar rumah, dan orang bilang, wah, seniman. Padahal dia cuma ingin semua orang tidak kehujanan. Kerjakan apa yang kamu suka, Lientje. Hampir selalu ada orangnya di ujung sana.”
 
 Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana.
 
@@ -2493,7 +2493,7 @@ Di dalam kaleng itu ada obat untuk batuk, untuk kaki lecet, untuk masuk angin. U
 
 “Pak,” tanyaku sore berikutnya, “kalau orang rindu rumah, obatnya apa?”
 
-Pak Hendra berhenti menggerus. “*Heimwee*,” katanya, seperti membaca label yang sudah tua sekali. Ia menyusuri rak-raknya dengan mata, sampai ke ujung, lalu kembali lagi. “Di sini tidak ada. Di mana-mana juga tidak ada.” Ia mengambil alunya lagi. “Yang manis-manis menolong. Dan surat.”
+Pak Hendra berhenti menggerus. “*Heimwee*,” katanya, seperti membaca label yang sudah tua sekali. Dia menyusuri rak-raknya dengan mata, sampai ke ujung, lalu kembali lagi. “Di sini tidak ada. Di mana-mana juga tidak ada.” Dia mengambil alunya lagi. “Yang manis-manis menolong. Dan surat.”
 
 Jadi kubeli sebungkus permen jahe dan kupotong setumpuk kertas. Sudut ke sudut, lipat bagian atas dua kali, selipkan ujung-ujungnya, tekan dengan kuku jempol. Di separuh bungkus kugambar matahari kecil, di separuhnya lagi bulan kecil. Rabu malam jumlahnya sudah enam puluh, dan tidak ada yang terbuka satu pun.
 
@@ -2525,7 +2525,7 @@ Mula-mula kuhitung tiga puluh tujuh rupiah untuk Bun Bun. Lalu kubuka ikatan sap
 
 “Buat toko,” kataku. “Buat gula, atau uang sekolah. Yang mana saja yang perlu.”
 
-Lama Mama memandangi uang itu. Ia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, ia menulis *Alin*. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama.
+Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis *Alin*. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama.
 
 Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana.
 
@@ -2549,7 +2549,7 @@ Peron itu berbau asap batu bara, kue basah, dan hujan. Lokomotif kereta Cici men
 
 “Kamu empat belas tahun,” kata Koko.
 
-“*Calon* dokter. Syalnya dipakai. Sarapan setiap hari. Jangan main sepatu es sebelum lihat orang lain dulu.” Ia menggandeng lenganku. “Dan kalau nanti aku sudah punya rumah sakit, di Bandung sini, Alin yang urus apoteknya. Sudah diputuskan.”
+“*Calon* dokter. Syalnya dipakai. Sarapan setiap hari. Jangan main sepatu es sebelum lihat orang lain dulu.” Dia menggandeng lenganku. “Dan kalau nanti aku sudah punya rumah sakit, di Bandung sini, Alin yang urus apoteknya. Sudah diputuskan.”
 
 “Aku belum ditanya,” kataku. Tapi aku tidak bilang tidak.
 
@@ -2557,9 +2557,9 @@ Peron itu berbau asap batu bara, kue basah, dan hujan. Lokomotif kereta Cici men
 
 Ketika kondektur meniup peluit pertama, kusodorkan kaleng itu ke tangan Cici.
 
-Cici memandangi kincir anginnya, lalu membuka tutupnya. Ia membaca labelnya satu per satu, tulisan tanganku yang paling rapi: untuk masuk angin, untuk kaki lecet, untuk batuk. Ia membaca label Bun Bun dan tertawa. Ia mengambil bungkusan kertas cokelat itu, melihat tulisan siapa di situ, lalu menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun lekat-lekat, mengerjap-ngerjap kuat.
+Cici memandangi kincir anginnya, lalu membuka tutupnya. Dia membaca labelnya satu per satu, tulisan tanganku yang paling rapi: untuk masuk angin, untuk kaki lecet, untuk batuk. Dia membaca label Bun Bun dan tertawa. Dia mengambil bungkusan kertas cokelat itu, melihat tulisan siapa di situ, lalu menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun lekat-lekat, mengerjap-ngerjap kuat.
 
-Lalu ia menemukan bungkus-bungkus itu, tiga puluh matahari dan tiga puluh bulan.
+Lalu dia menemukan bungkus-bungkus itu, tiga puluh matahari dan tiga puluh bulan.
 
 “Satu pagi, satu malam,” bacanya. Suaranya goyah. “Kalau aku perlu dua?”
 
@@ -2571,7 +2571,7 @@ Lalu ia menemukan bungkus-bungkus itu, tiga puluh matahari dan tiga puluh bulan.
 
 Ketika kondektur meniup peluit pertama, kusodorkan buku harian itu ke tangan Cici. Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya.
 
-Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan bungkus kecil itu meluncur ke telapak tangannya. Ia memandangi mataharinya. Ia kenal lipatan itu. Waktu itu separuh Kiaracondong sudah kenal lipatan itu.
+Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu dia membukanya, dan bungkus kecil itu meluncur ke telapak tangannya. Dia memandangi mataharinya. Dia kenal lipatan itu. Waktu itu separuh Kiaracondong sudah kenal lipatan itu.
 
 “Itu untuk rindu rumah,” kataku. “Satu pagi.”
 
@@ -2585,7 +2585,7 @@ Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia me
 
 Ketika kondektur meniup peluit pertama, Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya. Lalu semua orang menoleh kepadaku, dan tanganku kosong.
 
-Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan bungkus kecil itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan memandangi mataharinya.
+Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan bungkus kecil itu ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Dia mengeluarkannya dan memandangi mataharinya.
 
 “Itu untuk rindu rumah,” kataku. “Satu pagi. Kalau mau lagi, Cici harus tulis surat.”
 
@@ -2625,7 +2625,7 @@ Kereta mulai bergerak. Cici mencondongkan badan dari jendela, melambai, sampai y
 
 “Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”
 
-Cici tertawa begitu mendadak sampai cegukan. Ia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah.
+Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah.
 
 **Aku tidak berkata apa-apa, dan berlari**
 
@@ -2661,7 +2661,7 @@ Di pinggir kertas, dengan tinta merah Suster Fransiska yang tipis-tipis seperti 
 
 *Sama dengan jalur utama, dari “Di bangku sebelah, Yenny mengangkat karangannya” sampai paragraf yang dimulai dengan “Berarti boleh, bisik Yenny”.*
 
-Karanganku kubawa ke Sumber Waras di dalam tas. Pak Hendra membaca kedua halamannya sambil berdiri. Lalu ia melepas kacamatanya dan mengelapnya, padahal tidak kotor, dan menggeser timbangan kuningan kecil itu dari sisi mejanya ke sisiku.
+Karanganku kubawa ke Sumber Waras di dalam tas. Pak Hendra membaca kedua halamannya sambil berdiri. Lalu dia melepas kacamatanya dan mengelapnya, padahal tidak kotor, dan menggeser timbangan kuningan kecil itu dari sisi mejanya ke sisiku.
 
 “Gula susu dulu,” katanya. “Sampai saya bilang boleh. Satu gram.”
 
