@@ -4683,7 +4683,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "There was a delivery for Dago that afternoon, cough drops for Oma Lies. Oma Lies wanted to know everything: who was ill, who was leaving, and what went in the tin.",
+        "There was a delivery for Dago that afternoon, cough drops for Oma Lies. Oma Lies saw the list sticking out of Alin’s notebook and wanted to know everything: who was leaving, where to, and what went in the tin.",
         "“I haven’t got a tin yet,” said Alin."
        ],
        "when": {
@@ -13358,7 +13358,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sore itu ada antaran ke Dago, permen batuk untuk Oma Lies. Oma Lies ingin tahu semuanya: siapa yang sakit, siapa yang mau pergi, dan apa saja isi kalengnya.",
+        "Sore itu ada antaran ke Dago, permen batuk untuk Oma Lies. Oma Lies melihat daftar yang menyembul dari buku catatanku, dan ingin tahu semuanya: siapa yang mau pergi, ke mana, dan apa saja isi kalengnya.",
         "“Kalengnya belum ada, Oma,” kataku."
        ],
        "when": {

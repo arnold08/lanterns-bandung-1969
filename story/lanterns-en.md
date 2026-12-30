@@ -2401,7 +2401,7 @@ On Monday after school Alin laid a page of her notebook on the counter at Sumber
 
 Pak Hendra read it with his pencil in his hand. He crossed out two things from the top shelf. He added vitamins. “Plasters,” he said. “New shoes, long streets.” Then he worked out the price to the last sen and let her pay it, and Alin stood up a little straighter, because he hadn’t offered it for nothing.
 
-There was a delivery for Dago that afternoon, cough drops for Oma Lies. Oma Lies wanted to know everything: who was ill, who was leaving, and what went in the tin.
+There was a delivery for Dago that afternoon, cough drops for Oma Lies. Oma Lies saw the list sticking out of Alin’s notebook and wanted to know everything: who was leaving, where to, and what went in the tin.
 
 “I haven’t got a tin yet,” said Alin.
 

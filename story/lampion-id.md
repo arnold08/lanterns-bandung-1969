@@ -2471,7 +2471,7 @@ Hari Senin sepulang sekolah, kuletakkan selembar halaman dari buku catatanku di 
 
 Pak Hendra membacanya dengan pensil di tangan. Dua barang dari rak paling atas dicoretnya. Vitamin ditambahkannya. “Plester,” katanya. “Sepatu baru, jalannya panjang-panjang.” Lalu dia menghitung harganya sampai ke sen terakhir dan membiarkanku membayar. Aku berdiri sedikit lebih tegak, justru karena dia tidak memberikannya cuma-cuma.
 
-Sore itu ada antaran ke Dago, permen batuk untuk Oma Lies. Oma Lies ingin tahu semuanya: siapa yang sakit, siapa yang mau pergi, dan apa saja isi kalengnya.
+Sore itu ada antaran ke Dago, permen batuk untuk Oma Lies. Oma Lies melihat daftar yang menyembul dari buku catatanku, dan ingin tahu semuanya: siapa yang mau pergi, ke mana, dan apa saja isi kalengnya.
 
 “Kalengnya belum ada, Oma,” kataku.
 
