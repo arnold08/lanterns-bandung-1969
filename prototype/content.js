@@ -7778,7 +7778,13 @@ window.STORY = {
      },
      {
       "kind": "letter",
-      "bg": "reply72"
+      "bg": "reply72",
+      "part": 1
+     },
+     {
+      "kind": "letter",
+      "bg": "path72a",
+      "part": 2
      },
      {
       "kind": "film",
@@ -7889,7 +7895,13 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "reply72"
+       "bg": "reply72",
+       "part": 1
+      },
+      {
+       "kind": "letter",
+       "bg": "path72b",
+       "part": 2
       },
       {
        "kind": "film",
@@ -8002,7 +8014,13 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "reply72"
+       "bg": "reply72",
+       "part": 1
+      },
+      {
+       "kind": "letter",
+       "bg": "path72c",
+       "part": 2
       },
       {
        "kind": "film",
@@ -8115,7 +8133,13 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "reply72"
+       "bg": "reply72",
+       "part": 1
+      },
+      {
+       "kind": "letter",
+       "bg": "path72d",
+       "part": 2
       },
       {
        "kind": "film",
@@ -8219,7 +8243,13 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "reply72"
+       "bg": "reply72",
+       "part": 1
+      },
+      {
+       "kind": "letter",
+       "bg": "path72e",
+       "part": 2
       },
       {
        "kind": "film",
@@ -16501,7 +16531,13 @@ window.STORY = {
      },
      {
       "kind": "letter",
-      "bg": "reply72"
+      "bg": "reply72",
+      "part": 1
+     },
+     {
+      "kind": "letter",
+      "bg": "path72a",
+      "part": 2
      },
      {
       "kind": "film",
@@ -16625,7 +16661,13 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "reply72"
+       "bg": "reply72",
+       "part": 1
+      },
+      {
+       "kind": "letter",
+       "bg": "path72b",
+       "part": 2
       },
       {
        "kind": "film",
@@ -16751,7 +16793,13 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "reply72"
+       "bg": "reply72",
+       "part": 1
+      },
+      {
+       "kind": "letter",
+       "bg": "path72c",
+       "part": 2
       },
       {
        "kind": "film",
@@ -16877,7 +16925,13 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "reply72"
+       "bg": "reply72",
+       "part": 1
+      },
+      {
+       "kind": "letter",
+       "bg": "path72d",
+       "part": 2
       },
       {
        "kind": "film",
@@ -17003,7 +17057,13 @@ window.STORY = {
       },
       {
        "kind": "letter",
-       "bg": "reply72"
+       "bg": "reply72",
+       "part": 1
+      },
+      {
+       "kind": "letter",
+       "bg": "path72e",
+       "part": 2
       },
       {
        "kind": "film",
@@ -17092,14 +17152,6 @@ window.EPILOGUE = {
     "o1": "I still remember asking, far too loudly, who would help Mama run the house. I wasn’t really asking about the house. I was asking who would stay with me. I can say that now.",
     "o2": "I’m sorry I left the table and went up to the roof. I’m older now, and better at staying in the room when something hurts. But I think the jasmine heard everything I couldn’t say."
    },
-   "bp3": {
-    "title": "What caught Alin’s eye outside Pasar Baru",
-    "A": "I never stopped drawing after that day at Pasar Baru. Mang Ujang still teases me about his portrait. I didn’t know then that a pencil could turn into a plan, but it did: the folder for ITB is on the table as I write.",
-    "B": "I still think about the family portraits in that studio window. A photograph doesn’t keep people still. It just helps you remember how they stood together.",
-    "C": "Working behind the counter at Rasa taught me sums Papa’s scale never did. It also taught me I’m braver with a tray in my hands than without one.",
-    "D": "When I hear angklung, I still stop walking. One bamboo on its own sounds thin. Only together do they make a song. Our family is like that too.",
-    "E": "I’m still at the apotek by the market most afternoons. Somebody has to explain things patiently to people who are frightened. More and more often, Pak Hendra lets that somebody be me. Yenny is still set on being a doctor, and she keeps saying that when she opens her hospital here in Bandung, I’ll run the apotek. Sometimes I wonder if we really will. I hope so."
-   },
    "bp4": {
     "title": "Where Alin heard the moon landing",
     "hall": "I heard the moon landing in the school hall, squashed between Yenny and the window. A man so far away, and all of us holding our breath together. I still think about it.",
@@ -17110,6 +17162,14 @@ window.EPILOGUE = {
     "wife": "Ci Hwa says I’m not to make a fuss, but there is a gentleman. He is kind, he is never late, and he keeps her lists in his wallet as if they were love letters. She once said she’d be happy as a housewife. When I see how he looks at her, I think she will be.",
     "business": "Ci Hwa is at Parahyangan now, your old campus, studying business. In her first month she found three mistakes in Papa’s books. I only told her at dinner once that women would run big businesses one day. I think she wrote it on a list.",
     "scholar": "Ci Hwa is studying at ITB now, and after class she helps a researcher who is working on a doctorate. The whole laboratory runs on Ci Hwa’s lists. I give it a few years before she starts on a doctorate of her own."
+   },
+   "bp3": {
+    "title": "What caught Alin’s eye outside Pasar Baru",
+    "A": "I never stopped drawing after that day at Pasar Baru. Mang Ujang still teases me about his portrait. I didn’t know then that a pencil could turn into a plan, but it did: the folder for ITB is on the table as I write.",
+    "B": "I still think about the family portraits in that studio window. A photograph doesn’t keep people still. It just helps you remember how they stood together.",
+    "C": "Working behind the counter at Rasa taught me sums Papa’s scale never did. It also taught me I’m braver with a tray in my hands than without one.",
+    "D": "When I hear angklung, I still stop walking. One bamboo on its own sounds thin. Only together do they make a song. Our family is like that too.",
+    "E": "I’m still at the apotek by the market most afternoons. Somebody has to explain things patiently to people who are frightened. More and more often, Pak Hendra lets that somebody be me. Yenny is still set on being a doctor, and she keeps saying that when she opens her hospital here in Bandung, I’ll run the apotek. Sometimes I wonder if we really will. I hope so."
    },
    "bp5": {
     "title": "What Alin did with her money and her idea",
@@ -17152,14 +17212,6 @@ window.EPILOGUE = {
     "o1": "Aku masih ingat bertanya terlalu keras siapa yang akan bantu Mama mengurus rumah. Sebenarnya bukan rumah yang kutanyakan. Aku bertanya siapa yang akan menemaniku. Sekarang aku berani mengakuinya.",
     "o2": "Maaf, malam itu aku meninggalkan meja dan naik ke atap. Sekarang aku sudah lebih besar, dan lebih bisa tetap duduk walaupun hatiku sakit. Tapi kurasa melati-melati itu mendengar semua yang tidak sanggup kuucapkan."
    },
-   "bp3": {
-    "title": "Apa yang menarik perhatianku di luar Pasar Baru",
-    "A": "Sejak hari itu di Pasar Baru, aku tidak pernah berhenti menggambar. Mang Ujang masih suka meledekku soal potretnya. Dulu aku tidak tahu sebatang pensil bisa berubah jadi rencana, tapi ternyata bisa: map untuk ITB ada di meja selagi aku menulis surat ini.",
-    "B": "Aku masih teringat potret-potret keluarga di etalase studio foto itu. Foto tidak bisa membuat orang tetap diam di tempatnya. Foto hanya membantu kita ingat bagaimana mereka dulu berdiri bersama.",
-    "C": "Bekerja di balik meja Rasa mengajariku berhitung, lebih dari timbangan Papa. Aku juga jadi tahu, aku lebih berani kalau tanganku memegang nampan.",
-    "D": "Kalau mendengar angklung, aku masih suka berhenti berjalan. Satu bambu saja bunyinya tipis. Baru kalau dimainkan bersama, jadilah lagu. Keluarga kita juga begitu.",
-    "E": "Hampir setiap sore aku masih di apotek di sebelah pasar. Harus ada orang yang dengan sabar menjelaskan kepada mereka yang sedang takut. Makin lama makin sering Pak Hendra membiarkan aku yang jadi orang itu. Yenny masih bertekad jadi dokter, dan katanya kalau nanti dia membuka rumah sakit di Bandung sini, akulah yang mengurus apoteknya. Kadang aku bertanya-tanya, apa itu benar-benar akan terjadi. Mudah-mudahan."
-   },
    "bp4": {
     "title": "Di mana aku mendengar pendaratan di bulan",
     "hall": "Aku mendengar pendaratan di bulan di aula sekolah, terjepit di antara Yenny dan jendela. Seorang manusia nun jauh di sana, dan kami semua menahan napas bersama-sama. Sampai sekarang aku masih memikirkannya.",
@@ -17170,6 +17222,14 @@ window.EPILOGUE = {
     "wife": "Kata Ci Hwa aku tidak boleh heboh, tapi sekarang ada seseorang. Orangnya baik, tidak pernah terlambat, dan daftar-daftar Ci Hwa disimpannya di dompet seperti surat cinta. Dulu Ci Hwa pernah bilang akan bahagia jadi ibu rumah tangga. Kalau melihat cara orang itu memandangnya, kurasa memang begitu nanti.",
     "business": "Ci Hwa sekarang kuliah di Parahyangan, kampus Cici dulu, belajar mengelola perusahaan. Baru sebulan, ia sudah menemukan tiga kesalahan di buku Papa. Padahal aku cuma pernah bilang waktu makan malam, suatu hari nanti perempuan juga akan memimpin perusahaan besar. Rasanya itu langsung ia masukkan ke daftar.",
     "scholar": "Ci Hwa sekarang kuliah di ITB, dan sepulang kuliah ia membantu seorang peneliti perempuan di sana mengerjakan penelitian doktornya. Seluruh laboratorium berjalan menurut daftar Ci Hwa. Kurasa beberapa tahun lagi ia mulai mengerjakan gelar doktornya sendiri."
+   },
+   "bp3": {
+    "title": "Apa yang menarik perhatianku di luar Pasar Baru",
+    "A": "Sejak hari itu di Pasar Baru, aku tidak pernah berhenti menggambar. Mang Ujang masih suka meledekku soal potretnya. Dulu aku tidak tahu sebatang pensil bisa berubah jadi rencana, tapi ternyata bisa: map untuk ITB ada di meja selagi aku menulis surat ini.",
+    "B": "Aku masih teringat potret-potret keluarga di etalase studio foto itu. Foto tidak bisa membuat orang tetap diam di tempatnya. Foto hanya membantu kita ingat bagaimana mereka dulu berdiri bersama.",
+    "C": "Bekerja di balik meja Rasa mengajariku berhitung, lebih dari timbangan Papa. Aku juga jadi tahu, aku lebih berani kalau tanganku memegang nampan.",
+    "D": "Kalau mendengar angklung, aku masih suka berhenti berjalan. Satu bambu saja bunyinya tipis. Baru kalau dimainkan bersama, jadilah lagu. Keluarga kita juga begitu.",
+    "E": "Hampir setiap sore aku masih di apotek di sebelah pasar. Harus ada orang yang dengan sabar menjelaskan kepada mereka yang sedang takut. Makin lama makin sering Pak Hendra membiarkan aku yang jadi orang itu. Yenny masih bertekad jadi dokter, dan katanya kalau nanti dia membuka rumah sakit di Bandung sini, akulah yang mengurus apoteknya. Kadang aku bertanya-tanya, apa itu benar-benar akan terjadi. Mudah-mudahan."
    },
    "bp5": {
     "title": "Apa yang kulakukan dengan uang dan gagasanku",
