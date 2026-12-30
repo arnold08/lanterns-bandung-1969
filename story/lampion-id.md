@@ -1021,7 +1021,7 @@ Beludru hijau itu masih ada di etalase.
 
 Penanya tidak.
 
-“Sudah laku minggu lalu, *Neng*,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara.
+“Sudah laku minggu lalu, *Neng*,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bersampul tulip. Aku menggeleng. Aku tidak sanggup bicara.
 
 Lucu, bagaimana sepotong beludru bisa terlihat begitu kosong. Lebih kosong daripada kalau beludrunya tidak ada sama sekali.
 
@@ -1044,7 +1044,7 @@ Aku memandangi buku sketsa itu lama sekali. Di sekeliling kami Alun-alun terus b
 **◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan ide hadiahnya?**
 
 - **Menyelesaikan buku sketsa itu sebagai hadiah, dan memakai uangnya untuk keperluan keluarga (jalur utama)**
-- Kembali ke Braga dan membeli buku harian bergambar tulip itu
+- Kembali ke Braga dan membeli buku harian bersampul tulip itu
 - Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama
 
 ### 15. Bandung untuk Cici
@@ -1069,7 +1069,7 @@ Pada malam kedua aku terbangun dan melihat Cici duduk di lantai di samping koper
 
 Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri.
 
-Malam berikutnya aku menggambar foto itu, karena sekarang aku tahu persis apa yang akan dirindukan Cici.
+Malam berikutnya aku menggambar foto itu, karena sekarang aku tahu persis apa yang akan bikin Cici kangen.
 
 Kugambar toko: ember-ember, timbangan kuningan, Mama dengan *buku bon*-nya. Kugambar Bun Bun dan semut-semutnya. Kugambar sepeda Koko, dengan Koko telentang di bawahnya. Kugambar Mang Ujang di antara karung-karungnya, Oma Lies di tengah bunga hortensia, dan aula Santa Angela pada pagi orang mendarat di bulan.
 
@@ -1219,7 +1219,7 @@ Papa menghitungnya keras-keras. Di Belanda masih siang, jadi belum. “Tapi sebe
 
 Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup.
 
-Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat.
+Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis surat duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat.
 
 Malamnya, di kamar, Ci Hwa sudah tertidur dan kasur Cici di sebelahku masih rapi. Kunyalakan lampu, kubuka lembar pertama kertas surat biru muda itu, lalu kubuka tutup penaku.
 
@@ -1290,12 +1290,12 @@ Malam itu aku duduk di meja di atas toko dan membalas surat Cici. Dulu aku sudah
 *Pilihan 5: Apa yang kulakukan dengan uang dan gagasanku*
 
 - Buku sketsa: *Setiap kali melihat buku sketsa itu di kepitan lengan Cici, aku senang dulu aku membuatnya sendiri dan memakai uangnya untuk kita semua. Hadiah yang paling baik memang butuh waktu lebih lama daripada belanja.*
-- Buku harian tulip: *Akhirnya aku membelikan Cici buku harian bergambar tulip dari Braga itu. Dulu aku sempat ragu, jangan-jangan itu jalan pintas. Memang iya, sedikit. Hadiah yang sebenarnya adalah yang kuselipkan di dalamnya.*
+- Buku harian tulip: *Akhirnya aku membelikan Cici buku harian bersampul tulip dari Braga itu. Dulu aku sempat ragu, jangan-jangan itu jalan pintas. Memang iya, sedikit. Hadiah yang sebenarnya adalah yang kuselipkan di dalamnya.*
 - Uang untuk Mama: *Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.*
 
 *Pilihan 6: Kata-kata terakhirku kepada Cici* (untuk dua pilihan lainnya, kalimat “Dulu aku sudah janji akan membalas lebih cepat” dan surat pertama di adegan 17 tidak ada)
 
-- “Tulis surat duluan”: *Cici menulis duluan, persis seperti yang kuminta. Dan aku membalasnya malam ini juga, persis seperti janjiku.*
+- “Tulis surat duluan”: *Cici menulis surat duluan, persis seperti yang kuminta. Dan aku membalasnya malam ini juga, persis seperti janjiku.*
 - Kanal: *Cici ternyata tidak pernah kecebur kanal. Setiap surat kuperiksa, siapa tahu. Aku senang dulu aku mengucapkan sesuatu yang konyol di stasiun. Lelucon lebih mudah diingat daripada perpisahan.*
 - Berlari di samping kereta: *Di stasiun aku tidak berkata apa-apa. Aku hanya berlari sampai peronnya habis. Sekarang aku punya kata-katanya: aku tidak mau jadi orang yang berhenti duluan.*
 
@@ -1520,7 +1520,7 @@ Aku memandangi foto itu lama sekali. Isinya dua orang. Seharusnya tujuh.
 **◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan ide hadiahnya?**
 
 - Mengumpulkan kami bertujuh di Seni Abadi untuk potret keluarga, dan memakai sisa uangnya untuk keluarga
-- Kembali ke Braga dan membeli buku harian bergambar tulip itu
+- Kembali ke Braga dan membeli buku harian bersampul tulip itu
 - Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama
 
 #### 15. Tujuh Orang, Satu Bangku
@@ -1850,7 +1850,7 @@ Aku memandangi halaman kosong itu lama sekali.
 **◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan ide hadiahnya?**
 
 - Menyalin semua resep Mama sampai sekaleng penuh, dan memakai uangnya untuk keluarga
-- Kembali ke Braga dan membeli buku harian bergambar tulip itu
+- Kembali ke Braga dan membeli buku harian bersampul tulip itu
 - Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama
 
 #### 15. Secukupnya
@@ -1901,7 +1901,7 @@ Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yan
 
 Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri.
 
-Rabu malam kartunya sudah empat puluh satu. Waktu kubuka kaleng itu untuk menghitungnya sekali lagi, ada satu barang di dalamnya yang bukan aku yang menaruh: sebuah kancing, dibungkus sobekan buku berhitung. *UNTUK KEADAAN DARURAT*, begitu labelnya, dengan huruf kapital Bun Bun yang besar-besar. *BUKAN BUMBU.*
+Rabu malam kartunya sudah empat puluh satu. Waktu aku periksa lagi kaleng itu untuk kuhitung ulang, ada satu barang di dalamnya yang bukan aku yang menaruh: sebuah kancing, dibungkus sobekan buku berhitung. *UNTUK KEADAAN DARURAT*, begitu labelnya, dengan huruf kapital Bun Bun yang besar-besar. *BUKAN BUMBU.*
 
 **Kalau aku membeli buku harian tulip**
 
@@ -2162,7 +2162,7 @@ Kubalik kartu itu. *Nadaku sol. Aku selalu pas masuknya.* Aku memandanginya lama
 **◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan ide hadiahnya?**
 
 - Membeli angklung dengan nadaku sendiri untuk disimpan Cici, dan memakai sisa uangnya untuk keluarga
-- Kembali ke Braga dan membeli buku harian bergambar tulip itu
+- Kembali ke Braga dan membeli buku harian bersampul tulip itu
 - Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama
 
 #### 15. Dua Belas Anak dan Satu Daftar
@@ -2460,7 +2460,7 @@ Aku memandangi buku catatan itu lama sekali. Di sekeliling kami Alun-alun terus 
 **◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan ide hadiahnya?**
 
 - Mengisi sebuah kaleng dengan semua yang akan diperlukan Cici, dan memakai sisa uangnya untuk keluarga
-- Kembali ke Braga dan membeli buku harian bergambar tulip itu
+- Kembali ke Braga dan membeli buku harian bersampul tulip itu
 - Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama
 
 #### 15. Enam Puluh Bungkus

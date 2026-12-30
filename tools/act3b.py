@@ -154,7 +154,7 @@ ACT3B['id'] = [
      "Aku memandangi foto itu lama sekali. Isinya dua orang. Seharusnya tujuh."]),
   Q('bp5', "**◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan ide hadiahnya?**", "Apa yang kulakukan dengan uang dan ide hadiahku?", [
    ('portrait', "Mengumpulkan kami bertujuh di Seni Abadi untuk potret keluarga, dan memakai sisa uangnya untuk keluarga", "Kuhitung dengan jari. Tujuh orang, satu bangku, dan salah satunya tidak boleh tahu."),
-   ('diary', "Kembali ke Braga dan membeli buku harian bergambar tulip itu", "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."),
+   ('diary', "Kembali ke Braga dan membeli buku harian bersampul tulip itu", "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."),
    ('hug', "Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama", "Kuikat lagi saputangan itu, kencang-kencang. Aku tahu siapa yang lebih memerlukannya.")]),
  ]),
  dict(n=15, t="Tujuh Orang, Satu Bangku", bg='b9', parts=[

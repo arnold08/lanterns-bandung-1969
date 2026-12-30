@@ -11420,7 +11420,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Penanya tidak.",
-       "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
+       "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bersampul tulip. Aku menggeleng. Aku tidak sanggup bicara."
       ]
      },
      {
@@ -11457,7 +11457,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Penanya tidak.",
-        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
+        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bersampul tulip. Aku menggeleng. Aku tidak sanggup bicara."
        ]
       },
       {
@@ -11486,7 +11486,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Penanya tidak.",
-        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
+        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bersampul tulip. Aku menggeleng. Aku tidak sanggup bicara."
        ]
       },
       {
@@ -11515,7 +11515,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Penanya tidak.",
-        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
+        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bersampul tulip. Aku menggeleng. Aku tidak sanggup bicara."
        ]
       },
       {
@@ -11544,7 +11544,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Penanya tidak.",
-        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
+        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bersampul tulip. Aku menggeleng. Aku tidak sanggup bicara."
        ]
       },
       {
@@ -11638,7 +11638,7 @@ window.STORY = {
        {
         "id": "diary",
         "key": "B",
-        "label": "Kembali ke Braga dan membeli buku harian bergambar tulip itu",
+        "label": "Kembali ke Braga dan membeli buku harian bersampul tulip itu",
         "hint": "",
         "main": false,
         "written": true,
@@ -11720,7 +11720,7 @@ window.STORY = {
         {
          "id": "diary",
          "key": "B",
-         "label": "Kembali ke Braga dan membeli buku harian bergambar tulip itu",
+         "label": "Kembali ke Braga dan membeli buku harian bersampul tulip itu",
          "hint": "",
          "main": false,
          "written": true,
@@ -11801,7 +11801,7 @@ window.STORY = {
         {
          "id": "diary",
          "key": "B",
-         "label": "Kembali ke Braga dan membeli buku harian bergambar tulip itu",
+         "label": "Kembali ke Braga dan membeli buku harian bersampul tulip itu",
          "hint": "",
          "main": false,
          "written": true,
@@ -11881,7 +11881,7 @@ window.STORY = {
         {
          "id": "diary",
          "key": "B",
-         "label": "Kembali ke Braga dan membeli buku harian bergambar tulip itu",
+         "label": "Kembali ke Braga dan membeli buku harian bersampul tulip itu",
          "hint": "",
          "main": false,
          "written": true,
@@ -11955,7 +11955,7 @@ window.STORY = {
         {
          "id": "diary",
          "key": "B",
-         "label": "Kembali ke Braga dan membeli buku harian bergambar tulip itu",
+         "label": "Kembali ke Braga dan membeli buku harian bersampul tulip itu",
          "hint": "",
          "main": false,
          "written": true,
@@ -12075,7 +12075,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Malam berikutnya aku menggambar foto itu, karena sekarang aku tahu persis apa yang akan dirindukan Cici."
+       "Malam berikutnya aku menggambar foto itu, karena sekarang aku tahu persis apa yang akan bikin Cici kangen."
       ],
       "when": {
        "bp5": "sketchbook"
@@ -12880,7 +12880,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Rabu malam kartunya sudah empat puluh satu. Waktu kubuka kaleng itu untuk menghitungnya sekali lagi, ada satu barang di dalamnya yang bukan aku yang menaruh: sebuah kancing, dibungkus sobekan buku berhitung. UNTUK KEADAAN DARURAT, begitu labelnya, dengan huruf kapital Bun Bun yang besar-besar. BUKAN BUMBU."
+        "Rabu malam kartunya sudah empat puluh satu. Waktu aku periksa lagi kaleng itu untuk kuhitung ulang, ada satu barang di dalamnya yang bukan aku yang menaruh: sebuah kancing, dibungkus sobekan buku berhitung. UNTUK KEADAAN DARURAT, begitu labelnya, dengan huruf kapital Bun Bun yang besar-besar. BUKAN BUMBU."
        ],
        "when": {
         "bp5": "recipes"
@@ -15542,7 +15542,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
+       "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis surat duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
       ],
       "when": {
        "bp6": "write"
@@ -15764,7 +15764,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
+        "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis surat duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
        ],
        "when": {
         "bp6": "write"
@@ -15985,7 +15985,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
+        "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis surat duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
        ],
        "when": {
         "bp6": "write"
@@ -16190,7 +16190,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
+        "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis surat duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
        ],
        "when": {
         "bp6": "write"
@@ -16378,7 +16378,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
+        "Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis surat duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat."
        ],
        "when": {
         "bp6": "write"
@@ -17234,7 +17234,7 @@ window.EPILOGUE = {
    "bp5": {
     "title": "Apa yang kulakukan dengan uang dan gagasanku",
     "sketchbook": "Setiap kali melihat buku sketsa itu di kepitan lengan Cici, aku senang dulu aku membuatnya sendiri dan memakai uangnya untuk kita semua. Hadiah yang paling baik memang butuh waktu lebih lama daripada belanja.",
-    "diary": "Akhirnya aku membelikan Cici buku harian bergambar tulip dari Braga itu. Dulu aku sempat ragu, jangan-jangan itu jalan pintas. Memang iya, sedikit. Hadiah yang sebenarnya adalah yang kuselipkan di dalamnya.",
+    "diary": "Akhirnya aku membelikan Cici buku harian bersampul tulip dari Braga itu. Dulu aku sempat ragu, jangan-jangan itu jalan pintas. Memang iya, sedikit. Hadiah yang sebenarnya adalah yang kuselipkan di dalamnya.",
     "hug": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.",
     "tin": "Tiga musim dingin, dan tidak pilek sekali pun! Inginnya aku bilang itu berkat kaleng itu. Tapi kata Pak Hendra tidak boleh menebak, jadi aku cuma mau bilang, aku senang Cici terus minta matahari dan bulan lagi.",
     "hug_A": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan dan selembar jadwal pelajaran lama. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.",
@@ -17248,7 +17248,7 @@ window.EPILOGUE = {
    },
    "bp6": {
     "title": "Kata-kata terakhirku kepada Cici",
-    "write": "Cici menulis duluan, persis seperti yang kuminta. Dan aku membalasnya malam ini juga, persis seperti janjiku.",
+    "write": "Cici menulis surat duluan, persis seperti yang kuminta. Dan aku membalasnya malam ini juga, persis seperti janjiku.",
     "canals": "Cici ternyata tidak pernah kecebur kanal. Setiap surat kuperiksa, siapa tahu. Aku senang dulu aku mengucapkan sesuatu yang konyol di stasiun. Lelucon lebih mudah diingat daripada perpisahan.",
     "run": "Di stasiun aku tidak berkata apa-apa. Aku hanya berlari sampai peronnya habis. Sekarang aku punya kata-katanya: aku tidak mau jadi orang yang berhenti duluan."
    }

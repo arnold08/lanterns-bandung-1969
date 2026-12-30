@@ -76,7 +76,7 @@ EPILOGUE_REFLECTIONS = {
     "E": "Hampir setiap sore aku masih di apotek di sebelah pasar. Harus ada orang yang dengan sabar menjelaskan kepada mereka yang sedang takut. Makin lama makin sering Pak Hendra membiarkan aku yang jadi orang itu. Yenny masih bertekad jadi dokter, dan katanya kalau nanti dia membuka rumah sakit di Bandung sini, akulah yang mengurus apoteknya. Kadang aku bertanya-tanya, apa itu benar-benar akan terjadi. Mudah-mudahan."},
    "bp5": {"title": "Apa yang kulakukan dengan uang dan gagasanku",
     "sketchbook": "Setiap kali melihat buku sketsa itu di kepitan lengan Cici, aku senang dulu aku membuatnya sendiri dan memakai uangnya untuk kita semua. Hadiah yang paling baik memang butuh waktu lebih lama daripada belanja.",
-    "diary": "Akhirnya aku membelikan Cici buku harian bergambar tulip dari Braga itu. Dulu aku sempat ragu, jangan-jangan itu jalan pintas. Memang iya, sedikit. Hadiah yang sebenarnya adalah yang kuselipkan di dalamnya.",
+    "diary": "Akhirnya aku membelikan Cici buku harian bersampul tulip dari Braga itu. Dulu aku sempat ragu, jangan-jangan itu jalan pintas. Memang iya, sedikit. Hadiah yang sebenarnya adalah yang kuselipkan di dalamnya.",
     "hug": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.",
     "tin": "Tiga musim dingin, dan tidak pilek sekali pun! Inginnya aku bilang itu berkat kaleng itu. Tapi kata Pak Hendra tidak boleh menebak, jadi aku cuma mau bilang, aku senang Cici terus minta matahari dan bulan lagi.",
     "hug_A": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan dan selembar jadwal pelajaran lama. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.",
@@ -88,7 +88,7 @@ EPILOGUE_REFLECTIONS = {
     "hug_D": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan dan selembar kartu bambu. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri.",
     "hug_E": "Uangku kuberikan kepada Mama untuk toko, dan Cici hanya kuberi pelukan dan sebutir permen jahe. Dulu aku takut itu tidak cukup. Sekarang tidak lagi. Pelukan tidak bisa dimasukkan ke koper, jadi harus dibawa sendiri."},
    "bp6": {"title": "Kata-kata terakhirku kepada Cici",
-    "write": "Cici menulis duluan, persis seperti yang kuminta. Dan aku membalasnya malam ini juga, persis seperti janjiku.",
+    "write": "Cici menulis surat duluan, persis seperti yang kuminta. Dan aku membalasnya malam ini juga, persis seperti janjiku.",
     "canals": "Cici ternyata tidak pernah kecebur kanal. Setiap surat kuperiksa, siapa tahu. Aku senang dulu aku mengucapkan sesuatu yang konyol di stasiun. Lelucon lebih mudah diingat daripada perpisahan.",
     "run": "Di stasiun aku tidak berkata apa-apa. Aku hanya berlari sampai peronnya habis. Sekarang aku punya kata-katanya: aku tidak mau jadi orang yang berhenti duluan."}
   }

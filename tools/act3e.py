@@ -180,7 +180,7 @@ ACT3E['id'] = [
      "Aku memandangi buku catatan itu lama sekali. Di sekeliling kami Alun-alun terus berdengung: tukang parkir bersiul, anak-anak berlarian, seseorang menawar harga jagung. Dan di tengah semua itu, kakakku yang paling pendiam baru saja mengucapkan kalimat paling penting yang pernah kudengar darinya."]),
   Q('bp5', "**◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan ide hadiahnya?**", "Apa yang kulakukan dengan uang dan ide hadiahku?", [
    ('tin', "Mengisi sebuah kaleng dengan semua yang akan diperlukan Cici, dan memakai sisa uangnya untuk keluarga", "Kukeluarkan buku catatanku, kubuka halaman yang masih kosong, dan aku mulai membuat daftar."),
-   ('diary', "Kembali ke Braga dan membeli buku harian bergambar tulip itu", "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."),
+   ('diary', "Kembali ke Braga dan membeli buku harian bersampul tulip itu", "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."),
    ('hug', "Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama", "Kuikat lagi saputangan itu, kencang-kencang. Aku tahu siapa yang lebih memerlukannya.")]),
  ]),
  dict(n=15, t="Enam Puluh Bungkus", bg='e10', parts=[

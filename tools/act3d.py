@@ -148,7 +148,7 @@ ACT3D['id'] = [
   T(["Kubalik kartu itu. *Nadaku sol. Aku selalu pas masuknya.* Aku memandanginya lama sekali."]),
   Q('bp5', "**◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan ide hadiahnya?**", "Apa yang kulakukan dengan uang dan ide hadiahku?", [
    ('sol', "Membeli angklung dengan nadaku sendiri untuk disimpan Cici, dan memakai sisa uangnya untuk keluarga", "*Sol*, pikirku. Aku tahu persis angklung yang mana."),
-   ('diary', "Kembali ke Braga dan membeli buku harian bergambar tulip itu", "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."),
+   ('diary', "Kembali ke Braga dan membeli buku harian bersampul tulip itu", "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."),
    ('hug', "Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama", "Kuikat lagi saputangan itu, kencang-kencang. Aku tahu siapa yang lebih memerlukannya.")]),
  ]),
  dict(n=15, t="Dua Belas Anak dan Satu Daftar", bg='d10', parts=[

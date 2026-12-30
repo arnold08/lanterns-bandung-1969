@@ -143,7 +143,7 @@ ACT3A['id'] = [
   M("Selesai makan malam", "Aku memandangi buku sketsa itu"),
   Q('bp5', None, "Apa yang kulakukan dengan uang dan ide hadiahku?", [
    ('sketchbook', "Menyelesaikan buku sketsa itu sebagai hadiah, dan memakai uangnya untuk keluarga", "Kukeluarkan buku sketsa itu dari tas, dan kuhitung halaman yang masih kosong."),
-   ('diary', "Kembali ke Braga dan membeli buku harian bergambar tulip itu", "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."),
+   ('diary', "Kembali ke Braga dan membeli buku harian bersampul tulip itu", "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."),
    ('hug', "Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama", "Kuikat lagi saputangan itu, kencang-kencang. Aku tahu siapa yang lebih memerlukannya.")]),
  ]),
  dict(n=15, t="Bandung untuk Cici", bg='lamp', parts=[

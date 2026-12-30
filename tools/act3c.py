@@ -154,7 +154,7 @@ ACT3C['id'] = [
      "Aku memandangi halaman kosong itu lama sekali."]),
   Q('bp5', "**◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan ide hadiahnya?**", "Apa yang kulakukan dengan uang dan ide hadiahku?", [
    ('recipes', "Menyalin semua resep Mama sampai sekaleng penuh, dan memakai uangnya untuk keluarga", "Kukeluarkan pensilku. Di atas halaman kosong itu kutulis: *Tanya Mama*."),
-   ('diary', "Kembali ke Braga dan membeli buku harian bergambar tulip itu", "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."),
+   ('diary', "Kembali ke Braga dan membeli buku harian bersampul tulip itu", "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."),
    ('hug', "Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama", "Kuikat lagi saputangan itu, kencang-kencang. Aku tahu siapa yang lebih memerlukannya.")]),
  ]),
  dict(n=15, t="Secukupnya", bg='shop', parts=[
@@ -180,7 +180,7 @@ ACT3C['id'] = [
      "Sampai di kata *secukupnya*, Oma Lies berhenti. “Kami tidak punya kata untuk itu,” katanya. Dia memikirkannya sampai segelas teh habis. Lalu dia menulis: *Vraag het je moeder.* Tanyakan kepada ibumu."], GIFT, 'veranda15'),
   T(["“Empat puluh tahun masakan Oma tidak enak, dan suami Oma selalu menghabiskannya, karena Oma memasak sambil bernyanyi,” kata Oma Lies, lalu meniup remah-remah dari kaleng itu. “Kerjakan apa yang kamu suka, Lientje. Orang bisa merasakannya.”"], GIFT, 'veranda15'),
   T(NIGHT['id'], GIFT, 'suitcase'),
-  T(["Rabu malam kartunya sudah empat puluh satu. Waktu kubuka kaleng itu untuk menghitungnya sekali lagi, ada satu barang di dalamnya yang bukan aku yang menaruh: sebuah kancing, dibungkus sobekan buku berhitung. *UNTUK KEADAAN DARURAT*, begitu labelnya, dengan huruf kapital Bun Bun yang besar-besar. *BUKAN BUMBU.*"], GIFT, 'lamp'),
+  T(["Rabu malam kartunya sudah empat puluh satu. Waktu aku periksa lagi kaleng itu untuk kuhitung ulang, ada satu barang di dalamnya yang bukan aku yang menaruh: sebuah kancing, dibungkus sobekan buku berhitung. *UNTUK KEADAAN DARURAT*, begitu labelnya, dengan huruf kapital Bun Bun yang besar-besar. *BUKAN BUMBU.*"], GIFT, 'lamp'),
   rest_of_money('id', GIFT),
   H("Kalau aku membeli buku harian tulip"),
   buy_diary('id'),
