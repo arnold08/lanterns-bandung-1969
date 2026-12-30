@@ -2333,14 +2333,14 @@ window.STORY = {
       "paras": [
        "Alin’s face went hot. She cornered Koko on the stairs on his way up. She wanted to shout, but it had to be whispers, so that Cici wouldn’t hear, and those stairs were like a church bell: anything said on them rang through the whole house. Being furious in a whisper was exhausting. All of it had to be squeezed into one very small voice."
       ],
-      "bg": "savings"
+      "bg": "stairs"
      },
      {
       "kind": "text",
       "paras": [
        "Ci Hwa stopped it. She sat them both on the bottom step and heard each side without interrupting. “Ko Awan, you shouldn’t have told,” she said. “Alin, he only did the sums because he wanted to help. Now we’re all in it, so we do it properly.” By the next morning there was a new list in her neat handwriting: who would keep Cici busy on Saturdays, where the delivery money would be hidden, and who would make sure everyone got to the station on time."
       ],
-      "bg": "savings"
+      "bg": "stairs"
      },
      {
       "kind": "text",
@@ -2394,7 +2394,7 @@ window.STORY = {
        "paras": [
         "In August Alin photographed everything she couldn’t bear Cici to forget. Ci Hwa’s list on the wall. Koko’s racquet hanging by the door. The jasmine on the roof. Mama’s finger running down the buku bon. Every roll was eight choices, and every choice took her longer than the last. She paid for the film out of the delivery money and gave it its own line in the book. By the middle of the month Pak Harun was letting her develop on her own."
        ],
-       "bg": "b12"
+       "bg": "b10"
       },
       {
        "kind": "text",
@@ -2464,14 +2464,14 @@ window.STORY = {
        "paras": [
         "Alin’s face went hot. She cornered Koko on the stairs on his way up. She wanted to shout, but it had to be whispers, so that Cici wouldn’t hear, and those stairs were like a church bell: anything said on them rang through the whole house. Being furious in a whisper was exhausting. All of it had to be squeezed into one very small voice."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
        "paras": [
         "Ci Hwa stopped it. She sat them both on the bottom step and heard each side without interrupting. “Ko Awan, you shouldn’t have told,” she said. “Alin, he only did the sums because he wanted to help. Now we’re all in it, so we do it properly.” By the next morning there was a new list in her neat handwriting: who would keep Cici busy on Saturdays, where the delivery money would be hidden, and who would make sure everyone got to the station on time."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
@@ -2552,7 +2552,7 @@ window.STORY = {
        "paras": [
         "Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and Alin bought them both a little cake iced in red and white from Rasa, out of her own wages, and wrote it in the book. That night, at the back of her sales book, she wrote: Where will you be next seventeenth, Ci?"
        ],
-       "bg": "c12"
+       "bg": "d12"
       },
       {
        "kind": "text",
@@ -2602,14 +2602,14 @@ window.STORY = {
        "paras": [
         "Alin’s face went hot. She cornered Koko on the stairs on his way up. She wanted to shout, but it had to be whispers, so that Cici wouldn’t hear, and those stairs were like a church bell: anything said on them rang through the whole house. Being furious in a whisper was exhausting. All of it had to be squeezed into one very small voice."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
        "paras": [
         "Ci Hwa stopped it. She sat them both on the bottom step and heard each side without interrupting. “Ko Awan, you shouldn’t have told,” she said. “Alin, he only did the sums because he wanted to help. Now we’re all in it, so we do it properly.” By the next morning there was a new list in her neat handwriting: who would keep Cici busy on Saturdays, where the delivery money would be hidden, and who would make sure everyone got to the station on time."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
@@ -2662,14 +2662,14 @@ window.STORY = {
        "paras": [
         "By August the yard in Padasuka had become Alin’s second home on Sundays. She swept the bamboo shavings into a heap, and then she played. She learned to read Mang Udjo’s hands, a different shape for every note, and to write songs down as rows of numbers in a little exercise book, the way he showed her: 1 for do, 5 for sol."
        ],
-       "bg": "d12"
+       "bg": "d10"
       },
       {
        "kind": "text",
        "paras": [
         "For Independence Day the children practised Manuk Dadali, a Sundanese song about the eagle, Garuda, flying high. It was easy enough that Bun Bun learned the high notes in an afternoon, and beautiful enough that Alin had to stop playing the first time they got all the way through it. Mang Udjo pretended not to notice."
        ],
-       "bg": "d12"
+       "bg": "d10"
       },
       {
        "kind": "text",
@@ -2747,14 +2747,14 @@ window.STORY = {
        "paras": [
         "Alin’s face went hot. She cornered Koko on the stairs on his way up. She wanted to shout, but it had to be whispers, so that Cici wouldn’t hear, and those stairs were like a church bell: anything said on them rang through the whole house. Being furious in a whisper was exhausting. All of it had to be squeezed into one very small voice."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
        "paras": [
         "Ci Hwa stopped it. She sat them both on the bottom step and heard each side without interrupting. “Ko Awan, you shouldn’t have told,” she said. “Alin, he only did the sums because he wanted to help. Now we’re all in it, so we do it properly.” By the next morning there was a new list in her neat handwriting: who would keep Cici busy on Saturdays, where the delivery money would be hidden, and who would make sure everyone got to the station on time."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
@@ -2807,21 +2807,21 @@ window.STORY = {
        "paras": [
         "At the beginning of August Bun Bun caught a cold. It started with a sneeze at breakfast, and by evening he was hot, limp and cross about it, wrapped in a sarong on Mama’s bed."
        ],
-       "bg": "e12"
+       "bg": "ill"
       },
       {
        "kind": "text",
        "paras": [
         "Alin looked after him. She made ginger tea the way Pak Hendra had told her, with palm sugar so he would drink it. She rubbed minyak kayu putih on his chest and the soles of his feet until the whole room smelled of it. She borrowed the thermometer from the apotek, shook it down carefully, and took his temperature morning and evening, writing each one on a sheet of paper with the time beside it, the way she had seen on the prescriptions."
        ],
-       "bg": "e12"
+       "bg": "ill"
       },
       {
        "kind": "text",
        "paras": [
         "Then she pinned a hand-washing chart on the wall next to Ci Hwa’s list: a bar of soap with a smiling face, and a row of boxes for everyone in the house to tick. Koko ticked his without being asked. Papa ticked his with a flourish. Ci Hwa read the chart, nodded once, and moved her list two inches to the left to make room."
        ],
-       "bg": "e12"
+       "bg": "ill"
       },
       {
        "kind": "text",
@@ -2857,7 +2857,7 @@ window.STORY = {
        "paras": [
         "Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. Bun Bun, fully recovered, saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag. That night, in her medicine notebook, Alin wrote: Where will you be next seventeenth, Ci? Wherever it is, wrap up warm."
        ],
-       "bg": "e12"
+       "bg": "d12"
       },
       {
        "kind": "text",
@@ -2907,14 +2907,14 @@ window.STORY = {
        "paras": [
         "Alin’s face went hot. She cornered Koko on the stairs on his way up. She wanted to shout, but it had to be whispers, so that Cici wouldn’t hear, and those stairs were like a church bell: anything said on them rang through the whole house. Being furious in a whisper was exhausting. All of it had to be squeezed into one very small voice."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
        "paras": [
         "Ci Hwa stopped it. She sat them both on the bottom step and heard each side without interrupting. “Ko Awan, you shouldn’t have told,” she said. “Alin, he only did the sums because he wanted to help. Now we’re all in it, so we do it properly.” By the next morning there was a new list in her neat handwriting: who would keep Cici busy on Saturdays, where the delivery money would be hidden, and who would make sure everyone got to the station on time."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
@@ -2967,7 +2967,7 @@ window.STORY = {
       "eyebrow": "Scene 12 of 17 · Eight to a roll",
       "title": "Scene 12: Eight to a roll",
       "slot": null,
-      "bg": "b12"
+      "bg": "b10"
      },
      "C": {
       "eyebrow": "Scene 12 of 17 · Bu Bos",
@@ -2979,13 +2979,13 @@ window.STORY = {
       "eyebrow": "Scene 12 of 17 · Manuk Dadali",
       "title": "Scene 12: Manuk Dadali",
       "slot": null,
-      "bg": "d12"
+      "bg": "d10"
      },
      "E": {
       "eyebrow": "Scene 12 of 17 · Dokter Alin",
       "title": "Scene 12: Dokter Alin",
       "slot": null,
-      "bg": "e12"
+      "bg": "ill"
      }
     }
    },
@@ -10748,14 +10748,14 @@ window.STORY = {
       "paras": [
        "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku todong Koko di tangga waktu dia mau naik. Mau marah, tapi harus sambil bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga rumah kami itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
       ],
-      "bg": "savings"
+      "bg": "stairs"
      },
      {
       "kind": "text",
       "paras": [
        "Ci Hwa melerai kami. Dia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya dia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
       ],
-      "bg": "savings"
+      "bg": "stairs"
      },
      {
       "kind": "text",
@@ -10809,7 +10809,7 @@ window.STORY = {
        "paras": [
         "Bulan Agustus aku memotret semua yang aku tidak rela Cici lupakan. Daftar Ci Hwa di dinding. Raket Koko yang tergantung di dekat pintu. Melati di atap. Jari Mama yang menelusuri buku bon. Setiap rol berarti delapan pilihan, dan setiap pilihan makin lama kuputuskan. Filmnya kubayar dari uang antaran, dan di buku kuberi baris sendiri. Menjelang pertengahan bulan, Pak Harun sudah membiarkanku mencuci foto sendiri."
        ],
-       "bg": "b12"
+       "bg": "b10"
       },
       {
        "kind": "text",
@@ -10879,14 +10879,14 @@ window.STORY = {
        "paras": [
         "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku todong Koko di tangga waktu dia mau naik. Mau marah, tapi harus sambil bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga rumah kami itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
        "paras": [
         "Ci Hwa melerai kami. Dia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya dia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
@@ -10967,7 +10967,7 @@ window.STORY = {
        "paras": [
         "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku di barisan ketiga. Bun Bun menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil, dan aku membelikan mereka berdua kue kecil bersalut gula merah putih dari Rasa dengan upahku sendiri, lalu kucatat di buku. Malamnya, di halaman belakang buku penjualanku, kutulis: Di mana Cici tujuh belasan tahun depan?"
        ],
-       "bg": "c12"
+       "bg": "d12"
       },
       {
        "kind": "text",
@@ -11017,14 +11017,14 @@ window.STORY = {
        "paras": [
         "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku todong Koko di tangga waktu dia mau naik. Mau marah, tapi harus sambil bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga rumah kami itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
        "paras": [
         "Ci Hwa melerai kami. Dia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya dia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
@@ -11077,14 +11077,14 @@ window.STORY = {
        "paras": [
         "Menjelang Agustus, halaman di Padasuka sudah menjadi rumah keduaku setiap hari Minggu. Kusapu serutan bambu sampai menggunung, lalu aku bermain. Aku belajar membaca tangan Mang Udjo, satu bentuk untuk setiap nada, dan menulis lagu sebagai deretan angka di sebuah buku tulis kecil, seperti yang ia ajarkan: 1 untuk do, 5 untuk sol."
        ],
-       "bg": "d12"
+       "bg": "d10"
       },
       {
        "kind": "text",
        "paras": [
         "Untuk Hari Kemerdekaan, anak-anak berlatih Manuk Dadali, lagu Sunda tentang burung garuda yang terbang tinggi. Lagunya cukup mudah sampai Bun Bun bisa menghafal nada-nada tingginya dalam satu sore, dan cukup indah sampai aku harus berhenti bermain waktu pertama kali kami berhasil memainkannya sampai habis. Mang Udjo pura-pura tidak melihat."
        ],
-       "bg": "d12"
+       "bg": "d10"
       },
       {
        "kind": "text",
@@ -11162,14 +11162,14 @@ window.STORY = {
        "paras": [
         "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku todong Koko di tangga waktu dia mau naik. Mau marah, tapi harus sambil bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga rumah kami itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
        "paras": [
         "Ci Hwa melerai kami. Dia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya dia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
@@ -11222,21 +11222,21 @@ window.STORY = {
        "paras": [
         "Awal Agustus Bun Bun masuk angin. Mula-mula bersin sekali waktu sarapan, dan menjelang malam badannya sudah panas, dia lemas dan marah-marah, terbungkus sarung di ranjang Mama."
        ],
-       "bg": "e12"
+       "bg": "ill"
       },
       {
        "kind": "text",
        "paras": [
         "Aku yang merawatnya. Kubuatkan teh jahe seperti yang diajarkan Pak Hendra, pakai gula aren supaya mau diminum. Kuolesi dada dan telapak kakinya dengan minyak kayu putih sampai kamar itu wangi. Aku meminjam termometer dari apotek, mengibaskannya hati-hati, dan mengukur suhunya pagi dan malam, lalu menuliskan setiap angka di selembar kertas dengan jamnya di sebelahnya, seperti yang kulihat di resep-resep."
        ],
-       "bg": "e12"
+       "bg": "ill"
       },
       {
        "kind": "text",
        "paras": [
         "Lalu aku menempelkan tabel cuci tangan di dinding, di sebelah daftar Ci Hwa: gambar sabun batangan yang tersenyum, dan sederet kotak untuk dicentang oleh semua orang di rumah. Koko mencentang kotaknya tanpa disuruh. Papa mencentang kotaknya dengan gaya. Ci Hwa membaca tabel itu, mengangguk sekali, lalu menggeser daftarnya lima senti ke kiri supaya ada tempat."
        ],
-       "bg": "e12"
+       "bg": "ill"
       },
       {
        "kind": "text",
@@ -11272,7 +11272,7 @@ window.STORY = {
        "paras": [
         "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku di barisan ketiga. Bun Bun, yang sudah sembuh benar, menghormat setiap barisan dari pinggir jalan, khidmat seperti seorang jenderal. Cici membelikannya bendera kertas kecil. Malamnya, di buku catatan obatku, aku menulis: Di mana Cici tujuh belasan tahun depan? Di mana pun itu, jangan lupa pakai baju hangat."
        ],
-       "bg": "e12"
+       "bg": "d12"
       },
       {
        "kind": "text",
@@ -11322,14 +11322,14 @@ window.STORY = {
        "paras": [
         "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku todong Koko di tangga waktu dia mau naik. Mau marah, tapi harus sambil bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga rumah kami itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
        "paras": [
         "Ci Hwa melerai kami. Dia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya dia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
        ],
-       "bg": "savings"
+       "bg": "stairs"
       },
       {
        "kind": "text",
@@ -11382,7 +11382,7 @@ window.STORY = {
       "eyebrow": "Adegan 12 dari 17 · Delapan Jepretan",
       "title": "Adegan 12: Delapan Jepretan",
       "slot": null,
-      "bg": "b12"
+      "bg": "b10"
      },
      "C": {
       "eyebrow": "Adegan 12 dari 17 · Bu Bos",
@@ -11394,13 +11394,13 @@ window.STORY = {
       "eyebrow": "Adegan 12 dari 17 · Manuk Dadali",
       "title": "Adegan 12: Manuk Dadali",
       "slot": null,
-      "bg": "d12"
+      "bg": "d10"
      },
      "E": {
       "eyebrow": "Adegan 12 dari 17 · Dokter Alin",
       "title": "Adegan 12: Dokter Alin",
       "slot": null,
-      "bg": "e12"
+      "bg": "ill"
      }
     }
    },

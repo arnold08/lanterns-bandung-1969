@@ -851,6 +851,8 @@ the front step of a dry-goods shop on a low-rise street in Bandung, 1969, red-an
 
 Then: `--edit [scene link] https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png`
 
+**Since 30 December 2026:** Bun Bun ill in bed (`img/e12-ill.jpg`) opens the scene; the front step starts on the third day, and the procession page shows the parade (`img/d12-parade.jpg`). All five paths show the fight on the stairs (`img/scene12-stairs.jpg`) until the laundry.
+
 **Done:** Arnold’s front-step picture is in the game for Storyline E, scene 12 (`img/e12-dokter.jpg`; full copy in the project files as `references/e12-dokter-alin.jpg`). It shows from the start of the scene until Bun Bun comes in with the piggy bank, where the piggy-bank picture takes over.
 
 **Touched up 23 December:** Arnold’s Gemini edit with this prompt is in the game (`-gemini` copy in `references/`). Gemini pass: upload `references/e12-dokter-alin.jpg` first, then Bun Bun’s portrait (https://cdn.midjourney.com/f7d63355-541d-4705-b695-e26ebaf6c70e/0_0.png), then Alin’s (https://cdn.midjourney.com/342895ec-0e78-4aef-b014-b57f8c75346b/0_2.png), and write:
