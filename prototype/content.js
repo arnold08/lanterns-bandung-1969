@@ -22,13 +22,15 @@ window.STORY = {
     "eyebrow": "Scene 1 of 17 · Toko Halim",
     "title": "Scene 1: Toko Halim",
     "bg": "shop",
+    "coverBg": "outside",
     "slot": null,
     "pages": [
      {
       "kind": "text",
       "paras": [
        "Toko Halim was always the first shop awake on Jalan Kiaracondong. By six o’clock sharp its shutters were folded back, and the dawn light crept in and spread across the buckets: rice in three grades, red beans, mung beans, crunchy peanuts, dried chillies, candlenuts, star anise. The smell of the shop was the smell of Alin’s childhood: burlap and spices, and a little kerosene from the drum in the back corner."
-      ]
+      ],
+      "bg": "outside"
      },
      {
       "kind": "text",
@@ -8294,6 +8296,7 @@ window.STORY = {
     "eyebrow": "Adegan 1 dari 17 · Toko Halim",
     "title": "Adegan 1: Toko Halim",
     "bg": "shop",
+    "coverBg": "outside",
     "slot": null,
     "pages": [
      {
@@ -8301,12 +8304,19 @@ window.STORY = {
       "paras": [
        "Toko Halim selalu bangun paling pagi di seluruh Jalan Kiaracondong.",
        "Jam enam tepat, pintu-pintu lipatnya sudah didorong ke samping, berderak seperti orang tua yang menggeliat. Cahaya fajar menyelusup dan menyebar ke atas ember-ember di depan meja. Beras tiga macam, dari yang pera sampai yang pulen. Kacang merah, kacang hijau, kacang tanah yang renyah, cabe merah, kemiri, bunga lawang yang bentuknya seperti bintang kecil."
-      ]
+      ],
+      "bg": "outside"
      },
      {
       "kind": "text",
       "paras": [
-       "Aroma toko ini adalah aroma masa kecilku; karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang.",
+       "Aroma toko ini adalah aroma masa kecilku; karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang."
+      ],
+      "bg": "outside"
+     },
+     {
+      "kind": "text",
+      "paras": [
        "Pagi itu, seperti biasanya, aku bantu-bantu di toko, sudah lengkap dengan blus seragam sekolah, tertutup celemek supaya tidak kotor. Ibu Imas, tetangga dua rumah dari kami, mau beli kacang hijau. Aku timbang pesanannya. Aku tempatkan anak timbangan kuningan di piringan. Setengah kilo. Lalu kacang hijaunya. Kurangi sejumput, tambah sejumput. Sampai jarumnya berhenti bergoyang."
       ]
      },
