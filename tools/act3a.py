@@ -29,7 +29,7 @@ ACT3A['en'] = [
   Q('bp5', None, "What does Alin do with her money and her idea?", [
    ('sketchbook', "Finish the sketchbook as the gift, and spend the money on something for the family", "Alin takes the sketchbook out of her satchel and counts the pages that are still blank."),
    ('diary', "Rush back to Braga and buy the tulip diary after all", "Alin thinks of the tulip on the cover. At least it is something she can hold in her hands."),
-   ('hug', "Hand the money to Mama for the shop, and give Cici nothing but a hug", "Alin knots the handkerchief again, tightly. She knows somebody who needs it more.")]),
+   ('hug', "Hand the money to Mama for the shop, and give Cici a long hug", "Alin knots the handkerchief again, tightly. She knows somebody who needs it more.")]),
  ]),
  dict(n=15, t="Bandung untuk Cici", bg='lamp', parts=[
   M("On Sunday evening Cici", "Alin went on sorting", 'shop'),
@@ -128,7 +128,7 @@ ACT3A['en'] = [
 moon_id = ("Kugambar toko: ember-ember", "aula Santa Angela pada pagi orang mendarat di bulan", "toko pada pagi orang mendarat di bulan, dengan separuh tetangga di dalamnya")
 look_id = ["“Hidung Mamang segede itu?” tanya Mang Ujang, melongok dari balik lengan Cici.",
   "“Persis segede itu,” kata Cici. “Lin-Lin, ini kamu yang gambar?”",
-  "Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam sembilan, berhitung. Selasa, jam sepuluh, menyanyi.",
+  "Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam sembilan, Aritmatika. Selasa, jam sepuluh, menyanyi.",
   "“Jadi aku tahu kamu sedang di mana,” katanya pelan. “Setiap jam.”",
   "Aku tidak terpikir sampai ke situ. Coba kalau iya.",
   "“Lin-Lin,” kata Cici. “Lin-Lin.”"]
@@ -141,10 +141,10 @@ ACT3A['id'] = [
  dict(n=13, t="Etalase yang Kosong", bg='window', md=False, parts=[M("Hari Sabtu terakhir", "Sepanjang jalan pulang")]),
  dict(n=14, t="Alun-alun di Malam Hari", bg='alun', md=False, parts=[
   M("Selesai makan malam", "Aku memandangi buku sketsa itu"),
-  Q('bp5', None, "Apa yang kulakukan dengan uang dan gagasanku?", [
+  Q('bp5', None, "Apa yang kulakukan dengan uang dan ide hadiahku?", [
    ('sketchbook', "Menyelesaikan buku sketsa itu sebagai hadiah, dan memakai uangnya untuk keluarga", "Kukeluarkan buku sketsa itu dari tas, dan kuhitung halaman yang masih kosong."),
    ('diary', "Kembali ke Braga dan membeli buku harian bergambar tulip itu", "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."),
-   ('hug', "Menyerahkan uangnya kepada Mama untuk toko, dan hanya memberi Cici pelukan", "Kuikat lagi saputangan itu, kencang-kencang. Aku tahu siapa yang lebih memerlukannya.")]),
+   ('hug', "Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama", "Kuikat lagi saputangan itu, kencang-kencang. Aku tahu siapa yang lebih memerlukannya.")]),
  ]),
  dict(n=15, t="Bandung untuk Cici", bg='lamp', parts=[
   M("Minggu malam, Cici", "Aku terus memilah", 'shop'),
@@ -185,13 +185,13 @@ ACT3A['id'] = [
   M("Ketika kondektur meniup peluit pertama", "“Lin-Lin,” katanya", when=SK),
   H("Hadiahnya: buku harian tulip"),
   T(["Ketika kondektur meniup peluit pertama, kusodorkan buku harian itu ke tangan Cici. Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya.",
-     "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan di dalamnya ada jadwal pelajaranku. Ia membuka lipatannya. Ia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis."] + look_id, DIARY),
+     "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan di dalamnya ada jadwal pelajaranku. Ia membuka lipatannya. Dia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis."] + look_id, DIARY),
   H("Hadiahnya: pelukan"),
   T(["Ketika kondektur meniup peluit pertama, Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya. Lalu semua orang menoleh kepadaku, dan tanganku kosong.",
      "Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya, dan sambil memeluk kuselipkan jadwal pelajaranku, yang ada gambar Mang Ujang di baliknya, ke saku mantel musim dingin yang tersampir di lengannya. Cici merasakannya. Ia mengeluarkannya dan membuka lipatannya.",
-     "Ia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis."] + look_id, HUG),
+     "Dia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis."] + look_id, HUG),
   H("Di semua versi"),
-  M("Lalu ia merogoh tasnya", "“Pas,” kata Cici"),
+  M("Lalu dia merogoh tasnya", "“Pas,” kata Cici"),
   Q('bp6', None, "Apa kata-kata terakhirku kepada Cici?", [
    ('write', "“Tulis duluan. Nanti aku balas lebih cepat.”", "Kubenamkan mukaku di bahu Cici. Waktunya cuma cukup untuk satu kalimat."),
    ('canals', "“Ingat, kanalnya membeku. Jangan sampai kecebur.”", "Aku teringat bisikan Cici dalam gelap, berbulan-bulan lalu, tentang orang yang meluncur di atas kanal beku."),

@@ -8,14 +8,14 @@ ACT3B['en'] = [
  scene13('en'),
  dict(n=14, t="The Alun-alun at night", bg='alun', parts=[
   M("Koko found her", "She told him about the pen"),
-  T(["Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of a photograph stuck out of it.",
+  T(["Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “That’s not quite the answer,” he said finally. “Alin,” he went on, “there must be plenty of pens like that in Holland. Even special ones for lawyers.” He nudged her satchel with his foot. The corner of a photograph stuck out of it.",
      "Alin pulled it out and held it under the lamp. Bun Bun, saluting an empty street, and Cici beside him with the little paper flag.",
      "“All this time you’ve been sweeping that man’s darkroom,” said Koko, “and you were going to give her a *pen*?” He finished his *bandrek*. “Nobody else in the world can give her *that*.”",
      "Alin looked at the photograph for a long time. There were two people in it. There ought to be seven."]),
   Q('bp5', "**◆ Branch point 5: What does Alin do with her money and her idea?**", "What does Alin do with her money and her idea?", [
    ('portrait', "Get all seven of them to Seni Abadi for a family portrait, and spend the rest on something for the family", "Alin counts on her fingers. Seven people, one bench, and one of them mustn’t know."),
    ('diary', "Rush back to Braga and buy the tulip diary after all", "Alin thinks of the tulip on the cover. At least it is something she can hold in her hands."),
-   ('hug', "Hand the money to Mama for the shop, and give Cici nothing but a hug", "Alin knots the handkerchief again, tightly. She knows somebody who needs it more.")]),
+   ('hug', "Hand the money to Mama for the shop, and give Cici a long hug", "Alin knots the handkerchief again, tightly. She knows somebody who needs it more.")]),
  ]),
  dict(n=15, t="Seven on one bench", bg='b9', parts=[
   H("If she has the portrait taken"),
@@ -148,14 +148,14 @@ ACT3B['id'] = [
  scene13('id'),
  dict(n=14, t="Alun-alun di Malam Hari", bg='alun', parts=[
   M("Selesai makan malam", "Kuceritakan soal pena itu"),
-  T(["Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung selembar foto menyembul dari dalamnya.",
+  T(["Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Solusi kamu kurang tepat,” katanya akhirnya. “Lin,” lanjutnya, “pena seperti itu pasti banyak di Belanda. Bahkan pena khusus ahli hukum.” Dia menyenggol tasku dengan kakinya. Ujung selembar foto menyembul dari dalamnya.",
      "Kutarik foto itu dan kudekatkan ke cahaya lampu. Bun Bun memberi hormat kepada jalan yang sudah kosong, dan di sebelahnya Cici memegang bendera kertas kecil.",
      "“Sekian lama kamu menyapu kamar gelap orang itu,” kata Koko, “terus yang mau kamu kasih cuma *pena*?” Ia menghabiskan bandreknya. “Kalau yang *itu*, tidak ada orang lain di dunia yang bisa kasih.”",
      "Aku memandangi foto itu lama sekali. Isinya dua orang. Seharusnya tujuh."]),
-  Q('bp5', "**◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan gagasannya?**", "Apa yang kulakukan dengan uang dan gagasanku?", [
+  Q('bp5', "**◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan ide hadiahnya?**", "Apa yang kulakukan dengan uang dan ide hadiahku?", [
    ('portrait', "Mengumpulkan kami bertujuh di Seni Abadi untuk potret keluarga, dan memakai sisa uangnya untuk keluarga", "Kuhitung dengan jari. Tujuh orang, satu bangku, dan salah satunya tidak boleh tahu."),
    ('diary', "Kembali ke Braga dan membeli buku harian bergambar tulip itu", "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."),
-   ('hug', "Menyerahkan uangnya kepada Mama untuk toko, dan hanya memberi Cici pelukan", "Kuikat lagi saputangan itu, kencang-kencang. Aku tahu siapa yang lebih memerlukannya.")]),
+   ('hug', "Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama", "Kuikat lagi saputangan itu, kencang-kencang. Aku tahu siapa yang lebih memerlukannya.")]),
  ]),
  dict(n=15, t="Tujuh Orang, Satu Bangku", bg='b9', parts=[
   H("Kalau kami dipotret bersama"),
@@ -163,7 +163,7 @@ ACT3B['id'] = [
      "Pak Harun melihat uangku, lalu melihatku. “Harga modal,” katanya. “Saya belum lupa. Rabu jam empat, selagi cahayanya bagus. Dan hakim kecil itu jangan sampai ketinggalan.”"], GIFT),
   T(["Mengumpulkan tujuh orang Halim di satu tempat pada jam yang sama saja sudah susah, hari Minggu biasa pun begitu. Apalagi diam-diam. Jadi Ci Hwa turun tangan.",
      "Malam itu juga sudah ada daftarnya, ditulis di balik daftar yang biasa. *Papa: tutup toko jam setengah empat. Bilang mau hitung stok. Mama: kebaya paling bagus, celemek di luarnya. Ko Awan: jemput Ci Maggie. Bun Bun: jangan ngomong apa-apa.* Baris terakhir digarisbawahi dua kali."], GIFT, 'shop'),
-  T(["“Hari Rabu aku main bulu tangkis,” kata Koko kepada Cici waktu makan malam. “Sekalian kuantar ke Seni Abadi. Ci Maggie kan masih perlu foto buat kartu mahasiswa.”",
+  T(["“Hari Rabu aku main bulutangkis,” kata Koko kepada Cici waktu makan malam. “Sekalian kuantar ke Seni Abadi. Ci Maggie kan masih perlu foto buat kartu mahasiswa.”",
      "“Sejak kapan kamu main hari Rabu?”",
      "“Sejak sekarang,” kata Koko, lalu menekuni supnya."], GIFT, 'dusk'),
   T(["“Aku pakai baju apa?” tanya Bun Bun.",
@@ -184,7 +184,7 @@ ACT3B['id'] = [
      "“Ci Maggie,” kata Bun Bun dengan galak, “kamera cuma suka orang yang serius.”",
      "Papa yang pertama kalah. Padahal Papa tidak pernah kalah. Bahunya mulai berguncang, lalu bahu Mama, lalu seluruh bangku ikut berguncang, dan di tengah ada Cici, yang berusaha keras menahan harunya. Dan Pak Harun menekan tombolnya."], GIFT),
   T(["“Bisa saya ulang satu lagi,” katanya sesudah itu, di bawah lampu merah.",
-     "Wajah-wajah itu muncul dari kertas satu per satu. Enam orang tertawa dan satu orang menangis, berdesakan di satu bangku. Yang paling kecil sudah kalah total. Ia tertawa begitu keras sampai matanya hilang.",
+     "Wajah-wajah itu muncul dari kertas satu per satu. Enam orang tertawa dan satu orang menangis, berdesakan di satu bangku. Yang paling kecil sudah kalah total. Dia tertawa begitu keras sampai matanya hilang.",
      "Aku kenal foto itu. Pada hari pertama, aku pernah berdiri lama di depan foto yang persis seperti itu.",
      "“Tidak usah, Pak,” kataku. “Yang itu saja.”"], GIFT, 'b11'),
   rest_of_money('id', GIFT),
@@ -233,7 +233,7 @@ ACT3B['id'] = [
   H("Pena"),
   pen_box('id'),
   T(["“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Ahli hukum sudah punya banyak pena, *Dik*. Kamu yang butuh, buat surat-suratmu. Dan buat menulisi foto-fotomu.”",
-     "*Seorang nona. Bayar tunai.*",
+     "*…seorang nona. Dia bayar tunai.*",
      "“Di belakangnya saja,” kataku sambil menangis.",
      "“Di belakangnya saja,” Cici berjanji.",
      "Sesudah itu aku tidak bisa berkata apa-apa lagi. Jadi kupeluk kakakku kuat-kuat, kotak itu terjepit di antara kami, sampai kondektur meniup peluit kedua."]),

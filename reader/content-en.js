@@ -23,13 +23,13 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Toko Halim was always the first shop awake on Jalan Kiaracondong. By six o’clock sharp its shutters were folded back, and the dawn light crept in and spread across the buckets: rice in three grades, red beans, mung beans, peanuts with their papery skins, dried chillies, candlenuts, star anise. The whole shop smelled of sacks and spices."
+      "Toko Halim was always the first shop awake on Jalan Kiaracondong. By six o’clock sharp its shutters were folded back, and the dawn light crept in and spread across the buckets: rice in three grades, red beans, mung beans, crunchy peanuts, dried chillies, candlenuts, star anise. The smell of the shop was the smell of Alin’s childhood: burlap and spices, and a little kerosene from the drum in the back corner."
      ]
     },
     {
      "kind": "text",
      "paras": [
-      "Alin stood behind the counter, already in her school blouse, with an apron over the top to keep it clean. Bu Imas from two doors down wanted mung beans, and Alin weighed them out. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled.",
+      "That morning, as usual, Alin was helping out in the shop, already in her school blouse, with an apron over the top to keep it clean. Bu Imas from two doors down wanted mung beans, and Alin weighed them out. She set the brass weights on the dish of the scale. Half a kilo. Then the beans: a pinch less, a pinch more, until the needle settled.",
       "“Pas,” she said. Exact.",
       "“Neng Alin, your hands are getting as good as Neng Maggie’s,” Bu Imas said in Sundanese. Alin stopped short. Being compared to Cici was the highest praise there was. “Thank you,” was all she said."
      ]
@@ -37,14 +37,14 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "The scale was older than Alin. The story went that Engkong had bought it from a trader who had since gone home to Holland, for three sacks of sugar and a promise that was never called in. Papa never said the story was true, but he never said it wasn’t, and in the Halim family that was how a story became true."
+      "The scale was older than Alin. The story went that Engkong had bought it from a trader who had since gone home to Holland, for three sacks of sugar and a promise. Papa never said the story was true, but he never said it wasn’t."
      ]
     },
     {
      "kind": "text",
      "paras": [
       "Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them.",
-      "Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said."
+      "Nobody in the family talked about it, except once. Alin had once seen Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said."
      ]
     },
     {
@@ -57,7 +57,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Cici came down the stairs with her law-school books under one arm, kissed Mama, stole a peanut from the bucket and winked at Alin. “Don’t be late, Alin. Suster Fransiska will make you write lines.”",
+      "Cici came down the stairs with her university law books under one arm, kissed Mama, stole a peanut from the bucket and winked at Alin. “Don’t be late, Alin. Suster Fransiska will make you write lines.” Alin took off her apron and went upstairs.",
       "Upstairs, breakfast ran the way it always did. Ci Hwa, already buttoned into the red vest the senior girls wore to school, had pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school."
      ]
     },
@@ -70,15 +70,15 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
-      "Then Cici called up the stairs, “Ayo, everyone. Late,” and everybody moved at once."
+      "Alin went round the table with the brown bottle of cod liver oil and a measuring spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
+      "Then Cici called up the stairs, “Ayo, everyone. We’ll be late,” and everybody moved at once."
      ]
     },
     {
      "kind": "text",
      "paras": [
       "Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago.",
-      "Cici looked after them the way she looked after all of them downstairs. She knew what each one needed before it began to droop. With Cici there, nobody had to worry about anything. Alin never had.",
+      "Cici looked after them the way she looked after all of them. She knew what each one needed before it began to droop. With Cici there, nobody had to worry about anything. Alin never had.",
       "Cici had Mama’s hands for it, and anything she planted grew. Secretly Alin hoped her own hands were as good. Secretly she thought they probably weren’t."
      ]
     }
@@ -95,7 +95,7 @@ window.LANTERNS = {
      "paras": [
       "At the corner near the house, Bun Bun was crouched by the gutter, where a column of ants had caught his eye. His school shorts were already dusty, and school hadn’t even started.",
       "“Take your little brother to the end of the road, will you?” Mama called. “Then go.”",
-      "Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip. There were three ways she could get to school, and only enough money in her pocket for one."
+      "Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip. There were three ways she could get to school."
      ]
     },
     {
@@ -138,14 +138,14 @@ window.LANTERNS = {
          "It was slow. But at the next corner he turned off Jalan Ahmad Yani into Jalan Gudang Utara, where bemos didn’t usually go, and then on through Jalan Jawa, and suddenly the traffic was gone. “The bemo has to go the long way round,” he said, pleased with himself. “A becak goes where it likes.”"
         ],
         [
-         "“You won’t pass Gedung Merdeka this way, though,” he added. Alin always looked at it from the bemo. In 1955 the leaders of twenty-nine nations from Asia and Africa had met there. Papa had stood on Jalan Asia Afrika with Cici, who was eight, on his shoulders, waving a little paper flag as the delegates walked by. Alin had only just been born."
+         "“You won’t pass Gedung Merdeka this way, though,” he added. On the bemo, Alin always went past it. In 1955 the leaders of twenty-nine nations from Asia and Africa had met there. Papa had stood on Jalan Asia Afrika with Cici, who was eight, on his shoulders, waving a little paper flag as the delegates walked by. Alin had been zero."
         ],
         [
          "Jalan Jawa was lined with old Dutch houses: white walls, deep verandas, red-tiled roofs, tall windows with their shutters half closed. Some had new names on the gate. Some looked as if nobody lived in them at all.",
          "Alin wondered who had lived there before. Rich people, surely: Dutch officials and plantation men, families with a cook and a gardener and a driver of their own. Which children had played in those gardens? Did they ever think about Bandung now, wherever they had gone? Engkong had bought the shop’s scale from someone like that."
         ],
         [
-         "She sat up high on the cushioned seat with the city sliding past, and a few rupiah’s worth of comfort felt like a small kind of freedom. People who lived in houses like those never had to count their rupiah, she thought. One day, when I’m successful, I’ll ride a becak anywhere I like and never count them either. Maybe I’ll even live behind one of those verandas.",
+         "She sat up high on the cushioned seat with the city sliding past and a soft breeze on her face, and a few rupiah’s worth of comfort felt like luxury. People who lived in houses like those never had to count their rupiah, she thought. One day, when I’m successful, I’ll ride a becak anywhere I like and never count them either. Maybe I’ll even live behind one of those verandas.",
          "The driver rang his bell at the gate of Santa Angela just as the first school bell sounded inside. Alin ran."
         ]
        ]
@@ -164,14 +164,14 @@ window.LANTERNS = {
         4,
         false
        ],
-       "swap": ["Yenny sat at the next desk, and Alin was sure she already knew: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree and be a prosecutor or an advocate, or maybe a notary. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin.", "Yenny sat at the next desk, already writing. Alin knew what it said, because she had heard it that morning: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree and be a prosecutor or an advocate, or maybe a notary. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin."],
+       "swap": ["Yenny sat at the next desk, and Alin was sure she already knew: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree. Ci Hwa said she was going to be a teacher. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin.", "Yenny sat at the next desk, already writing. Alin knew what it said, because she had heard it that morning: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree. Ci Hwa said she was going to be a teacher. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin."],
        "branch": [
         [
          "“Walk with me,” Yenny said. “Better than being squashed together in a bemo.”",
          "They walked west along Jalan Ahmad Yani, swinging their satchels, past the rice stalls and the tailors pulling up their shutters. Yenny talked the whole way, as she always did."
         ],
         [
-         "Alin always stopped to look at Gedung Merdeka. In 1955 the leaders of twenty-nine nations from Asia and Africa had met there. Papa had stood on Jalan Asia Afrika with Cici, who was eight, on his shoulders, waving a little paper flag as the delegates walked by. Alin had only just been born.",
+         "Their way took them along Jalan Riau and into the leafy streets, past Siliwangi Stadium and the Taman Lalu Lintas, the children’s traffic park, and in through the back gate of Santa Angela.", "“I like going this way,” said Yenny. “It’s cool, and there aren’t so many exhaust fumes.”", "Alin’s bemo went quite the other way, hot and noisy, along the big main roads. By bemo she would have passed Gedung Merdeka. In 1955 the leaders of twenty-nine nations from Asia and Africa had met there. Papa had stood on Jalan Asia Afrika with Cici, who was eight, on his shoulders, waving a little paper flag as the delegates walked by. Alin had been zero.",
          "“Come on,” said Yenny, pulling her by the sleeve."
         ],
         [
@@ -209,14 +209,14 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Alin always looked at Gedung Merdeka. Two historic things had happened in 1955: first, Alin was born, and second, the Asia-Africa Conference was held in Bandung, the city she was born in. The leaders of twenty-nine nations from Asia and Africa had come to Bandung and met inside this very building."
+      "Alin always looked at Gedung Merdeka. Two historic things had happened in 1955: first, Alin was born (!), and second, the Asia-Africa Conference was held in Bandung, the city she was born in. The leaders of twenty-nine nations from Asia and Africa had come to Bandung and met inside this very building."
      ]
     },
     {
      "kind": "text",
      "paras": [
       "Papa said the whole city had been cleaned and painted for them. He had stood on Jalan Asia Afrika with Cici on his shoulders, waving a little paper flag as the delegates walked by.",
-      "Cici had been eight already. Alin had only just been born. Sometimes it felt as though Cici had been everywhere first, and done everything first."
+      "Cici had been eight already. Alin had been zero. Sometimes it felt as though Cici had been everywhere first, and done everything first."
      ]
     }
    ],
@@ -230,7 +230,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Santa Angela stood on Jalan Merdeka with its long white corridors and its green shutters. St Peter’s Cathedral was just along the road, and its bells rang every hour. You hardly ever saw the church from school, but you always heard it. The Ursuline sisters moved through the corridors in their habits, quick and quiet."
+      "Santa Angela stood on Jalan Merdeka with its long white corridors and its green shutters. From a little way off came the bells of St Peter’s Cathedral. The church was just along the road, and its bells rang every hour. The Ursuline sisters moved through the corridors in their habits, quick and quiet."
      ]
     },
     {
@@ -242,7 +242,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Yenny sat at the next desk, and Alin was sure she already knew: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree and be a prosecutor or an advocate, or maybe a notary. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin.",
+      "Yenny sat at the next desk, and Alin was sure she already knew: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree. Ci Hwa said she was going to be a teacher. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin.",
       "She wrote her name at the top of the page, “Theresia Yuliana”. Then, nothing. Maybe she would think about it again later."
      ]
     },
@@ -265,7 +265,7 @@ window.LANTERNS = {
      "kind": "text",
      "paras": [
       "Dinner at the Halims’ was loud. Rice, sayur asem, fried tempe, salted fish, and seven people talking over each other above the shop. Well, six. Koko had come in and put his badminton racquet away, and was listening to the talk, only now and then putting in a word. Bun Bun was explaining, with great excitement, the column of ants he had seen that morning, his eyes hunting for anyone who would listen.",
-      "Then Papa tapped his glass with his spoon. Alin stopped short. He had never done that before. Papa usually let everyone chatter, the way he let the rain fall. But he didn’t say anything. He only looked at Cici, and waited."
+      "Then Papa tapped his glass with his spoon. Alin stopped short. Everyone went quiet. Papa had never done that before. He usually let everyone chatter, the way he let the rain fall. But he didn’t say anything. He only looked at Cici, and waited."
      ]
     },
     {
@@ -293,13 +293,13 @@ window.LANTERNS = {
       {
        "id": "o0",
        "key": "A",
-       "label": "Say congratulations",
+       "label": "Congratulate Cici",
        "hint": "Main path",
        "main": true,
        "echo": "Alin hugs Cici and says congratulations. The quiet feeling she keeps to herself.",
        "branch": [
         [
-         "“I’m really happy for you,” Alin said, in a voice that was trying desperately to hide her feelings. It was like painting over a crack in a very large dam."
+         "“I’m really happy for you,” Alin said, in a voice that was trying desperately to hide her feelings. It was like patching a leaking dam with paper."
         ]
        ]
       },
@@ -307,12 +307,13 @@ window.LANTERNS = {
        "id": "o1",
        "key": "B",
        "label": "Ask loudly, “But who will help Mama with the house?”",
-       "hint": "main": false,
+       "hint": "",
+       "main": false,
        "echo": "The words are out before she can stop them, and the whole table turns to look.",
        "branch": [
         [
          "Bun Bun stopped cheering. Cici’s smile wavered.",
-         "“There’s Koko, and there’s Ah Hwa,” Mama said gently. “We’ll all help.” Across the table, Ci Hwa simply nodded, the way she nodded at a list, as if she had already written it down. And Koko, Alin was almost sure, winked at her. A rare event. Maybe he saved signals like that for when she really needed calming down, like a superhero in the comics."
+         "“There’s Koko, and there’s Ah Hwa,” Mama said gently. “We’ll all help.” Across the table, Ci Hwa simply nodded, the way she checked a list, as if she had already written it down. And Koko, Alin was almost sure, winked at her. A rare event. Maybe he saved signals like that for when she really needed calming down, like a superhero in the comics."
         ],
         [
          "Alin’s face burned. She gathered up the empty bowls, fled to the kitchen and dumped them all in the sink. She scrubbed the rice pot harder than usual, as if all of this were its fault.",
@@ -322,24 +323,25 @@ window.LANTERNS = {
        ],
        "swap": [
         "“Lin-Lin,” Cici whispered. “Are you still awake?”",
-        "“Lin-Lin,” Cici whispered. “You were very loud tonight.”"
+        "“Lin-Lin,” Cici whispered. “You asked that very loudly tonight.”"
        ]
       },
       {
        "id": "o2",
        "key": "C",
        "label": "Leave the table and go up to the roof",
-       "hint": "main": false,
+       "hint": "",
+       "main": false,
        "echo": "Alin goes up to the roof, where Cici’s flowers are.",
        "branch": [
         [
          "It was getting dark, and the jasmine smelled sweeter and sweeter. Cici’s plants stood in their biscuit tins along the parapet like a row of small, patient listeners.",
-         "Alin sat down among them and told them everything: that she was proud and that she was frightened, that Holland was so very far away, that she didn’t know who she would be without Cici to guide her. The jasmine didn’t answer. It just kept smelling sweet, which helped more than she expected."
+         "Alin sat down among them and told them everything: that she was proud, but frightened too, that Holland was so very far away, that she didn’t know who she would be without Cici to guide her. The jasmine didn’t answer. It just kept smelling sweet, which helped more than she expected."
         ],
         [
          "After a while the stairs creaked. Cici came up with two plates of rice and tempe, sat down beside her and handed her one.",
-         "“Lin. You don’t have to say anything,” Cici said.",
-         "So Alin didn’t. They ate in the dark, side by side, while the lights of Kiaracondong came on one by one."
+         "“Lin. Are you all right?”", "Alin didn’t answer.", "“You don’t have to say anything,” Cici said.",
+         "So Alin still didn’t. Perhaps she was a little relieved. They ate in the dark, side by side, while the lights of Kiaracondong came on one by one."
         ]
        ],
        "swap": [
@@ -391,8 +393,8 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Not long after, Cici’s breathing grew slow and even. She was asleep. Then Alin remembered. Cici would not be sleeping in this room any more. Alin could not imagine the room without that breathing in it. She lay awake, counting the cracks in the ceiling that she knew by heart. Then she made up her mind.",
-      "Cici would not leave Bandung empty-handed. Alin would give her a keepsake, something that would remind her of home, of this house, of Alin and the family, every single day, even far away among frozen canals, or windmills in fields of tulips."
+      "Not long after, Cici’s breathing grew slow and even. She was asleep. Then it struck Alin. Cici would not be sleeping in this room any more. Alin could not imagine the room without that breathing in it. She lay awake, counting the cracks in the ceiling that she knew by heart. Then she made up her mind.",
+      "She would give Cici a present. A keepsake. A surprise. Something that would remind her of home, of this house, of Alin and the family, every single day, even far away among frozen canals, or windmills in fields of tulips."
      ]
     }
    ],

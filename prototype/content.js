@@ -27,13 +27,13 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Toko Halim was always the first shop awake on Jalan Kiaracondong. By six o’clock sharp its shutters were folded back, and the dawn light crept in and spread across the buckets: rice in three grades, red beans, mung beans, peanuts with their papery skins, dried chillies, candlenuts, star anise. The whole shop smelled of sacks and spices."
+       "Toko Halim was always the first shop awake on Jalan Kiaracondong. By six o’clock sharp its shutters were folded back, and the dawn light crept in and spread across the buckets: rice in three grades, red beans, mung beans, crunchy peanuts, dried chillies, candlenuts, star anise. The smell of the shop was the smell of Alin’s childhood: burlap and spices, and a little kerosene from the drum in the back corner."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Alin stood behind the counter, already in her school blouse, with an apron over the top to keep it clean. Bu Imas from two doors down wanted mung beans, and Alin weighed them out. The brass weights clinked onto the dish of the scale. Half a kilo, a pinch more, a pinch less. The needle settled."
+       "That morning, as usual, Alin was helping out in the shop, already in her school blouse, with an apron over the top to keep it clean. Bu Imas from two doors down wanted mung beans, and Alin weighed them out. She set the brass weights on the dish of the scale. Half a kilo. Then the beans: a pinch less, a pinch more, until the needle settled."
       ]
      },
      {
@@ -49,14 +49,14 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "The scale was older than Alin. The story went that Engkong had bought it from a trader who had since gone home to Holland, for three sacks of sugar and a promise that was never called in. Papa never said the story was true, but he never said it wasn’t, and in the Halim family that was how a story became true."
+       "The scale was older than Alin. The story went that Engkong had bought it from a trader who had since gone home to Holland, for three sacks of sugar and a promise. Papa never said the story was true, but he never said it wasn’t."
       ]
      },
      {
       "kind": "text",
       "paras": [
        "Above the doorway hung the shop sign. Two years ago Papa had painted over the Chinese characters at one end, and now it read only TOKO HALIM in neat dark letters. If you stood in the right light, you could still see the shapes underneath. Alin liked to look for them.",
-       "Nobody in the family talked about it, except once. Alin had once caught Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said."
+       "Nobody in the family talked about it, except once. Alin had once seen Mama gazing at the sign for a long time. “Maybe one day we can paint the shop’s real name back,” Mama said."
       ]
      },
      {
@@ -70,7 +70,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Cici came down the stairs with her law-school books under one arm, kissed Mama, stole a peanut from the bucket and winked at Alin. “Don’t be late, Alin. Suster Fransiska will make you write lines.”"
+       "Cici came down the stairs with her university law books under one arm, kissed Mama, stole a peanut from the bucket and winked at Alin. “Don’t be late, Alin. Suster Fransiska will make you write lines.” Alin took off her apron and went upstairs."
       ],
       "bg": "downstairs"
      },
@@ -98,8 +98,8 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Alin went round the table with the brown bottle of cod liver oil and a spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
-       "Then Cici called up the stairs, “Ayo, everyone. Late,” and everybody moved at once."
+       "Alin went round the table with the brown bottle of cod liver oil and a measuring spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
+       "Then Cici called up the stairs, “Ayo, everyone. We’ll be late,” and everybody moved at once."
       ],
       "bg": "breakfast"
      },
@@ -107,7 +107,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago.",
-       "Cici looked after them the way she looked after all of them downstairs. She knew what each one needed before it began to droop. With Cici there, nobody had to worry about anything. Alin never had."
+       "Cici looked after them the way she looked after all of them. She knew what each one needed before it began to droop. With Cici there, nobody had to worry about anything. Alin never had."
       ],
       "bg": "flowers"
      },
@@ -150,7 +150,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "There were three ways she could get to school, and only enough money in her pocket for one."
+       "There were three ways she could get to school."
       ]
      },
      {
@@ -205,7 +205,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Alin always looked at Gedung Merdeka. Two historic things had happened in 1955: first, Alin was born, and second, the Asia-Africa Conference was held in Bandung, the city she was born in. The leaders of twenty-nine nations from Asia and Africa had come to Bandung and met inside this very building."
+       "Alin always looked at Gedung Merdeka. Two historic things had happened in 1955: first, Alin was born (!), and second, the Asia-Africa Conference was held in Bandung, the city she was born in. The leaders of twenty-nine nations from Asia and Africa had come to Bandung and met inside this very building."
       ],
       "bg": "merdeka"
      },
@@ -213,7 +213,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Papa said the whole city had been cleaned and painted for them. He had stood on Jalan Asia Afrika with Cici on his shoulders, waving a little paper flag as the delegates walked by.",
-       "Cici had been eight already. Alin had only just been born. Sometimes it felt as though Cici had been everywhere first, and done everything first."
+       "Cici had been eight already. Alin had been zero. Sometimes it felt as though Cici had been everywhere first, and done everything first."
       ],
       "bg": "merdeka"
      }
@@ -228,7 +228,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Santa Angela stood on Jalan Merdeka with its long white corridors and its green shutters. St Peter’s Cathedral was just along the road, and its bells rang every hour. You hardly ever saw the church from school, but you always heard it. The Ursuline sisters moved through the corridors in their habits, quick and quiet."
+       "Santa Angela stood on Jalan Merdeka with its long white corridors and its green shutters. From a little way off came the bells of St Peter’s Cathedral. The church was just along the road, and its bells rang every hour. The Ursuline sisters moved through the corridors in their habits, quick and quiet."
       ]
      },
      {
@@ -240,7 +240,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Yenny sat at the next desk, and Alin was sure she already knew: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree and be a prosecutor or an advocate, or maybe a notary. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin.",
+       "Yenny sat at the next desk, and Alin was sure she already knew: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree. Ci Hwa said she was going to be a teacher. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin.",
        "She wrote her name at the top of the page, “Theresia Yuliana”. Then, nothing. Maybe she would think about it again later."
       ]
      },
@@ -263,7 +263,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Dinner at the Halims’ was loud. Rice, sayur asem, fried tempe, salted fish, and seven people talking over each other above the shop. Well, six. Koko had come in and put his badminton racquet away, and was listening to the talk, only now and then putting in a word. Bun Bun was explaining, with great excitement, the column of ants he had seen that morning, his eyes hunting for anyone who would listen.",
-       "Then Papa tapped his glass with his spoon. Alin stopped short. He had never done that before. Papa usually let everyone chatter, the way he let the rain fall. But he didn’t say anything. He only looked at Cici, and waited."
+       "Then Papa tapped his glass with his spoon. Alin stopped short. Everyone went quiet. Papa had never done that before. He usually let everyone chatter, the way he let the rain fall. But he didn’t say anything. He only looked at Cici, and waited."
       ]
      },
      {
@@ -291,7 +291,7 @@ window.STORY = {
        {
         "id": "o0",
         "key": "A",
-        "label": "Say congratulations",
+        "label": "Congratulate Cici",
         "hint": "Main path",
         "main": true,
         "echo": "Alin hugs Cici and says congratulations. The quiet feeling she keeps to herself."
@@ -357,14 +357,14 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Not long after, Cici’s breathing grew slow and even. She was asleep. Then Alin remembered. Cici would not be sleeping in this room any more. Alin could not imagine the room without that breathing in it. She lay awake, counting the cracks in the ceiling that she knew by heart. Then she made up her mind."
+       "Not long after, Cici’s breathing grew slow and even. She was asleep. Then it struck Alin. Cici would not be sleeping in this room any more. Alin could not imagine the room without that breathing in it. She lay awake, counting the cracks in the ceiling that she knew by heart. Then she made up her mind."
       ],
       "bg": "ceiling"
      },
      {
       "kind": "text",
       "paras": [
-       "Cici would not leave Bandung empty-handed. Alin would give her a keepsake, something that would remind her of home, of this house, of Alin and the family, every single day, even far away among frozen canals, or windmills in fields of tulips."
+       "She would give Cici a present. A keepsake. A surprise. Something that would remind her of home, of this house, of Alin and the family, every single day, even far away among frozen canals, or windmills in fields of tulips."
       ],
       "bg": "ceiling2"
      }
@@ -379,13 +379,13 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "On Saturday afternoon Cici took Alin to Jalan Braga, just the two of them. “A treat,” she said, “before I become a boring Dutch law student.”"
+       "On Saturday afternoon Cici took Alin to Jalan Braga, just the two of them. “A treat,” she said, “before I become a law student in Holland.”"
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Braga was not as grand as it had been in Papa’s stories. In the old days, Papa said, the Dutch had called Bandung the Paris of Java, and Braga was its heart, where ladies strolled in hats and white gloves. The hats were gone now, but the shop windows were still tall and the awnings were still up. On the corner a white building curved like a wave, with a tower as slim as a pencil. If Alin narrowed her eyes a little, she could still see Paris."
+       "Braga was not as grand as it had been in Papa’s stories. In the old days, Papa said, the Dutch had called Bandung the Paris of Java, and Braga was its heart, where ladies strolled in hats and white gloves. The hats were gone now, but the shop windows were still tall and the awnings were still up. On the corner a white building curved like a wave, with a tower as slim as a pencil. If Alin narrowed her eyes and used a little imagination, she could still see Paris."
       ]
      },
      {
@@ -399,7 +399,7 @@ window.STORY = {
       "paras": [
        "The record shop opposite was playing a song, and Cici hummed along.",
        "The Rollies. It felt good to see a Bandung band doing so well with their new record.",
-       "Alin hummed along too, round and round, until she realised that Cici had already stopped."
+       "Alin hummed along too, round and round, until she realised that Cici had stopped, who knew how long ago."
       ]
      },
      {
@@ -420,29 +420,29 @@ window.STORY = {
     ]
    },
    {
-    "eyebrow": "Scene 7 of 17 · A deal with Papa",
-    "title": "Scene 7: A deal with Papa",
+    "eyebrow": "Scene 7 of 17 · Papa’s support",
+    "title": "Scene 7: Papa’s support",
     "bg": "store",
     "slot": null,
     "pages": [
      {
       "kind": "text",
       "paras": [
-       "While Cici was out, Alin counted her savings on her mattress twice. It was not enough. It was not even half.",
-       "She found Papa in the storeroom at the back of the shop, stacking sacks of sugar. He listened with his reading glasses pushed up on his forehead."
+       "While Cici was out, Alin counted her savings on her mattress twice. It was not enough. It was not even half. Alin’s counting, it turned out, was always exact.",
+       "She found Papa in the storeroom at the back of the shop, stacking sacks of sugar. He pushed his reading glasses up on his forehead."
       ]
      },
      {
       "kind": "text",
       "paras": [
        "“You want to work,” he said.",
-       "“Deliveries. After school and on Saturdays. Koko is always at badminton.”"
+       "“Deliveries. Every day after school, and on Saturdays. Koko has his badminton.”"
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Papa considered this the way he considered a new supplier’s prices: slowly, and with his lips pressed together. “Five rupiah a delivery,” he said finally. “You bring back every rupiah the customer pays. You write each one in the book yourself. And you do not tell your Ci Maggie what it’s for. She will only argue.”",
+       "Papa considered this the way he considered a new supplier’s prices: slowly, and with his lips pressed together. “Five rupiah a delivery,” he said finally. “You bring back every rupiah the customer pays. You write each one in the book yourself. And you do not tell your Ci Maggie. She won’t want it.”",
        "Alin shook his hand, which made him laugh."
       ]
      }
@@ -463,7 +463,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Pasar Baru was a whole world under one roof: shouting, bargaining, the smell of dried fish and jasmine and diesel, and chickens complaining in baskets. Mang Ujang sat cross-legged among his sacks like a king. He tied up the order in brown paper and string, then made her taste a clove until her tongue went numb."
+       "Pasar Baru was a world of its own: shouting, bargaining, the smell of dried fish and jasmine and diesel, and chickens complaining in baskets. Mang Ujang sat cross-legged among his sacks like a king. He tied up the order in brown paper and string, then made her taste a clove until her tongue went numb."
       ]
      },
      {
@@ -476,7 +476,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“The next morning she was back. I thought, aduh, what now? But she had done the sum again at home, and I had charged her too little. She put the money in my hand and said, ‘Now it’s fair.’”",
-       "He shook his head. “Very good arguer. Now she will argue for a living, eh?”"
+       "He shook his head. “Very good arguer. So she really will argue for a living, eh?”"
       ]
      },
      {
@@ -594,13 +594,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "So the next day after school, instead of going straight home, Alin carried it along Jalan Merdeka. The bakery was easy to find. So was the studio: a white corner building with TOKO POTRET SENI ABADI painted across its upper wall in letters as tall as Bun Bun, and a sign running down the corner so that nobody could miss it."
+        "So the next day after school Alin carried it along Jalan Merdeka. The bakery was easy to find. So was the studio: a white corner building with TOKO POTRET SENI ABADI painted across its upper wall in letters as tall as Bun Bun, and a sign running down the corner so that nobody could miss it."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "She meant to walk straight past. Instead she stopped at the window. It was full of photographs: brides stiff in white lace, soldiers in caps, babies propped up on cushions, old couples sitting so still they looked carved. And one family, a mother, a father and five children, all squeezed onto one bench, all trying not to laugh at something outside the frame. The smallest boy had lost the battle. He was laughing so hard his eyes had disappeared."
+        "She meant to walk straight past. Instead she stopped at the window. It was full of photographs: brides in white gowns, soldiers in caps, babies propped up on cushions, old couples sitting so still they looked carved. And one family, a mother, a father and five children, all squeezed onto one bench, all trying not to laugh at something outside the frame. The smallest boy had lost the battle. He was laughing so hard his eyes had disappeared."
        ]
       },
       {
@@ -646,7 +646,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Alin had never been inside. Cici had, once, with her friends from school, and had come home talking about it for a week. On Thursday after school Alin took the bemo to Jalan Tamblong and stood across the road looking at it: a wide, plain building with tall windows, and a smell coming out of the door that made her stomach turn over, cocoa and butter and burnt sugar all at once."
+        "Alin had never been inside. Cici had, once, with her friends from school, and had come home talking about it for a week. On Thursday after school Alin took the bemo to Jalan Tamblong and stood across the road looking at it: a wide, plain building with tall windows, and a smell coming out of the door that made her stomach turn over, cocoa and butter and baking sugar all at once."
        ]
       },
       {
@@ -687,7 +687,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "She had heard it while she waited for the bemo. The sound came from a stall just outside the market gate, where bamboo was stacked up like firewood. Three children, none of them bigger than Bun Bun, stood in a ragged row shaking angklung. Each held a frame of bamboo tubes, and each frame, when it was shaken, gave out a single hollow, rattling note, like rain on a roof that had learned to sing. Together they were playing Burung Kakatua, more or less."
+        "She had heard it while she waited for the bemo. The sound came from a stall just outside the market gate, where bamboo was stacked up like firewood. Three children, about Bun Bun’s age, stood in a row shaking angklung. Each held a frame of bamboo tubes, and each frame, when it was shaken, gave out a single hollow, rattling note, like rain on a roof that had learned to sing. Together they were playing Burung Kakatua, more or less."
        ]
       },
       {
@@ -711,7 +711,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "The stall-keeper told her who he was. Mang Udjo, a schoolteacher from Padasuka, who made angklung in his own yard and taught them to every child who came, starting with his own. In 1955 he had played for the guests of the Asia-Africa Conference at Gedung Merdeka. “Now he rides around giving away bamboo,” the stall-keeper said, “so that people will come and hear it.”"
+        "The stall-keeper told her who he was. Mang Udjo, a schoolteacher from Padasuka, who made angklung in his own yard and taught them to every child who came, starting with his own. In 1955 he had played for the guests of the Asia-Africa Conference at Gedung Merdeka. “Now he rides around giving away bamboo cards,” the stall-keeper said, “so that people will come and hear it.”"
        ]
       },
       {
@@ -737,7 +737,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Inside, an old woman in a faded kebaya stood at the counter with a paper from the doctor. She was frightened. Alin could see it in the way she held the paper with both hands. Behind the counter a thin man with grey hair and round spectacles was explaining it to her slowly, in Sundanese, twice over, without once looking impatient. “One packet in the morning and one at night, after you eat. Not before. If you forget one, don’t take two. Just carry on.” He drew a little sun and a little moon on the packets so she would remember."
+        "Inside, an old woman in a faded kebaya stood at the counter with a paper from the doctor. She was worried. Alin could see it in the way she held the paper with both hands. Behind the counter a thin man with grey hair and round spectacles was explaining it to her slowly, in Sundanese, twice over, without once looking impatient. “One packet in the morning and one at night, after you eat. Not before. If you forget one, don’t take two. Just carry on.” He drew a little sun and a little moon on the packets so she would remember."
        ]
       },
       {
@@ -762,7 +762,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pak Hendra had been the pharmacist at Sumber Waras since before the Japanese came, and he had never, he said, had a helper who asked. They usually had to be dragged in by an uncle. He needed someone after school to fold packets and take medicines to people who couldn’t come in themselves. The pay was two rupiah a run, less than Papa’s deliveries.",
+        "Pak Hendra had been the pharmacist at Sumber Waras since before the Japanese came, and he had never, he said, had a helper who asked. They usually had to be dragged in by an uncle. He did need someone to fold packets and take medicines to people who couldn’t come in themselves. The pay was two rupiah a run, less than Papa’s deliveries.",
         "“It’s a start,” said Alin, and he laughed."
        ]
       },
@@ -825,7 +825,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "She paid for the pandan and the palm sugar, asked whether Meitje had started packing for Leiden (nobody but Oma Lies called Cici that), then insisted they stay for teh manis. While Koko knelt at the garden gate, which had been sticking for a year, and took the latch apart as if it were a puzzle set especially for him, Oma Lies noticed the drawing sticking out of Alin’s satchel."
+       "She paid for the pandan and the palm sugar, asked whether Meitje had started packing for Leiden (nobody but Oma Lies called Cici that), then insisted they stay for teh manis. While Koko knelt at the garden gate, which hadn’t locked for a year, and took the latch apart as if it were a puzzle set especially for him, Oma Lies noticed the drawing sticking out of Alin’s satchel."
       ]
      },
      {
@@ -838,7 +838,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Alin held the sketchbook as if it were made of glass. The first pages were full of a stranger’s careful drawings of Bandung rooftops and doorways. The rest of the pages were blank.",
-       "“Draw what you love, Lientje,” said Oma Lies. “That’s all an artist is.”"
+       "“Draw what you love, Lientje,” said Oma Lies. “That’s the heart of being an artist.”"
       ]
      },
      {
@@ -912,7 +912,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "She kept a little book under the counter, just like the buku bon: what sold and what didn’t, on which days, and when it rained. Bu Wati found it one evening and read it from beginning to end without a word, the pencil still behind her ear.",
-        "“Chocolate sells twice as fast when it rains,” said Alin, because somebody had to say something."
+        "“Chocolate sells twice as fast when it rains,” said Alin, to break the silence."
        ]
       },
       {
@@ -933,7 +933,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Mang Udjo remembered the bamboo card. “Ah, the girl with the cloves.” Alin had brought every coin she could spare, but when she asked the price of an angklung, it was more than a month of deliveries. She looked at the curls of bamboo shavings drifting across the yard from the workshop. “Pak, I can sweep,” she said. “Every Sunday. If I could join in.”"
+        "Mang Udjo remembered the bamboo card. “Ah, the girl with the cloves.” Alin had brought every coin she could spare, but when she asked the price of an angklung, it was more than a month of deliveries. She looked at the curls of bamboo shavings drifting across the yard from the workshop. “Mang, I can sweep,” she said. “Every Sunday. If I could join in.”"
        ]
       },
       {
@@ -951,7 +951,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Neng,” said Mang Udjo kindly, “you’re trying to play the whole song by yourself. You can’t. Nobody can. That’s the whole point.” He tapped his ear. “Listen to the note before yours. Wait for it. Then you’ll know exactly when you’re needed.”"
+        "“Neng,” said Mang Udjo kindly, “you’re trying to play the whole song by yourself. You can’t. That’s the beauty of angklung.” He tapped his ear. “Listen to the music, and watch for the note before yours. Get ready. Then you’ll know when to come in.”"
        ]
       },
       {
@@ -1007,7 +1007,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "One afternoon he took down a squat bottle of white tablets and shook it so that they rattled. “Kina,” he said. “Quinine, for fever. It used to be our most important medicine for malaria. Made right here in Bandung, at the factory on Jalan Pajajaran, since before I was born.” He turned the bottle round so she could read the label, then frowned at a letter on the counter. “And every few years the factory’s letters come with a new name at the top. The government is always tidying something. The tablets stay the same. That’s the important thing.”"
+        "One afternoon he took down a squat bottle of white tablets and shook it so that they rattled. “Kina,” he said. “Quinine, for fever. It used to be our most important medicine for malaria. Made right here, on Jalan Pajajaran, since before I was born.” He turned the bottle round so she could read the label."
        ]
       },
       {
@@ -1073,13 +1073,13 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "At night, when the shop was shut, he turned the dial until he found Radio Australia, and in the morning he told everyone who came in for rice. Whether two of them would really land on Monday, not even Papa could say."
+       "Ever since the first news of Apollo 11, he had followed it on Radio Australia at night, when the shop was shut, and in the morning he told everyone who came in for rice. Whether they would really land on the moon on Monday, not even Papa could say."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "At school, Yenny asked Suster Fransiska whether they would be allowed to listen. “They haven’t landed yet,” said Suster Fransiska. “On Monday we have arithmetic.”"
+       "At school, Yenny asked Suster Fransiska whether they would be allowed to listen to the radio on Monday. “On Monday we have arithmetic,” said Suster Fransiska."
       ]
      },
      {
@@ -1097,7 +1097,13 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Alin stood still, with one buckle undone. Yenny would already be on her way to school. If Alin went too, they would probably both miss it. If she stayed at home, at least one of them would be there when it happened. But there was no way to ask Yenny."
+       "Alin stood still, with one buckle undone. This was her chance to witness history. Yenny would agree, she was sure of it. Yenny would already be on her way to school."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "If Alin went too, they would probably both miss the news. If she stayed at home, at least one of them would hear it as it happened. But there was no way to ask Yenny now."
       ]
      },
      {
@@ -1132,7 +1138,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
+       "The broadcast hissed and crackled. Far away, across the whole black sky, an astronaut was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
       ],
       "bg": "hall"
      },
@@ -1146,7 +1152,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled."
+       "Yenny had kept quiet for an entire moon landing, as if she were saving up her words for afterwards. By the time they were crossing the courtyard garden on their way home, it was settled."
       ],
       "bg": "court"
      },
@@ -1161,8 +1167,8 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Yenny didn’t even have to think. “You can draw the hospital, so they know what to build.”",
-       "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
+       "Yenny didn’t even have to think. “You can design the hospital, so they know what to build, and how to build it.”",
+       "They looked up at the sky. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
       ],
       "bg": "court"
      },
@@ -1193,7 +1199,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“No. A star. Our own star, so we can telephone Ci Maggie from anywhere.” Everyone laughed, and Papa said maybe, one day. Bun Bun looked very satisfied, as if it were already settled."
+       "“No. A star. Our own star, so we can telephone Ci Maggie from anywhere, by way of the star.” Everyone laughed, and Papa said maybe, one day. Bun Bun looked very satisfied, as if it were already settled."
       ],
       "bg": "dinner"
      },
@@ -1245,7 +1251,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
-       "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+       "“She would have hidden,” said Mama. “With that noisy rocket.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
       ],
       "bg": "dinner",
       "one": 1
@@ -1299,7 +1305,7 @@ window.STORY = {
         "hint": "",
         "main": false,
         "written": true,
-        "echo": "“Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
+        "echo": "“A professor is like a teacher, only with a very long list of qualifications,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
        }
       ]
      }
@@ -1315,13 +1321,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "At night, when the shop was shut, he turned the dial until he found Radio Australia, and in the morning he told everyone who came in for rice. Whether two of them would really land on Monday, not even Papa could say."
+        "Ever since the first news of Apollo 11, he had followed it on Radio Australia at night, when the shop was shut, and in the morning he told everyone who came in for rice. Whether they would really land on the moon on Monday, not even Papa could say."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "At school, Yenny asked Suster Fransiska whether they would be allowed to listen. “They haven’t landed yet,” said Suster Fransiska. “On Monday we have arithmetic.”"
+        "At school, Yenny asked Suster Fransiska whether they would be allowed to listen to the radio on Monday. “On Monday we have arithmetic,” said Suster Fransiska."
        ]
       },
       {
@@ -1339,7 +1345,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Alin stood still, with one buckle undone. Yenny would already be on her way to school. If Alin went too, they would probably both miss it. If she stayed at home, at least one of them would be there when it happened. But there was no way to ask Yenny."
+        "Alin stood still, with one buckle undone. This was her chance to witness history. Yenny would agree, she was sure of it. Yenny would already be on her way to school."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "If Alin went too, they would probably both miss the news. If she stayed at home, at least one of them would hear it as it happened. But there was no way to ask Yenny now."
        ]
       },
       {
@@ -1374,7 +1386,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
+        "The broadcast hissed and crackled. Far away, across the whole black sky, an astronaut was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
        ],
        "bg": "hall"
       },
@@ -1395,7 +1407,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled."
+        "Yenny had kept quiet for an entire moon landing, as if she were saving up her words for afterwards. By the time they were crossing the courtyard garden on their way home, it was settled."
        ],
        "bg": "court"
       },
@@ -1410,8 +1422,8 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny didn’t even have to think. “You can take my picture. Get the Earth in.”",
-        "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
+        "Yenny didn’t even have to think. “You can take the pictures, of me and of the hospital. We’ll need them for all sorts of things. Get the Earth in.”",
+        "They looked up at the sky. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
        ],
        "bg": "court"
       },
@@ -1478,7 +1490,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
-        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+        "“She would have hidden,” said Mama. “With that noisy rocket.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -1532,7 +1544,7 @@ window.STORY = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
+         "echo": "“A professor is like a teacher, only with a very long list of qualifications,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
         }
        ]
       }
@@ -1547,13 +1559,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "At night, when the shop was shut, he turned the dial until he found Radio Australia, and in the morning he told everyone who came in for rice. Whether two of them would really land on Monday, not even Papa could say."
+        "Ever since the first news of Apollo 11, he had followed it on Radio Australia at night, when the shop was shut, and in the morning he told everyone who came in for rice. Whether they would really land on the moon on Monday, not even Papa could say."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "At school, Yenny asked Suster Fransiska whether they would be allowed to listen. “They haven’t landed yet,” said Suster Fransiska. “On Monday we have arithmetic.”"
+        "At school, Yenny asked Suster Fransiska whether they would be allowed to listen to the radio on Monday. “On Monday we have arithmetic,” said Suster Fransiska."
        ]
       },
       {
@@ -1571,7 +1583,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Alin stood still, with one buckle undone. Yenny would already be on her way to school. If Alin went too, they would probably both miss it. If she stayed at home, at least one of them would be there when it happened. But there was no way to ask Yenny."
+        "Alin stood still, with one buckle undone. This was her chance to witness history. Yenny would agree, she was sure of it. Yenny would already be on her way to school."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "If Alin went too, they would probably both miss the news. If she stayed at home, at least one of them would hear it as it happened. But there was no way to ask Yenny now."
        ]
       },
       {
@@ -1606,7 +1624,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
+        "The broadcast hissed and crackled. Far away, across the whole black sky, an astronaut was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
        ],
        "bg": "hall"
       },
@@ -1620,7 +1638,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled."
+        "Yenny had kept quiet for an entire moon landing, as if she were saving up her words for afterwards. By the time they were crossing the courtyard garden on their way home, it was settled."
        ],
        "bg": "court"
       },
@@ -1635,8 +1653,8 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny didn’t even have to think. “You bring the ice cream. It won’t melt up there.”",
-        "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
+        "Yenny didn’t even have to think. “You can open the canteen, for the patients and the visitors. Ice cream won’t melt up there.”",
+        "They looked up at the sky. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
        ],
        "bg": "court"
       },
@@ -1650,7 +1668,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "When it was over, Bu Wati took the scoop and filled a little dish for everyone in the room, the bakers too. “For the moon,” she said. “On the house. Don’t get used to it.”",
+        "When it was over, Bu Wati took the scoop and filled a little dish for everyone in the room, the bakers too. “A moon-landing special,” she said. “On the house, because it doesn’t happen every day.”",
         "That evening, in the little book under the counter, Alin wrote: 21 Juli 1969. Ci, today a man walked on the moon, and we gave away thirty-one scoops of ice cream. I counted."
        ],
        "bg": "c11"
@@ -1703,7 +1721,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
-        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+        "“She would have hidden,” said Mama. “With that noisy rocket.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -1757,7 +1775,7 @@ window.STORY = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
+         "echo": "“A professor is like a teacher, only with a very long list of qualifications,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
         }
        ]
       }
@@ -1772,13 +1790,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "At night, when the shop was shut, he turned the dial until he found Radio Australia, and in the morning he told everyone who came in for rice. Whether two of them would really land on Monday, not even Papa could say."
+        "Ever since the first news of Apollo 11, he had followed it on Radio Australia at night, when the shop was shut, and in the morning he told everyone who came in for rice. Whether they would really land on the moon on Monday, not even Papa could say."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "At school, Yenny asked Suster Fransiska whether they would be allowed to listen. “They haven’t landed yet,” said Suster Fransiska. “On Monday we have arithmetic.”"
+        "At school, Yenny asked Suster Fransiska whether they would be allowed to listen to the radio on Monday. “On Monday we have arithmetic,” said Suster Fransiska."
        ]
       },
       {
@@ -1796,7 +1814,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Alin stood still, with one buckle undone. Yenny would already be on her way to school. If Alin went too, they would probably both miss it. If she stayed at home, at least one of them would be there when it happened. But there was no way to ask Yenny."
+        "Alin stood still, with one buckle undone. This was her chance to witness history. Yenny would agree, she was sure of it. Yenny would already be on her way to school."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "If Alin went too, they would probably both miss the news. If she stayed at home, at least one of them would hear it as it happened. But there was no way to ask Yenny now."
        ]
       },
       {
@@ -1831,7 +1855,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
+        "The broadcast hissed and crackled. Far away, across the whole black sky, an astronaut was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
        ],
        "bg": "hall"
       },
@@ -1845,7 +1869,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled."
+        "Yenny had kept quiet for an entire moon landing, as if she were saving up her words for afterwards. By the time they were crossing the courtyard garden on their way home, it was settled."
        ],
        "bg": "court"
       },
@@ -1860,8 +1884,8 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny didn’t even have to think. “You bring the music. It’ll be very quiet up there.”",
-        "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
+        "Yenny didn’t even have to think. “You can play the music. It’ll be very quiet up there.”",
+        "They looked up at the sky. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
        ],
        "bg": "court"
       },
@@ -1882,7 +1906,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "That evening, on the back of the bamboo card, Alin wrote in pencil: 21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time."
+        "That evening, on the back of the bamboo card, Alin wrote in pencil: 21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note is sol. I always come in right on time."
        ],
        "bg": "d11"
       },
@@ -1934,7 +1958,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
-        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+        "“She would have hidden,” said Mama. “With that noisy rocket.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -1988,7 +2012,7 @@ window.STORY = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
+         "echo": "“A professor is like a teacher, only with a very long list of qualifications,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
         }
        ]
       }
@@ -2003,13 +2027,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "At night, when the shop was shut, he turned the dial until he found Radio Australia, and in the morning he told everyone who came in for rice. Whether two of them would really land on Monday, not even Papa could say."
+        "Ever since the first news of Apollo 11, he had followed it on Radio Australia at night, when the shop was shut, and in the morning he told everyone who came in for rice. Whether they would really land on the moon on Monday, not even Papa could say."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "At school, Yenny asked Suster Fransiska whether they would be allowed to listen. “They haven’t landed yet,” said Suster Fransiska. “On Monday we have arithmetic.”"
+        "At school, Yenny asked Suster Fransiska whether they would be allowed to listen to the radio on Monday. “On Monday we have arithmetic,” said Suster Fransiska."
        ]
       },
       {
@@ -2027,7 +2051,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Alin stood still, with one buckle undone. Yenny would already be on her way to school. If Alin went too, they would probably both miss it. If she stayed at home, at least one of them would be there when it happened. But there was no way to ask Yenny."
+        "Alin stood still, with one buckle undone. This was her chance to witness history. Yenny would agree, she was sure of it. Yenny would already be on her way to school."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "If Alin went too, they would probably both miss the news. If she stayed at home, at least one of them would hear it as it happened. But there was no way to ask Yenny now."
        ]
       },
       {
@@ -2062,7 +2092,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
+        "The broadcast hissed and crackled. Far away, across the whole black sky, an astronaut was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent."
        ],
        "bg": "hall"
       },
@@ -2076,7 +2106,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny had kept quiet for an entire moon landing, and she spent the rest of the school day making up for it. By the time they were crossing the courtyard on their way home, it was settled."
+        "Yenny had kept quiet for an entire moon landing, as if she were saving up her words for afterwards. By the time they were crossing the courtyard garden on their way home, it was settled."
        ],
        "bg": "court"
       },
@@ -2091,15 +2121,15 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny didn’t even have to think. “You’ll run the apotek. Somebody has to count the pills.”",
-        "They both looked up. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
+        "Yenny didn’t even have to think. “You’ll run the apotek. The patients need somewhere to fill their prescriptions before they go home.”",
+        "They looked up at the sky. The moon was already out, faint and pale in the middle of the day, just above the rooftops. “See?” said Yenny. “Not so far.”"
        ],
        "bg": "court"
       },
       {
        "kind": "text",
        "paras": [
-        "At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter. “Ongelooflijk,” he murmured, to no one in particular. Alin didn’t ask."
+        "At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while an astronaut walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter. “Ongelooflijk,” he murmured, to no one in particular. Alin didn’t ask."
        ],
        "bg": "e11"
       },
@@ -2159,7 +2189,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
-        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+        "“She would have hidden,” said Mama. “With that noisy rocket.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -2213,7 +2243,7 @@ window.STORY = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
+         "echo": "“A professor is like a teacher, only with a very long list of qualifications,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
         }
        ]
       }
@@ -2239,7 +2269,7 @@ window.STORY = {
        "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.",
        "On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang Indonesia Raya. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.",
        "With a pencil, Alin thought, it would be all straight lines: the white pole, its long shadow across the yard, row after row of girls as if someone had used a ruler. Only the flag wouldn’t keep still.",
-       "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag.",
+       "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag. It was August already.",
        "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
        "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.",
        "“Not yet,” Cici whispered."
@@ -2263,14 +2293,14 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "The dalang made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun fell asleep on Koko’s lap before the first battle, but he woke up every time Cepot came on, the red-faced clown who made fun of everyone, even the gods. Cici laughed at all the Sundanese jokes, and Alin watched her laughing and tried to remember exactly how it looked."
+       "The dalang made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun fell asleep on Koko’s lap before the first battle, but he woke up every time Cepot came on, the red-faced clown who teased everyone, from the common folk to the gods. Cici laughed at all the Sundanese jokes, and Alin watched her laughing and tried to remember exactly how it looked."
       ],
       "bg": "wayang2"
      },
      {
       "kind": "text",
       "paras": [
-       "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+       "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, but whichever way she did it, her counting was always exact. One night Papa stood in the doorway and watched her do it three times."
       ],
       "bg": "savings"
      },
@@ -2285,7 +2315,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light."
+       "“Everything grows in its own time, Alin. You can’t pull it up,” Papa said. “You water it, and you wait.” And he turned off the light."
       ],
       "bg": "savings"
      },
@@ -2370,7 +2400,7 @@ window.STORY = {
         "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.",
         "On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang Indonesia Raya. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.",
         "The box camera was in her satchel, against the classroom wall. If they had let her, Alin would have pressed the lever now, with the flag still on its way. In a photograph it would never reach the top.",
-        "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag.",
+        "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag. It was August already.",
         "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
         "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.",
         "“Not yet,” Cici whispered."
@@ -2394,14 +2424,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "The dalang made the wooden puppets fight and weep and sing, doing every voice himself, and when Cepot came on, the red-faced clown who made fun of everyone, even the gods, Cici laughed so hard she had to hold on to Koko. Alin lifted the camera and pressed the lever. Two days later, in the darkroom, the photograph came up almost completely black, except for one light bulb and the faint white curve of somebody’s smile. She kept it anyway. She knew whose smile it was."
+        "The dalang made the wooden puppets fight and weep and sing, doing every voice himself, and when Cepot came on, the red-faced clown who teased everyone, from the common folk to the gods, Cici laughed so hard she had to hold on to Koko. Alin lifted the camera and pressed the lever. Two days later, in the darkroom, the photograph came up almost completely black, except for one light bulb and the faint white curve of somebody’s smile. She kept it anyway. She knew whose smile it was."
        ],
        "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
-        "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+        "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, but whichever way she did it, her counting was always exact. One night Papa stood in the doorway and watched her do it three times."
        ],
        "bg": "savings"
       },
@@ -2416,7 +2446,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light."
+        "“Everything grows in its own time, Alin. You can’t pull it up,” Papa said. “You water it, and you wait.” And he turned off the light."
        ],
        "bg": "savings"
       },
@@ -2508,7 +2538,7 @@ window.STORY = {
         "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.",
         "On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang Indonesia Raya. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.",
         "You couldn’t hurry dough, the bakers at Rasa always said. But nobody had ever told Alin how to make it wait.",
-        "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag.",
+        "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag. It was August already.",
         "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
         "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.",
         "“Not yet,” Cici whispered."
@@ -2532,14 +2562,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "The dalang made the wooden puppets fight and weep and sing, doing every voice himself. When Cepot came on, the red-faced clown who made fun of everyone, even the gods, he haggled with a market seller over the price of one egg, and lost. “He’s worse than Ko Awan,” Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat."
+        "The dalang made the wooden puppets fight and weep and sing, doing every voice himself. When Cepot came on, the red-faced clown who teased everyone, from the common folk to the gods, he haggled with a market seller over the price of one egg, and lost. “He’s worse than Ko Awan,” Bun Bun whispered, loudly enough for Koko to hear, and Koko tipped him off the mat."
        ],
        "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
-        "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+        "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, but whichever way she did it, her counting was always exact. One night Papa stood in the doorway and watched her do it three times."
        ],
        "bg": "savings"
       },
@@ -2554,7 +2584,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light."
+        "“Everything grows in its own time, Alin. You can’t pull it up,” Papa said. “You water it, and you wait.” And he turned off the light."
        ],
        "bg": "savings"
       },
@@ -2645,7 +2675,7 @@ window.STORY = {
         "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.",
         "On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang Indonesia Raya. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.",
         "Alin counted what was left of the song in numbers, the way Mang Udjo had taught her, and then the pulls left on the rope. There was far more song than rope.",
-        "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag.",
+        "Slower, she thought. Slower. She wasn’t sure she was still thinking about the flag. It was August already.",
         "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
         "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice hummed the last note of the song, a little late and perfectly in tune.",
         "“Bun Bun,” whispered Cici. “It’s finished.”",
@@ -2656,7 +2686,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. As they passed, she heard Bun Bun on the kerb humming Manuk Dadali at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and saluted."
+        "Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. As they passed, she heard Bun Bun on the kerb singing Manuk Dadali at the top of his voice, with Cici standing right beside him. Alin glared at him all the way down the street. He grinned and saluted."
        ],
        "bg": "d12"
       },
@@ -2684,7 +2714,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+        "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, but whichever way she did it, her counting was always exact. One night Papa stood in the doorway and watched her do it three times."
        ],
        "bg": "savings"
       },
@@ -2699,7 +2729,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light."
+        "“Everything grows in its own time, Alin. You can’t pull it up,” Papa said. “You water it, and you wait.” And he turned off the light."
        ],
        "bg": "savings"
       },
@@ -2773,14 +2803,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "At the beginning of August Bun Bun caught a cold. It started with a sneeze at breakfast, and by evening he was hot and miserable and furious about it, wrapped in a sarong on Mama’s bed."
+        "At the beginning of August Bun Bun caught a cold. It started with a sneeze at breakfast, and by evening he was hot, limp and cross about it, wrapped in a sarong on Mama’s bed."
        ],
        "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
-        "Alin took charge. She made ginger tea the way Pak Hendra had told her, with palm sugar so he would drink it. She rubbed minyak kayu putih on his chest and the soles of his feet until the room smelled like a forest. She borrowed the thermometer from the apotek, shook it down carefully, and took his temperature morning and evening, writing each one on a sheet of paper with the time beside it, the way she had seen on the prescriptions."
+        "Alin looked after him. She made ginger tea the way Pak Hendra had told her, with palm sugar so he would drink it. She rubbed minyak kayu putih on his chest and the soles of his feet until the whole room smelled of it. She borrowed the thermometer from the apotek, shook it down carefully, and took his temperature morning and evening, writing each one on a sheet of paper with the time beside it, the way she had seen on the prescriptions."
        ],
        "bg": "e12"
       },
@@ -2811,9 +2841,9 @@ window.STORY = {
        "paras": [
         "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.",
         "On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang Indonesia Raya. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.",
-        "The girl next to Alin was swaying. The sun was already hot on their necks, and perhaps she hadn’t had breakfast. With her free hand, Alin took hold of the back of her vest without turning her head, and didn’t let go. For that girl’s sake, the flag ought to hurry.",
-        "Slower, thought Alin all the same. Slower. She wasn’t sure she was still thinking about the flag.",
-        "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
+        "The girl next to Alin was swaying. The sun was already fierce, and perhaps she hadn’t had breakfast. With her left hand, Alin took hold of the back of her vest. She let the girl lean on her shoulder, and led her out to sit at the side.",
+        "“Slowly now, let’s get you to the side,” Alin whispered. Slowly. Slowly. If only other things could go more slowly too. It was August already.",
+        "It reached the top a whole line early, and all the girls went on singing until the song was over. Alin fetched her friend a glass of sweet tea and left her with the first-aid team while she went back to her row.",
         "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence came a sneeze, the very last of Bun Bun’s cold, so loud that the birds flew up off the roof.",
         "“Sorry, heroes,” said a small voice.",
         "“Shh,” whispered Cici. “It isn’t finished yet.”"
@@ -2837,14 +2867,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "The dalang made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun announced that patients who had recovered were allowed to stay up, and he lasted until Cepot came on, the red-faced clown who made fun of everyone, even the gods. Then he laughed so hard that Alin took his temperature again, just in case."
+        "The dalang made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun announced that patients who had recovered were allowed to stay up, and he lasted until Cepot came on, the red-faced clown who teased everyone, from the common folk to the gods. Then he laughed so hard that his face went red. Alin took his temperature again, just in case. You never knew."
        ],
        "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
-        "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, as if they might have multiplied while she wasn’t looking. One night Papa stood in the doorway and watched her do it three times."
+        "Every night, while Cici was up on the roof with her flowers, Alin spread the notes out on her mattress and counted them, then counted them again, but whichever way she did it, her counting was always exact. One night Papa stood in the doorway and watched her do it three times."
        ],
        "bg": "savings"
       },
@@ -2859,7 +2889,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“You can’t pull things to make them grow, Alin,” Papa said. “You water them, and you wait.” And he turned off the light."
+        "“Everything grows in its own time, Alin. You can’t pull it up,” Papa said. “You water it, and you wait.” And he turned off the light."
        ],
        "bg": "savings"
       },
@@ -2972,7 +3002,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“Sold last week, Neng,” said the man behind the counter, not unkindly. “A young lady. Paid cash.” He offered her a pencil set instead, and a diary with a picture of a tulip on it. Alin shook her head. She could not speak."
+       "“Sold last week, Neng,” said the man behind the counter, half guilty, half sorry for her. “A young lady bought it. She paid cash.” He offered her a pencil set instead, and a diary with a picture of a tulip on it. Alin shook her head. She could not speak."
       ]
      },
      {
@@ -3002,7 +3032,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Sold last week, Neng,” said the man behind the counter, not unkindly. “A young lady. Paid cash.” He offered her a pencil set instead, and a diary with a picture of a tulip on it. Alin shook her head. She could not speak."
+        "“Sold last week, Neng,” said the man behind the counter, half guilty, half sorry for her. “A young lady bought it. She paid cash.” He offered her a pencil set instead, and a diary with a picture of a tulip on it. Alin shook her head. She could not speak."
        ]
       },
       {
@@ -3024,7 +3054,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Sold last week, Neng,” said the man behind the counter, not unkindly. “A young lady. Paid cash.” He offered her a pencil set instead, and a diary with a picture of a tulip on it. Alin shook her head. She could not speak."
+        "“Sold last week, Neng,” said the man behind the counter, half guilty, half sorry for her. “A young lady bought it. She paid cash.” He offered her a pencil set instead, and a diary with a picture of a tulip on it. Alin shook her head. She could not speak."
        ]
       },
       {
@@ -3046,7 +3076,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Sold last week, Neng,” said the man behind the counter, not unkindly. “A young lady. Paid cash.” He offered her a pencil set instead, and a diary with a picture of a tulip on it. Alin shook her head. She could not speak."
+        "“Sold last week, Neng,” said the man behind the counter, half guilty, half sorry for her. “A young lady bought it. She paid cash.” He offered her a pencil set instead, and a diary with a picture of a tulip on it. Alin shook her head. She could not speak."
        ]
       },
       {
@@ -3068,7 +3098,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Sold last week, Neng,” said the man behind the counter, not unkindly. “A young lady. Paid cash.” He offered her a pencil set instead, and a diary with a picture of a tulip on it. Alin shook her head. She could not speak."
+        "“Sold last week, Neng,” said the man behind the counter, half guilty, half sorry for her. “A young lady bought it. She paid cash.” He offered her a pencil set instead, and a diary with a picture of a tulip on it. Alin shook her head. She could not speak."
        ]
       },
       {
@@ -3125,7 +3155,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of Oma Lies’s sketchbook stuck out of it. “Nobody else in the world can give her that.”"
+       "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “That’s not quite the answer,” he said finally. “Alin,” he went on, “there must be plenty of pens like that in Holland. Even special ones for lawyers.” He nudged her satchel with his foot. The corner of Oma Lies’s sketchbook stuck out of it. “Nobody else in the world can give her that.”"
       ]
      },
      {
@@ -3160,7 +3190,7 @@ window.STORY = {
        {
         "id": "hug",
         "key": "C",
-        "label": "Hand the money to Mama for the shop, and give Cici nothing but a hug",
+        "label": "Hand the money to Mama for the shop, and give Cici a long hug",
         "hint": "",
         "main": false,
         "written": true,
@@ -3195,7 +3225,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of a photograph stuck out of it."
+        "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “That’s not quite the answer,” he said finally. “Alin,” he went on, “there must be plenty of pens like that in Holland. Even special ones for lawyers.” He nudged her satchel with his foot. The corner of a photograph stuck out of it."
        ]
       },
       {
@@ -3237,7 +3267,7 @@ window.STORY = {
         {
          "id": "hug",
          "key": "C",
-         "label": "Hand the money to Mama for the shop, and give Cici nothing but a hug",
+         "label": "Hand the money to Mama for the shop, and give Cici a long hug",
          "hint": "",
          "main": false,
          "written": true,
@@ -3264,7 +3294,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her little sales book stuck out of it."
+        "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “That’s not quite the answer,” he said finally. “Alin,” he went on, “there must be plenty of pens like that in Holland. Even special ones for lawyers.” He nudged her satchel with his foot. The corner of her little sales book stuck out of it."
        ]
       },
       {
@@ -3313,7 +3343,7 @@ window.STORY = {
         {
          "id": "hug",
          "key": "C",
-         "label": "Hand the money to Mama for the shop, and give Cici nothing but a hug",
+         "label": "Hand the money to Mama for the shop, and give Cici a long hug",
          "hint": "",
          "main": false,
          "written": true,
@@ -3340,7 +3370,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The bamboo card was sticking out of it."
+        "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “That’s not quite the answer,” he said finally. “Alin,” he went on, “there must be plenty of pens like that in Holland. Even special ones for lawyers.” He nudged her satchel with his foot. The bamboo card was sticking out of it."
        ]
       },
       {
@@ -3359,7 +3389,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Alin turned the card over. My note was sol. I came in on time. She looked at it for a long time."
+        "Alin turned the card over. My note is sol. I always come in right on time. She looked at it for a long time."
        ]
       },
       {
@@ -3388,7 +3418,7 @@ window.STORY = {
         {
          "id": "hug",
          "key": "C",
-         "label": "Hand the money to Mama for the shop, and give Cici nothing but a hug",
+         "label": "Hand the money to Mama for the shop, and give Cici a long hug",
          "hint": "",
          "main": false,
          "written": true,
@@ -3415,7 +3445,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her medicine notebook stuck out of it. “But who’s going to make her ginger tea?”",
+        "Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “That’s not quite the answer,” he said finally. “Alin,” he went on, “there must be plenty of pens like that in Holland. Even special ones for lawyers.” He nudged her satchel with his foot. The corner of her medicine notebook stuck out of it. “But who’s going to make her ginger tea?”",
         "Alin opened her mouth and shut it again."
        ]
       },
@@ -3452,7 +3482,7 @@ window.STORY = {
         {
          "id": "hug",
          "key": "C",
-         "label": "Hand the money to Mama for the shop, and give Cici nothing but a hug",
+         "label": "Hand the money to Mama for the shop, and give Cici a long hug",
          "hint": "",
          "main": false,
          "written": true,
@@ -3517,7 +3547,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Alin went on sorting red beans and said nothing. But she thought of the back of her school timetable, where Mang Ujang sat among his sacks with his scale beside him, as if he were waiting for Cici to name her price."
+       "Alin went on sorting red beans and said nothing. But she thought of the drawing she had made on the bemo, on the back of her school timetable, where Mang Ujang sat among his sacks with his scale beside him, as if he were waiting for Cici to name her price."
       ],
       "bg": "shop"
      },
@@ -4539,7 +4569,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "In the morning she took the bamboo card out of her satchel. On one side, burnt into it in neat letters: Angklung · Padasuka. On the other, in pencil: 21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time.",
+        "In the morning she took the bamboo card out of her satchel. On one side, burnt into it in neat letters: Angklung · Padasuka. On the other, in pencil: 21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note is sol. I always come in right on time.",
         "She had written it to Cici, after all. She slipped it between the first two pages of the diary."
        ],
        "when": {
@@ -4591,7 +4621,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "In the morning she took the bamboo card out of her satchel. On one side, burnt into it in neat letters: Angklung · Padasuka. On the other, in pencil: 21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time.",
+        "In the morning she took the bamboo card out of her satchel. On one side, burnt into it in neat letters: Angklung · Padasuka. On the other, in pencil: 21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note is sol. I always come in right on time.",
         "She had written it to Cici, after all. She put it in her pocket and kept it for the station."
        ],
        "when": {
@@ -4940,7 +4970,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“If anyone in Holland asks about a scale,” Papa told Cici, “tell them the promise still stands.”",
+       "“If anyone in Holland mentions a scale in Bandung,” Papa told Cici, “tell them the promise still stands.”",
        "They all turned to look at him. It was the first time Papa had ever said the story was true."
       ]
      },
@@ -5122,7 +5152,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“And water my flowers,” Cici whispered into her hair. “You and Ci Hwa. The jasmine sulks if you forget it.”"
+       "“Water my flowers up on the roof for me,” Cici whispered into her hair. “You and Ci Hwa. The jasmine sulks if you forget it.”"
       ],
       "bg": "hug"
      },
@@ -5280,7 +5310,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“If anyone in Holland asks about a scale,” Papa told Cici, “tell them the promise still stands.”",
+        "“If anyone in Holland mentions a scale in Bandung,” Papa told Cici, “tell them the promise still stands.”",
         "They all turned to look at him. It was the first time Papa had ever said the story was true."
        ]
       },
@@ -5451,7 +5481,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“And water my flowers,” Cici whispered into her hair. “You and Ci Hwa. The jasmine sulks if you forget it.”"
+        "“Water my flowers up on the roof for me,” Cici whispered into her hair. “You and Ci Hwa. The jasmine sulks if you forget it.”"
        ],
        "bg": "hug"
       },
@@ -5607,7 +5637,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“If anyone in Holland asks about a scale,” Papa told Cici, “tell them the promise still stands.”",
+        "“If anyone in Holland mentions a scale in Bandung,” Papa told Cici, “tell them the promise still stands.”",
         "They all turned to look at him. It was the first time Papa had ever said the story was true."
        ]
       },
@@ -5809,7 +5839,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“And water my flowers,” Cici whispered into her hair. “You and Ci Hwa. The jasmine sulks if you forget it.”"
+        "“Water my flowers up on the roof for me,” Cici whispered into her hair. “You and Ci Hwa. The jasmine sulks if you forget it.”"
        ],
        "bg": "hug"
       },
@@ -5934,7 +5964,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“If anyone in Holland asks about a scale,” Papa told Cici, “tell them the promise still stands.”",
+        "“If anyone in Holland mentions a scale in Bandung,” Papa told Cici, “tell them the promise still stands.”",
         "They all turned to look at him. It was the first time Papa had ever said the story was true."
        ]
       },
@@ -6121,7 +6151,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“And water my flowers,” Cici whispered into her hair. “You and Ci Hwa. The jasmine sulks if you forget it.”"
+        "“Water my flowers up on the roof for me,” Cici whispered into her hair. “You and Ci Hwa. The jasmine sulks if you forget it.”"
        ],
        "bg": "hug"
       },
@@ -6276,7 +6306,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“If anyone in Holland asks about a scale,” Papa told Cici, “tell them the promise still stands.”",
+        "“If anyone in Holland mentions a scale in Bandung,” Papa told Cici, “tell them the promise still stands.”",
         "They all turned to look at him. It was the first time Papa had ever said the story was true."
        ]
       },
@@ -6429,7 +6459,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“And water my flowers,” Cici whispered into her hair. “You and Ci Hwa. The jasmine sulks if you forget it.”"
+        "“Water my flowers up on the roof for me,” Cici whispered into her hair. “You and Ci Hwa. The jasmine sulks if you forget it.”"
        ],
        "bg": "hug"
       },
@@ -8257,7 +8287,7 @@ window.STORY = {
    "endnote": "Akhir Bab II: Hadiah",
    "offpath": "Jalur ini belum ditulis, jadi contoh ini berlanjut lewat jalur utama.",
    "pins_h2": "Aku naik apa ke sekolah?",
-   "pins_text": "Biasanya aku naik bemo. Tapi bemo yang lewat sudah penuh sesak sampai ke pintu. Ada becak kosong di belakangnya. Naik becak memang enak, tapi lama, dan ongkosnya lebih mahal. Di pinggir jalan aku lihat ada Yenny. “Halo Alin, selamat pagi,” katanya. Dia mau jalan kaki ke sekolah."
+   "pins_text": "Biasanya aku naik bemo. Tapi bemo yang ada sudah penuh sesak sampai ke pintu. Ada becak kosong di belakangnya. Naik becak memang enak, tapi lama, dan ongkosnya lebih mahal. Di pinggir jalan aku lihat ada Yenny. “Halo Alin, selamat pagi,” katanya. Dia mau jalan kaki ke sekolah."
   },
   "scenes": [
    {
@@ -8270,14 +8300,14 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Toko Halim selalu bangun paling pagi di seluruh Jalan Kiaracondong.",
-       "Jam enam tepat, pintu-pintu lipatnya sudah didorong ke samping, berderak seperti orang tua yang menggeliat, dan cahaya fajar menyelusup dan menyebar ke atas ember-ember di depan meja. Beras tiga macam, dari yang pera sampai yang pulen. Kacang merah, kacang hijau, kacang tanah yang kulitnya rontok kalau disentuh. Cabe merah, kemiri, bunga lawang yang bentuknya seperti bintang kecil."
+       "Jam enam tepat, pintu-pintu lipatnya sudah didorong ke samping, berderak seperti orang tua yang menggeliat. Cahaya fajar menyelusup dan menyebar ke atas ember-ember di depan meja. Beras tiga macam, dari yang pera sampai yang pulen. Kacang merah, kacang hijau, kacang tanah yang renyah, cabe merah, kemiri, bunga lawang yang bentuknya seperti bintang kecil."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Kalau ada yang bertanya aroma masa kecilku, jawabannya bukan masakan Mama. Aroma masa kecilku adalah karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang.",
-       "Pagi itu aku berdiri di belakang meja, sudah lengkap dengan blus seragam sekolah, tertutup celemek supaya tidak kotor. Ibu Imas, tetangga dua rumah dari kami, mau beli kacang hijau. Aku timbang pesanannya. Anak timbangan kuningan berdenting di piringan. Setengah kilo. Kurang sejumput, tambah sejumput. Jarumnya berhenti bergoyang."
+       "Aroma toko ini adalah aroma masa kecilku; karung goni dan rempah, ditambah sedikit minyak tanah dari drum di sudut belakang.",
+       "Pagi itu, seperti biasanya, aku bantu-bantu di toko, sudah lengkap dengan blus seragam sekolah, tertutup celemek supaya tidak kotor. Ibu Imas, tetangga dua rumah dari kami, mau beli kacang hijau. Aku timbang pesanannya. Aku tempatkan anak timbangan kuningan di piringan. Setengah kilo. Lalu kacang hijaunya. Kurangi sejumput, tambah sejumput. Sampai jarumnya berhenti bergoyang."
       ]
      },
      {
@@ -8287,7 +8317,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Pas,” kataku.",
-       "“Euleuh, Neng Alin,” kata Bu Imas, mengintip jarum itu seakan tidak percaya. “Tangan kamu sudah cekatan kaya Neng Maggie.”",
+       "“Euleuh, Neng Alin,” kata Bu Imas, mengintip jarum itu seakan tidak percaya. “Tangan kamu sudah cekatan, seperti Neng Maggie.”",
        "Aku tertegun. Disamakan dengan Cici adalah pujian tertinggi.",
        "“Terima kasih,” jawabku singkat."
       ]
@@ -8295,7 +8325,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Timbangan itu lebih tua daripada aku. Konon Engkong membelinya dari pedagang yang sudah pulang ke Negeri Belanda. Dia tukar dengan tiga karung gula dan sebuah janji yang tidak pernah ditagih. Papa tidak pernah membenarkan cerita itu, tapi juga tidak pernah membantahnya, dan di keluarga kami begitulah sebuah cerita menjadi benar."
+       "Timbangan itu lebih tua daripada aku. Konon, Engkong membelinya dari seorang pedagang yang sudah pulang ke Negeri Belanda. Dia tukar dengan tiga karung gula dan sebuah janji. Papa tidak pernah membenarkan cerita itu, tapi juga tidak pernah membantahnya."
       ]
      },
      {
@@ -8307,7 +8337,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Di rumah tidak ada yang menyinggungnya, kecuali sekali. Aku pernah memergoki Mama memperhatikan papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” kata Mama."
+       "Di rumah tidak ada yang menyinggungnya, kecuali sekali. Aku pernah melihat Mama sedang mengamati papan itu, lama sekali. “Mungkin suatu hari bisa kita cat lagi nama asli toko ini,” kata Mama."
       ]
      },
      {
@@ -8321,7 +8351,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Di bangku dekat laci uang tergeletak Pikiran Rakyat milik Papa. Papa membacanya setiap pagi, seperti membaca ramalan cuaca. Repelita, Pepera, IGGI, dan banyak istilah lain seperti itu yang dia tekuni.",
-       "Lalu Cici turun tangga dengan buku-buku sekolah hukum di kepitan lengannya. Ia mencium pipi Mama, mencomot sebutir kacang dari ember, dan mengedipkan mata kepadaku. “Jangan telat, Lin. Nanti Suster Fransiska menyuruhmu menulis seratus kalimat.”"
+       "Lalu Cici turun tangga dengan buku-buku kuliah hukum di kepitan lengannya. Ia mencium pipi Mama, mencomot sebutir kacang dari ember, dan mengedipkan mata kepadaku. “Jangan telat, Lin. Nanti Suster Fransiska menyuruhmu menulis seratus kalimat.” Aku copot celemekku dan naik ke atas."
       ],
       "bg": "downstairs"
      },
@@ -8342,7 +8372,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Koko duduk di ujung meja, makan nasi dengan satu tangan sementara tangan satunya membolak-balik sebuah gembok rusak. Ia mengerutkan dahi ke arah gembok itu seolah-olah gembok itu baru bilang sesuatu yang kurang sopan."
+       "Koko duduk di ujung meja, makan nasi dengan satu tangan sementara tangan satunya membolak-balik sebuah gembok rusak. Dahinya berkerut, seolah-olah gembok itu baru bilang sesuatu yang kurang sopan."
       ],
       "bg": "breakfast"
      },
@@ -8356,7 +8386,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok, seperti seorang suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura tersedak, lengkap dengan kaki menendang-nendang."
+       "Aku berkeliling meja membawa botol cokelat isi minyak ikan dan sebuah sendok takaran, seperti seorang suster di bangsal rumah sakit. “Semua. Satu sendok.” Bun Bun mencengkeram lehernya dan pura-pura tersedak, lengkap dengan kaki menendang-nendang."
       ],
       "bg": "breakfast"
      },
@@ -8371,7 +8401,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Lalu Cici berseru dari bawah tangga, “Ayo, semua. Telat,” dan semua serentak bergerak."
+       "Lalu Cici berseru dari bawah tangga, “Ayo, semua. Nanti telat,” dan semua serentak bergerak."
       ],
       "bg": "breakfast"
      },
@@ -8379,7 +8409,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Sebelum sarapan, Cici sudah naik ke atap atas toko untuk menyiram bunga-bunganya: ada melati, dua pohon mawar, sederet krisan di kaleng-kaleng biskuit bekas, dan sebatang anggrek pemberian Mama bertahun-tahun lalu.",
-       "Cici merawat bunga-bunga itu seperti dia merawat kami semua di bawah. Dia tahu apa yang diperlukan masing-masing, sebelum ada yang sempat layu. Selama ada Cici, tidak ada yang perlu khawatir soal apa pun. Aku pun tidak pernah."
+       "Cici merawat bunga-bunga itu seperti dia merawat kami semua. Dia tahu apa yang diperlukan masing-masing, sebelum ada yang layu. Selama ada Cici, tidak ada yang perlu khawatir soal apa pun. Aku pun tidak pernah."
       ],
       "bg": "flowers"
      },
@@ -8393,8 +8423,8 @@ window.STORY = {
     ]
    },
    {
-    "eyebrow": "Adegan 2 dari 17 · Sekolah",
-    "title": "Adegan 2: Sekolah",
+    "eyebrow": "Adegan 2 dari 17 · Pergi Sekolah",
+    "title": "Adegan 2: Pergi Sekolah",
     "bg": "street",
     "slot": null,
     "pages": [
@@ -8422,12 +8452,12 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Ada tiga cara aku bisa pergi ke sekolah, dan uang di sakuku hanya cukup untuk satu."
+       "Ada tiga cara aku bisa pergi ke sekolah."
       ]
      },
      {
       "kind": "pins",
-      "text": "Biasanya aku naik bemo. Tapi bemo yang lewat sudah penuh sesak sampai ke pintu. Ada becak kosong di belakangnya. Naik becak memang enak, tapi lama, dan ongkosnya lebih mahal. Di pinggir jalan aku lihat ada Yenny. “Halo Alin, selamat pagi,” katanya. Dia mau jalan kaki ke sekolah.",
+      "text": "Biasanya aku naik bemo. Tapi bemo yang ada sudah penuh sesak sampai ke pintu. Ada becak kosong di belakangnya. Naik becak memang enak, tapi lama, dan ongkosnya lebih mahal. Di pinggir jalan aku lihat ada Yenny. “Halo Alin, selamat pagi,” katanya. Dia mau jalan kaki ke sekolah.",
       "q": "Aku naik apa ke sekolah?",
       "opts": [
        {
@@ -8459,7 +8489,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Bemoku dengan moncongnya yang pendek dan asap knalpotnya seakan terbatuk-batuk. Dari jauh sudah kelihatan bemo itu penuh, tapi pak sopirnya tetap melambai menyuruhku naik. Di Bandung, bemo itu seakan melawan hukum fisika, dia tidak pernah benar-benar penuh. Selalu ada tempat untuk satu orang lagi, asal orang itu mau melipat dirinya seperti main akrobat."
+       "Bemoku dengan moncongnya yang pendek dan asap knalpotnya seakan terbatuk-batuk. Dari jauh sudah kelihatan bemo itu penuh, tapi pak sopirnya tetap melambai menyuruhku naik. Di Bandung, bemo itu seakan melawan hukum fisika, dia tidak pernah benar-benar penuh. Selalu ada tempat untuk satu orang lagi, asal orang itu mau melipat dirinya seperti pemain akrobat."
       ]
      },
      {
@@ -8477,15 +8507,15 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Aku selalu menoleh ke Gedung Merdeka. Tahun 1955, ada dua peristiwa bersejarah: pertama, aku lahir, dan kedua, Konferensi Asia-Afrika diadakan di Bandung, kota kelahiranku. Pemimpin dua puluh sembilan negara dari Asia dan Afrika datang ke Bandung dan bertemu di dalam gedung ini."
+       "Aku selalu menoleh ke Gedung Merdeka. Tahun 1955, ada dua peristiwa bersejarah: pertama, aku lahir(!), dan kedua, ada Konferensi Asia-Afrika di Bandung, kota kelahiranku. Pemimpin dua puluh sembilan negara dari Asia dan Afrika datang ke Bandung dan bertemu di dalam gedung ini."
       ],
       "bg": "merdeka"
      },
      {
       "kind": "text",
       "paras": [
-       "Kata Papa, seluruh kota dibersihkan dan dicat untuk menyambut mereka. Papa berdiri di tepi Jalan Asia Afrika dengan Cici di pundaknya, melambai-lambaikan bendera kertas ketika para delegasi lewat. Cici waktu itu sudah umur delapan tahun. Aku baru lahir.",
-       "Kadang-kadang rasanya Cici sudah lebih dulu berada di mana-mana, mengalami segala sesuatu. Aku selalu datang sesudahnya, seperti tamu yang datang ke pesta waktu setengah makanannya sudah habis."
+       "Kata Papa, seluruh kota dibersihkan dan dicat untuk menyambut mereka. Waktu itu, Papa berdiri di tepi Jalan Asia Afrika menggendong Cici di pundaknya, melambai-lambaikan bendera kertas ketika para delegasi lewat. Cici waktu itu sudah umur delapan tahun. Aku baru umur nol.",
+       "Kadang-kadang rasanya Cici sudah lebih dulu ke mana-mana, melakukan segala sesuatu. Aku selalu datang sesudahnya, seperti tamu yang datang ke pesta waktu setengah makanannya sudah habis."
       ],
       "bg": "merdeka"
      }
@@ -8500,7 +8530,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Sekolah Santa Angela berdiri di Jalan Merdeka dengan lorong-lorongnya yang panjang dan putih, dan jendela-jendela berdaun hijau. Katedral Santo Petrus hanya beberapa langkah dari situ, dan loncengnya berbunyi setiap jam. Walaupun kita jarang melihat gereja itu dari sekolah, kita selalu mendengarnya. Para suster Ursulin melintas di lorong dengan jubah mereka, gesit dan tanpa suara, seperti burung yang melesat ke mana mereka harus terbang."
+       "Sekolah Santa Angela berdiri di Jalan Merdeka dengan lorong-lorongnya yang panjang dan putih, dan jendela-jendela berdaun hijau. Dari kejauhan, lonceng Katedral Santo Petrus berbunyi. Gereja itu hanya beberapa langkah dari sekolah kami, dan loncengnya berbunyi setiap jam. Para suster Ursulin melintas di lorong sekolah dengan jubah mereka, gesit dan tanpa suara, seperti burung-burung yang melesat ke tempat mereka harus terbang."
       ]
      },
      {
@@ -8512,7 +8542,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Yenny duduk di bangku sebelah, aku yakin dia sudah tahu jawabannya: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Sementara aku menatap kertas kosong. Cici akan menjadi sarjana hukum, mungkin jaksa atau pengacara, atau mungkin notaris. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi… Alin.",
+       "Yenny duduk di bangku sebelah. Aku yakin dia sudah tahu jawabannya: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Sementara aku menatap kertas kosong. Cici akan menjadi sarjana hukum. Ci Hwa katanya mau jadi guru. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi… Alin.",
        "Kutulis namaku di bagian atas kertas. “Theresia Yuliana”. Lalu, kosong.",
        "Ternyata kertas kosong bisa lebih berisik daripada Pasar Kosambi.",
        "Mungkin nanti aku pikir-pikir lagi."
@@ -8521,7 +8551,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Selepas makan siang, kami didatangi serombongan juru vaksin yang membawa kotak pendingin, disambut sebaris anak perempuan yang mendadak pucat. Pemerintah sedang berusaha memberantas cacar, jelas ibu mantri, satu desa dan satu sekolah demi satu. Seperti biasa, aku yang pertama menggulung lengan baju. Sambil dia bekerja, aku bertanya, “Bu, dengan vaksin ini suatu hari nanti tidak ada lagi orang yang kena cacar, ya?”"
+       "Selepas makan siang, kami didatangi serombongan juru vaksin yang membawa kotak pendingin, disambut sebaris anak perempuan yang terlihat pucat. Pemerintah sedang berusaha memberantas cacar, jelas ibu mantri, satu desa dan satu sekolah demi satu. Seperti biasa, aku yang pertama menggulung lengan baju. Sambil dia bekerja, aku bertanya, “Bu, dengan vaksin ini suatu hari nanti tidak ada lagi orang yang kena cacar, ya?”"
       ]
      },
      {
@@ -8542,14 +8572,14 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Makan malam di keluarga Halim selalu ramai. Nasi, sayur asem, tempe goreng, ikan asin, dan tujuh orang yang bicara bersamaan di ruang atas toko. Ralat: enam. Koko biasanya datang, menyimpan raket bulutangkisnya, dan menyimak obrolan di meja, hanya sesekali menyahut. Bun Bun sedang menjelaskan soal semut baris-berbaris yang dia lihat tadi pagi, penuh semangat, matanya memburu tatapan, mencari perhatian siapa pun yang mau mendengar.",
-       "Lalu, Papa mengetuk gelasnya dengan sendoknya."
+       "Makan malam di keluarga Halim selalu ramai. Nasi, sayur asem, tempe goreng, ikan asin, dan tujuh orang yang bicara bersamaan di ruang atas toko. Ralat: enam. Koko biasanya datang, menyimpan raket bulutangkisnya, dan menyimak obrolan di meja, hanya sesekali menyahut. Bun Bun sedang menjelaskan soal semut baris-berbaris yang dia lihat tadi pagi, penuh semangat. Matanya memburu tatapan, mencari perhatian siapa pun yang mau mendengar.",
+       "Lalu, Papa mengetuk gelasnya dengan sendok."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Aku tertegun. Papa tidak pernah melakukan itu sebelumnya. Papa biasanya membiarkan semua ngobrol seperti membiarkan hujan turun. Tapi Papa tidak berkata apa-apa. Papa hanya memandang Cici, dan menunggu.",
+       "Aku tertegun. Semua hening. Papa tidak pernah melakukan itu sebelumnya. Papa biasanya membiarkan kami semua ngobrol seperti membiarkan hujan turun. Tapi Papa tidak berkata apa-apa. Papa hanya memandang Cici, dan menunggu.",
        "Cici meletakkan sendoknya. Suaranya bergetar. “Aku diterima,” katanya. “Di Leiden. Untuk melanjutkan kuliah hukum. Aku berangkat bulan Agustus.”",
        "Hening. Beberapa saat, tidak ada yang bersuara. Bahkan angin pun seperti terdiam."
       ]
@@ -8574,7 +8604,7 @@ window.STORY = {
        {
         "id": "o0",
         "key": "A",
-        "label": "Mengucapkan selamat",
+        "label": "Mengucapkan selamat untuk Cici",
         "hint": "Jalur utama",
         "main": true,
         "echo": "Aku memeluk Cici dan mengucapkan selamat. Rasa sunyi itu kusimpan sendiri."
@@ -8608,7 +8638,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Malam itu kami bertiga berbaring di kasur masing-masing, di kamar yang kami tempati bersama. Ci Hwa langsung tertidur begitu kepalanya menyentuh bantal, seperti biasa, dengan daftar untuk besok terselip di bawahnya. Aku sering curiga Ci Hwa bisa tidur secepat itu karena semua yang ada di pikirannya sudah ditulis. Dari jendela terdengar penjual bajigur yang lewat larut malam, dan dentang kereta di stasiun Kiaracondong, jauh di sana."
+       "Malam itu kami bertiga berbaring di kasur masing-masing, di kamar yang kami tempati bersama. Ci Hwa langsung tertidur begitu kepalanya menyentuh bantal, seperti biasa, dengan daftar untuk besok terselip di bawahnya. Aku sering curiga Ci Hwa bisa tidur secepat itu karena semua yang ada di pikirannya sudah ditulis. Dari jendela terdengar penjual bajigur yang lewat larut malam, dan dentang kereta di stasiun Kiaracondong, di kejauhan."
       ]
      },
      {
@@ -8624,23 +8654,24 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Cici tidak langsung menjawab. “Di sana dingin?” tanyaku lagi, lebih pelan.",
+       "Cici tidak langsung menjawab.",
+       "“Di sana dingin?” tanyaku lagi, lebih pelan.",
        "“Dingin sekali. Kata Oma Lies, kalau musim dingin kanal-kanalnya membeku dan orang-orang main sepatu es di kanal.” Cici tertawa pelan. “Bayangkan aku pakai sepatu es.”",
-       "Aku membayangkannya. Cici, yang aku yakin seumur hidupnya belum pernah terjatuh dari apa pun, terpeleset di atas es di luar negeri. Aku tertawa kecil. Rasanya tidak adil membayangkan Cici jatuh di tempat yang tidak bisa kulihat.",
+       "Aku membayangkannya. Cici, yang aku yakin seumur hidupnya belum pernah terjatuh dari apa pun, terpeleset di atas es di luar negeri. Aku tertawa kecil. Tidak adil rasanya kalau aku tidak bisa melihat Ciciku goyah, sekali saja.",
        "“Agustus masih zomer. Musim panas. Kesempatan buatku menyesuaikan diri dan menyiapkan tempat tinggal dan pakaian-pakaian,” lanjut Cici."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Di samping kasur Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bus double decker di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sudah ratusan kali aku melihat isi kaleng itu. Kukira selama ini cuma gambar. Sekarang, salah satu gambar di dalam kaleng itu akan menjadi nyata."
+       "Di samping kasur Cici ada sebuah kaleng biskuit yang sepertinya sudah ada sebelum aku lahir. Isinya kartu pos dan gambar-gambar guntingan majalah: Menara Eiffel, bis double decker di London, salju di puncak gunung, kincir angin di tengah ladang tulip. Cici mulai mengumpulkan semua itu sejak dia lebih kecil daripada Bun Bun sekarang. Kalau sedang sedih, dia keluarkan kaleng itu dan jajarkan isinya di lantai satu per satu, seperti orang membaca kartu nasib. Sudah ratusan kali aku melihat isi kaleng itu. Kukira selama ini cuma gambar. Sekarang, satu gambar di dalam kaleng itu akan menjadi nyata."
       ]
      },
      {
       "kind": "text",
       "paras": [
        "Malam itu, untuk pertama kalinya, aku iri pada sebuah kaleng biskuit.",
-       "“Cici bakal kirim surat setiap bulan?” bisikku.",
+       "“Cici akan kirim surat setiap bulan?” bisikku.",
        "“Setiap bulan.” Cici diam sebentar. “Kamu tahu, apa yang aku pingin? Telepon yang ada televisi kecilnya. Bayangkan, kita bisa saling lihat sambil bicara di telepon, biarpun kita di ujung dunia satunya. Seperti di komik-komik.”",
        "Aku cekikikan ke dalam bantal. Itu hal paling konyol yang pernah kudengar."
       ]
@@ -8648,14 +8679,14 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Tidak lama kemudian, napas Cici terdengar pelan dan teratur. Dia sudah tidur. Lalu, aku teringat lagi. Cici tidak akan tidur di kamar ini lagi. Aku tidak bisa membayangkan kamar ini tanpa suara napas itu. Aku masih terjaga, menghitung retak-retak di langit-langit yang sudah kuhafal. Lalu, aku membulatkan niat."
+       "Tidak lama kemudian, napas Cici terdengar pelan dan teratur. Dia sudah tidur. Lalu, aku sadar. Cici tidak akan tidur di kamar ini lagi. Aku tidak bisa membayangkan kamar ini tanpa suara napas itu. Aku masih terjaga, menghitung retak-retak di langit-langit yang sudah kuhafal. Lalu, aku membulatkan niat."
       ],
       "bg": "ceiling"
      },
      {
       "kind": "text",
       "paras": [
-       "Cici tidak boleh meninggalkan Bandung dengan tangan kosong. Aku akan memberinya hadiah. Kenang-kenangan. Sesuatu yang akan mengingatkan dia akan kampung halamannya, akan rumah ini, akan aku dan keluarganya, setiap hari. Biarpun dia jauh di sana, di tengah kanal-kanal yang membeku atau kincir-kincir angin di ladang tulip."
+       "Aku akan memberi Cici hadiah. Kenang-kenangan. Kejutan. Sesuatu yang akan mengingatkan dia akan kampung halamannya, akan rumah ini, akan aku dan keluarganya, setiap hari. Biarpun dia jauh di sana, di tengah kanal-kanal yang membeku atau kincir-kincir angin di ladang tulip."
       ],
       "bg": "ceiling2"
      }
@@ -8670,19 +8701,19 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Sabtu sore, Cici mengajakku ke Jalan Braga, hanya kami berdua. “Traktiran,” katanya, “sebelum aku jadi mahasiswi hukum di Belanda yang membosankan.”"
+       "Sabtu sore, Cici mengajakku ke Jalan Braga, hanya kami berdua. “Traktiran,” katanya, “sebelum aku jadi mahasiswi hukum di Belanda.”"
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Braga tidak semegah dalam cerita-cerita Papa. Kata Papa, dulu orang Belanda menjuluki Bandung Parijs van Java, dan Braga-lah jantungnya: nona-nona berjalan di trotoarnya dengan topi dan sarung tangan putih. Tahun itu topi-topinya sudah tidak ada, tapi etalasenya masih tinggi-tinggi dan tenda-tendanya masih terpasang. Di sudut jalan, sebuah gedung putih melengkung seperti ombak, menaranya seramping pensil. Kalau kamu menyipitkan mata sedikit, Parijs-nya masih kelihatan."
+       "Braga sekarang tidak semegah dalam cerita-cerita Papa. Kata Papa, dulu orang Belanda menjuluki Bandung Parijs van Java, dan Braga-lah jantungnya: nona-nona berjalan di trotoarnya dengan topi dan sarung tangan putih. Waktu itu, topi-topinya sudah tidak ada, tapi etalasenya masih tinggi-tinggi dan tenda-tendanya masih terpasang. Di sudut jalan, sebuah gedung putih melengkung seperti ombak, menaranya seramping pensil. Kalau kamu menyipitkan mata dan sedikit berimajinasi, masih kelihatan Parijs-nya di sini."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Cici membeli dua sendok es krim di Sumber Hidangan, toko roti tua yang dulu oleh orang Belanda disebut Het Snoephuis, rumah manisan. Lantainya ubin hitam-putih, dan lemari kacanya penuh roti yang namanya tidak bisa kueja. Kami makan pelan-pelan sambil memperhatikan jalan. Cici makan es krim dengan cara yang sama ia melakukan segala hal: rapi, tidak terburu-buru, seakan dunia akan menunggunya. Biasanya dunia memang menunggu."
+       "Cici membeli dua sendok es krim di Sumber Hidangan, toko roti tua yang dulu oleh orang Belanda disebut Het Snoephuis, rumah manisan. Lantainya ubin hitam-putih, dan lemari kacanya penuh roti yang namanya tidak bisa kueja. Kami makan pelan-pelan sambil memperhatikan jalan. Cici makan es krim dengan cara yang sama dia melakukan segala hal: rapi, tidak terburu-buru, seakan dunia akan menunggunya. Biasanya, dunia memang menunggunya."
       ]
      },
      {
@@ -8690,7 +8721,7 @@ window.STORY = {
       "paras": [
        "Toko piringan hitam di seberang sedang memutar lagu. Cici ikut bersenandung.",
        "The Rollies. Ada rasa bangga melihat band Bandung sesukses mereka dengan album barunya.",
-       "Aku ikut bersenandung, berulang-ulang, sampai aku sadar Cici sudah selesai."
+       "Aku ikut bersenandung, berulang-ulang, sampai aku sadar Cici sudah selesai sejak entah kapan."
       ]
      },
      {
@@ -8711,41 +8742,41 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Ada saat-saat ketika kamu sudah tahu sesuatu sebelum sempat memikirkannya. Sore itu aku tahu: aku sudah menemukan hadiahnya."
+       "Ada saat-saat kamu sudah tahu sesuatu sebelum sempat memikirkannya. Sore itu aku tahu: aku sudah menemukan hadiah untuk Cici."
       ],
       "bg": "braga"
      }
     ]
    },
    {
-    "eyebrow": "Adegan 7 dari 17 · Kesepakatan dengan Papa",
-    "title": "Adegan 7: Kesepakatan dengan Papa",
+    "eyebrow": "Adegan 7 dari 17 · Dukungan Papa",
+    "title": "Adegan 7: Dukungan Papa",
     "bg": "store",
     "slot": null,
     "pages": [
      {
       "kind": "text",
       "paras": [
-       "Selagi Cici pergi, kuhitung tabunganku di atas kasur, dua kali. Tidak cukup. Separuhnya pun belum. Kuhitung sekali lagi, siapa tahu. Tetap tidak cukup."
+       "Selagi Cici pergi, kuhitung tabunganku di atas kasur, dua kali. Tidak cukup. Separuhnya pun belum. Kuhitung sekali lagi, siapa tahu. Tetap tidak cukup. Ternyata hitunganku selalu pas."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Papa kutemukan di gudang belakang toko, sedang menumpuk karung gula. Waktu kecil, gudang itu ruangan yang paling kusukai sekaligus paling kutakuti: gelap, sejuk, berbau manis gula dan apak karung, dan menurut Koko dihuni tikus sebesar kucing. (Koko bohong. Tikusnya cuma sebesar anak kucing.) Papa mendengarkan dengan kacamata baca terdorong ke dahi.",
+       "Aku hampiri Papa di gudang belakang toko, sedang menumpuk karung gula. Waktu kecil, gudang itu ruangan yang paling kusukai sekaligus paling kutakuti: gelap, sejuk, berbau manis gula dan apak karung, dan menurut Koko dihuni tikus sebesar kucing. (Koko bohong. Tikusnya cuma sebesar anak kucing.) Papa menaikkan kacamata bacanya ke dahi.",
        "“Kamu mau kerja,” katanya."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "“Mengantar pesanan. Pulang sekolah sama hari Sabtu. Koko kan selalu main bulu tangkis.”"
+       "“Mengantar pesanan. Setiap pulang sekolah sama hari Sabtu. Koko kan ada bulutangkis.”"
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Papa menimbang usul itu seperti menimbang harga dari pemasok baru: pelan-pelan, bibir dirapatkan, mata setengah terpejam, seolah angka-angkanya tertulis di balik kelopak matanya. “Lima rupiah sekali antar,” katanya akhirnya. “Semua uang dari pembeli kamu bawa pulang, jangan kurang sepeser pun. Kamu catat sendiri di buku. Dan jangan bilang Ci Maggie uangnya untuk apa. Nanti dia cuma membantah.”"
+       "Papa menimbang usul itu seperti menimbang harga dari pemasok baru: pelan-pelan, bibir dirapatkan, mata setengah terpejam, seolah angka-angkanya tertulis di balik kelopak matanya. “Lima rupiah sekali antar,” katanya akhirnya. “Semua uang dari pembeli kamu bawa pulang, jangan kurang sepeser pun. Kamu catat sendiri di buku. Dan jangan bilang Ci Maggie. Nanti dia nggak mau.”"
       ]
      },
      {
@@ -8771,7 +8802,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Pasar Baru adalah dunia tersendiri di bawah satu atap. Orang berteriak, orang menawar, ayam-ayam menggerutu di dalam keranjang. Bau ikan asin bertumpuk dengan bau melati, bau melati bertumpuk dengan bau solar, dan di atas semuanya ada satu bau yang tidak bisa kunamai, yang barangkali memang bau pasar itu sendiri. Mang Ujang duduk bersila di antara karung-karungnya seperti raja di atas singgasana. Ia membungkus pesananku dengan kertas cokelat dan tali rami, lalu menyuruhku mencicipi sebutir cengkih sampai lidahku kebas."
+       "Pasar Baru adalah dunianya sendiri. Orang berteriak, orang menawar, ayam-ayam menggerutu di dalam keranjang. Bau ikan asin bertumpuk dengan bau melati, bau melati bertumpuk dengan bau solar, dan di atas semuanya ada satu bau yang tidak bisa kunamai, yang barangkali memang bau pasar itu sendiri. Mang Ujang duduk bersila di antara karung-karungnya seperti raja di atas singgasana. Dia membungkus pesananku dengan kertas cokelat dan tali rami, lalu menyuruhku mencicipi sebutir cengkih sampai lidahku kebas."
       ]
      },
      {
@@ -8783,8 +8814,8 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“Besok paginya dia datang lagi. Mamang pikir, aduh, apa lagi ini? Ternyata di rumah dia hitung ulang, dan harga dari Mamang kemurahan. Uang kurangnya dia taruh di tangan Mamang. ‘Sekarang baru adil,’ katanya.”",
-       "Ia menggeleng-geleng. “Pintar pisan nawarnya. Sekarang mau jadi tukang debat beneran, nya?”"
+       "“Besok paginya dia datang lagi. Mamang pikir, aduh, apa lagi ini? Ternyata di rumah dia hitung ulang, dan harga dari Mamang kemurahan. Uang kurangnya dia taruh di tangan Mamang. ‘Sekarang baru adil,’ cenah.”",
+       "Ia menggeleng-geleng. “Pintar pisan nawarnya. Nantinya mau kerja jadi tukang debat beneran, nya?”"
       ]
      },
      {
@@ -8802,7 +8833,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Di bemo pulang, aku mengambil pensil dari tas dan, tanpa terlalu berpikir, menggambar Mang Ujang di balik lembar jadwal pelajaranku. Pecinya, karung-karungnya, timbangan di sampingnya, cara ia mengangkat dagu kalau sedang menawar. Kupandangi hasilnya. Lumayan. Malah mirip sekali."
+       "Di bemo pulang, aku mengambil pensil dari tas dan lembar jadwal pelajaranku, dan tanpa terlalu berpikir, aku gambar sketsa Mang Ujang di baliknya. Pecinya, karung-karungnya, timbangan di sampingnya, cara dia mengangkat dagu kalau sedang menawar. Kupandangi hasilnya. Lumayan. Malah mirip sekali."
       ],
       "bg": "drawing"
      },
@@ -8875,19 +8906,19 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Pesanan berikutnya untuk Oma Lies di Dago, di atas bukit: terlalu jauh untuk bemo, terlalu mahal kalau naik becak.",
-       "“Aku antar,” kata Koko. “Sekalian badminton.” Itu kalimat terpanjangnya minggu itu. Tempat latihannya di sebuah klub bulu tangkis dekat Dago, dan raketnya sudah diikat di punggung seperti pedang pendekar di komik silat. “Pegang keranjangnya. Jangan goyang-goyang.”"
+       "“Aku antar,” kata Koko. “Sekalian bulutangkis.” Itu kalimat terpanjangnya minggu itu. Tempat latihannya di sebuah klub bulutangkis dekat Dago, dan raketnya sudah diikat di punggung seperti pedang pendekar di komik silat. “Pegang keranjangnya. Jangan goyang-goyang.”"
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Kami menanjak Jalan Dago dengan sepeda yang oleng-oleng, aku di boncengan memangku keranjang berisi daun pandan dan gula aren. Pohon-pohon di kiri-kanan jalan begitu tinggi sampai ujungnya bertemu di atas kepala kami, dan cahaya sore jatuh lewat sela-sela daunnya seperti uang receh yang ditaburkan. Kami melewati Gedung Sate dengan atap bertingkatnya yang ujungnya mirip tusuk sate. Dekat gerbang ITB, Koko harus berdiri di atas pedal. Di tembok, mahasiswa-mahasiswa berambut gondrong duduk sambil memetik gitar, menyanyikan lagu The Beatles dan mengedarkan majalah musik Aktuil yang sudah lecek."
+       "Kami menanjak Jalan Dago dengan sepeda yang oleng-oleng, aku di boncengan memangku keranjang berisi daun pandan dan gula aren. Pohon-pohon di kiri-kanan jalan begitu tinggi sampai ujungnya bertemu di atas kepala kami, dan cahaya sore jatuh lewat sela-sela daunnya seperti taburan emas. Kami melewati Gedung Sate dengan atap bertingkatnya yang ujungnya mirip tusuk sate. Dekat gerbang ITB, Koko harus berdiri di atas pedal. Di tembok, mahasiswa-mahasiswa berambut gondrong duduk sambil memetik gitar, menyanyikan lagu The Beatles dan mengedarkan majalah musik Aktuil yang sudah lecek."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "“Suatu hari,” kata Koko terengah-engah, “aku kuliah di situ.”",
+       "“Suatu hari,” kata Koko terengah-engah, “aku akan kuliah di situ.”",
        "“Koko?”"
       ]
      },
@@ -8900,14 +8931,14 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Aku memandangi punggung kakakku, kemejanya yang basah oleh keringat, raket yang bergoyang di antara bahunya. Selama ini kukira isi kepala Koko hanya gembok, mesin, dan kok bulu tangkis. Ternyata ada Jerman juga. Barangkali setiap orang di rumah kami diam-diam menyimpan kaleng biskuitnya sendiri, dan hanya aku yang belum tahu harus mengisi punyaku dengan apa."
+       "Aku memandangi punggung kakakku, kemejanya yang basah oleh keringat, raket yang bergoyang di antara bahunya. Selama ini kukira isi kepala Koko hanya gembok, mesin, dan kok bulutangkis. Ternyata ada Jerman juga. Barangkali setiap orang di rumah kami diam-diam menyimpan kaleng biskuitnya sendiri, dan hanya aku yang belum tahu harus mengisi punyaku dengan apa."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Di puncak bukit Koko melompat turun, melepas raketnya, dan mengayunkannya sekali, seperti yang selalu ia lakukan sebelum bertanding. Aku bertanya untuk apa ia berlatih sekeras itu, padahal tidak ada medalinya. “Bulu tangkis belum dipertandingkan di Olimpiade,” kata Koko. Lalu, setelah beberapa saat: “Suatu hari pasti. Dan kita yang menang.”",
-       "Ia mengatakannya seperti orang mengatakan besok hari Selasa."
+       "Di puncak bukit Koko melompat turun, melepas raketnya, dan mengayunkannya sekali, seperti yang selalu ia lakukan sebelum bertanding. Aku bertanya untuk apa dia berlatih sekeras itu, padahal tidak ada medalinya. “Bulutangkis belum ada di Olimpiade,” kata Koko. Lalu, setelah beberapa saat: “Suatu hari pasti. Dan kita pasti menang.”",
+       "Dia bilang itu seperti orang bilang besok hari Selasa."
       ]
      }
     ],
@@ -8922,13 +8953,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Jadi besoknya sepulang sekolah, bukannya langsung pulang, aku menyusuri Jalan Merdeka membawa bungkusan itu. Toko rotinya gampang dicari. Studionya juga: sebuah gedung putih di sudut jalan, dengan tulisan TOKO POTRET SENI ABADI di dinding atasnya, hurufnya setinggi Bun Bun, dan papan nama yang memanjang ke bawah di sudut gedung supaya tak ada orang yang terlewat."
+        "Jadi besoknya sepulang sekolah, aku menyusuri Jalan Merdeka membawa bungkusan itu. Toko rotinya gampang dicari. Studionya juga: sebuah gedung putih di sudut jalan, dengan tulisan TOKO POTRET SENI ABADI di dinding atasnya, hurufnya setinggi Bun Bun, dan papan nama yang memanjang ke bawah di sudut gedung supaya tak ada orang yang terlewat."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Tadinya aku mau lewat saja. Ternyata aku berhenti di depan etalasenya. Etalase itu penuh foto: pengantin yang kaku dalam renda putih, tentara bertopi, bayi yang didudukkan di atas bantal, pasangan tua yang duduk begitu diam sampai kelihatan seperti ukiran. Dan satu keluarga, ibu, ayah, dan lima anak, berdesakan di satu bangku, semuanya menahan tawa karena sesuatu di luar bingkai. Anak yang paling kecil sudah kalah. Ia tertawa begitu keras sampai matanya hilang."
+        "Tadinya aku mau lewat saja. Ternyata aku berhenti di depan etalasenya. Etalase itu penuh foto: pengantin dengan gaun putih, tentara bertopi, bayi yang didudukkan di atas bantal, pasangan tua yang duduk begitu diam sampai kelihatan seperti ukiran. Dan satu keluarga, ibu, ayah, dan lima anak, berdesakan di satu bangku, semuanya menahan tawa karena sesuatu di luar bingkai. Anak yang paling kecil sudah kalah. Dia tertawa begitu keras sampai matanya hilang."
        ]
       },
       {
@@ -8940,20 +8971,20 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di dalam, baunya seperti cuka dan debu. Seorang bapak tua berkemeja abu-abu dengan lengan tergulung keluar dari balik tirai sambil mengeringkan tangannya. Waktu aku bertanya berapa harga potret keluarga, ia menyebutkannya, lalu tertawa melihat wajahku, tapi tidak dengan jahat."
+        "Di dalam, baunya seperti cuka dan debu. Seorang bapak tua berkemeja abu-abu dengan lengan tergulung keluar dari balik tirai sambil mengeringkan tangannya. Waktu aku bertanya berapa harga potret keluarga, dia menyebutkannya, lalu tertawa melihat wajahku, biarpun tidak bermaksud buruk."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "“Tujuh orang?” kata Pak Harun. “Dan uangmu berapa?” Kusebutkan. Ia tertawa lagi. Lalu ia memandangku lebih teliti: blus sekolahku, bungkusanku, dan caraku yang tetap bertahan berdiri di situ. “Anak yang biasa menyapu kamar gelapku sudah pindah ke Jakarta,” katanya. “Dua kali seminggu sepulang sekolah, kamu menyapu, mencuci baki, dan tidak menyentuh apa-apa. Nanti kalau kamu sudah siap, kupotret keluargamu dengan harga modal.”"
+        "“Tujuh orang?” kata Pak Harun. “Dan uangmu berapa?” Kusebutkan. Dia tertawa lagi. Lalu dia memandangku lebih teliti: blus sekolahku, bungkusanku, dan caraku yang tetap bertahan berdiri di situ. “Anak yang biasa menyapu kamar gelapku sudah pindah ke Jakarta,” katanya. “Dua kali seminggu sepulang sekolah, kamu menyapu, mencuci baki, dan tidak menyentuh apa-apa. Nanti kalau kamu sudah siap, saya potret keluargamu dengan harga modal.”"
        ]
       },
       {
        "kind": "text",
        "bg": "store2",
        "paras": [
-        "Malam itu aku bilang kepada Papa bahwa aku dapat pekerjaan kedua. Papa mendengarkan dengan kacamata terangkat ke dahi. “Seni Abadi,” kata Mama dari dapur. “Separuh orang Bandung pernah difoto di sana.” Papa diam sebentar. “Hari Sabtu tetap buat Papa,” katanya akhirnya. “Dan pulang sebelum gelap.”",
+        "Malam itu aku bilang kepada Papa bahwa aku dapat pekerjaan kedua. Papa mendengarkan dengan kacamata terangkat ke dahi. “Seni Abadi,” kata Mama dari dapur. “Separuh kota Bandung pernah difoto di sana.” Papa diam sebentar. “Hari Sabtu tetap buat Papa,” katanya akhirnya. “Dan pulang sebelum gelap.”",
         "“Iya, Pa,” kataku. Aku tidak bilang pekerjaan itu untuk apa. Belum."
        ]
       }
@@ -8974,7 +9005,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku belum pernah masuk ke sana. Cici pernah, sekali, bersama teman-teman sekolahnya, dan seminggu penuh ia terus membicarakannya. Hari Kamis sepulang sekolah aku naik bemo ke Jalan Tamblong dan berdiri di seberang jalan memandanginya: gedung yang lebar dan sederhana, dengan jendela-jendela tinggi, dan bau dari pintunya yang membuat perutku jungkir balik, cokelat dan mentega dan gula hangus sekaligus."
+        "Aku belum pernah masuk ke sana. Cici pernah, sekali, bersama teman-teman sekolahnya, dan seminggu penuh dia terus membicarakannya. Hari Kamis sepulang sekolah aku naik bemo ke Jalan Tamblong dan berdiri di seberang jalan memandanginya: gedung yang lebar dan sederhana, dengan jendela-jendela tinggi, dan bau dari pintunya yang membuat perutku jungkir balik, cokelat dan mentega dan gula dipanggang sekaligus."
        ]
       },
       {
@@ -9000,14 +9031,14 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Bu Wati menuang sekantong kertas kacang almon bergula ke timbangan kuningan di atas meja, lalu bertanya, “Berapa?” Kulihat anak timbangannya dan kartu harganya, lalu kusebutkan harganya sampai ke sen-sennya, sebelum Bu Wati sendiri selesai menghitung.",
-        "“Sepulang sekolah,” kata Bu Wati. “Senin sampai Jumat. Kamu melipat kotak kue dan mencuci gelas es krim. Jangan makan dagangan.” Ia berhenti sebentar. “Jangan banyak-banyak.”"
+        "“Sepulang sekolah,” kata Bu Wati. “Senin sampai Jumat. Kamu melipat kotak kue dan mencuci gelas es krim. Jangan makan barang dagangan.” Dia berhenti sebentar. “Jangan banyak-banyak.”"
        ]
       },
       {
        "kind": "text",
        "bg": "store2",
        "paras": [
-        "Malam itu Papa mendengarkan dengan kacamata terangkat ke dahi. “Rasa,” katanya, dan ada yang berubah di wajahnya. “Dulu Papa pernah mengajak Mama ke sana, sebelum kami menikah. Kami makan satu es krim berdua, karena Papa tidak sanggup beli dua.” Ia berdeham. “Hari Sabtu tetap buat Papa. Dan bawakan Mama sebutir cokelat.”"
+        "Malam itu Papa mendengarkan dengan kacamata terangkat ke dahi. “Rasa,” katanya, dan ada yang berubah di wajahnya. “Dulu Papa pernah mengajak Mama ke sana, sebelum kami menikah. Kami makan satu es krim berdua, karena Papa tidak sanggup beli dua.” Dia berdeham. “Hari Sabtu tetap buat Papa. Dan bawakan Mama sebutir cokelat.”"
        ]
       }
      ],
@@ -9015,37 +9046,37 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku mendengarnya waktu menunggu bemo. Bunyi itu datang dari sebuah lapak di luar gerbang pasar, tempat bambu ditumpuk seperti kayu bakar. Tiga anak, tak satu pun lebih besar dari Bun Bun, berdiri berjajar tak rapi sambil menggoyang angklung. Masing-masing memegang sebingkai tabung bambu, dan setiap bingkai, kalau digoyang, hanya mengeluarkan satu nada yang bergetar dan bergema, seperti hujan di atas genteng yang belajar bernyanyi. Bersama-sama mereka memainkan Burung Kakatua, kira-kira begitulah."
+        "Aku mendengarnya waktu menunggu bemo. Bunyi itu datang dari sebuah lapak di luar gerbang pasar, tempat bambu ditumpuk seperti kayu bakar. Tiga anak, kira-kira seumuran Bun Bun, berdiri berjajar sambil menggoyang angklung. Masing-masing memegang sebingkai tabung bambu, dan setiap bingkai, kalau digoyang, hanya mengeluarkan satu nada yang bergetar dan bergema, seperti hujan di atas genteng yang belajar bernyanyi. Bersama-sama mereka memainkan Burung Kakatua, kurang lebih."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Seorang bapak kurus berpeci hitam menyandarkan sepedanya ke lapak itu untuk mendengarkan. Waktu lagunya berantakan, ia tertawa, lalu berjongkok dan menepuk bahu anak yang paling kecil. “Kamu terlalu terburu-buru. Tunggu temanmu. Nadamu sesudah nadanya. Dengarkan dulu, baru goyang.” Mereka mencoba lagi. Kali ini jadi lagu."
+        "Seorang bapak kurus berpeci hitam menyandarkan sepedanya ke lapak itu untuk mendengarkan. Waktu lagunya berantakan, dia tertawa, lalu berjongkok dan menepuk bahu anak yang paling kecil. “Kamu terlalu terburu-buru. Tunggu temanmu. Nadamu sesudah nadanya. Dengarkan dulu, baru goyang.” Mereka mencoba lagi. Kali ini jadi lagu."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Aku tidak beranjak. Aku sampai lupa pada bungkusan cengkih di pelukanku. Bapak itu melihatku berdiri di situ, lalu merogoh keranjang di setang sepedanya, yang penuh lembaran bambu tipis, halus seperti kertas. Ia memberiku selembar. Di atasnya ada tulisan yang dibakar dengan huruf-huruf rapi: Angklung · Padasuka."
+        "Aku tidak beranjak. Aku sampai lupa pada bungkusan cengkih di pelukanku. Bapak itu melihatku berdiri di situ, lalu merogoh keranjang di setang sepedanya, yang penuh lembaran bambu tipis, halus seperti kertas. Dia memberiku selembar. Di atasnya ada tulisan yang dibakar dengan huruf-huruf rapi: Angklung · Padasuka."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "“Setiap Minggu sore,” katanya. “Anak-anak main, tamu-tamu mendengarkan. Datang saja, Neng, dengarkan.” Lalu ia naik ke sepedanya dan mengayuh ke arah Asia Afrika, keranjang kartunya berderak-derak, untuk dibagikan lagi di hotel-hotel."
+        "“Setiap Minggu sore,” katanya. “Anak-anak pada main, tamu-tamu mendengarkan. Datang saja, Neng, dengarkan.” Lalu dia naik ke sepedanya dan mengayuh ke arah Asia Afrika, keranjang kartunya berderak-derak, untuk dibagikan lagi di hotel-hotel."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Penjaga lapak memberitahuku siapa dia. Mang Udjo, guru sekolah dari Padasuka, yang membuat angklung di halaman rumahnya sendiri dan mengajarkannya kepada setiap anak yang datang, mulai dari anak-anaknya sendiri. Tahun 1955 ia ikut bermain angklung untuk tamu-tamu Konferensi Asia Afrika di Gedung Merdeka. “Sekarang dia keliling bagi-bagi bambu,” kata penjaga lapak itu, “supaya orang mau datang mendengarkan.”"
+        "Kata penjaga lapak di sampingku, orang tadi adalah Mang Udjo, guru sekolah dari Padasuka. Dia membuat angklung di halaman rumahnya sendiri dan mengajarkannya kepada setiap anak yang datang, mulai dari anak-anaknya sendiri. Tahun 1955 ia ikut bermain angklung untuk tamu-tamu Konferensi Asia Afrika di Gedung Merdeka. “Sekarang dia keliling bagi-bagi kartu bambu,” kata penjaga lapak itu, “supaya orang mau datang mendengarkan.”"
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Malam itu kubolak-balik kartu bambu itu di tanganku. Cici akan pergi ke tempat yang dingin dan kelabu, tempat tak seorang pun tahu seperti apa bunyi Bandung. Bunyi tidak bisa dimasukkan ke dalam koper. Tapi mungkin ada cara lain untuk membawanya. Untuk pertama kalinya sejak dari Braga, aku tidak memikirkan pena itu."
+        "Malam itu kubolak-balik kartu bambu itu di tanganku. Cici akan pergi ke tempat yang dingin dan kelabu, tempat tak seorang pun tahu seperti apa suara Bandung. Bunyi tidak bisa dimasukkan ke dalam koper. Tapi mungkin ada cara lain untuk membawanya. Untuk pertama kalinya sejak dari Braga, aku tidak memikirkan pena itu."
        ]
       },
       {
@@ -9065,13 +9096,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di dalam, seorang nenek berkebaya pudar berdiri di depan meja, memegang kertas dari dokter. Ia ketakutan. Aku bisa melihatnya dari caranya memegang kertas itu dengan dua tangan. Di balik meja, seorang bapak kurus berambut kelabu dan berkacamata bundar menjelaskan resep itu pelan-pelan dalam bahasa Sunda, dua kali, tanpa sekali pun kelihatan tidak sabar. “Sebungkus pagi, sebungkus malam, sesudah makan. Jangan sebelumnya. Kalau lupa satu, jangan minum dua. Teruskan saja.” Ia menggambar matahari kecil dan bulan kecil di bungkusnya supaya nenek itu ingat."
+        "Di dalam, seorang nenek berkebaya pudar berdiri di depan meja, memegang kertas dari dokter. Dia resah. Aku bisa melihatnya dari caranya memegang kertas itu dengan dua tangan. Di balik meja, seorang bapak kurus berambut kelabu dan berkacamata bundar menjelaskan resep itu pelan-pelan dalam bahasa Sunda, dua kali, tanpa sekali pun kelihatan jengkel. “Satu bungkus pagi, satu bungkus malam, sesudah makan. Jangan sebelumnya. Kalau lupa satu, jangan minum dua. Teruskan saja.” Dia menggambar matahari kecil dan bulan kecil di bungkusnya supaya nenek itu ingat."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Bahu nenek itu turun. “Hatur nuhun, Meneer,” katanya, lalu sekali lagi, dan sekali lagi. “Pak,” kata bapak itu pelan, seperti sudah seratus kali mengatakannya. “Pak saja.” Nenek itu keluar sambil memegangi bungkus-bungkus obatnya seperti memegang telur. Kata itu kusimpan."
+        "Bahu nenek itu turun. “Hatur nuhun, Meneer,” katanya, lalu sekali lagi, dan sekali lagi. “Pak,” kata bapak itu pelan, seperti sudah seratus kali mengatakannya. “Panggil Pak saja.” Nenek itu keluar sambil memegangi bungkus-bungkus obatnya seperti memegang telur. Kata itu kusimpan."
        ]
       },
       {
@@ -9090,13 +9121,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pak Hendra sudah menjadi apoteker di Sumber Waras sejak sebelum Jepang datang, dan katanya belum pernah ada pembantu yang datang sendiri untuk bertanya. Biasanya mereka harus diseret masuk oleh pamannya. Ia memang perlu orang sepulang sekolah untuk melipat bungkus obat dan mengantarkan obat ke orang-orang yang tidak bisa datang sendiri. Upahnya dua rupiah sekali antar, lebih kecil daripada upah dari Papa."
+        "Pak Hendra sudah menjadi apoteker di Sumber Waras sejak sebelum Jepang datang, dan katanya belum pernah ada pembantu yang datang sendiri untuk bertanya. Biasanya mereka harus diseret masuk oleh pamannya. Dia memang perlu orang untuk melipat bungkus obat dan mengantarkan obat ke orang-orang yang tidak bisa datang sendiri. Upahnya dua rupiah sekali antar, lebih kecil daripada upah dari Papa."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "“Buat permulaan,” kataku, dan ia tertawa."
+        "“Buat permulaan,” kataku, dan dia tertawa."
        ]
       },
       {
@@ -9152,7 +9183,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Oma Lies tinggal di rumah putih beratap genteng merah, dengan halaman yang penuh bunga hortensia biru dan ungu, masing-masing sebesar kepala bayi. Separuh Belanda, separuh Jawa, dan umurnya hampir delapan puluh. Ia tetap tinggal di Bandung waktu kebanyakan orang Belanda pulang, karena, katanya, Bandung memang rumahnya. “Mau pulang ke mana lagi?” begitu selalu katanya, seolah pertanyaan itu sudah ia jawab sendiri bertahun-tahun lalu dan tidak perlu dibahas lagi."
+       "Oma Lies tinggal di rumah putih beratap genteng merah, dengan halaman yang penuh bunga hortensia biru dan ungu, masing-masing sebesar kepala bayi. Separuh Belanda, separuh Jawa, dan umurnya hampir delapan puluh. Dia tetap tinggal di Bandung waktu kebanyakan orang Belanda pulang, karena, katanya, Bandung memang rumahnya. “Mau pulang ke mana lagi?” begitu selalu katanya, seolah pertanyaan itu sudah dia jawab sendiri bertahun-tahun lalu dan tidak perlu dibahas lagi."
       ]
      },
      {
@@ -9164,33 +9195,33 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Ia membayar pandan dan gula aren itu, bertanya apakah Meitje sudah mulai berkemas untuk Leiden (tidak ada yang memanggil Cici begitu selain Oma Lies), lalu memaksa kami tinggal untuk minum teh manis. Sementara Koko berlutut di depan pintu pagar yang sudah setahun macet dan membongkar grendelnya seolah-olah itu teka-teki yang dibuat khusus untuknya, Oma Lies melihat kertas yang menyembul dari tasku."
+       "Dia membayar pandan dan gula aren itu, bertanya apakah Meitje sudah mulai berkemas untuk Leiden (tidak ada yang memanggil Cici begitu selain Oma Lies), lalu memaksa kami tinggal untuk minum teh manis. Sementara Koko berlutut di depan pintu pagar yang sudah setahun tidak bisa dikunci dan membongkar grendelnya seolah-olah itu teka-teki yang dibuat khusus untuknya, Oma Lies melihat kertas yang menyembul dari tasku."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "“Ini Ujang dari Pasar Baru? Lieve hemel, persis sekali!” Ia pergi ke sebuah laci dan kembali membawa buku sketsa tua bersampul marmer yang baru separuh terisi. “Suami saya dulu menggambar gedung. Ia arsitek di sini, sebelum perang. Villa Isola, hotel-hotel di Asia Afrika, banyak sekali yang ia kerjakan. Ambillah. Kertas tidak boleh cuma tidur di laci.”"
+       "“Ini Ujang dari Pasar Baru? Lieve hemel, persis sekali!” Dia pergi ke sebuah laci dan kembali membawa buku sketsa tua bersampul marmer yang baru separuh terisi. “Suami saya dulu menggambar gedung. Dia arsitek di sini, sebelum perang. Villa Isola, hotel-hotel di Asia Afrika, banyak sekali yang ia kerjakan. Ambillah. Kertas tidak boleh cuma tidur di laci.”"
       ]
      },
      {
       "kind": "text",
       "paras": [
        "Aku memegang buku sketsa itu seperti memegang barang pecah belah. Halaman-halaman pertamanya penuh gambar atap dan pintu-pintu Bandung, dibuat dengan teliti oleh tangan orang yang tidak pernah kukenal. Garis-garisnya tipis dan yakin. Di pojok setiap halaman ada tanggal, dan tanggal-tanggal itu berhenti pada tahun 1941. Halaman sisanya masih kosong.",
-       "Aku tidak bertanya kenapa. Kadang-kadang halaman kosong sudah menjawab sendiri."
+       "Aku tidak bertanya kenapa. Kadang-kadang sebuah halaman kosong bisa menjawab sendiri."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "“Gambarlah apa yang kamu sayangi, Lientje,” kata Oma Lies. “Seniman itu ya cuma itu.”",
+       "“Gambarlah apa yang kamu suka, Lientje,” kata Oma Lies. “Itu inti seorang seniman.”",
        "Belum pernah ada yang menyebutku seniman. Sepanjang jalan pulang, di boncengan sepeda Koko yang meluncur turun dari Dago, aku mendekap buku sketsa itu di dada dan mengulang-ulang kata itu dalam hati, pelan-pelan, seperti mengulum permen yang tidak ingin cepat habis."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Baru di tengah turunan aku sadar. Oma Lies tidak bilang aku sebagus Cici."
+       "Di tengah turunan aku sadar. Oma Lies tidak bilang aku sebagus Cici."
       ]
      }
     ],
@@ -9205,26 +9236,26 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Ia menyelipkan selembar kertas kosong ke baki pertama dan menggoyangnya pelan-pelan. Sesaat tidak terjadi apa-apa. Lalu, perlahan, seperti muncul dari dalam air yang dalam, sebuah wajah tampak: seorang pengantin, lalu kerudungnya, lalu bunga di tangannya. Aku lupa bernapas."
+        "Dia menyelipkan selembar kertas kosong ke baki pertama dan menggoyangnya pelan-pelan. Sesaat tidak terjadi apa-apa. Lalu, perlahan, seperti muncul dari dalam air yang dalam, sebuah wajah tampak: seorang pengantin, lalu kerudungnya, lalu bunga di tangannya. Aku lupa bernapas."
        ]
       },
       {
        "kind": "text",
        "paras": [
         "“Sihir,” bisikku.",
-        "“Kimia,” kata Pak Harun. “Tapi sudah empat puluh tahun aku mengerjakannya, dan aku masih bilang sihir.” Ia mengangkat pengantin itu dengan jepitan bambu dan menggantungnya supaya kering di samping selusin foto lain."
+        "“Kimia,” kata Pak Harun. “Tapi sudah empat puluh tahun aku mengerjakannya, dan aku masih bilang sihir.” Dia angkat pengantin itu dengan jepitan bambu dan menggantungnya di jemuran di samping selusin foto lain."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Ia mengajariku urutan bakinya: pengembang, penghenti, penetap, air. Ia mengajariku untuk tidak pernah membuka tirai selama lampu merah menyala, bahwa bau cuka itu datang dari cairan penghenti, dan bahwa foto belum selesai sebelum kering."
+        "Dia mengajariku urutan bakinya: pengembang, penghenti, penetap, air. Dia mengajariku untuk tidak pernah membuka tirai selama lampu merah menyala, bahwa bau cuka itu datang dari cairan penghenti, dan bahwa foto belum selesai sebelum kering."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Di akhir minggu kedua ia menurunkan sebuah kamera kotak yang sudah butut dari rak dan meniup debunya. Kotak hitam dari karton dan logam, dengan jendela kecil di atasnya dan tuas di sampingnya. “Agfa. Lebih tua dari kamu. Satu rol isinya delapan foto, jadi kamu harus memilih.” Ia menaruhnya di tanganku. “Bawa kembali delapan yang bagus.”"
+        "Di akhir minggu kedua ia menurunkan sebuah kamera kotak yang sudah butut dari rak dan meniup debunya. Kotak hitam dari karton dan logam, dengan jendela kecil di atasnya dan tuas di sampingnya. “Agfa. Lebih tua dari kamu. Satu rol isinya delapan foto, jadi kamu harus memilih.” Dia menaruhnya di tanganku. “Bawa kembali delapan yang bagus.”"
        ]
       },
       {
@@ -9236,7 +9267,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Dua dari delapan foto itu kabur, dan satu lagi isinya kebanyakan jempolku sendiri. Pak Harun mengangkat lima sisanya ke cahaya merah, satu per satu, dan lama tidak berkata apa-apa. Lalu ia menyematkan Bun Bun si hakim di dinding di atas baki-baki. “Yang itu,” katanya, “baru namanya foto.”",
+        "Dua dari delapan foto itu kabur, dan satu lagi isinya kebanyakan jempolku sendiri. Pak Harun mengangkat lima sisanya ke cahaya merah, satu per satu, dan lama tidak berkata apa-apa. Lalu dia menyematkan Bun Bun si hakim di dinding di atas baki-baki. “Yang itu,” katanya, “baru namanya foto.”",
         "Baru di bemo pulang aku sadar. Di Seni Abadi tidak ada yang kenal Neng Maggie."
        ]
       }
@@ -9258,7 +9289,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Aku menyimpan buku kecil di bawah meja, persis seperti buku bon: apa yang laku dan apa yang tidak, pada hari apa, dan kapan hujan. Suatu sore Bu Wati menemukannya dan membacanya dari awal sampai akhir tanpa berkata apa-apa, pensil masih terselip di telinganya.",
-        "“Cokelat lakunya dua kali lebih cepat kalau hujan,” kataku, karena harus ada yang bicara."
+        "“Cokelat lakunya dua kali lebih cepat kalau hujan,” kataku, memecah keheningan."
        ]
       },
       {
@@ -9273,19 +9304,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Saung Angklung bukan aula, bukan juga sekolah. Tempat itu halaman rumah sebuah keluarga, disapu bersih, dengan saung bambu di satu ujung dan rak-rak angklung yang dijemur di ujung lainnya. Udaranya berbau bambu yang baru dipotong dan asap kayu. Anak-anak duduk bersila di atas tikar, dan Bu Uum, istri Mang Udjo, berkeliling membawa teko teh dan sepiring singkong goreng, seolah-olah setiap orang yang masuk lewat pagar adalah tamu yang memang sudah ditunggunya."
+        "Saung Angklung itu bukan aula, bukan juga sekolah. Tempatnya berupa halaman rumah sebuah keluarga, disapu bersih, dengan saung bambu di satu ujung dan rak-rak angklung yang dijemur di ujung lainnya. Udaranya berbau bambu yang baru dipotong dan asap kayu. Anak-anak duduk bersila di atas tikar, dan Bu Uum, istri Mang Udjo, berkeliling membawa teko teh dan sepiring singkong goreng, seolah-olah setiap orang yang masuk lewat pagar adalah tamu yang memang sudah ditunggunya."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Mang Udjo masih ingat kartu bambu itu. “Eh, Neng yang bawa cengkih.” Aku sudah membawa semua uang yang bisa kusisihkan, tapi waktu aku bertanya harga sebuah angklung, ternyata lebih mahal daripada hasil antaran sebulan. Kulihat serutan bambu yang melingkar-lingkar berhamburan dari bengkel ke seberang halaman. “Pak, saya bisa menyapu,” kataku. “Setiap Minggu. Asal saya boleh ikut main.”"
+        "Mang Udjo masih ingat kartu bambu itu. “Eh, Neng yang bawa cengkih.” Aku sudah membawa semua uang yang bisa kusisihkan, tapi waktu aku bertanya harga sebuah angklung, ternyata lebih mahal daripada hasil antaran sebulan. Kulihat serutan bambu yang melingkar-lingkar berhamburan dari bengkel ke seberang halaman. “Mang, saya bisa menyapu,” kataku. “Setiap Minggu. Asal saya boleh ikut main.”"
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Ia menimbang-nimbangku seserius Papa menimbang sekarung beras. Lalu ia menyerahkan sebuah sapu, dan sesudah itu, sebuah angklung. “Sapu dulu. Baru main.”"
+        "Dia menimbang-nimbangku seserius Papa menimbang sekarung beras. Lalu dia menyerahkan sebuah sapu, dan sesudah itu, sebuah angklung. “Sapu dulu. Baru main.”"
        ]
       },
       {
@@ -9297,7 +9328,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Neng,” kata Mang Udjo dengan ramah, “Neng mau memainkan seluruh lagu sendirian. Tidak bisa. Tidak ada yang bisa. Justru di situ intinya.” Ia mengetuk telinganya. “Dengarkan nada sebelum nada Neng. Tunggu dia. Nanti Neng tahu persis kapan Neng dibutuhkan.”"
+        "“Neng,” kata Mang Udjo dengan ramah, “Neng mau memainkan seluruh lagu sendirian. Tidak bisa. Ini indahnya musik angklung.” Dia mengetuk telinganya. “Dengarkan musiknya, perhatikan nada sebelum nada Neng. Siap-siap. Nanti Neng tahu kapan Neng musti main.”"
        ]
       },
       {
@@ -9309,7 +9340,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sementara itu, Bun Bun membuat semua orang tercengang. Ia diberi angklung paling kecil di halaman itu, yang nadanya paling tinggi, dan ia memegangnya seserius tentara memegang senapan. Ia tidak pernah masuk terlalu cepat. Tidak pernah juga terlambat. Kalau gilirannya tiba, ia menggoyangnya dengan seluruh badan sambil memejamkan mata rapat-rapat, sampai anak-anak lain bersorak setiap kali ia bermain."
+        "Sementara itu, Bun Bun membuat semua orang tercengang. Dia diberi angklung paling kecil di halaman itu, yang nadanya paling tinggi, dan ia memegangnya seserius tentara memegang senapan. Dia tidak pernah masuk terlalu cepat. Tidak pernah juga terlambat. Kalau gilirannya tiba, dia menggoyangnya dengan seluruh badan sambil memejamkan mata rapat-rapat, sampai anak-anak lain bersorak setiap kali dia bermain."
        ]
       },
       {
@@ -9321,13 +9352,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di latihan berikutnya Bun Bun menirukan suara Cepot di sela setiap lagu, dan Mang Udjo tertawa sampai harus duduk. Lalu, masih dengan suara Cepot, Bun Bun bercerita kepada semua orang bahwa kakaknya akan pergi ke Belanda dan bahwa ia akan bermain untuknya di stasiun. Aku sendiri baru dengar."
+        "Di latihan berikutnya Bun Bun menirukan suara Cepot di sela setiap lagu, dan Mang Udjo tertawa sampai harus duduk. Lalu, masih dengan suara Cepot, Bun Bun bercerita kepada semua orang bahwa kakaknya akan pergi ke Belanda dan bahwa dia akan bermain angklung untuknya di stasiun. Aku sendiri baru dengar."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "“Betul begitu?” tanya Mang Udjo. Aku sudah membuka mulut untuk bilang tidak. Lalu kulihat deretan anak dengan bambu mereka, dan gagasan itu datang sekaligus, utuh, seperti nada yang sudah lama menungguku. “Mungkin,” kataku."
+        "“Beneran?” tanya Mang Udjo. Aku sudah membuka mulut untuk bilang tidak. Lalu kulihat deretan anak dengan bambu mereka, dan gagasan itu datang sekaligus, utuh, seperti nada yang sudah lama menungguku. “Mungkin,” kataku."
        ]
       }
      ],
@@ -9347,13 +9378,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Ia mengajariku membaca label. Aqua destillata ternyata cuma air. Acidum acetylsalicylicum adalah aspirin yang diminum Mama kalau sakit kepala. Ada botol-botol berlabel merah yang tinggal di rak paling atas, dan botol-botol itu tidak boleh kusentuh sama sekali."
+        "Dia mengajariku membaca label. Aqua destillata ternyata cuma air. Acidum acetylsalicylicum adalah aspirin yang diminum Mama kalau sakit kepala. Ada botol-botol berlabel merah yang tinggal di rak paling atas, dan botol-botol itu tidak boleh kusentuh sama sekali."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Suatu sore ia menurunkan sebuah botol pendek berisi tablet putih dan mengguncangnya sampai berderak. “Kina,” katanya. “Untuk demam. Dulu ini obat malaria kita yang paling penting. Dibuat di sini, di Bandung, di pabrik di Jalan Pajajaran, sejak sebelum saya lahir.” Ia memutar botol itu supaya aku bisa membaca labelnya, lalu mengerutkan dahi melihat sepucuk surat di atas meja. “Dan setiap beberapa tahun, surat dari pabrik itu datang dengan nama baru di kepalanya. Pemerintah selalu saja membereskan sesuatu. Tabletnya tetap sama. Itu yang penting.”"
+        "Suatu sore dia menurunkan sebuah botol pendek berisi tablet putih dan mengguncangnya sampai berderak. “Kina,” katanya. “Untuk demam. Dulu ini obat malaria kita yang paling penting. Dibuat di sini, di Jalan Pajajaran, sejak sebelum saya lahir.” Ia memutar botol itu supaya aku bisa membaca labelnya."
        ]
       },
       {
@@ -9365,7 +9396,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Beberapa hari kemudian ia melihatku pulang dari mengantar obat dan langsung ke bak cuci di belakang untuk menggosok tangan sebelum menyentuh meja. Ia tidak berkata apa-apa. Tapi sore berikutnya ada handuk bersih di gantungan, dengan label kertas yang disematkan, ditulis dengan huruf kapitalnya yang kecil dan rapi: ALIN.",
+        "Beberapa hari kemudian Pak Hendra melihatku pulang dari mengantar obat dan langsung ke bak cuci di belakang untuk menggosok tangan sebelum menyentuh meja. Dia tidak berkata apa-apa. Tapi sore berikutnya ada handuk bersih di gantungan, dengan label kertas yang disematkan, ditulis dengan huruf kapitalnya yang kecil dan rapi: ALIN.",
         "Itu barang pertama yang diberi label namaku, selain buku sekolah."
        ]
       },
@@ -9419,13 +9450,13 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Malam-malam, sesudah toko tutup, Papa memutar tombol radio sampai ketemu Radio Australia, lalu paginya ia bercerita kepada setiap orang yang datang membeli beras. Tapi apakah hari Senin dua dari mereka benar-benar akan mendarat, Papa pun tidak tahu."
+       "Sejak ada berita soal misi Apollo 11, Papa suka mengikutinya dari Radio Australia, malam-malam setelah toko tutup. Paginya dia bercerita kepada setiap orang yang datang membeli beras. Apakah hari Senin mereka benar-benar akan mendarat di bulan, Papa pun tidak tahu."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah kami boleh ikut mendengarkan. “Mendarat saja belum,” kata Suster Fransiska. “Hari Senin kita berhitung.”"
+       "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah hari Senin kami boleh ikut mendengarkan di radio. “Hari Senin pelajaran Aritmatika,” kata Suster Fransiska."
       ]
      },
      {
@@ -9437,13 +9468,19 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, ia tidak bilang."
+       "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, dia tidak bilang."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "Aku berdiri diam, tasku baru terkancing sebelah. Yenny pasti sudah di jalan ke sekolah. Kalau aku berangkat juga, bisa-bisa kami berdua tidak kebagian. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny."
+       "Aku berdiri diam, tasku baru terkancing sebelah. Ini kesempatanku jadi saksi sebuah peristiwa bersejarah. Aku yakin Yenny juga setuju. Dia pasti sudah di jalan ke sekolah."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Kalau aku berangkat juga, bisa-bisa kami berdua tidak bisa mengikuti beritanya. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny sekarang."
       ]
      },
      {
@@ -9471,7 +9508,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Sebentar sebelum jam sepuluh, di tengah pelajaran berhitung, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku terjepit di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
+       "Beberapa saat sebelum jam sepuluh, di tengah pelajaran Aritmatika, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku duduk di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
       ],
       "bg": "hall"
      },
@@ -9492,7 +9529,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat."
+       "Selama siaran pendaratan di bulan Yenny diam terus, seakan-akan jatah bicaranya dia simpan untuk setelahnya. Waktu kami menyeberangi taman tengah sekolah untuk pulang, keputusannya sudah bulat."
       ],
       "bg": "court"
      },
@@ -9507,8 +9544,8 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Yenny tidak perlu berpikir lagi. “Kamu yang menggambar rumah sakitnya, supaya mereka tahu apa yang harus dibangun.”",
-       "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
+       "Yenny tidak perlu berpikir lagi. “Kamu yang merancang bangunan rumah sakitnya, supaya mereka tahu apa yang harus dibangun dan bagaimana membangunnya.”",
+       "Kami menatap langit. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
       ],
       "bg": "court"
      },
@@ -9539,7 +9576,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti. Bun Bun kelihatan puas sekali, seakan urusan itu sudah beres dan tinggal menunggu pemerintah."
+       "“Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja, lewat bintang itu.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti. Bun Bun kelihatan puas sekali, seakan urusan itu sudah beres dan tinggal menunggu pemerintah."
       ],
       "bg": "dinner"
      },
@@ -9591,7 +9628,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
-       "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+       "“Pasti sembunyi,” kata Mama. “Berisik gitu roketnya.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
       ],
       "bg": "dinner",
       "one": 1
@@ -9600,7 +9637,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Tahun ini ada lampion?”",
-       "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+       "Papa melirik jendela yang terbuka. “Makan nasinya,” kata Mama, lembut sekali.",
        "Bun Bun menghabiskan nasinya."
       ],
       "bg": "dinner",
@@ -9610,7 +9647,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
-       "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+       "Tidak ada yang bertanya, dan semua orang menoleh. Dia teruskan menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
       ],
       "bg": "dinner"
      },
@@ -9645,7 +9682,7 @@ window.STORY = {
         "hint": "",
         "main": false,
         "written": true,
-        "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+        "echo": "“Profesor itu seperti guru, tapi daftar kualifikasinya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
        }
       ]
      }
@@ -9661,13 +9698,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam-malam, sesudah toko tutup, Papa memutar tombol radio sampai ketemu Radio Australia, lalu paginya ia bercerita kepada setiap orang yang datang membeli beras. Tapi apakah hari Senin dua dari mereka benar-benar akan mendarat, Papa pun tidak tahu."
+        "Sejak ada berita soal misi Apollo 11, Papa suka mengikutinya dari Radio Australia, malam-malam setelah toko tutup. Paginya dia bercerita kepada setiap orang yang datang membeli beras. Apakah hari Senin mereka benar-benar akan mendarat di bulan, Papa pun tidak tahu."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah kami boleh ikut mendengarkan. “Mendarat saja belum,” kata Suster Fransiska. “Hari Senin kita berhitung.”"
+        "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah hari Senin kami boleh ikut mendengarkan di radio. “Hari Senin pelajaran Aritmatika,” kata Suster Fransiska."
        ]
       },
       {
@@ -9679,13 +9716,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, ia tidak bilang."
+        "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, dia tidak bilang."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Aku berdiri diam, tasku baru terkancing sebelah. Yenny pasti sudah di jalan ke sekolah. Kalau aku berangkat juga, bisa-bisa kami berdua tidak kebagian. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny."
+        "Aku berdiri diam, tasku baru terkancing sebelah. Ini kesempatanku jadi saksi sebuah peristiwa bersejarah. Aku yakin Yenny juga setuju. Dia pasti sudah di jalan ke sekolah."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Kalau aku berangkat juga, bisa-bisa kami berdua tidak bisa mengikuti beritanya. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny sekarang."
        ]
       },
       {
@@ -9713,7 +9756,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sebentar sebelum jam sepuluh, di tengah pelajaran berhitung, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku terjepit di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
+        "Beberapa saat sebelum jam sepuluh, di tengah pelajaran Aritmatika, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku duduk di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
        ],
        "bg": "hall"
       },
@@ -9741,7 +9784,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat."
+        "Selama siaran pendaratan di bulan Yenny diam terus, seakan-akan jatah bicaranya dia simpan untuk setelahnya. Waktu kami menyeberangi taman tengah sekolah untuk pulang, keputusannya sudah bulat."
        ],
        "bg": "court"
       },
@@ -9756,8 +9799,8 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny tidak perlu berpikir lagi. “Kamu yang memotret aku. Buminya harus kelihatan.”",
-        "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
+        "Yenny tidak perlu berpikir lagi. “Kamu yang memotret aku dan rumah sakitnya untuk macam-macam keperluan. Buminya harus kelihatan.”",
+        "Kami menatap langit. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
        ],
        "bg": "court"
       },
@@ -9824,7 +9867,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
-        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+        "“Pasti sembunyi,” kata Mama. “Berisik gitu roketnya.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -9833,7 +9876,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Tahun ini ada lampion?”",
-        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Papa melirik jendela yang terbuka. “Makan nasinya,” kata Mama, lembut sekali.",
         "Bun Bun menghabiskan nasinya."
        ],
        "bg": "dinner",
@@ -9843,7 +9886,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
-        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+        "Tidak ada yang bertanya, dan semua orang menoleh. Dia teruskan menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
        "bg": "dinner"
       },
@@ -9878,7 +9921,7 @@ window.STORY = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+         "echo": "“Profesor itu seperti guru, tapi daftar kualifikasinya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
         }
        ]
       }
@@ -9893,13 +9936,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam-malam, sesudah toko tutup, Papa memutar tombol radio sampai ketemu Radio Australia, lalu paginya ia bercerita kepada setiap orang yang datang membeli beras. Tapi apakah hari Senin dua dari mereka benar-benar akan mendarat, Papa pun tidak tahu."
+        "Sejak ada berita soal misi Apollo 11, Papa suka mengikutinya dari Radio Australia, malam-malam setelah toko tutup. Paginya dia bercerita kepada setiap orang yang datang membeli beras. Apakah hari Senin mereka benar-benar akan mendarat di bulan, Papa pun tidak tahu."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah kami boleh ikut mendengarkan. “Mendarat saja belum,” kata Suster Fransiska. “Hari Senin kita berhitung.”"
+        "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah hari Senin kami boleh ikut mendengarkan di radio. “Hari Senin pelajaran Aritmatika,” kata Suster Fransiska."
        ]
       },
       {
@@ -9911,13 +9954,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, ia tidak bilang."
+        "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, dia tidak bilang."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Aku berdiri diam, tasku baru terkancing sebelah. Yenny pasti sudah di jalan ke sekolah. Kalau aku berangkat juga, bisa-bisa kami berdua tidak kebagian. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny."
+        "Aku berdiri diam, tasku baru terkancing sebelah. Ini kesempatanku jadi saksi sebuah peristiwa bersejarah. Aku yakin Yenny juga setuju. Dia pasti sudah di jalan ke sekolah."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Kalau aku berangkat juga, bisa-bisa kami berdua tidak bisa mengikuti beritanya. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny sekarang."
        ]
       },
       {
@@ -9945,7 +9994,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sebentar sebelum jam sepuluh, di tengah pelajaran berhitung, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku terjepit di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
+        "Beberapa saat sebelum jam sepuluh, di tengah pelajaran Aritmatika, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku duduk di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
        ],
        "bg": "hall"
       },
@@ -9966,7 +10015,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat."
+        "Selama siaran pendaratan di bulan Yenny diam terus, seakan-akan jatah bicaranya dia simpan untuk setelahnya. Waktu kami menyeberangi taman tengah sekolah untuk pulang, keputusannya sudah bulat."
        ],
        "bg": "court"
       },
@@ -9981,8 +10030,8 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny tidak perlu berpikir lagi. “Kamu yang bawa es krim. Di sana tidak bakal meleleh.”",
-        "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
+        "Yenny tidak perlu berpikir lagi. “Kamu yang buka kantin untuk pasien dan pengunjung. Di sana es krim tidak akan meleleh.”",
+        "Kami menatap langit. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
        ],
        "bg": "court"
       },
@@ -9996,7 +10045,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sesudah selesai, Bu Wati mengambil sendok es krim dan mengisi sepiring kecil untuk setiap orang di ruangan itu, para pembuat roti juga. “Untuk bulan,” katanya. “Gratis. Jangan jadi kebiasaan.”",
+        "Sesudah selesai, Bu Wati mengambil sendok es krim dan mengisi sepiring kecil untuk setiap orang di ruangan itu, para pembuat roti juga. “Spesial dalam rangka pendaratan di bulan,” katanya. “Gratis, karena peristiwa langka.”",
         "Malam itu, di buku kecil di bawah meja, kutulis: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membagikan tiga puluh satu sendok es krim. Aku menghitungnya."
        ],
        "bg": "c11"
@@ -10049,7 +10098,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
-        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+        "“Pasti sembunyi,” kata Mama. “Berisik gitu roketnya.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -10058,7 +10107,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Tahun ini ada lampion?”",
-        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Papa melirik jendela yang terbuka. “Makan nasinya,” kata Mama, lembut sekali.",
         "Bun Bun menghabiskan nasinya."
        ],
        "bg": "dinner",
@@ -10068,7 +10117,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
-        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+        "Tidak ada yang bertanya, dan semua orang menoleh. Dia teruskan menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
        "bg": "dinner"
       },
@@ -10103,7 +10152,7 @@ window.STORY = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+         "echo": "“Profesor itu seperti guru, tapi daftar kualifikasinya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
         }
        ]
       }
@@ -10118,13 +10167,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam-malam, sesudah toko tutup, Papa memutar tombol radio sampai ketemu Radio Australia, lalu paginya ia bercerita kepada setiap orang yang datang membeli beras. Tapi apakah hari Senin dua dari mereka benar-benar akan mendarat, Papa pun tidak tahu."
+        "Sejak ada berita soal misi Apollo 11, Papa suka mengikutinya dari Radio Australia, malam-malam setelah toko tutup. Paginya dia bercerita kepada setiap orang yang datang membeli beras. Apakah hari Senin mereka benar-benar akan mendarat di bulan, Papa pun tidak tahu."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah kami boleh ikut mendengarkan. “Mendarat saja belum,” kata Suster Fransiska. “Hari Senin kita berhitung.”"
+        "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah hari Senin kami boleh ikut mendengarkan di radio. “Hari Senin pelajaran Aritmatika,” kata Suster Fransiska."
        ]
       },
       {
@@ -10136,13 +10185,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, ia tidak bilang."
+        "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, dia tidak bilang."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Aku berdiri diam, tasku baru terkancing sebelah. Yenny pasti sudah di jalan ke sekolah. Kalau aku berangkat juga, bisa-bisa kami berdua tidak kebagian. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny."
+        "Aku berdiri diam, tasku baru terkancing sebelah. Ini kesempatanku jadi saksi sebuah peristiwa bersejarah. Aku yakin Yenny juga setuju. Dia pasti sudah di jalan ke sekolah."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Kalau aku berangkat juga, bisa-bisa kami berdua tidak bisa mengikuti beritanya. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny sekarang."
        ]
       },
       {
@@ -10170,7 +10225,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sebentar sebelum jam sepuluh, di tengah pelajaran berhitung, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku terjepit di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
+        "Beberapa saat sebelum jam sepuluh, di tengah pelajaran Aritmatika, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku duduk di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
        ],
        "bg": "hall"
       },
@@ -10191,7 +10246,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat."
+        "Selama siaran pendaratan di bulan Yenny diam terus, seakan-akan jatah bicaranya dia simpan untuk setelahnya. Waktu kami menyeberangi taman tengah sekolah untuk pulang, keputusannya sudah bulat."
        ],
        "bg": "court"
       },
@@ -10206,8 +10261,8 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny tidak perlu berpikir lagi. “Kamu yang bawa musik. Di sana pasti sepi sekali.”",
-        "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
+        "Yenny tidak perlu berpikir lagi. “Kamu yang mainin musik. Di sana pasti sepi sekali.”",
+        "Kami menatap langit. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
        ],
        "bg": "court"
       },
@@ -10228,7 +10283,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu, di balik kartu bambu, kutulis dengan pensil: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu."
+        "Malam itu, di balik kartu bambu, kutulis dengan pensil: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku selalu pas masuknya."
        ],
        "bg": "d11"
       },
@@ -10280,7 +10335,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
-        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+        "“Pasti sembunyi,” kata Mama. “Berisik gitu roketnya.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -10289,7 +10344,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Tahun ini ada lampion?”",
-        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Papa melirik jendela yang terbuka. “Makan nasinya,” kata Mama, lembut sekali.",
         "Bun Bun menghabiskan nasinya."
        ],
        "bg": "dinner",
@@ -10299,7 +10354,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
-        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+        "Tidak ada yang bertanya, dan semua orang menoleh. Dia teruskan menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
        "bg": "dinner"
       },
@@ -10334,7 +10389,7 @@ window.STORY = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+         "echo": "“Profesor itu seperti guru, tapi daftar kualifikasinya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
         }
        ]
       }
@@ -10349,13 +10404,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam-malam, sesudah toko tutup, Papa memutar tombol radio sampai ketemu Radio Australia, lalu paginya ia bercerita kepada setiap orang yang datang membeli beras. Tapi apakah hari Senin dua dari mereka benar-benar akan mendarat, Papa pun tidak tahu."
+        "Sejak ada berita soal misi Apollo 11, Papa suka mengikutinya dari Radio Australia, malam-malam setelah toko tutup. Paginya dia bercerita kepada setiap orang yang datang membeli beras. Apakah hari Senin mereka benar-benar akan mendarat di bulan, Papa pun tidak tahu."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah kami boleh ikut mendengarkan. “Mendarat saja belum,” kata Suster Fransiska. “Hari Senin kita berhitung.”"
+        "Di sekolah, Yenny bertanya kepada Suster Fransiska apakah hari Senin kami boleh ikut mendengarkan di radio. “Hari Senin pelajaran Aritmatika,” kata Suster Fransiska."
        ]
       },
       {
@@ -10367,13 +10422,19 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, ia tidak bilang."
+        "Sekarang mereka duduk di dalam pesawat kecil mereka, dan belum ada yang membuka pintunya. Mereka akan keluar pagi ini juga, kata penyiar. Jam berapa, dia tidak bilang."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "Aku berdiri diam, tasku baru terkancing sebelah. Yenny pasti sudah di jalan ke sekolah. Kalau aku berangkat juga, bisa-bisa kami berdua tidak kebagian. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny."
+        "Aku berdiri diam, tasku baru terkancing sebelah. Ini kesempatanku jadi saksi sebuah peristiwa bersejarah. Aku yakin Yenny juga setuju. Dia pasti sudah di jalan ke sekolah."
+       ]
+      },
+      {
+       "kind": "text",
+       "paras": [
+        "Kalau aku berangkat juga, bisa-bisa kami berdua tidak bisa mengikuti beritanya. Kalau aku tinggal di rumah, paling tidak salah satu dari kami mendengarnya langsung. Tapi tidak ada cara untuk menanyakannya kepada Yenny sekarang."
        ]
       },
       {
@@ -10401,7 +10462,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sebentar sebelum jam sepuluh, di tengah pelajaran berhitung, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku terjepit di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
+        "Beberapa saat sebelum jam sepuluh, di tengah pelajaran Aritmatika, seluruh murid dipanggil ke aula. Kami duduk di lantai, berbaris rapi dalam blus putih, aku duduk di antara Yenny dan jendela, dan para suster berdiri di sepanjang dinding seperti tiang-tiang penyangga. Lalu Suster Fransiska masuk, mendorong sebuah radio di atas troli."
        ],
        "bg": "hall"
       },
@@ -10422,7 +10483,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Selama siaran pendaratan di bulan Yenny diam terus, dan sisa hari itu dipakainya untuk membayar utang. Waktu kami menyeberangi halaman tengah sekolah untuk pulang, keputusannya sudah bulat."
+        "Selama siaran pendaratan di bulan Yenny diam terus, seakan-akan jatah bicaranya dia simpan untuk setelahnya. Waktu kami menyeberangi taman tengah sekolah untuk pulang, keputusannya sudah bulat."
        ],
        "bg": "court"
       },
@@ -10437,22 +10498,22 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Yenny tidak perlu berpikir lagi. “Kamu yang mengurus apoteknya. Harus ada yang menghitung pilnya.”",
-        "Kami sama-sama mendongak. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
+        "Yenny tidak perlu berpikir lagi. “Kamu yang mengurus apoteknya. Harus ada tempat pasien menebus resep obat sebelum mereka pulang.”",
+        "Kami menatap langit. Bulan sudah muncul, pucat dan samar di siang bolong, sedikit di atas atap-atap rumah. “Tuh, kan,” kata Yenny. “Tidak sejauh itu.”"
        ],
        "bg": "court"
       },
       {
        "kind": "text",
        "paras": [
-        "Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang laki-laki berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja. “Ongelooflijk,” gumamnya, entah kepada siapa. Aku tidak bertanya."
+        "Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang astronot berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak Hendra sudah berhenti melipat. Dia hanya mendengarkan, kedua tangannya diam di atas meja. “Ongelooflijk,” gumamnya, entah kepada siapa. Aku tidak bertanya."
        ],
        "bg": "e11"
       },
       {
        "kind": "text",
        "paras": [
-        "Waktu siarannya selesai, ia berdeham. “Bayangkan lemari obat di roket itu,” katanya. “Setiap takaran dihitung dua kali.”",
+        "Waktu siarannya selesai, dia berdeham. “Bayangkan lemari obat di roket itu,” katanya. “Setiap takaran dihitung dua kali.”",
         "Malamnya, di buku catatan kecil tempat aku menulis nama-nama obat dan kegunaannya, aku menulis: 21 Juli 1969. Ci, hari ini ada orang berjalan di bulan, dan aku melipat enam puluh puyer tanpa ada yang bocor satu pun."
        ],
        "bg": "e11"
@@ -10505,7 +10566,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
-        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+        "“Pasti sembunyi,” kata Mama. “Berisik gitu roketnya.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -10514,7 +10575,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Tahun ini ada lampion?”",
-        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Papa melirik jendela yang terbuka. “Makan nasinya,” kata Mama, lembut sekali.",
         "Bun Bun menghabiskan nasinya."
        ],
        "bg": "dinner",
@@ -10524,7 +10585,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
-        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+        "Tidak ada yang bertanya, dan semua orang menoleh. Dia teruskan menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
        "bg": "dinner"
       },
@@ -10559,7 +10620,7 @@ window.STORY = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+         "echo": "“Profesor itu seperti guru, tapi daftar kualifikasinya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
         }
        ]
       }
@@ -10585,8 +10646,8 @@ window.STORY = {
        "Pertengahan Agustus, seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintang di atas jalan.",
        "Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan Indonesia Raya. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.",
        "Kalau digambar dengan pensil, pikirku, semuanya akan jadi garis lurus: tiang putih itu, bayangannya yang panjang melintang di halaman, barisan demi barisan seperti ditarik dengan penggaris. Cuma benderanya yang tidak mau diam.",
-       "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu.",
-       "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
+       "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu. Bulan ini sudah Agustus.",
+       "Bendera itu sampai di puncak satu baris terlalu cepat. Mau tidak mau kami tetap berdiri tegak dan terus bernyanyi sampai lagunya selesai.",
        "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum, upacaranya?” Ini pasti Bun Bun.",
        "“Belum,” bisik Cici."
       ],
@@ -10595,7 +10656,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Sesudah itu barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: Tujuh belasan tahun depan, Cici di mana? Aku tidak tahu jawabannya. Aku hanya tahu, bukan di sini."
+       "Sesudah itu, barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: Tujuh belasan tahun depan, Cici di mana? Aku tidak tahu jawabannya. Aku hanya tahu, bukan di sini."
       ],
       "bg": "d12"
      },
@@ -10609,21 +10670,21 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun sudah tertidur di pangkuan Koko sebelum perang pertama, tapi ia terbangun setiap kali Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Cici tertawa mendengar semua lelucon dalam bahasa Sunda, dan aku memperhatikannya tertawa, berusaha mengingat persis seperti apa rupanya."
+       "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya dia sendiri yang bawakan. Bun Bun sudah tertidur di pangkuan Koko sebelum perang pertama, tapi ia terbangun setiap kali Cepot muncul, si badut bermuka merah yang suka meledek semua orang, dari rakyat jelata sampai batara dewa. Cici tertawa mendengar semua lelucon dalam bahasa Sunda, dan aku memperhatikannya tertawa, berusaha mengingat persis seperti apa rupanya."
       ],
       "bg": "wayang2"
      },
      {
       "kind": "text",
       "paras": [
-       "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
+       "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, tapi biar bagaimanapun, hitunganku memang selalu pas. Suatu malam Papa berdiri di dekat pintu kamar dan memperhatikanku menghitung sampai tiga kali."
       ],
       "bg": "savings"
      },
      {
       "kind": "text",
       "paras": [
-       "“Engkong-mu dulu punya cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”",
+       "“Engkong-mu dulu pernah cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”",
        "Aku memandangi uangku."
       ],
       "bg": "savings"
@@ -10631,56 +10692,56 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“Yang mau tumbuh tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu ia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam."
+       "“Segala sesuatu akan tumbuh pada waktunya, tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu dia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam."
       ],
       "bg": "savings"
      },
      {
       "kind": "text",
       "paras": [
-       "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Kalau Bun Bun tahu, semua orang pasti tahu."
+       "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Dan kalau Bun Bun tahu, semua orang pasti tahu."
       ],
       "bg": "savings"
      },
      {
       "kind": "text",
       "paras": [
-       "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku langsung todong Koko di tangga waktu dia mau naik. Mau marah, tapi musti bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
+       "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku todong Koko di tangga waktu dia mau naik. Mau marah, tapi harus sambil bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga rumah kami itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
       ],
       "bg": "savings"
      },
      {
       "kind": "text",
       "paras": [
-       "Ci Hwa yang melerai. Ia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya ia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
+       "Ci Hwa melerai kami. Dia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya dia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
       ],
       "bg": "savings"
      },
      {
       "kind": "text",
       "paras": [
-       "Malam berikutnya, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah ia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
+       "Malam berikutnya, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah dia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
       ],
       "bg": "laundry"
      },
      {
       "kind": "text",
       "paras": [
-       "Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Ia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”"
+       "Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Dia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”"
       ],
       "bg": "laundry"
      },
      {
       "kind": "text",
       "paras": [
-       "Ia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat dalam diam, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta."
+       "Dia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat tanpa bicara, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta."
       ],
       "bg": "laundry"
      },
      {
       "kind": "text",
       "paras": [
-       "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
+       "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, dia membanting celengan itu ke lantai."
       ],
       "bg": "piggy"
      },
@@ -10695,7 +10756,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai ia mencicit seperti anak ayam.",
+       "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai dia mencicit seperti anak ayam.",
        "Akhirnya, uangnya cukup."
       ],
       "bg": "piggy"
@@ -10706,7 +10767,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Bulan Agustus aku memotret semua yang tidak rela kubiarkan Cici lupakan. Daftar Ci Hwa di dinding. Raket Koko yang tergantung di dekat pintu. Melati di atap. Jari Mama yang menelusuri buku bon. Setiap rol berarti delapan pilihan, dan setiap pilihan makin lama kuputuskan. Filmnya kubayar dari uang antaran, dan di buku kuberi baris sendiri. Menjelang pertengahan bulan, Pak Harun sudah membiarkanku mencuci foto sendirian."
+        "Bulan Agustus aku memotret semua yang aku tidak rela Cici lupakan. Daftar Ci Hwa di dinding. Raket Koko yang tergantung di dekat pintu. Melati di atap. Jari Mama yang menelusuri buku bon. Setiap rol berarti delapan pilihan, dan setiap pilihan makin lama kuputuskan. Filmnya kubayar dari uang antaran, dan di buku kuberi baris sendiri. Menjelang pertengahan bulan, Pak Harun sudah membiarkanku mencuci foto sendiri."
        ],
        "bg": "b12"
       },
@@ -10716,8 +10777,8 @@ window.STORY = {
         "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintasi jalan.",
         "Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan Indonesia Raya. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.",
         "Kamera kotakku ada di dalam tas, tersandar di tembok kelas. Kalau boleh, sekarang juga kutekan tuasnya, selagi bendera masih di tengah jalan. Di dalam foto, bendera itu tidak akan pernah sampai ke puncak.",
-        "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu.",
-        "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
+        "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu. Bulan ini sudah Agustus.",
+        "Bendera itu sampai di puncak satu baris terlalu cepat. Mau tidak mau kami tetap berdiri tegak dan terus bernyanyi sampai lagunya selesai.",
         "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum, upacaranya?” Ini pasti Bun Bun.",
         "“Belum,” bisik Cici."
        ],
@@ -10740,21 +10801,21 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan, dan waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, Cici tertawa begitu keras sampai harus berpegangan pada Koko. Kuangkat kameraku dan kutekan tuasnya. Dua hari kemudian, di kamar gelap, foto itu muncul hampir hitam semua, kecuali sebuah bola lampu dan lengkung putih samar sebuah senyum. Tetap kusimpan. Aku tahu senyum siapa itu."
+        "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya dia sendiri yang bawakan, dan waktu Cepot muncul, si badut bermuka merah yang meledek semua orang, dari rakyat jelata sampai batara dewa, Cici tertawa begitu keras sampai harus berpegangan pada Koko. Kuangkat kameraku dan kutekan tuasnya. Dua hari kemudian, di kamar gelap, foto itu muncul hampir hitam semua, kecuali sebuah bola lampu dan lengkung putih samar sebuah senyum. Tetap kusimpan. Aku tahu senyum siapa itu."
        ],
        "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
-        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
+        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, tapi biar bagaimanapun, hitunganku memang selalu pas. Suatu malam Papa berdiri di dekat pintu kamar dan memperhatikanku menghitung sampai tiga kali."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "“Engkong-mu dulu punya cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”",
+        "“Engkong-mu dulu pernah cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”",
         "Aku memandangi uangku."
        ],
        "bg": "savings"
@@ -10762,56 +10823,56 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Yang mau tumbuh tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu ia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam."
+        "“Segala sesuatu akan tumbuh pada waktunya, tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu dia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Kalau Bun Bun tahu, semua orang pasti tahu."
+        "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Dan kalau Bun Bun tahu, semua orang pasti tahu."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku langsung todong Koko di tangga waktu dia mau naik. Mau marah, tapi musti bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
+        "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku todong Koko di tangga waktu dia mau naik. Mau marah, tapi harus sambil bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga rumah kami itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Ci Hwa yang melerai. Ia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya ia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
+        "Ci Hwa melerai kami. Dia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya dia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Malam berikutnya, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah ia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
+        "Malam berikutnya, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah dia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
        ],
        "bg": "laundry"
       },
       {
        "kind": "text",
        "paras": [
-        "Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Ia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”"
+        "Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Dia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”"
        ],
        "bg": "laundry"
       },
       {
        "kind": "text",
        "paras": [
-        "Ia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat dalam diam, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta."
+        "Dia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat tanpa bicara, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta."
        ],
        "bg": "laundry"
       },
       {
        "kind": "text",
        "paras": [
-        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
+        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, dia membanting celengan itu ke lantai."
        ],
        "bg": "piggy"
       },
@@ -10826,7 +10887,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai ia mencicit seperti anak ayam.",
+        "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai dia mencicit seperti anak ayam.",
         "Akhirnya, uangnya cukup."
        ],
        "bg": "piggy"
@@ -10843,7 +10904,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Seharian aku menjaga toko sendirian. Aku menimbang, menghitung harga, membungkus, dan menawar, dan setiap penjualan kucatat di buku. Waktu Papa pulang hari Minggu, ia membaca buku itu dua kali. Lalu ia melihat Koko, dan Koko mengangkat bahu. “Dia lebih jago,” katanya. “Aku lebih suka membetulkan radio.”",
+        "Seharian aku menjaga toko sendirian. Aku menimbang, menghitung harga, membungkus, dan menawar, dan setiap penjualan kucatat di buku. Waktu Papa pulang hari Minggu, dia membaca buku itu dua kali. Lalu dia melihat Koko, dan Koko mengangkat bahu. “Dia lebih jago,” katanya. “Aku lebih suka membetulkan radio.”",
         "Seminggu penuh Bun Bun memanggilku Bu Bos. Aku kesal setengah mati, dan justru karena itu ia makin rajin memanggilku begitu."
        ],
        "bg": "c12"
@@ -10854,8 +10915,8 @@ window.STORY = {
         "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintasi jalan.",
         "Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan Indonesia Raya. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.",
         "Adonan tidak bisa diburu-buru, begitu kata para tukang roti di Rasa. Tapi tidak ada yang pernah memberitahuku cara menyuruhnya menunggu.",
-        "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu.",
-        "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
+        "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu. Bulan ini sudah Agustus.",
+        "Bendera itu sampai di puncak satu baris terlalu cepat. Mau tidak mau kami tetap berdiri tegak dan terus bernyanyi sampai lagunya selesai.",
         "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar suara kecil, “Ci Maggie, sudah selesai belum, upacaranya?” Ini pasti Bun Bun.",
         "“Belum,” bisik Cici."
        ],
@@ -10878,21 +10939,21 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Waktu Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa, ia menawar harga sebutir telur dengan seorang pedagang pasar, dan kalah. “Dia lebih payah daripada Ko Awan,” bisik Bun Bun, cukup keras sampai Koko mendengar, dan Koko mendorongnya jatuh dari tikar."
+        "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, semua suaranya ia sendiri yang bawakan. Waktu Cepot muncul, si badut bermuka merah yang suka meledek semua orang, dari rakyat jelata sampai batara dewa, dia menawar harga sebutir telur dengan seorang pedagang pasar, dan kalah. “Dia lebih payah daripada Ko Awan,” bisik Bun Bun, cukup keras sampai Koko mendengar, dan Koko mendorongnya jatuh dari tikar."
        ],
        "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
-        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
+        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, tapi biar bagaimanapun, hitunganku memang selalu pas. Suatu malam Papa berdiri di dekat pintu kamar dan memperhatikanku menghitung sampai tiga kali."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "“Engkong-mu dulu punya cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”",
+        "“Engkong-mu dulu pernah cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”",
         "Aku memandangi uangku."
        ],
        "bg": "savings"
@@ -10900,56 +10961,56 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Yang mau tumbuh tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu ia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam."
+        "“Segala sesuatu akan tumbuh pada waktunya, tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu dia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Kalau Bun Bun tahu, semua orang pasti tahu."
+        "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Dan kalau Bun Bun tahu, semua orang pasti tahu."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku langsung todong Koko di tangga waktu dia mau naik. Mau marah, tapi musti bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
+        "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku todong Koko di tangga waktu dia mau naik. Mau marah, tapi harus sambil bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga rumah kami itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Ci Hwa yang melerai. Ia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya ia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
+        "Ci Hwa melerai kami. Dia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya dia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Malam berikutnya, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah ia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
+        "Malam berikutnya, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah dia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
        ],
        "bg": "laundry"
       },
       {
        "kind": "text",
        "paras": [
-        "Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Ia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”"
+        "Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Dia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”"
        ],
        "bg": "laundry"
       },
       {
        "kind": "text",
        "paras": [
-        "Ia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat dalam diam, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta."
+        "Dia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat tanpa bicara, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta."
        ],
        "bg": "laundry"
       },
       {
        "kind": "text",
        "paras": [
-        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
+        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, dia membanting celengan itu ke lantai."
        ],
        "bg": "piggy"
       },
@@ -10964,7 +11025,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai ia mencicit seperti anak ayam.",
+        "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai dia mencicit seperti anak ayam.",
         "Akhirnya, uangnya cukup."
        ],
        "bg": "piggy"
@@ -10991,8 +11052,8 @@ window.STORY = {
         "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintasi jalan.",
         "Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan Indonesia Raya. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.",
         "Kuhitung sisa lagunya dalam angka, seperti yang diajarkan Mang Udjo, lalu kuhitung sisa tarikan talinya. Lagunya masih jauh lebih panjang daripada talinya.",
-        "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu.",
-        "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
+        "Pelan-pelan, kataku dalam hati. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu. Bulan ini sudah Agustus.",
+        "Bendera itu sampai di puncak satu baris terlalu cepat. Mau tidak mau kami tetap berdiri tegak dan terus bernyanyi sampai lagunya selesai.",
         "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar, sebuah suara kecil menyenandungkan nada terakhir lagu itu, sedikit terlambat, tapi tepat sekali nadanya.",
         "“Bun Bun,” bisik Cici, “lagunya sudah selesai.”",
         "“Belum,” kata Bun Bun, lalu menyenandungkannya sekali lagi sampai napasnya habis."
@@ -11002,7 +11063,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku di barisan ketiga. Waktu barisan kami lewat, kudengar Bun Bun di pinggir jalan menyenandungkan Manuk Dadali keras-keras, padahal Cici berdiri tepat di sebelahnya. Sepanjang jalan aku melotot ke arahnya. Ia nyengir lalu memberi hormat."
+        "Sesudah itu barisan pawai sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku di barisan ketiga. Waktu barisan kami lewat, kudengar Bun Bun di pinggir jalan nyanyi Manuk Dadali keras-keras, padahal Cici berdiri tepat di sebelahnya. Sepanjang jalan aku melotot ke arahnya. Dia nyengir lalu memberi hormat."
        ],
        "bg": "d12"
       },
@@ -11023,21 +11084,21 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Kali ini Bun Bun sudah hafal lelucon Cepot sebelum Cepot mengucapkannya, dan ia ikut mengucapkannya dengan suara yang sama cempreng dan kurang ajarnya, sampai ibu-ibu di depan kami menoleh dan melotot. Cici memandanginya dengan heran. “Kamu belajar dari mana?” “Rahasia,” kata Bun Bun, dan aku mencubitnya."
+        "Kali ini Bun Bun sudah hafal lelucon Cepot sebelum Cepot mengucapkannya, dan dia ikut mengucapkannya dengan suara yang sama cempreng dan kurang ajarnya, sampai ibu-ibu di depan kami menoleh dan melotot. Cici memandanginya dengan heran. “Kamu belajar dari mana?” “Rahasia,” kata Bun Bun, dan aku mencubitnya."
        ],
        "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
-        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
+        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, tapi biar bagaimanapun, hitunganku memang selalu pas. Suatu malam Papa berdiri di dekat pintu kamar dan memperhatikanku menghitung sampai tiga kali."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "“Engkong-mu dulu punya cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”",
+        "“Engkong-mu dulu pernah cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”",
         "Aku memandangi uangku."
        ],
        "bg": "savings"
@@ -11045,56 +11106,56 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Yang mau tumbuh tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu ia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam."
+        "“Segala sesuatu akan tumbuh pada waktunya, tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu dia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Kalau Bun Bun tahu, semua orang pasti tahu."
+        "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Dan kalau Bun Bun tahu, semua orang pasti tahu."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku langsung todong Koko di tangga waktu dia mau naik. Mau marah, tapi musti bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
+        "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku todong Koko di tangga waktu dia mau naik. Mau marah, tapi harus sambil bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga rumah kami itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Ci Hwa yang melerai. Ia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya ia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
+        "Ci Hwa melerai kami. Dia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya dia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Malam berikutnya, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah ia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
+        "Malam berikutnya, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah dia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
        ],
        "bg": "laundry"
       },
       {
        "kind": "text",
        "paras": [
-        "Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Ia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”"
+        "Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Dia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”"
        ],
        "bg": "laundry"
       },
       {
        "kind": "text",
        "paras": [
-        "Ia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat dalam diam, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta."
+        "Dia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat tanpa bicara, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta."
        ],
        "bg": "laundry"
       },
       {
        "kind": "text",
        "paras": [
-        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
+        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, dia membanting celengan itu ke lantai."
        ],
        "bg": "piggy"
       },
@@ -11109,7 +11170,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai ia mencicit seperti anak ayam.",
+        "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai dia mencicit seperti anak ayam.",
         "Akhirnya, uangnya cukup."
        ],
        "bg": "piggy"
@@ -11119,14 +11180,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Awal Agustus Bun Bun masuk angin. Mula-mula bersin sekali waktu sarapan, dan menjelang malam badannya sudah panas, ia merana dan marah-marah, terbungkus sarung di ranjang Mama."
+        "Awal Agustus Bun Bun masuk angin. Mula-mula bersin sekali waktu sarapan, dan menjelang malam badannya sudah panas, dia lemas dan marah-marah, terbungkus sarung di ranjang Mama."
        ],
        "bg": "e12"
       },
       {
        "kind": "text",
        "paras": [
-        "Aku yang mengambil alih. Kubuatkan teh jahe seperti yang diajarkan Pak Hendra, pakai gula aren supaya mau diminum. Kuolesi dada dan telapak kakinya dengan minyak kayu putih sampai kamar itu wangi seperti hutan. Aku meminjam termometer dari apotek, mengibaskannya hati-hati, dan mengukur suhunya pagi dan malam, lalu menuliskan setiap angka di selembar kertas dengan jamnya di sebelahnya, seperti yang kulihat di resep-resep."
+        "Aku yang merawatnya. Kubuatkan teh jahe seperti yang diajarkan Pak Hendra, pakai gula aren supaya mau diminum. Kuolesi dada dan telapak kakinya dengan minyak kayu putih sampai kamar itu wangi. Aku meminjam termometer dari apotek, mengibaskannya hati-hati, dan mengukur suhunya pagi dan malam, lalu menuliskan setiap angka di selembar kertas dengan jamnya di sebelahnya, seperti yang kulihat di resep-resep."
        ],
        "bg": "e12"
       },
@@ -11157,9 +11218,9 @@ window.STORY = {
        "paras": [
         "Pertengahan Agustus seluruh kota berdandan merah putih. Bendera dipasang di setiap pagar, dan umbul-umbul kertas dibentangkan melintasi jalan.",
         "Pagi tanggal tujuh belas, sebelum pawai, empat ratus anak perempuan berbaris di halaman Santa Angela dan menyanyikan Indonesia Raya. Benderanya naik terlalu cepat. Semua orang di halaman bisa melihatnya. Refreinnya masih harus diulang sekali lagi, padahal bendera sudah lebih dari separuh jalan. Kakak kelas yang memegang talinya mulai melambat, tarikan demi tarikan, telinganya memerah.",
-        "Anak di sebelahku mulai oleng. Matahari sudah menyengat tengkuk kami, dan mungkin dia belum sarapan. Dengan tangan yang bebas kupegang bagian belakang rompinya tanpa menoleh, dan tidak kulepaskan. Demi dia, seharusnya bendera itu cepat-cepat sampai.",
-        "Tetap saja kataku dalam hati, pelan-pelan. Pelan-pelan. Aku tidak yakin yang kupikirkan masih bendera itu.",
-        "Bendera itu sampai di puncak satu baris terlalu cepat. Tidak ada yang bisa dilakukan selain berdiri tegak dan terus bernyanyi sampai lagunya menyusul.",
+        "Anak di sebelahku mulai oleng. Matahari sudah menyengat, dan mungkin dia belum sarapan. Dengan tangan kiriku kupegang bagian belakang rompinya. Aku ajak dia duduk di pinggir, sambil kubopong di pundakku.",
+        "“Pelan-pelan saja, kita ke pinggir, yuk,” bisikku. Pelan-pelan. Pelan-pelan. Andai hal-hal lain juga bisa berjalan lebih pelan. Bulan ini sudah Agustus.",
+        "Bendera itu sampai di puncak satu baris terlalu cepat. Semua anak terus bernyanyi sampai lagunya selesai. Aku ambilkan teh manis untuk temanku dan aku titipkan dia ke tim P3K sambil aku kembali ke barisan.",
         "Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar bersin, sisa terakhir masuk angin Bun Bun, begitu keras sampai burung-burung di atap beterbangan.",
         "“Maaf, Pahlawan,” kata sebuah suara kecil.",
         "“Sst,” bisik Cici. “Belum selesai.”"
@@ -11183,21 +11244,21 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun mengumumkan bahwa pasien yang sudah sembuh boleh begadang, dan ia bertahan sampai Cepot muncul, si badut bermuka merah yang mengolok-olok semua orang, bahkan para dewa. Lalu ia tertawa begitu keras sampai aku mengukur suhunya sekali lagi, untuk berjaga-jaga."
+        "Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya ia sendiri yang bawakan. Bun Bun mengumumkan bahwa pasien yang sudah sembuh boleh begadang, dan dia bertahan sampai Cepot muncul, si badut bermuka merah yang suka meledek semua orang, dari rakyat jelata sampai batara dewa. Lalu dia tertawa begitu keras sampai mukanya memerah. Aku mengukur suhunya sekali lagi, untuk berjaga-jaga. Siapa tahu."
        ],
        "bg": "wayang2"
       },
       {
        "kind": "text",
        "paras": [
-        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, seolah uang itu bisa beranak kalau tidak ditunggui. Suatu malam Papa berdiri di ambang pintu dan memperhatikanku menghitung sampai tiga kali."
+        "Setiap malam, selagi Cici di atap bersama bunga-bunganya, kutebarkan lembaran-lembaran uang di atas kasur dan kuhitung, lalu kuhitung lagi, tapi biar bagaimanapun, hitunganku memang selalu pas. Suatu malam Papa berdiri di dekat pintu kamar dan memperhatikanku menghitung sampai tiga kali."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "“Engkong-mu dulu punya cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”",
+        "“Engkong-mu dulu pernah cerita,” katanya. “Di kampungnya ada petani yang tidak sabar menunggu padinya tumbuh. Jadi suatu malam ia pergi ke sawah dan menarik setiap batang bibit sedikit ke atas, supaya cepat besar.” Papa bersandar di kusen pintu. “Paginya, semuanya mati.”",
         "Aku memandangi uangku."
        ],
        "bg": "savings"
@@ -11205,56 +11266,56 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Yang mau tumbuh tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu ia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam."
+        "“Segala sesuatu akan tumbuh pada waktunya, tidak bisa ditarik-tarik, Lin,” kata Papa. “Disiram, lalu ditunggu.” Lalu dia mematikan lampu, dan aku menghitung uangku sekali lagi dalam gelap, dengan ujung jari, diam-diam."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Kalau Bun Bun tahu, semua orang pasti tahu."
+        "Sejauh ini, cuma Papa yang tahu soal misiku untuk Cici ini. Tapi di rumah ini, yang namanya rahasia umurnya tidak panjang; dindingnya terlalu tipis dan orangnya terlalu banyak. Sekali Koko melihat buku antaranku, dia langsung tahu. Seperti cara dia menebak segala hal. Jitu. Entah sengaja atau tidak, dia cerita ke Bun Bun. Dan kalau Bun Bun tahu, semua orang pasti tahu."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku langsung todong Koko di tangga waktu dia mau naik. Mau marah, tapi musti bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
+        "Aku kaget, panik, dan mukaku panas. Saking kesalnya, aku todong Koko di tangga waktu dia mau naik. Mau marah, tapi harus sambil bisik-bisik, supaya Cici tidak dengar. Kalau kamu belum tahu, tangga rumah kami itu seperti bel gereja, suara dari situ terdengar ke seluruh rumah. Dan marah-marah sambil bisik-bisik itu bikin cape. Semua energi musti ditekan ke dalam suara yang kecil."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Ci Hwa yang melerai. Ia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya ia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
+        "Ci Hwa melerai kami. Dia menyuruh kami berdua duduk di anak tangga paling bawah dan mendengarkan masing-masing tanpa memotong. “Ko Awan, harusnya Koko tidak bilang-bilang,” katanya. “Lin, dia menghitung-hitung itu karena mau bantu. Sekarang kita semua sudah ikut, jadi sekalian saja kita kerjakan dengan benar.” Besok paginya ada daftar baru dengan tulisan tangannya yang rapi: siapa yang mengajak Cici pergi setiap Sabtu supaya dia sibuk, di mana uang antaran disembunyikan, dan siapa yang memastikan semua orang tiba di stasiun tepat waktu."
        ],
        "bg": "savings"
       },
       {
        "kind": "text",
        "paras": [
-        "Malam berikutnya, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah ia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
+        "Malam berikutnya, sambil melipat cucian berdua, aku bertanya kepada Ci Hwa apakah dia sungguh-sungguh waktu itu, soal jadi ibu rumah tangga. Dua tahun lalu kelasnya juga menulis karangan yang sama untuk Suster Fransiska."
        ],
        "bg": "laundry"
       },
       {
        "kind": "text",
        "paras": [
-        "Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Ia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”"
+        "Ci Hwa meratakan sebuah sarung bantal. “Aku tulis ‘guru’, karena semua orang menulis begitu.” Dia melipatnya jadi dua, lalu jadi dua lagi. “Ci Maggie pergi ke Belanda. Ko Awan baca-baca soal Jerman di bawah selimut pakai senter. Papa sama Mama tidak bisa mengirim kita semua, Lin. Lagi pula, kalau semua pergi, siapa yang jaga rumah? Toko, Mama, Bun Bun, bunga-bunga Ci Maggie?”"
        ],
        "bg": "laundry"
       },
       {
        "kind": "text",
        "paras": [
-        "Ia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat dalam diam, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta."
+        "Dia mengatakannya biasa saja, seperti membacakan daftar untuk besok. Aku tidak tahu harus berkata apa, jadi aku membantu melipat sisanya. Sarung bantal, handuk, seprai yang masih hangat dari jemuran. Kami melipat tanpa bicara, dan untuk pertama kalinya aku memperhatikan tangan Ci Hwa: cekatan, tidak pernah ragu, tangan yang selama ini selalu ada tanpa pernah diminta."
        ],
        "bg": "laundry"
       },
       {
        "kind": "text",
        "paras": [
-        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, ia membanting celengan itu ke lantai."
+        "Suatu malam, selagi Cici pergi, Bun Bun masuk ke kamar membawa celengan tanahnya, berbentuk ayam jago, dicat merah dan kuning. “Kata Ko Awan, Ci lagi nabung buat hadiah Ci Maggie,” katanya dengan serius. “Aku mau ikut.” Dan sebelum aku sempat mencegah, dia membanting celengan itu ke lantai."
        ],
        "bg": "piggy"
       },
@@ -11269,7 +11330,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai ia mencicit seperti anak ayam.",
+        "Aku tertawa sampai menangis, lalu memeluk adikku erat-erat sampai dia mencicit seperti anak ayam.",
         "Akhirnya, uangnya cukup."
        ],
        "bg": "piggy"
@@ -11319,7 +11380,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Penanya tidak.",
-       "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, tidak ketus. “Seorang nona. Bayar tunai.” Ia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
+       "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
       ]
      },
      {
@@ -11356,7 +11417,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Penanya tidak.",
-        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, tidak ketus. “Seorang nona. Bayar tunai.” Ia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
+        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
        ]
       },
       {
@@ -11385,7 +11446,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Penanya tidak.",
-        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, tidak ketus. “Seorang nona. Bayar tunai.” Ia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
+        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
        ]
       },
       {
@@ -11414,7 +11475,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Penanya tidak.",
-        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, tidak ketus. “Seorang nona. Bayar tunai.” Ia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
+        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
        ]
       },
       {
@@ -11443,7 +11504,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Penanya tidak.",
-        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, tidak ketus. “Seorang nona. Bayar tunai.” Ia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
+        "“Sudah laku minggu lalu, Neng,” kata bapak di balik meja, mungkin setengah merasa bersalah, setengah kasihan. “Dibeli sama seorang nona. Dia bayar tunai.” Dia menawarkan satu set pensil sebagai gantinya, juga sebuah buku harian bergambar bunga tulip. Aku menggeleng. Aku tidak sanggup bicara."
        ]
       },
       {
@@ -11499,7 +11560,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
+       "Dia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
       ]
      },
      {
@@ -11511,7 +11572,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku sketsa Oma Lies menyembul dari dalamnya. “Kalau yang itu, tidak ada orang lain di dunia yang bisa kasih.”"
+       "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Solusi kamu kurang tepat,” katanya akhirnya. “Lin,” lanjutnya, “pena seperti itu pasti banyak di Belanda. Bahkan pena khusus ahli hukum.” Dia menyenggol tasku dengan kakinya. Ujung buku sketsa Oma Lies menyembul dari dalamnya. “Kalau yang itu, tidak ada orang lain di dunia yang bisa kasih.”"
       ]
      },
      {
@@ -11523,7 +11584,7 @@ window.STORY = {
      {
       "kind": "list",
       "bp": "bp5",
-      "q": "Apa yang kulakukan dengan uang dan gagasanku?",
+      "q": "Apa yang kulakukan dengan uang dan ide hadiahku?",
       "opts": [
        {
         "id": "sketchbook",
@@ -11546,7 +11607,7 @@ window.STORY = {
        {
         "id": "hug",
         "key": "C",
-        "label": "Menyerahkan uangnya kepada Mama untuk toko, dan hanya memberi Cici pelukan",
+        "label": "Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama",
         "hint": "",
         "main": false,
         "written": true,
@@ -11574,7 +11635,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
+        "Dia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
        ]
       },
       {
@@ -11586,7 +11647,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung selembar foto menyembul dari dalamnya."
+        "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Solusi kamu kurang tepat,” katanya akhirnya. “Lin,” lanjutnya, “pena seperti itu pasti banyak di Belanda. Bahkan pena khusus ahli hukum.” Dia menyenggol tasku dengan kakinya. Ujung selembar foto menyembul dari dalamnya."
        ]
       },
       {
@@ -11605,7 +11666,7 @@ window.STORY = {
       {
        "kind": "list",
        "bp": "bp5",
-       "q": "Apa yang kulakukan dengan uang dan gagasanku?",
+       "q": "Apa yang kulakukan dengan uang dan ide hadiahku?",
        "opts": [
         {
          "id": "portrait",
@@ -11628,7 +11689,7 @@ window.STORY = {
         {
          "id": "hug",
          "key": "C",
-         "label": "Menyerahkan uangnya kepada Mama untuk toko, dan hanya memberi Cici pelukan",
+         "label": "Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama",
          "hint": "",
          "main": false,
          "written": true,
@@ -11648,7 +11709,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
+        "Dia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
        ]
       },
       {
@@ -11660,7 +11721,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku penjualanku menyembul dari dalamnya."
+        "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Solusi kamu kurang tepat,” katanya akhirnya. “Lin,” lanjutnya, “pena seperti itu pasti banyak di Belanda. Bahkan pena khusus ahli hukum.” Dia menyenggol tasku dengan kakinya. Ujung buku penjualanku menyembul dari dalamnya."
        ]
       },
       {
@@ -11686,7 +11747,7 @@ window.STORY = {
       {
        "kind": "list",
        "bp": "bp5",
-       "q": "Apa yang kulakukan dengan uang dan gagasanku?",
+       "q": "Apa yang kulakukan dengan uang dan ide hadiahku?",
        "opts": [
         {
          "id": "recipes",
@@ -11709,7 +11770,7 @@ window.STORY = {
         {
          "id": "hug",
          "key": "C",
-         "label": "Menyerahkan uangnya kepada Mama untuk toko, dan hanya memberi Cici pelukan",
+         "label": "Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama",
          "hint": "",
          "main": false,
          "written": true,
@@ -11729,7 +11790,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
+        "Dia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
        ]
       },
       {
@@ -11741,7 +11802,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Kartu bambu itu menyembul dari dalamnya."
+        "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Solusi kamu kurang tepat,” katanya akhirnya. “Lin,” lanjutnya, “pena seperti itu pasti banyak di Belanda. Bahkan pena khusus ahli hukum.” Dia menyenggol tasku dengan kakinya. Kartu bambu itu menyembul dari dalamnya."
        ]
       },
       {
@@ -11766,7 +11827,7 @@ window.STORY = {
       {
        "kind": "list",
        "bp": "bp5",
-       "q": "Apa yang kulakukan dengan uang dan gagasanku?",
+       "q": "Apa yang kulakukan dengan uang dan ide hadiahku?",
        "opts": [
         {
          "id": "sol",
@@ -11789,7 +11850,7 @@ window.STORY = {
         {
          "id": "hug",
          "key": "C",
-         "label": "Menyerahkan uangnya kepada Mama untuk toko, dan hanya memberi Cici pelukan",
+         "label": "Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama",
          "hint": "",
          "main": false,
          "written": true,
@@ -11809,7 +11870,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Ia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
+        "Dia memboncengkanku menembus udara malam yang sejuk ke Alun-alun. Lampu-lampu sudah menyala di sekeliling Masjid Agung, gerobak-gerobak makanan mengepulkan uap, dan bau jagung bakar bercampur dengan bau tanah yang baru disiram hujan sore. Koko membeli dua gelas bandrek dengan uangnya sendiri, hal yang belum pernah terjadi seumur hidupku. Jahe dan gula merahnya membakar tenggorokan, dengan cara yang menyenangkan."
        ]
       },
       {
@@ -11821,7 +11882,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku catatan obatku menyembul dari dalamnya. “Tapi siapa yang bikinkan dia teh jahe?”"
+        "Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Solusi kamu kurang tepat,” katanya akhirnya. “Lin,” lanjutnya, “pena seperti itu pasti banyak di Belanda. Bahkan pena khusus ahli hukum.” Dia menyenggol tasku dengan kakinya. Ujung buku catatan obatku menyembul dari dalamnya. “Tapi siapa yang bikinkan dia teh jahe?”"
        ]
       },
       {
@@ -11840,7 +11901,7 @@ window.STORY = {
       {
        "kind": "list",
        "bp": "bp5",
-       "q": "Apa yang kulakukan dengan uang dan gagasanku?",
+       "q": "Apa yang kulakukan dengan uang dan ide hadiahku?",
        "opts": [
         {
          "id": "tin",
@@ -11863,7 +11924,7 @@ window.STORY = {
         {
          "id": "hug",
          "key": "C",
-         "label": "Menyerahkan uangnya kepada Mama untuk toko, dan hanya memberi Cici pelukan",
+         "label": "Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama",
          "hint": "",
          "main": false,
          "written": true,
@@ -11904,7 +11965,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Minggu malam, Cici seharusnya berkemas. Tapi ia malah berdiri di balik meja toko, mengerutkan dahi memandangi bon lada putih dari Mang Ujang.",
+       "Minggu malam, Cici seharusnya berkemas. Tapi dia malah berdiri di balik meja toko, mengerutkan dahi memandangi bon lada putih dari Mang Ujang.",
        "“Papa, Mang Ujang kasih harganya kemahalan.”"
       ],
       "bg": "shop"
@@ -11913,7 +11974,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Sejak kamu kuliah memang segitu harganya,” kata Papa.",
-       "“Berarti sejak aku kuliah dia menang terus.” Cici meletakkan bon itu. “Waktu pertama kali Papa suruh aku ke sana, umurku dua belas. Sepagian aku menawar sampai harganya turun. Di tengah-tengah, Mang Ujang menuangkan segelas teh buatku, supaya aku kuat menawar lagi.” Ia tertawa, lalu tawanya berhenti. “Nanti di Leiden, aku menawar lada sama siapa?”"
+       "“Berarti sejak aku kuliah dia menang terus.” Cici meletakkan bon itu. “Waktu pertama kali Papa suruh aku ke sana, umurku dua belas. Sepagian aku menawar sampai harganya turun. Di tengah-tengah, Mang Ujang menuangkan segelas teh buatku, supaya aku kuat menawar lagi.” Dia tertawa, lalu tawanya berhenti. “Nanti di Leiden, aku menawar lada sama siapa?”"
       ],
       "bg": "shop"
      },
@@ -11928,7 +11989,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Aku terus memilah kacang merah dan tidak berkata apa-apa. Tapi aku teringat bagian belakang jadwal pelajaranku, tempat Mang Ujang duduk di antara karung-karungnya dengan timbangan di sampingnya, seolah-olah menunggu Cici menyebut harga."
+       "Aku terus memilah kacang merah dan tidak berkata apa-apa. Tapi aku teringat bagian belakang jadwal pelajaranku yang kugambar di bemo, tempat Mang Ujang duduk di antara karung-karungnya dengan timbangan di sampingnya, seolah-olah menunggu Cici menyebut harga."
       ],
       "bg": "shop"
      },
@@ -11944,7 +12005,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Pada malam kedua aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+       "Pada malam kedua aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
       ],
       "when": {
        "bp5": "sketchbook"
@@ -11954,7 +12015,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+       "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
       ],
       "when": {
        "bp5": "sketchbook"
@@ -11964,7 +12025,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
       ],
       "when": {
        "bp5": "sketchbook"
@@ -12050,7 +12111,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+       "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
       ],
       "when": {
        "bp5": "diary"
@@ -12060,7 +12121,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+       "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
       ],
       "when": {
        "bp5": "diary"
@@ -12070,7 +12131,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
       ],
       "when": {
        "bp5": "diary"
@@ -12111,7 +12172,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+       "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
       ],
       "when": {
        "bp5": "hug"
@@ -12121,7 +12182,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+       "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
       ],
       "when": {
        "bp5": "hug"
@@ -12131,7 +12192,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
       ],
       "when": {
        "bp5": "hug"
@@ -12268,7 +12329,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Hari Rabu aku main bulu tangkis,” kata Koko kepada Cici waktu makan malam. “Sekalian kuantar ke Seni Abadi. Ci Maggie kan masih perlu foto buat kartu mahasiswa.”",
+        "“Hari Rabu aku main bulutangkis,” kata Koko kepada Cici waktu makan malam. “Sekalian kuantar ke Seni Abadi. Ci Maggie kan masih perlu foto buat kartu mahasiswa.”",
         "“Sejak kapan kamu main hari Rabu?”"
        ],
        "when": {
@@ -12342,7 +12403,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "portrait"
@@ -12352,7 +12413,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
        ],
        "when": {
         "bp5": "portrait"
@@ -12362,7 +12423,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
        ],
        "when": {
         "bp5": "portrait"
@@ -12431,7 +12492,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Bisa saya ulang satu lagi,” katanya sesudah itu, di bawah lampu merah.",
-        "Wajah-wajah itu muncul dari kertas satu per satu. Enam orang tertawa dan satu orang menangis, berdesakan di satu bangku. Yang paling kecil sudah kalah total. Ia tertawa begitu keras sampai matanya hilang."
+        "Wajah-wajah itu muncul dari kertas satu per satu. Enam orang tertawa dan satu orang menangis, berdesakan di satu bangku. Yang paling kecil sudah kalah total. Dia tertawa begitu keras sampai matanya hilang."
        ],
        "when": {
         "bp5": "portrait"
@@ -12481,7 +12542,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "diary"
@@ -12491,7 +12552,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
        ],
        "when": {
         "bp5": "diary"
@@ -12501,7 +12562,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
        ],
        "when": {
         "bp5": "diary"
@@ -12543,7 +12604,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "hug"
@@ -12553,7 +12614,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
        ],
        "when": {
         "bp5": "hug"
@@ -12563,7 +12624,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
        ],
        "when": {
         "bp5": "hug"
@@ -12676,7 +12737,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Semua itu harus selesai sebelum Cici pulang. Menurut daftar Ci Hwa, Koko bertugas mengajak Cici berpamitan ke semua gedung bulu tangkis di Bandung. Setiap sore Cici pulang dengan wajah bingung."
+        "Semua itu harus selesai sebelum Cici pulang. Menurut daftar Ci Hwa, Koko bertugas mengajak Cici berpamitan ke semua gedung bulutangkis di Bandung. Setiap sore Cici pulang dengan wajah bingung."
        ],
        "when": {
         "bp5": "recipes"
@@ -12749,7 +12810,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "recipes"
@@ -12759,7 +12820,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
        ],
        "when": {
         "bp5": "recipes"
@@ -12769,7 +12830,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
        ],
        "when": {
         "bp5": "recipes"
@@ -12818,7 +12879,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "diary"
@@ -12828,7 +12889,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
        ],
        "when": {
         "bp5": "diary"
@@ -12838,7 +12899,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
        ],
        "when": {
         "bp5": "diary"
@@ -12880,7 +12941,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "hug"
@@ -12890,7 +12951,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
        ],
        "when": {
         "bp5": "hug"
@@ -12900,7 +12961,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
        ],
        "when": {
         "bp5": "hug"
@@ -13026,7 +13087,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "sol"
@@ -13036,7 +13097,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
        ],
        "when": {
         "bp5": "sol"
@@ -13046,7 +13107,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
        ],
        "when": {
         "bp5": "sol"
@@ -13105,7 +13166,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "diary"
@@ -13115,7 +13176,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
        ],
        "when": {
         "bp5": "diary"
@@ -13125,7 +13186,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
        ],
        "when": {
         "bp5": "diary"
@@ -13167,7 +13228,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "hug"
@@ -13177,7 +13238,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
        ],
        "when": {
         "bp5": "hug"
@@ -13187,7 +13248,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
        ],
        "when": {
         "bp5": "hug"
@@ -13308,7 +13369,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "tin"
@@ -13318,7 +13379,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
        ],
        "when": {
         "bp5": "tin"
@@ -13328,7 +13389,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
        ],
        "when": {
         "bp5": "tin"
@@ -13419,7 +13480,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "diary"
@@ -13429,7 +13490,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
        ],
        "when": {
         "bp5": "diary"
@@ -13439,7 +13500,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
        ],
        "when": {
         "bp5": "diary"
@@ -13479,7 +13540,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
+        "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara."
        ],
        "when": {
         "bp5": "hug"
@@ -13489,7 +13550,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
+        "Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
        ],
        "when": {
         "bp5": "hug"
@@ -13499,7 +13560,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
        ],
        "when": {
         "bp5": "hug"
@@ -13570,13 +13631,13 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal perjalanan, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda."
+       "Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda."
       ]
      },
      {
       "kind": "text",
       "paras": [
-       "“Kalau di Belanda ada yang tanya soal timbangan,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
+       "“Kalau di Belanda ada yang cerita soal timbangan di Bandung,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
        "Kami semua menoleh. Baru kali itu Papa membenarkan cerita Engkong."
       ]
      },
@@ -13590,7 +13651,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Peron berbau asap batu bara, kue basah, dan hujan. Lokomotif mendesis seperti binatang besar yang tidak sabar. Mang Ujang datang menyusuri peron, pecinya terdorong ke belakang, napasnya terengah-engah, tangannya memegang bungkusan kecil kertas cokelat.",
+       "Peron itu berbau asap batu bara, kue basah, dan hujan. Lokomotif kereta Cici mendesis seperti binatang besar yang tidak sabar. Mang Ujang datang menyusuri peron, pecinya terdorong ke belakang, napasnya terengah-engah, tangannya memegang bungkusan kecil kertas cokelat.",
        "“Cengkih,” katanya kepada Cici. “Buat di jalan, Neng.”"
       ]
      },
@@ -13605,14 +13666,14 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Gratis?” Cici menyipitkan mata. “Memangnya cengkihnya kenapa?”",
-       "Mang Ujang tertawa keras sekali sampai seorang kuli angkut menoleh. “Pintar pisan nawarnya,” katanya kepada Papa, sambil menyeka mata dengan pecinya. “Sekarang siapa yang mau nawar sama Mamang?”"
+       "Mang Ujang tertawa keras sekali sampai seorang kuli angkut menoleh. “Pintar pisan,” katanya kepada Papa, sambil menyeka mata dengan pecinya. “Sekarang siapa yang mau nawar sama Mamang?”"
       ]
      },
      {
       "kind": "text",
       "paras": [
        "Ketika kondektur meniup peluit pertama, kusodorkan buku sketsa itu ke tangan Cici. Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya.",
-       "Cici membukanya. Ia membalik halaman demi halaman dengan pelan: toko, timbangan, semut-semut. Di halaman Mang Ujang ia berhenti. Ia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis."
+       "Cici membukanya. Dia membalik halaman demi halaman dengan pelan: toko, timbangan, semut-semut. Di halaman Mang Ujang ia berhenti. Dia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis."
       ],
       "when": {
        "bp5": "sketchbook"
@@ -13631,7 +13692,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Lalu bulan. Ketika sampai di Gedung Merdeka dan anak perempuan kecil di pundak laki-laki itu, ia menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun, mengerjap-ngerjap kuat.",
+       "Lalu bulan. Ketika sampai di Gedung Merdeka dan anak perempuan kecil di pundak laki-laki itu, dia menutup mulut dengan tangannya dan menoleh ke Papa. Papa menatap atap stasiun, mengerjap-ngerjap kuat.",
        "“Lin-Lin,” katanya. “Lin-Lin.”"
       ],
       "when": {
@@ -13643,7 +13704,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Ketika kondektur meniup peluit pertama, kusodorkan buku harian itu ke tangan Cici. Bun Bun mengulurkan kancingnya. “Buat keadaan darurat,” katanya.",
-       "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan di dalamnya ada jadwal pelajaranku. Ia membuka lipatannya. Ia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis."
+       "Cici mengusap gambar tulip di sampulnya. “Bagus sekali,” katanya, lalu ia membukanya, dan di dalamnya ada jadwal pelajaranku. Ia membuka lipatannya. Dia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis."
       ],
       "when": {
        "bp5": "diary"
@@ -13662,7 +13723,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam sembilan, berhitung. Selasa, jam sepuluh, menyanyi.",
+       "Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam sembilan, Aritmatika. Selasa, jam sepuluh, menyanyi.",
        "“Jadi aku tahu kamu sedang di mana,” katanya pelan. “Setiap jam.”"
       ],
       "when": {
@@ -13692,7 +13753,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Ia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis.",
+       "Dia memandangi gambar itu, lalu memandangi orangnya, yang berdiri di situ dengan peci yang sama persis.",
        "“Hidung Mamang segede itu?” tanya Mang Ujang, melongok dari balik lengan Cici."
       ],
       "when": {
@@ -13703,7 +13764,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Persis segede itu,” kata Cici. “Lin-Lin, ini kamu yang gambar?”",
-       "Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam sembilan, berhitung. Selasa, jam sepuluh, menyanyi."
+       "Aku mengangguk. Cici membalik kertas itu, dan jarinya menyusuri kotak-kotaknya: Senin, jam sembilan, Aritmatika. Selasa, jam sepuluh, menyanyi."
       ],
       "when": {
        "bp5": "hug"
@@ -13731,7 +13792,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Lalu ia merogoh tasnya dan menekankan sebuah kotak kecil pipih ke tanganku. “Tadinya mau kukirim dari Jakarta,” katanya. “Buka.”"
+       "Lalu dia merogoh tasnya dan menekankan sebuah kotak kecil pipih ke tanganku. “Tadinya mau kukirim dari Jakarta,” katanya. “Buka.”"
       ]
      },
      {
@@ -13745,7 +13806,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Ahli hukum sudah punya banyak pena, Dik. Kamu yang butuh, buat surat-suratmu. Dan buat gambar-gambarmu.”",
-       "Seorang nona. Bayar tunai."
+       "…seorang nona. Dia bayar tunai."
       ],
       "bg": "penbox"
      },
@@ -13753,7 +13814,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Aku tidak bisa berkata apa-apa. Jadi kupeluk kakakku kuat-kuat, kotak itu terjepit di antara kami, sampai kondektur meniup peluit kedua.",
-       "“Terus siram bunga-bungaku,” bisik Cici di rambutku. “Kamu sama Ci Hwa. Melatinya suka ngambek kalau dilupakan.”"
+       "“Tolong siramin bunga-bungaku di atap ya,” bisik Cici di rambutku. “Kamu sama Ci Hwa. Melatinya suka ngambek kalau dilupakan.”"
       ],
       "bg": "hug"
      },
@@ -13860,7 +13921,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Lama Mama memandangi rel yang kosong. “Busur tidak pergi ke mana-mana,” katanya akhirnya. “Ia tetap di tempatnya, dan melengkung. Memang itu tugasnya. Tugas anak panah adalah terbang lebih jauh daripada yang bisa dicapai busur.” Ia meletakkan tangannya di kepalaku. “Suatu hari kamu juga akan terbang. Jangan terus-terusan menoleh ke belakang untuk melihat apakah kami masih berdiri. Kami pasti masih di sini.”"
+       "Lama Mama memandangi rel yang kosong. “Busur tidak pergi ke mana-mana,” katanya akhirnya. “Dia tetap di tempatnya, dan melengkung. Memang itu tugasnya. Tugas anak panah adalah melesat lebih jauh daripada yang bisa dicapai busur.” Ia meletakkan tangannya di kepalaku. “Suatu hari kamu juga akan terbang. Jangan terus-terusan menoleh ke belakang untuk melihat apakah kami masih berdiri. Kami pasti masih di sini.”"
       ],
       "bg": "track"
      },
@@ -13905,13 +13966,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal perjalanan, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda."
+        "Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "“Kalau di Belanda ada yang tanya soal timbangan,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
+        "“Kalau di Belanda ada yang cerita soal timbangan di Bandung,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
         "Kami semua menoleh. Baru kali itu Papa membenarkan cerita Engkong."
        ]
       },
@@ -14047,7 +14108,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lalu ia merogoh tasnya dan menekankan sebuah kotak kecil pipih ke tanganku. “Tadinya mau kukirim dari Jakarta,” katanya. “Buka.”"
+        "Lalu dia merogoh tasnya dan menekankan sebuah kotak kecil pipih ke tanganku. “Tadinya mau kukirim dari Jakarta,” katanya. “Buka.”"
        ]
       },
       {
@@ -14061,7 +14122,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Ahli hukum sudah punya banyak pena, Dik. Kamu yang butuh, buat surat-suratmu. Dan buat menulisi foto-fotomu.”",
-        "Seorang nona. Bayar tunai."
+        "…seorang nona. Dia bayar tunai."
        ],
        "bg": "penbox"
       },
@@ -14083,7 +14144,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Terus siram bunga-bungaku,” bisik Cici di rambutku. “Kamu sama Ci Hwa. Melatinya suka ngambek kalau dilupakan.”"
+        "“Tolong siramin bunga-bungaku di atap ya,” bisik Cici di rambutku. “Kamu sama Ci Hwa. Melatinya suka ngambek kalau dilupakan.”"
        ],
        "bg": "hug"
       },
@@ -14196,7 +14257,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lama Mama memandangi rel yang kosong. “Busur tidak pergi ke mana-mana,” katanya akhirnya. “Ia tetap di tempatnya, dan melengkung. Memang itu tugasnya. Tugas anak panah adalah terbang lebih jauh daripada yang bisa dicapai busur.” Ia meletakkan tangannya di kepalaku. “Suatu hari kamu juga akan terbang. Jangan terus-terusan menoleh ke belakang untuk melihat apakah kami masih berdiri. Kami pasti masih di sini.”"
+        "Lama Mama memandangi rel yang kosong. “Busur tidak pergi ke mana-mana,” katanya akhirnya. “Dia tetap di tempatnya, dan melengkung. Memang itu tugasnya. Tugas anak panah adalah melesat lebih jauh daripada yang bisa dicapai busur.” Ia meletakkan tangannya di kepalaku. “Suatu hari kamu juga akan terbang. Jangan terus-terusan menoleh ke belakang untuk melihat apakah kami masih berdiri. Kami pasti masih di sini.”"
        ],
        "bg": "track"
       },
@@ -14233,13 +14294,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal perjalanan, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda."
+        "Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "“Kalau di Belanda ada yang tanya soal timbangan,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
+        "“Kalau di Belanda ada yang cerita soal timbangan di Bandung,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
         "Kami semua menoleh. Baru kali itu Papa membenarkan cerita Engkong."
        ]
       },
@@ -14414,7 +14475,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lalu ia merogoh tasnya dan menekankan sebuah kotak kecil pipih ke tanganku. “Tadinya mau kukirim dari Jakarta,” katanya. “Buka.”"
+        "Lalu dia merogoh tasnya dan menekankan sebuah kotak kecil pipih ke tanganku. “Tadinya mau kukirim dari Jakarta,” katanya. “Buka.”"
        ]
       },
       {
@@ -14428,7 +14489,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Ahli hukum sudah punya banyak pena, Dik. Kamu yang butuh, buat surat-suratmu. Dan buat pembukuanmu, Bu Bos.”",
-        "Seorang nona. Bayar tunai."
+        "…seorang nona. Dia bayar tunai."
        ],
        "bg": "penbox"
       },
@@ -14450,7 +14511,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Terus siram bunga-bungaku,” bisik Cici di rambutku. “Kamu sama Ci Hwa. Melatinya suka ngambek kalau dilupakan.”"
+        "“Tolong siramin bunga-bungaku di atap ya,” bisik Cici di rambutku. “Kamu sama Ci Hwa. Melatinya suka ngambek kalau dilupakan.”"
        ],
        "bg": "hug"
       },
@@ -14532,7 +14593,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lama Mama memandangi rel yang kosong. “Busur tidak pergi ke mana-mana,” katanya akhirnya. “Ia tetap di tempatnya, dan melengkung. Memang itu tugasnya. Tugas anak panah adalah terbang lebih jauh daripada yang bisa dicapai busur.” Ia meletakkan tangannya di kepalaku. “Suatu hari kamu juga akan terbang. Jangan terus-terusan menoleh ke belakang untuk melihat apakah kami masih berdiri. Kami pasti masih di sini.”"
+        "Lama Mama memandangi rel yang kosong. “Busur tidak pergi ke mana-mana,” katanya akhirnya. “Dia tetap di tempatnya, dan melengkung. Memang itu tugasnya. Tugas anak panah adalah melesat lebih jauh daripada yang bisa dicapai busur.” Ia meletakkan tangannya di kepalaku. “Suatu hari kamu juga akan terbang. Jangan terus-terusan menoleh ke belakang untuk melihat apakah kami masih berdiri. Kami pasti masih di sini.”"
        ],
        "bg": "track"
       },
@@ -14569,13 +14630,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal perjalanan, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda."
+        "Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "“Kalau di Belanda ada yang tanya soal timbangan,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
+        "“Kalau di Belanda ada yang cerita soal timbangan di Bandung,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
         "Kami semua menoleh. Baru kali itu Papa membenarkan cerita Engkong."
        ]
       },
@@ -14727,7 +14788,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lalu ia merogoh tasnya dan menekankan sebuah kotak kecil pipih ke tanganku. “Tadinya mau kukirim dari Jakarta,” katanya. “Buka.”"
+        "Lalu dia merogoh tasnya dan menekankan sebuah kotak kecil pipih ke tanganku. “Tadinya mau kukirim dari Jakarta,” katanya. “Buka.”"
        ]
       },
       {
@@ -14741,7 +14802,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Ahli hukum sudah punya banyak pena, Dik. Kamu yang butuh, buat surat-suratmu. Dan tuliskan nada-nadanya buat aku. Semua lagumu. Aku mau tahu bunyinya.”",
-        "Seorang nona. Bayar tunai."
+        "…seorang nona. Dia bayar tunai."
        ],
        "bg": "penbox"
       },
@@ -14763,7 +14824,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Terus siram bunga-bungaku,” bisik Cici di rambutku. “Kamu sama Ci Hwa. Melatinya suka ngambek kalau dilupakan.”"
+        "“Tolong siramin bunga-bungaku di atap ya,” bisik Cici di rambutku. “Kamu sama Ci Hwa. Melatinya suka ngambek kalau dilupakan.”"
        ],
        "bg": "hug"
       },
@@ -14875,7 +14936,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lama Mama memandangi rel yang kosong. “Busur tidak pergi ke mana-mana,” katanya akhirnya. “Ia tetap di tempatnya, dan melengkung. Memang itu tugasnya. Tugas anak panah adalah terbang lebih jauh daripada yang bisa dicapai busur.” Ia meletakkan tangannya di kepalaku. “Suatu hari kamu juga akan terbang. Jangan terus-terusan menoleh ke belakang untuk melihat apakah kami masih berdiri. Kami pasti masih di sini.”"
+        "Lama Mama memandangi rel yang kosong. “Busur tidak pergi ke mana-mana,” katanya akhirnya. “Dia tetap di tempatnya, dan melengkung. Memang itu tugasnya. Tugas anak panah adalah melesat lebih jauh daripada yang bisa dicapai busur.” Ia meletakkan tangannya di kepalaku. “Suatu hari kamu juga akan terbang. Jangan terus-terusan menoleh ke belakang untuk melihat apakah kami masih berdiri. Kami pasti masih di sini.”"
        ],
        "bg": "track"
       },
@@ -14912,13 +14973,13 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal perjalanan, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda."
+        "Seluruh keluarga ikut ke stasiun: Papa dengan kemeja terbaiknya, Mama dengan rantang berisi bekal, Ci Hwa memeriksa daftar isi tiap koper untuk ketiga kalinya, Koko mengangkat koper paling berat tanpa disuruh, dan Bun Bun yang tidak membawa apa-apa tapi pura-pura keberatan. Cici akan naik kereta ke Jakarta, lalu dari sana terbang ke Belanda."
        ]
       },
       {
        "kind": "text",
        "paras": [
-        "“Kalau di Belanda ada yang tanya soal timbangan,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
+        "“Kalau di Belanda ada yang cerita soal timbangan di Bandung,” kata Papa kepada Cici, “bilang janjinya masih berlaku.”",
         "Kami semua menoleh. Baru kali itu Papa membenarkan cerita Engkong."
        ]
       },
@@ -14932,7 +14993,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Peron berbau asap batu bara, kue basah, dan hujan. Lokomotif mendesis seperti binatang besar yang tidak sabar. Yenny datang berlari-lari, kaus kakinya tinggi sebelah. “Aku ke sini sebagai dokternya Ci Maggie,” katanya, setelah napasnya kembali.",
+        "Peron itu berbau asap batu bara, kue basah, dan hujan. Lokomotif kereta Cici mendesis seperti binatang besar yang tidak sabar. Yenny datang berlari-lari, kaus kakinya tinggi sebelah. “Aku ke sini sebagai dokternya Ci Maggie,” katanya, setelah napasnya kembali.",
         "“Kamu empat belas tahun,” kata Koko."
        ]
       },
@@ -15035,7 +15096,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lalu ia merogoh tasnya dan menekankan sebuah kotak kecil pipih ke tanganku. “Tadinya mau kukirim dari Jakarta,” katanya. “Buka.”"
+        "Lalu dia merogoh tasnya dan menekankan sebuah kotak kecil pipih ke tanganku. “Tadinya mau kukirim dari Jakarta,” katanya. “Buka.”"
        ]
       },
       {
@@ -15049,7 +15110,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Ahli hukum sudah punya banyak pena, Dik. Kamu yang butuh, buat surat-suratmu. Dan buat menulis resep, suatu hari nanti.”",
-        "Seorang nona. Bayar tunai."
+        "…seorang nona. Dia bayar tunai."
        ],
        "bg": "penbox"
       },
@@ -15078,7 +15139,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Terus siram bunga-bungaku,” bisik Cici di rambutku. “Kamu sama Ci Hwa. Melatinya suka ngambek kalau dilupakan.”"
+        "“Tolong siramin bunga-bungaku di atap ya,” bisik Cici di rambutku. “Kamu sama Ci Hwa. Melatinya suka ngambek kalau dilupakan.”"
        ],
        "bg": "hug"
       },
@@ -15160,7 +15221,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lama Mama memandangi rel yang kosong. “Busur tidak pergi ke mana-mana,” katanya akhirnya. “Ia tetap di tempatnya, dan melengkung. Memang itu tugasnya. Tugas anak panah adalah terbang lebih jauh daripada yang bisa dicapai busur.” Ia meletakkan tangannya di kepalaku. “Suatu hari kamu juga akan terbang. Jangan terus-terusan menoleh ke belakang untuk melihat apakah kami masih berdiri. Kami pasti masih di sini.”"
+        "Lama Mama memandangi rel yang kosong. “Busur tidak pergi ke mana-mana,” katanya akhirnya. “Dia tetap di tempatnya, dan melengkung. Memang itu tugasnya. Tugas anak panah adalah melesat lebih jauh daripada yang bisa dicapai busur.” Ia meletakkan tangannya di kepalaku. “Suatu hari kamu juga akan terbang. Jangan terus-terusan menoleh ke belakang untuk melihat apakah kami masih berdiri. Kami pasti masih di sini.”"
        ],
        "bg": "track"
       },
@@ -17142,14 +17203,14 @@ window.BRANCHES = {
       "It was slow. But at the next corner he turned off Jalan Ahmad Yani into Jalan Gudang Utara, where bemos didn’t usually go, and then on through Jalan Jawa, and suddenly the traffic was gone. “The bemo has to go the long way round,” he said, pleased with himself. “A becak goes where it likes.”"
      ],
      [
-      "“You won’t pass Gedung Merdeka this way, though,” he added. Alin always looked at it from the bemo. In 1955 the leaders of twenty-nine nations from Asia and Africa had met there. Papa had stood on Jalan Asia Afrika with Cici, who was eight, on his shoulders, waving a little paper flag as the delegates walked by. Alin had only just been born."
+      "“You won’t pass Gedung Merdeka this way, though,” he added. On the bemo, Alin always went past it. In 1955 the leaders of twenty-nine nations from Asia and Africa had met there. Papa had stood on Jalan Asia Afrika with Cici, who was eight, on his shoulders, waving a little paper flag as the delegates walked by. Alin had been zero."
      ],
      [
       "Jalan Jawa was lined with old Dutch houses: white walls, deep verandas, red-tiled roofs, tall windows with their shutters half closed. Some had new names on the gate. Some looked as if nobody lived in them at all.",
       "Alin wondered who had lived there before. Rich people, surely: Dutch officials and plantation men, families with a cook and a gardener and a driver of their own. Which children had played in those gardens? Did they ever think about Bandung now, wherever they had gone? Engkong had bought the shop’s scale from someone like that."
      ],
      [
-      "She sat up high on the cushioned seat with the city sliding past, and a few rupiah’s worth of comfort felt like a small kind of freedom. People who lived in houses like those never had to count their rupiah, she thought. One day, when I’m successful, I’ll ride a becak anywhere I like and never count them either. Maybe I’ll even live behind one of those verandas.",
+      "She sat up high on the cushioned seat with the city sliding past and a soft breeze on her face, and a few rupiah’s worth of comfort felt like luxury. People who lived in houses like those never had to count their rupiah, she thought. One day, when I’m successful, I’ll ride a becak anywhere I like and never count them either. Maybe I’ll even live behind one of those verandas.",
       "The driver rang his bell at the gate of Santa Angela just as the first school bell sounded inside. Alin ran."
      ]
     ]
@@ -17158,8 +17219,8 @@ window.BRANCHES = {
     "rejoin": "Scene 3",
     "swap": [
      [
-      "Yenny sat at the next desk, and Alin was sure she already knew: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree and be a prosecutor or an advocate, or maybe a notary. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin.",
-      "Yenny sat at the next desk, already writing. Alin knew what it said, because she had heard it that morning: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree and be a prosecutor or an advocate, or maybe a notary. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin."
+      "Yenny sat at the next desk, and Alin was sure she already knew: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree. Ci Hwa said she was going to be a teacher. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin.",
+      "Yenny sat at the next desk, already writing. Alin knew what it said, because she had heard it that morning: a doctor, like her uncle in Jakarta. The girl behind them wanted to be a teacher. Alin, meanwhile, stared at the empty page. Cici was going to get her law degree. Ci Hwa said she was going to be a teacher. Koko was going to be something with machines, or maybe electronics. Alin was going to be… Alin."
      ],
      [
       "She cried quietly all the way home on the bemo. The lady with the basket of salted fish, a different lady but the same basket, handed her a corner of her kain to wipe her face and asked no questions.",
@@ -17172,7 +17233,9 @@ window.BRANCHES = {
       "They walked west along Jalan Ahmad Yani, swinging their satchels, past the rice stalls and the tailors pulling up their shutters. Yenny talked the whole way, as she always did."
      ],
      [
-      "Alin always stopped to look at Gedung Merdeka. In 1955 the leaders of twenty-nine nations from Asia and Africa had met there. Papa had stood on Jalan Asia Afrika with Cici, who was eight, on his shoulders, waving a little paper flag as the delegates walked by. Alin had only just been born.",
+      "Their way took them along Jalan Riau and into the leafy streets, past Siliwangi Stadium and the Taman Lalu Lintas, the children’s traffic park, and in through the back gate of Santa Angela.",
+      "“I like going this way,” said Yenny. “It’s cool, and there aren’t so many exhaust fumes.”",
+      "Alin’s bemo went quite the other way, hot and noisy, along the big main roads. By bemo she would have passed Gedung Merdeka. In 1955 the leaders of twenty-nine nations from Asia and Africa had met there. Papa had stood on Jalan Asia Afrika with Cici, who was eight, on his shoulders, waving a little paper flag as the delegates walked by. Alin had been zero.",
       "“Come on,” said Yenny, pulling her by the sleeve."
      ],
      [
@@ -17193,7 +17256,7 @@ window.BRANCHES = {
     "rejoin": "Scene 5",
     "pages": [
      [
-      "“I’m really happy for you,” Alin said, in a voice that was trying desperately to hide her feelings. It was like painting over a crack in a very large dam."
+      "“I’m really happy for you,” Alin said, in a voice that was trying desperately to hide her feelings. It was like patching a leaking dam with paper."
      ]
     ]
    },
@@ -17201,12 +17264,12 @@ window.BRANCHES = {
     "rejoin": "Scene 5",
     "swap": [
      "“Lin-Lin,” Cici whispered. “Are you still awake?”",
-     "“Lin-Lin,” Cici whispered. “You were very loud tonight.”"
+     "“Lin-Lin,” Cici whispered. “You asked that very loudly tonight.”"
     ],
     "pages": [
      [
       "Bun Bun stopped cheering. Cici’s smile wavered.",
-      "“There’s Koko, and there’s Ah Hwa,” Mama said gently. “We’ll all help.” Across the table, Ci Hwa simply nodded, the way she nodded at a list, as if she had already written it down. And Koko, Alin was almost sure, winked at her. A rare event. Maybe he saved signals like that for when she really needed calming down, like a superhero in the comics."
+      "“There’s Koko, and there’s Ah Hwa,” Mama said gently. “We’ll all help.” Across the table, Ci Hwa simply nodded, the way she checked a list, as if she had already written it down. And Koko, Alin was almost sure, winked at her. A rare event. Maybe he saved signals like that for when she really needed calming down, like a superhero in the comics."
      ],
      [
       "Alin’s face burned. She gathered up the empty bowls, fled to the kitchen and dumped them all in the sink. She scrubbed the rice pot harder than usual, as if all of this were its fault.",
@@ -17225,12 +17288,14 @@ window.BRANCHES = {
     "pages": [
      [
       "It was getting dark, and the jasmine smelled sweeter and sweeter. Cici’s plants stood in their biscuit tins along the parapet like a row of small, patient listeners.",
-      "Alin sat down among them and told them everything: that she was proud and that she was frightened, that Holland was so very far away, that she didn’t know who she would be without Cici to guide her. The jasmine didn’t answer. It just kept smelling sweet, which helped more than she expected."
+      "Alin sat down among them and told them everything: that she was proud, but frightened too, that Holland was so very far away, that she didn’t know who she would be without Cici to guide her. The jasmine didn’t answer. It just kept smelling sweet, which helped more than she expected."
      ],
      [
       "After a while the stairs creaked. Cici came up with two plates of rice and tempe, sat down beside her and handed her one.",
-      "“Lin. You don’t have to say anything,” Cici said.",
-      "So Alin didn’t. They ate in the dark, side by side, while the lights of Kiaracondong came on one by one."
+      "“Lin. Are you all right?”",
+      "Alin didn’t answer.",
+      "“You don’t have to say anything,” Cici said.",
+      "So Alin still didn’t. Perhaps she was a little relieved. They ate in the dark, side by side, while the lights of Kiaracondong came on one by one."
      ]
     ]
    }
@@ -17246,7 +17311,7 @@ window.BRANCHES = {
       "By half past nine the shop was full, and nobody was buying anything. Papa had carried the radio down and set it on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs, back in her nightdress, and forgot to look sick."
      ],
      [
-      "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
+      "The broadcast hissed and crackled. Far away, across the whole black sky, an astronaut was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
      ],
      [
       "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain."
@@ -17266,7 +17331,7 @@ window.BRANCHES = {
      {
       "kind": "text",
       "paras": [
-       "“I knew you’d notice,” said Alin. “But I wanted to be able to tell you about it, in case you missed it.”"
+       "“I knew you’d notice,” said Alin. If Yenny had secretly finished medical school already, it wouldn’t have surprised her. “But I wanted to make sure one of us heard it on the radio as it happened, so I could tell you about it.”"
       ],
       "bg": "visit"
      },
@@ -17281,7 +17346,7 @@ window.BRANCHES = {
      {
       "kind": "text",
       "paras": [
-       "“No. A star. Our own star, so we can telephone Ci Maggie from anywhere.” Everyone laughed, and Papa said maybe, one day."
+       "“No. A star. Our own star, so we can telephone Ci Maggie from anywhere, by way of the star.” Everyone laughed, and Papa said maybe, one day."
       ],
       "bg": "dinner"
      },
@@ -17333,7 +17398,7 @@ window.BRANCHES = {
       "kind": "text",
       "paras": [
        "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
-       "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+       "“She would have hidden,” said Mama. “With that noisy rocket.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
       ],
       "bg": "dinner",
       "one": 1
@@ -17387,7 +17452,7 @@ window.BRANCHES = {
         "hint": "",
         "main": false,
         "written": true,
-        "echo": "“Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
+        "echo": "“A professor is like a teacher, only with a very long list of qualifications,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
        }
       ]
      },
@@ -17415,7 +17480,7 @@ window.BRANCHES = {
        "By half past nine the shop was full, and nobody was buying anything. Papa had carried the radio down and set it on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs, back in her nightdress, and forgot to look sick."
       ],
       [
-       "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
+       "The broadcast hissed and crackled. Far away, across the whole black sky, an astronaut was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
       ],
       [
        "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain."
@@ -17438,7 +17503,7 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "“I knew you’d notice,” said Alin. “But I wanted to be able to tell you about it, in case you missed it.”"
+        "“I knew you’d notice,” said Alin. If Yenny had secretly finished medical school already, it wouldn’t have surprised her. “But I wanted to make sure one of us heard it on the radio as it happened, so I could tell you about it.”"
        ],
        "bg": "visit"
       },
@@ -17504,7 +17569,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
-        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+        "“She would have hidden,” said Mama. “With that noisy rocket.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -17558,7 +17623,7 @@ window.BRANCHES = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
+         "echo": "“A professor is like a teacher, only with a very long list of qualifications,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
         }
        ]
       }
@@ -17571,7 +17636,7 @@ window.BRANCHES = {
        "By half past nine the shop was full, and nobody was buying anything. Papa had carried the radio down and set it on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs, back in her nightdress, and forgot to look sick."
       ],
       [
-       "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
+       "The broadcast hissed and crackled. Far away, across the whole black sky, an astronaut was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
       ],
       [
        "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain."
@@ -17591,7 +17656,7 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "“I knew you’d notice,” said Alin. “But I wanted to be able to tell you about it, in case you missed it.”"
+        "“I knew you’d notice,” said Alin. If Yenny had secretly finished medical school already, it wouldn’t have surprised her. “But I wanted to make sure one of us heard it on the radio as it happened, so I could tell you about it.”"
        ],
        "bg": "visit"
       },
@@ -17606,7 +17671,7 @@ window.BRANCHES = {
        "At four o’clock Alin was behind the counter at Rasa when the radio on the shelf played it all again: the crackle, the long silence, the voice. The two Dutch ladies put down their forks. The students stopped arguing. Nobody touched their ice cream. It melted slowly in the tall glasses, and nobody minded."
       ],
       [
-       "When it was over, Bu Wati took the scoop and filled a little dish for everyone in the room, the bakers too. “For the moon,” she said. “On the house. Don’t get used to it.”",
+       "When it was over, Bu Wati took the scoop and filled a little dish for everyone in the room, the bakers too. “A moon-landing special,” she said. “On the house, because it doesn’t happen every day.”",
        "That evening, in the little book under the counter, Alin wrote: 21 Juli 1969. Ci, today a man walked on the moon, and we gave away thirty-one scoops of ice cream. I counted."
       ],
       {
@@ -17657,7 +17722,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
-        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+        "“She would have hidden,” said Mama. “With that noisy rocket.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -17711,7 +17776,7 @@ window.BRANCHES = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
+         "echo": "“A professor is like a teacher, only with a very long list of qualifications,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
         }
        ]
       }
@@ -17724,7 +17789,7 @@ window.BRANCHES = {
        "By half past nine the shop was full, and nobody was buying anything. Papa had carried the radio down and set it on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs, back in her nightdress, and forgot to look sick."
       ],
       [
-       "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
+       "The broadcast hissed and crackled. Far away, across the whole black sky, an astronaut was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
       ],
       [
        "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain."
@@ -17744,7 +17809,7 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "“I knew you’d notice,” said Alin. “But I wanted to be able to tell you about it, in case you missed it.”"
+        "“I knew you’d notice,” said Alin. If Yenny had secretly finished medical school already, it wouldn’t have surprised her. “But I wanted to make sure one of us heard it on the radio as it happened, so I could tell you about it.”"
        ],
        "bg": "visit"
       },
@@ -17762,7 +17827,7 @@ window.BRANCHES = {
        "When it was over, nobody wanted to go home. One of the children shook a single note, softly, the way you might say something in church. Another answered it. Mang Udjo laughed and stood up with his hands raised, and before long the whole yard was making up a song for the moon, slow and high, with Bun Bun’s tiny angklung at the very top of it like a star. It had no words. It didn’t need any."
       ],
       [
-       "That evening, on the back of the bamboo card, Alin wrote in pencil: 21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note was sol. I came in on time."
+       "That evening, on the back of the bamboo card, Alin wrote in pencil: 21 Juli 1969. Ci, today a man walked on the moon, and we made him a song. My note is sol. I always come in right on time."
       ],
       {
        "kind": "text",
@@ -17812,7 +17877,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
-        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+        "“She would have hidden,” said Mama. “With that noisy rocket.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -17866,7 +17931,7 @@ window.BRANCHES = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
+         "echo": "“A professor is like a teacher, only with a very long list of qualifications,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
         }
        ]
       }
@@ -17879,7 +17944,7 @@ window.BRANCHES = {
        "By half past nine the shop was full, and nobody was buying anything. Papa had carried the radio down and set it on the counter between the rice and the red beans and turned it up as far as it would go. Bu Imas came with her youngest on her hip. The becak driver from the corner parked outside and leaned in at the door. Three of the neighbours’ children and the man who sold bajigur in the evenings squeezed in among the sacks. Alin sat on the stairs, back in her nightdress, and forgot to look sick."
       ],
       [
-       "The broadcast hissed and crackled. Far away, across the whole black sky, a man was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
+       "The broadcast hissed and crackled. Far away, across the whole black sky, an astronaut was climbing down a ladder onto the moon. Papa translated the hard words. Then the voice from the moon spoke, and the whole shop went silent. Even the chickens next door seemed to stop. Bu Imas whispered a prayer in Sundanese. The becak driver took off his hat."
       ],
       [
        "Alin thought of Cici. If a man could go to the moon and talk to the Earth, then Leiden was not so far. Letters would cross the sea. Voices would cross the sea. Nobody was really leaving forever. Alin told herself so twice. The second time, it sounded less certain."
@@ -17899,7 +17964,7 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "“I knew you’d notice,” said Alin. “But I wanted to be able to tell you about it, in case you missed it.”"
+        "“I knew you’d notice,” said Alin. If Yenny had secretly finished medical school already, it wouldn’t have surprised her. “But I wanted to make sure one of us heard it on the radio as it happened, so I could tell you about it.”"
        ],
        "bg": "visit"
       },
@@ -17911,7 +17976,7 @@ window.BRANCHES = {
        "bg": "downstairs"
       },
       [
-       "At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while a man walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter. “Ongelooflijk,” he murmured, to no one in particular. Alin didn’t ask."
+       "At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while an astronaut walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter. “Ongelooflijk,” he murmured, to no one in particular. Alin didn’t ask."
       ],
       [
        "When it was over he cleared his throat. “Imagine the medicine cabinet on that rocket,” he said. “Every dose counted twice.”",
@@ -17965,7 +18030,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”",
-        "“She would have hidden,” said Mama. “All that noise.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
+        "“She would have hidden,” said Mama. “With that noisy rocket.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -18019,7 +18084,7 @@ window.BRANCHES = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Professors are only people with very long lists,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
+         "echo": "“A professor is like a teacher, only with a very long list of qualifications,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."
         }
        ]
       }
@@ -18085,18 +18150,18 @@ window.BRANCHES = {
     "pages": [
      [
       "Tukang becaknya seorang bapak tua berkaus kutang pudar dan bertopi caping. “Ke Santa Angela, Neng? Pelan-pelan asal selamat.”",
-      "Memang pelan. Tapi di persimpangan berikutnya ia membelok dari Jalan Ahmad Yani ke Jalan Gudang Utara, lewat jalan yang tidak biasa dilalui bemo, lalu menyusuri Jalan Jawa, dan tiba-tiba keramaian lenyap. “Bemo mah harus muter jauh,” katanya, bangga. “Becak bisa lewat mana saja.”"
+      "Memang pelan. Tapi di persimpangan berikutnya dia belok dari Jalan Ahmad Yani ke Jalan Gudang Utara, lewat jalan yang tidak biasa dilalui bemo, lalu menyusuri Jalan Jawa, dan tiba-tiba keramaian lenyap. “Bemo mah harus muter jauh,” katanya, bangga. “Becak bisa lewat mana saja.”"
      ],
      [
-      "“Tapi lewat sini mah tidak ketemu Gedung Merdeka, Neng,” tambahnya. Kalau naik bemo, aku selalu menoleh ke gedung itu. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku baru lahir."
+      "“Tapi lewat sini mah tidak ketemu Gedung Merdeka, Neng,” tambahnya. Kalau naik bemo, aku selalu lewat gedung itu. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu umur delapan, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku baru umur nol."
      ],
      [
       "Di sepanjang Jalan Jawa berdiri rumah-rumah Belanda tua: tembok putih, beranda yang dalam, atap genteng merah, jendela-jendela tinggi dengan daun jendela setengah tertutup. Ada yang papan nama di pagarnya sudah berganti. Ada yang seperti tidak berpenghuni sama sekali.",
       "Aku bertanya-tanya siapa yang dulu tinggal di sana. Pasti orang-orang kaya: pejabat Belanda, tuan-tuan kebun, keluarga yang punya koki, tukang kebun, dan sopir sendiri. Anak-anak siapa yang dulu bermain di halaman itu? Apakah mereka masih teringat Bandung, di mana pun mereka sekarang? Engkong membeli timbangan toko kami dari orang seperti itu."
      ],
      [
-      "Aku duduk tinggi di jok yang empuk, kota bergeser pelan di kiri-kananku, dan kenyamanan seharga beberapa rupiah itu terasa seperti kebebasan kecil. Orang yang tinggal di rumah seperti itu tidak pernah perlu menghitung uang receh, pikirku. Suatu hari nanti, kalau aku sudah berhasil, aku akan naik becak ke mana saja aku suka, tanpa menghitung uang receh juga. Siapa tahu aku malah tinggal di balik salah satu beranda itu.",
-      "Bapak itu membunyikan belnya di depan gerbang Santa Angela tepat ketika lonceng sekolah pertama berbunyi. Aku berlari masuk."
+      "Aku duduk tinggi di jok yang empuk. Pemandangan kota bergeser pelan di kiri-kananku, angin semilir menghembus mukaku, dan kenyamanan seharga beberapa rupiah itu terasa seperti kemewahan. Orang yang tinggal di rumah-rumah ini tidak pernah perlu menghitung uang, pikirku. Suatu hari nanti, kalau aku sudah berhasil, aku akan naik becak ke mana saja aku suka, tanpa menghitung uang juga. Siapa tahu aku malah tinggal di balik salah satu beranda itu.",
+      "Bapak itu membunyikan belnya di depan gerbang Santa Angela tepat ketika lonceng sekolah pertama berbunyi. Aku lari masuk."
      ]
     ]
    },
@@ -18104,8 +18169,8 @@ window.BRANCHES = {
     "rejoin": "Adegan 3",
     "swap": [
      [
-      "Yenny duduk di bangku sebelah, aku yakin dia sudah tahu jawabannya: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Sementara aku menatap kertas kosong. Cici akan menjadi sarjana hukum, mungkin jaksa atau pengacara, atau mungkin notaris. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi… Alin.",
-      "Yenny duduk di bangku sebelah, sudah mulai menulis. Aku tahu isinya, karena tadi pagi dia sudah bilang: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Sementara aku menatap kertas kosong. Cici akan menjadi sarjana hukum, mungkin jaksa atau pengacara, atau mungkin notaris. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi… Alin."
+      "Yenny duduk di bangku sebelah. Aku yakin dia sudah tahu jawabannya: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Sementara aku menatap kertas kosong. Cici akan menjadi sarjana hukum. Ci Hwa katanya mau jadi guru. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi… Alin.",
+      "Yenny duduk di bangku sebelah, sudah mulai menulis. Aku tahu isinya, karena tadi pagi dia sudah bilang: dokter, seperti pamannya di Jakarta. Anak di belakang kami ingin jadi guru. Sementara aku menatap kertas kosong. Cici akan menjadi sarjana hukum. Ci Hwa katanya mau jadi guru. Koko akan menjadi sesuatu yang ada hubungannya dengan mesin, atau mungkin elektronik. Aku akan menjadi… Alin."
      ],
      [
       "Sepanjang jalan pulang di bemo aku menangis tanpa suara. Seorang ibu yang membawa keranjang ikan asin (ibu yang lain, tapi keranjangnya sama) menyodorkan ujung kainnya untuk menyeka wajahku, dan tidak bertanya apa-apa. Sampai sekarang aku masih berterima kasih kepadanya. Ada kebaikan yang paling baik justru karena tidak bertanya.",
@@ -18118,7 +18183,9 @@ window.BRANCHES = {
       "Kami berjalan ke barat menyusuri Jalan Ahmad Yani sambil mengayun-ayunkan tas, melewati warung nasi dan tukang jahit yang baru membuka pintu tokonya. Seperti biasa, Yenny bicara sepanjang jalan."
      ],
      [
-      "Aku selalu berhenti untuk melihat Gedung Merdeka. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu delapan tahun, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku baru lahir.",
+      "Rute kami melewati Jalan Riau dan masuk ke jalan-jalan rindang, melewati Stadion Siliwangi dan Taman Lalu Lintas, dan masuk Santa Angela lewat gerbang belakangnya.",
+      "“Aku senang lewat sini,” kata Yenny. “Sejuk dan tidak terlalu banyak asap knalpot.”",
+      "Rute bemoku kebalikannya. Terik dan lewat jalan besar yang ramai. Kalau naik bemo, aku lewat Gedung Merdeka. Tahun 1955, pemimpin dua puluh sembilan negara dari Asia dan Afrika bertemu di sana. Papa berdiri di tepi Jalan Asia Afrika dengan Cici, yang waktu itu umur delapan, di pundaknya, melambai-lambaikan bendera kertas kecil ketika para delegasi lewat. Aku baru umur nol.",
       "“Ayo,” kata Yenny sambil menarik lengan bajuku."
      ],
      [
@@ -18139,7 +18206,7 @@ window.BRANCHES = {
     "rejoin": "Adegan 5",
     "pages": [
      [
-      "“Aku senang sekali buat Cici,” kataku, dengan suara yang mati-matian menyembunyikan perasaanku. Rasanya seperti menambal tanggul dengan kertas."
+      "“Aku senang sekali buat Cici,” kataku, dengan suara yang mati-matian menyembunyikan perasaanku. Rasanya seperti menambal tanggul bocor dengan kertas."
      ]
     ]
    },
@@ -18147,18 +18214,18 @@ window.BRANCHES = {
     "rejoin": "Adegan 5",
     "swap": [
      "“Lin-Lin,” bisik Cici. “Kamu masih bangun?”",
-     "“Lin-Lin,” bisik Cici. “Kamu keras sekali tadi.”"
+     "“Lin-Lin,” bisik Cici. “Kamu keras sekali tadi nanyanya.”"
     ],
     "pages": [
      [
       "Bun Bun berhenti bersorak. Senyum Cici goyah.",
-      "“Ada Koko, ada Ci Hwa,” kata Mama pelan. “Kita semua bantu.” Di seberang meja, Ci Hwa hanya mengangguk, seperti caranya mengangguk pada daftar, seolah-olah semua itu sudah ia catat. Koko, sepertinya aku lihat dia mengedipkan mata kepadaku. Sebuah peristiwa langka. Mungkin dia simpan sinyal-sinyal seperti ini untuk menenangkanku, saat aku betul-betul perlu. Seperti superhero di komik-komik."
+      "“Ada Koko, ada Ci Hwa,” kata Mama pelan. “Kita semua bantu.” Di seberang meja, Ci Hwa hanya mengangguk, seperti caranya mengecek daftar, seolah-olah semua itu sudah dia catat. Koko, sepertinya aku lihat dia mengedipkan mata kepadaku. Sebuah peristiwa langka. Mungkin dia simpan sinyal-sinyal seperti ini untuk menenangkanku, saat aku betul-betul perlu. Seperti superhero di komik-komik."
      ],
      [
-      "Mukaku panas. Kukumpulkan mangkuk-mangkuk kosong lalu aku kabur ke dapur, langsung masuk semua ke wastafel dapur. Aku gosok panci nasi lebih keras daripada biasanya, seakan-akan semua ini salah dia.",
+      "Mukaku panas. Kukumpulkan mangkuk-mangkuk kosong di meja makan, lalu aku kabur ke dapur, langsung masuk semua ke wastafel dapur. Aku gosok panci nasi keras-keras, lebih daripada biasanya, seakan-akan semua ini salah dia.",
       "Tidak lama kemudian Koko masuk, mengambil lap dari gantungan, dan mulai mengeringkan piring di sebelahku.",
       "“Jangan khawatir,” dia bilang. “Ci Maggie itu hebat.”",
-      "Ia tidak berkata apa-apa lagi, tapi ia menemaniku sampai mangkuk terakhir kering."
+      "Dia tidak berkata apa-apa lagi, tapi dia menemaniku sampai mangkuk terakhir kering."
      ]
     ]
    },
@@ -18166,17 +18233,19 @@ window.BRANCHES = {
     "rejoin": "Adegan 5",
     "swap": [
      "“Lin-Lin,” bisik Cici. “Kamu masih bangun?”",
-     "“Lin-Lin,” bisik Cici. “Makasih, ya, sudah makan sama aku di atap tadi.”"
+     "“Lin-Lin,” bisik Cici. “Makasih, ya, sudah makan sama aku tadi di atap.”"
     ],
     "pages": [
      [
       "Hari mulai gelap dan harum melati semakin semerbak. Tanaman-tanaman Cici berdiri di kaleng-kaleng biskuit di sepanjang tembok pembatas, seperti sederet pendengar kecil yang sabar.",
-      "Aku duduk di antara mereka dan menceritakan semuanya: bahwa aku bangga dan aku takut, bahwa Negeri Belanda itu sangat jauh, bahwa aku tidak tahu aku akan jadi siapa kalau tidak ada Cici untuk jadi pedomanku. Bunga-bunga melati itu tidak menjawab. Mereka hanya terus harum, dan ternyata itu lebih menolong daripada yang kukira."
+      "Aku duduk di antara mereka dan menceritakan semuanya: bahwa aku bangga tapi aku juga takut. Bahwa Negeri Belanda itu sangat jauh, bahwa aku tidak tahu aku akan jadi siapa kalau tidak ada Cici untuk jadi pedomanku. Bunga-bunga melati itu tidak menjawab. Mereka hanya terus harum, dan ternyata itu sangat menolong, lebih dari yang kukira."
      ],
      [
       "Tidak lama kemudian tangga berderit. Cici naik membawa dua piring nasi dan tempe, duduk di sebelahku, dan menyodorkan satu.",
-      "“Lin. Kamu nggak usah ngomong apa-apa,” kata Cici.",
-      "Jadi aku diam saja. Kami makan dalam gelap, berdampingan, sementara lampu-lampu Kiaracondong menyala satu per satu."
+      "“Lin. Kamu nggak apa-apa?”",
+      "Aku diam.",
+      "“Kamu nggak usah ngomong apa-apa,” kata Cici.",
+      "Jadi aku tetap diam. Mungkin sedikit lega. Kami makan dalam gelap, berdampingan, sementara lampu-lampu Kiaracondong menyala satu per satu."
      ]
     ]
    }
@@ -18186,13 +18255,13 @@ window.BRANCHES = {
     "rejoin": "12",
     "pages": [
      [
-      "Tasku kuletakkan lagi. Perutku sakit. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
+      "Tasku kuletakkan lagi. Perutku sakit. Atau, itu yang aku bilang ke Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama menatapku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Dia tidak bertanya apa-apa lagi."
      ],
      [
       "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa membawa radio turun dan menaruhnya di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga, sudah ganti baju tidur lagi, sampai lupa pura-pura sakit."
      ],
      [
-      "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
+      "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang astronot sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
      ],
      [
       "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin."
@@ -18212,7 +18281,7 @@ window.BRANCHES = {
      {
       "kind": "text",
       "paras": [
-       "“Aku tahu kamu pasti tahu,” kataku. “Tapi aku ingin bisa menceritakannya kepadamu, siapa tahu kamu tidak sempat dengar.”"
+       "“Aku tahu kamu pasti tahu,” kataku. Kalau Yenny diam-diam sudah lulus kuliah kedokteran, aku gak akan kaget. “Tapi aku ingin memastikan kita bisa dengar langsung di radio dan aku bisa ceritakan ke kamu.”"
       ],
       "bg": "visit"
      },
@@ -18227,7 +18296,7 @@ window.BRANCHES = {
      {
       "kind": "text",
       "paras": [
-       "“Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti."
+       "“Bukan. Bintang. Bintang kita sendiri, jadi kita bisa menelepon Ci Maggie dari mana saja lewat bintang itu.” Semua tertawa, dan Papa bilang mungkin, suatu hari nanti."
       ],
       "bg": "dinner"
      },
@@ -18279,7 +18348,7 @@ window.BRANCHES = {
       "kind": "text",
       "paras": [
        "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
-       "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+       "“Pasti sembunyi,” kata Mama. “Berisik gitu roketnya.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
       ],
       "bg": "dinner",
       "one": 1
@@ -18288,7 +18357,7 @@ window.BRANCHES = {
       "kind": "text",
       "paras": [
        "“Tahun ini ada lampion?”",
-       "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+       "Papa melirik jendela yang terbuka. “Makan nasinya,” kata Mama, lembut sekali.",
        "Bun Bun menghabiskan nasinya."
       ],
       "bg": "dinner",
@@ -18298,7 +18367,7 @@ window.BRANCHES = {
       "kind": "text",
       "paras": [
        "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
-       "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+       "Tidak ada yang bertanya, dan semua orang menoleh. Dia teruskan menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
       ],
       "bg": "dinner"
      },
@@ -18333,7 +18402,7 @@ window.BRANCHES = {
         "hint": "",
         "main": false,
         "written": true,
-        "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+        "echo": "“Profesor itu seperti guru, tapi daftar kualifikasinya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
        }
       ]
      },
@@ -18355,13 +18424,13 @@ window.BRANCHES = {
     "alt": {
      "B": [
       [
-       "Tasku kuletakkan lagi. Perutku sakit. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
+       "Tasku kuletakkan lagi. Perutku sakit. Atau, itu yang aku bilang ke Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama menatapku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Dia tidak bertanya apa-apa lagi."
       ],
       [
        "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa membawa radio turun dan menaruhnya di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga, sudah ganti baju tidur lagi, sampai lupa pura-pura sakit."
       ],
       [
-       "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
+       "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang astronot sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
       ],
       [
        "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin."
@@ -18384,7 +18453,7 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "“Aku tahu kamu pasti tahu,” kataku. “Tapi aku ingin bisa menceritakannya kepadamu, siapa tahu kamu tidak sempat dengar.”"
+        "“Aku tahu kamu pasti tahu,” kataku. Kalau Yenny diam-diam sudah lulus kuliah kedokteran, aku gak akan kaget. “Tapi aku ingin memastikan kita bisa dengar langsung di radio dan aku bisa ceritakan ke kamu.”"
        ],
        "bg": "visit"
       },
@@ -18450,7 +18519,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
-        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+        "“Pasti sembunyi,” kata Mama. “Berisik gitu roketnya.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -18459,7 +18528,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Tahun ini ada lampion?”",
-        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Papa melirik jendela yang terbuka. “Makan nasinya,” kata Mama, lembut sekali.",
         "Bun Bun menghabiskan nasinya."
        ],
        "bg": "dinner",
@@ -18469,7 +18538,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
-        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+        "Tidak ada yang bertanya, dan semua orang menoleh. Dia teruskan menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
        "bg": "dinner"
       },
@@ -18504,20 +18573,20 @@ window.BRANCHES = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+         "echo": "“Profesor itu seperti guru, tapi daftar kualifikasinya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
         }
        ]
       }
      ],
      "C": [
       [
-       "Tasku kuletakkan lagi. Perutku sakit. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
+       "Tasku kuletakkan lagi. Perutku sakit. Atau, itu yang aku bilang ke Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama menatapku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Dia tidak bertanya apa-apa lagi."
       ],
       [
        "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa membawa radio turun dan menaruhnya di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga, sudah ganti baju tidur lagi, sampai lupa pura-pura sakit."
       ],
       [
-       "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
+       "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang astronot sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
       ],
       [
        "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin."
@@ -18537,7 +18606,7 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "“Aku tahu kamu pasti tahu,” kataku. “Tapi aku ingin bisa menceritakannya kepadamu, siapa tahu kamu tidak sempat dengar.”"
+        "“Aku tahu kamu pasti tahu,” kataku. Kalau Yenny diam-diam sudah lulus kuliah kedokteran, aku gak akan kaget. “Tapi aku ingin memastikan kita bisa dengar langsung di radio dan aku bisa ceritakan ke kamu.”"
        ],
        "bg": "visit"
       },
@@ -18552,7 +18621,7 @@ window.BRANCHES = {
        "Jam empat sore aku sedang di balik meja Rasa ketika radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Dua nyonya Belanda meletakkan garpu mereka. Para mahasiswa berhenti berdebat. Tak ada yang menyentuh es krimnya. Es krim itu meleleh pelan-pelan di gelas-gelas tinggi, dan tak ada yang keberatan."
       ],
       [
-       "Sesudah selesai, Bu Wati mengambil sendok es krim dan mengisi sepiring kecil untuk setiap orang di ruangan itu, para pembuat roti juga. “Untuk bulan,” katanya. “Gratis. Jangan jadi kebiasaan.”",
+       "Sesudah selesai, Bu Wati mengambil sendok es krim dan mengisi sepiring kecil untuk setiap orang di ruangan itu, para pembuat roti juga. “Spesial dalam rangka pendaratan di bulan,” katanya. “Gratis, karena peristiwa langka.”",
        "Malam itu, di buku kecil di bawah meja, kutulis: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membagikan tiga puluh satu sendok es krim. Aku menghitungnya."
       ],
       {
@@ -18603,7 +18672,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
-        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+        "“Pasti sembunyi,” kata Mama. “Berisik gitu roketnya.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -18612,7 +18681,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Tahun ini ada lampion?”",
-        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Papa melirik jendela yang terbuka. “Makan nasinya,” kata Mama, lembut sekali.",
         "Bun Bun menghabiskan nasinya."
        ],
        "bg": "dinner",
@@ -18622,7 +18691,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
-        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+        "Tidak ada yang bertanya, dan semua orang menoleh. Dia teruskan menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
        "bg": "dinner"
       },
@@ -18657,20 +18726,20 @@ window.BRANCHES = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+         "echo": "“Profesor itu seperti guru, tapi daftar kualifikasinya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
         }
        ]
       }
      ],
      "D": [
       [
-       "Tasku kuletakkan lagi. Perutku sakit. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
+       "Tasku kuletakkan lagi. Perutku sakit. Atau, itu yang aku bilang ke Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama menatapku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Dia tidak bertanya apa-apa lagi."
       ],
       [
        "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa membawa radio turun dan menaruhnya di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga, sudah ganti baju tidur lagi, sampai lupa pura-pura sakit."
       ],
       [
-       "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
+       "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang astronot sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
       ],
       [
        "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin."
@@ -18690,7 +18759,7 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "“Aku tahu kamu pasti tahu,” kataku. “Tapi aku ingin bisa menceritakannya kepadamu, siapa tahu kamu tidak sempat dengar.”"
+        "“Aku tahu kamu pasti tahu,” kataku. Kalau Yenny diam-diam sudah lulus kuliah kedokteran, aku gak akan kaget. “Tapi aku ingin memastikan kita bisa dengar langsung di radio dan aku bisa ceritakan ke kamu.”"
        ],
        "bg": "visit"
       },
@@ -18708,7 +18777,7 @@ window.BRANCHES = {
        "Sesudah selesai, tak ada yang mau pulang. Salah seorang anak menggoyang satu nada, pelan, seperti orang berbisik di gereja. Anak lain menjawabnya. Mang Udjo tertawa dan berdiri dengan tangan terangkat, dan tak lama kemudian seisi halaman sudah mengarang lagu untuk bulan, pelan dan tinggi, dengan angklung mungil Bun Bun di puncaknya seperti bintang. Lagu itu tidak ada kata-katanya. Memang tidak perlu."
       ],
       [
-       "Malam itu, di balik kartu bambu, kutulis dengan pensil: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku masuk tepat waktu."
+       "Malam itu, di balik kartu bambu, kutulis dengan pensil: 21 Juli 1969. Ci, hari ini ada manusia berjalan di bulan, dan kami membuatkan lagu untuknya. Nadaku sol. Aku selalu pas masuknya."
       ],
       {
        "kind": "text",
@@ -18758,7 +18827,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
-        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+        "“Pasti sembunyi,” kata Mama. “Berisik gitu roketnya.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -18767,7 +18836,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Tahun ini ada lampion?”",
-        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Papa melirik jendela yang terbuka. “Makan nasinya,” kata Mama, lembut sekali.",
         "Bun Bun menghabiskan nasinya."
        ],
        "bg": "dinner",
@@ -18777,7 +18846,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
-        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+        "Tidak ada yang bertanya, dan semua orang menoleh. Dia teruskan menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
        "bg": "dinner"
       },
@@ -18812,20 +18881,20 @@ window.BRANCHES = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+         "echo": "“Profesor itu seperti guru, tapi daftar kualifikasinya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
         }
        ]
       }
      ],
      "E": [
       [
-       "Tasku kuletakkan lagi. Perutku sakit. Setidaknya, begitulah yang kukatakan kepada Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama memandangiku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Ia tidak bertanya apa-apa lagi."
+       "Tasku kuletakkan lagi. Perutku sakit. Atau, itu yang aku bilang ke Mama, sambil memegangi perut dan bicara dengan suara kecil. Mama menatapku lama sekali, lalu memandang kalender di dinding, tempat Papa melingkari tanggal hari itu dengan tinta merah. “Ya sudah, di rumah saja,” katanya. “Istirahat.” Dia tidak bertanya apa-apa lagi."
       ],
       [
        "Setengah sepuluh, toko sudah penuh, padahal tidak ada yang belanja. Papa membawa radio turun dan menaruhnya di atas meja, di antara ember beras dan kacang merah, dan memutar suaranya sekeras-kerasnya. Bu Imas datang menggendong anak bungsunya. Tukang becak dari ujung jalan memarkir becaknya di depan dan melongok dari pintu. Tiga anak tetangga dan penjual bajigur yang biasa lewat malam-malam ikut berdesakan di antara karung-karung. Aku duduk di tangga, sudah ganti baju tidur lagi, sampai lupa pura-pura sakit."
       ],
       [
-       "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang laki-laki sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
+       "Siarannya berdesis dan berkeresek. Jauh sekali, di seberang langit yang hitam, seorang astronot sedang menuruni tangga dan menginjakkan kakinya di bulan. Papa menerjemahkan kata-kata yang sulit. Lalu suara dari bulan itu terdengar, dan seisi toko mendadak sunyi senyap. Bahkan ayam di halaman sebelah seperti ikut diam. Bu Imas berbisik doa dalam bahasa Sunda. Tukang becak itu membuka capingnya."
       ],
       [
        "Aku teringat Cici. Kalau manusia bisa pergi ke bulan dan bicara dengan Bumi, berarti Leiden tidak sejauh itu. Surat-surat akan menyeberangi lautan. Suara-suara juga. Tidak ada yang benar-benar pergi untuk selamanya. Pagi itu aku ingin sekali memercayainya. Kuulangi sekali lagi dalam hati. Yang kedua kedengarannya kurang yakin."
@@ -18845,7 +18914,7 @@ window.BRANCHES = {
       {
        "kind": "text",
        "paras": [
-        "“Aku tahu kamu pasti tahu,” kataku. “Tapi aku ingin bisa menceritakannya kepadamu, siapa tahu kamu tidak sempat dengar.”"
+        "“Aku tahu kamu pasti tahu,” kataku. Kalau Yenny diam-diam sudah lulus kuliah kedokteran, aku gak akan kaget. “Tapi aku ingin memastikan kita bisa dengar langsung di radio dan aku bisa ceritakan ke kamu.”"
        ],
        "bg": "visit"
       },
@@ -18857,10 +18926,10 @@ window.BRANCHES = {
        "bg": "downstairs"
       },
       [
-       "Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang laki-laki berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak Hendra sudah berhenti melipat. Ia hanya mendengarkan, kedua tangannya diam di atas meja. “Ongelooflijk,” gumamnya, entah kepada siapa. Aku tidak bertanya."
+       "Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang astronot berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak Hendra sudah berhenti melipat. Dia hanya mendengarkan, kedua tangannya diam di atas meja. “Ongelooflijk,” gumamnya, entah kepada siapa. Aku tidak bertanya."
       ],
       [
-       "Waktu siarannya selesai, ia berdeham. “Bayangkan lemari obat di roket itu,” katanya. “Setiap takaran dihitung dua kali.”",
+       "Waktu siarannya selesai, dia berdeham. “Bayangkan lemari obat di roket itu,” katanya. “Setiap takaran dihitung dua kali.”",
        "Malamnya, di buku catatan kecil tempat aku menulis nama-nama obat dan kegunaannya, aku menulis: 21 Juli 1969. Ci, hari ini ada orang berjalan di bulan, dan aku melipat enam puluh puyer tanpa ada yang bocor satu pun."
       ],
       {
@@ -18911,7 +18980,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Orang-orang di bulan itu ketemu Dewi Bulan, tidak?” tanya Bun Bun. “Yang tinggal di sana sama kelinci?”",
-        "“Pasti sembunyi,” kata Mama. “Berisik begitu.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
+        "“Pasti sembunyi,” kata Mama. “Berisik gitu roketnya.” Mama tersenyum. “Dulu Emak suka menunjukkannya ke Mama, waktu malam Tiong Ciu, kalau lampion-lampion sudah menyala.”"
        ],
        "bg": "dinner",
        "one": 1
@@ -18920,7 +18989,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Tahun ini ada lampion?”",
-        "Papa melirik jendela yang terbuka. “Habiskan nasinya,” kata Mama, lembut sekali.",
+        "Papa melirik jendela yang terbuka. “Makan nasinya,” kata Mama, lembut sekali.",
         "Bun Bun menghabiskan nasinya."
        ],
        "bg": "dinner",
@@ -18930,7 +18999,7 @@ window.BRANCHES = {
        "kind": "text",
        "paras": [
         "“Kurasa aku akan bahagia jadi ibu rumah tangga,” kata Ci Hwa.",
-        "Tidak ada yang bertanya kepadanya, dan semua orang menoleh. Ia terus saja menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
+        "Tidak ada yang bertanya, dan semua orang menoleh. Dia teruskan menumpuk mangkuk-mangkuk kosong, yang paling besar di bawah."
        ],
        "bg": "dinner"
       },
@@ -18965,7 +19034,7 @@ window.BRANCHES = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Profesor itu cuma orang yang daftarnya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
+         "echo": "“Profesor itu seperti guru, tapi daftar kualifikasinya panjang sekali,” tambahku. Ci Hwa meletakkan mangkuk-mangkuk itu dan memikirkannya agak lama."
         }
        ]
       }

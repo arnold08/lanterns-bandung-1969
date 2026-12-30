@@ -8,7 +8,7 @@ ACT3C['en'] = [
  scene13('en'),
  dict(n=14, t="The Alun-alun at night", bg='alun', parts=[
   M("Koko found her", "She told him about the pen"),
-  T(["Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her little sales book stuck out of it.",
+  T(["Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “That’s not quite the answer,” he said finally. “Alin,” he went on, “there must be plenty of pens like that in Holland. Even special ones for lawyers.” He nudged her satchel with his foot. The corner of her little sales book stuck out of it.",
      "He pulled it out and turned the pages under the lamp: what sold and what didn’t, on which days, and when it rained. “You write everything down so that nobody forgets it,” he said. Then he stopped. “Can Ci Maggie cook?”",
      "They looked at each other.",
      "“She burned an egg once,” said Alin. “She was boiling it.”"]),
@@ -17,7 +17,7 @@ ACT3C['en'] = [
   Q('bp5', "**◆ Branch point 5: What does Alin do with her money and her idea?**", "What does Alin do with her money and her idea?", [
    ('recipes', "Copy out all of Mama’s recipes and fill a tin with them, and spend the money on something for the family", "Alin takes out her pencil. At the top of the blank page she writes: *Ask Mama*."),
    ('diary', "Rush back to Braga and buy the tulip diary after all", "Alin thinks of the tulip on the cover. At least it is something she can hold in her hands."),
-   ('hug', "Hand the money to Mama for the shop, and give Cici nothing but a hug", "Alin knots the handkerchief again, tightly. She knows somebody who needs it more.")]),
+   ('hug', "Hand the money to Mama for the shop, and give Cici a long hug", "Alin knots the handkerchief again, tightly. She knows somebody who needs it more.")]),
  ]),
  dict(n=15, t="How much is enough?", bg='shop', parts=[
   H("If she copies out the recipes"),
@@ -146,16 +146,16 @@ ACT3C['id'] = [
  scene13('id'),
  dict(n=14, t="Alun-alun di Malam Hari", bg='alun', parts=[
   M("Selesai makan malam", "Kuceritakan soal pena itu"),
-  T(["Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku penjualanku menyembul dari dalamnya.",
+  T(["Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Solusi kamu kurang tepat,” katanya akhirnya. “Lin,” lanjutnya, “pena seperti itu pasti banyak di Belanda. Bahkan pena khusus ahli hukum.” Dia menyenggol tasku dengan kakinya. Ujung buku penjualanku menyembul dari dalamnya.",
      "Ditariknya buku itu, lalu dibukanya halaman demi halaman di bawah lampu: apa yang laku dan apa yang tidak, pada hari apa, dan kapan hujan. “Kamu mencatat semuanya supaya tidak ada yang lupa,” katanya. Lalu ia berhenti. “Ci Maggie bisa masak?”",
      "Kami berpandangan.",
      "“Pernah masak telur, gosong,” kataku. “Padahal telur rebus.”"]),
   T(["Koko menghabiskan bandreknya. Di bagian belakang buku itu masih ada dua puluh halaman kosong. Ia mengetuk halaman yang pertama. “Kalau yang *itu*, tidak ada orang lain di dunia yang bisa kasih,” katanya.",
      "Aku memandangi halaman kosong itu lama sekali."]),
-  Q('bp5', "**◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan gagasannya?**", "Apa yang kulakukan dengan uang dan gagasanku?", [
+  Q('bp5', "**◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan ide hadiahnya?**", "Apa yang kulakukan dengan uang dan ide hadiahku?", [
    ('recipes', "Menyalin semua resep Mama sampai sekaleng penuh, dan memakai uangnya untuk keluarga", "Kukeluarkan pensilku. Di atas halaman kosong itu kutulis: *Tanya Mama*."),
    ('diary', "Kembali ke Braga dan membeli buku harian bergambar tulip itu", "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."),
-   ('hug', "Menyerahkan uangnya kepada Mama untuk toko, dan hanya memberi Cici pelukan", "Kuikat lagi saputangan itu, kencang-kencang. Aku tahu siapa yang lebih memerlukannya.")]),
+   ('hug', "Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama", "Kuikat lagi saputangan itu, kencang-kencang. Aku tahu siapa yang lebih memerlukannya.")]),
  ]),
  dict(n=15, t="Secukupnya", bg='shop', parts=[
   H("Kalau aku menyalin resep"),
@@ -169,7 +169,7 @@ ACT3C['id'] = [
      "Tapi anehnya, hasilnya tidak pernah berubah. Hari Senin, hari Selasa, hari Rabu, segenggam tepung Mama beratnya selalu sama, sampai ke gram terakhir."], GIFT),
   T(["“*Pas*,” kataku.",
      "“Ya tentu saja *pas*,” kata Mama. “Kan Mama sudah bilang. Secukupnya.”"], GIFT),
-  T(["Semua itu harus selesai sebelum Cici pulang. Menurut daftar Ci Hwa, Koko bertugas mengajak Cici berpamitan ke semua gedung bulu tangkis di Bandung. Setiap sore Cici pulang dengan wajah bingung.",
+  T(["Semua itu harus selesai sebelum Cici pulang. Menurut daftar Ci Hwa, Koko bertugas mengajak Cici berpamitan ke semua gedung bulutangkis di Bandung. Setiap sore Cici pulang dengan wajah bingung.",
      "Bu Wati memberiku kotak-kotak kue yang salah potong. Satu kotak jadi empat kartu, dan malam-malam, waktu Cici sudah tidur, kusalin semuanya di dekat lampu. Sayur lodeh. Ayam kecap. Bubur, untuk hari-hari ketika Cici pilek dan tidak ada siapa-siapa."], GIFT, 'lamp'),
   T(["Yang paling akhir, kue keranjang untuk Tahun Baru Imlek.",
      "“Kalau yang ini, tutup dulu pintu tokonya,” kata Mama.",
@@ -230,7 +230,7 @@ ACT3C['id'] = [
   H("Pena"),
   pen_box('id'),
   T(["“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Ahli hukum sudah punya banyak pena, *Dik*. Kamu yang butuh, buat surat-suratmu. Dan buat pembukuanmu, *Bu Bos*.”",
-     "*Seorang nona. Bayar tunai.*",
+     "*…seorang nona. Dia bayar tunai.*",
      "“Jangan ikut-ikutan,” kataku sambil menangis.",
      "Belum pernah kulihat Bun Bun sebangga itu.",
      "Sesudah itu aku tidak bisa berkata apa-apa lagi. Jadi kupeluk kakakku kuat-kuat, kotak itu terjepit di antara kami, sampai kondektur meniup peluit kedua."]),

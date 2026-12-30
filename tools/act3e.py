@@ -28,14 +28,14 @@ ACT3E['en'] = [
  dict(n=13, t="The empty window", bg='window', parts=[M("On the last Saturday", "She cried quietly")]),
  dict(n=14, t="The Alun-alun at night", bg='alun', parts=[
   M("Koko found her", "She told him about the pen"),
-  T(["Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “You’re solving the wrong puzzle,” he said finally. “Alin,” he went on, “Ci Maggie’s going to have a hundred pens in Holland. Dutch pens. Lawyer pens.” He nudged her satchel with his foot. The corner of her medicine notebook stuck out of it. “But who’s going to make her ginger tea?”",
+  T(["Koko listened, turning his glass in his hands the way he turned a broken lock, looking for how it worked. “That’s not quite the answer,” he said finally. “Alin,” he went on, “there must be plenty of pens like that in Holland. Even special ones for lawyers.” He nudged her satchel with his foot. The corner of her medicine notebook stuck out of it. “But who’s going to make her ginger tea?”",
      "Alin opened her mouth and shut it again.",
      "“When Bun Bun was ill you wrote down his temperature twice a day,” said Koko. “With the time.” He finished his *bandrek*. “Nobody else in the world can give her *that*.”",
      "Alin looked at the notebook for a long time."]),
   Q('bp5', "**◆ Branch point 5: What does Alin do with her money and her idea?**", "What does Alin do with her money and her idea?", [
    ('tin', "Fill a tin with everything Cici will need, and spend the rest on something for the family", "Alin takes out her notebook, turns to a clean page and starts a list."),
    ('diary', "Rush back to Braga and buy the tulip diary after all", "Alin thinks of the tulip on the cover. At least it is something she can hold in her hands."),
-   ('hug', "Hand the money to Mama for the shop, and give Cici nothing but a hug", "Alin knots the handkerchief again, tightly. She knows somebody who needs it more.")]),
+   ('hug', "Hand the money to Mama for the shop, and give Cici a long hug", "Alin knots the handkerchief again, tightly. She knows somebody who needs it more.")]),
  ]),
  dict(n=15, t="Sixty packets", bg='e10', parts=[
   H("If she fills the tin"),
@@ -107,7 +107,7 @@ ACT3E['en'] = [
      "“That’s me,” said Yenny.",
      "“Then for the labels,” said Cici.",
      "After that Alin couldn’t say anything at all. So she hugged her sister, hard, the box squashed between them, until the guard blew the second whistle."]),
-  M("“And water my flowers,”", "“*Pas*,” said Cici"),
+  M("“Water my flowers up on the roof", "“*Pas*,” said Cici"),
   Q('bp6', "**◆ Branch point 6: What are Alin’s last words to Cici?**", "What are Alin’s last words to Cici?", [
    ('write', "“Write first. I’ll write back faster.”", "Alin presses her face into Cici’s shoulder. There is time for one thing."),
    ('canals', "“Don’t forget the canals freeze. Don’t fall in.”", "Alin remembers a whisper in the dark, months ago: imagine me on skates."),
@@ -168,20 +168,20 @@ ACT3E['en'] = [
  ]),
 ]
 # ---------------------------------------------------------------- Indonesian (Alin tells it herself)
-night_id = "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Ia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah ia takut waktu sampai di sana."
-sleep_id = "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang menangis: membiarkannya mengira tidak ada yang melihat."
+night_id = "Malam itu aku terbangun dan melihat Cici duduk di lantai di samping kopernya yang setengah terisi. Dia memegang foto keluarga lama dari meja rias Mama, dan menangis tanpa suara. Di siang hari, Cici-lah tempat semua orang datang: soal uang sekolah, soal pertengkaran, soal formulir berbahasa Belanda. Belum pernah sekali pun aku melihatnya menangis. Cici selalu lebih dulu sampai di mana-mana. Tidak pernah terpikir olehku apakah dia takut waktu sampai di sana."
+sleep_id = "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
 ACT3E['id'] = [
  dict(n=13, t="Etalase yang Kosong", bg='window', parts=[M("Hari Sabtu terakhir", "Sepanjang jalan pulang")]),
  dict(n=14, t="Alun-alun di Malam Hari", bg='alun', parts=[
   M("Selesai makan malam", "Kuceritakan soal pena itu"),
-  T(["Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Teka-teki yang kamu pecahkan itu salah,” katanya akhirnya. “Lin,” lanjutnya, “di Belanda nanti Ci Maggie bakal punya seratus pena. Pena Belanda. Pena ahli hukum.” Ia menyenggol tasku dengan kakinya. Ujung buku catatan obatku menyembul dari dalamnya. “Tapi siapa yang bikinkan dia teh jahe?”",
+  T(["Koko mendengarkan sambil memutar-mutar gelasnya, seperti caranya memutar-mutar gembok rusak, mencari cara kerjanya. “Solusi kamu kurang tepat,” katanya akhirnya. “Lin,” lanjutnya, “pena seperti itu pasti banyak di Belanda. Bahkan pena khusus ahli hukum.” Dia menyenggol tasku dengan kakinya. Ujung buku catatan obatku menyembul dari dalamnya. “Tapi siapa yang bikinkan dia teh jahe?”",
      "Aku membuka mulut, lalu menutupnya lagi.",
      "“Waktu Bun Bun sakit, kamu catat panasnya dua kali sehari,” kata Koko. “Pakai jam segala.” Ia menghabiskan bandreknya. “Kalau yang *itu*, tidak ada orang lain di dunia yang bisa kasih.”",
      "Aku memandangi buku catatan itu lama sekali. Di sekeliling kami Alun-alun terus berdengung: tukang parkir bersiul, anak-anak berlarian, seseorang menawar harga jagung. Dan di tengah semua itu, kakakku yang paling pendiam baru saja mengucapkan kalimat paling penting yang pernah kudengar darinya."]),
-  Q('bp5', "**◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan gagasannya?**", "Apa yang kulakukan dengan uang dan gagasanku?", [
+  Q('bp5', "**◆ Pilihan 5: Apa yang Alin lakukan dengan uang dan ide hadiahnya?**", "Apa yang kulakukan dengan uang dan ide hadiahku?", [
    ('tin', "Mengisi sebuah kaleng dengan semua yang akan diperlukan Cici, dan memakai sisa uangnya untuk keluarga", "Kukeluarkan buku catatanku, kubuka halaman yang masih kosong, dan aku mulai membuat daftar."),
    ('diary', "Kembali ke Braga dan membeli buku harian bergambar tulip itu", "Aku teringat gambar tulip di sampulnya. Setidaknya itu sesuatu yang bisa kupegang."),
-   ('hug', "Menyerahkan uangnya kepada Mama untuk toko, dan hanya memberi Cici pelukan", "Kuikat lagi saputangan itu, kencang-kencang. Aku tahu siapa yang lebih memerlukannya.")]),
+   ('hug', "Menyerahkan uangnya kepada Mama untuk toko, dan memberi Cici sebuah pelukan yang lama", "Kuikat lagi saputangan itu, kencang-kencang. Aku tahu siapa yang lebih memerlukannya.")]),
  ]),
  dict(n=15, t="Enam Puluh Bungkus", bg='e10', parts=[
   H("Kalau aku mengisi kaleng"),
@@ -223,7 +223,7 @@ ACT3E['id'] = [
  ]),
  dict(n=16, t="Stasiun Bandung", bg='station', parts=[
   M("Seluruh keluarga ikut", "“Engkong tidak pernah bilang"),
-  T(["Peron berbau asap batu bara, kue basah, dan hujan. Lokomotif mendesis seperti binatang besar yang tidak sabar. Yenny datang berlari-lari, kaus kakinya tinggi sebelah. “Aku ke sini sebagai dokternya Ci Maggie,” katanya, setelah napasnya kembali.",
+  T(["Peron itu berbau asap batu bara, kue basah, dan hujan. Lokomotif kereta Cici mendesis seperti binatang besar yang tidak sabar. Yenny datang berlari-lari, kaus kakinya tinggi sebelah. “Aku ke sini sebagai dokternya Ci Maggie,” katanya, setelah napasnya kembali.",
      "“Kamu empat belas tahun,” kata Koko.",
      "“*Calon* dokter. Syalnya dipakai. Sarapan setiap hari. Jangan main sepatu es sebelum lihat orang lain dulu.” Ia menggandeng lenganku. “Dan kalau nanti aku sudah punya rumah sakit, di Bandung sini, Alin yang urus apoteknya. Sudah diputuskan.”",
      "“Aku belum ditanya,” kataku. Tapi aku tidak bilang tidak."]),
@@ -247,14 +247,14 @@ ACT3E['id'] = [
      "“Itu untuk rindu rumah,” kataku. “Satu pagi. Kalau mau lagi, Cici harus tulis surat.”",
      "“Lin-Lin,” kata Cici. “Lin-Lin.”"], HUG),
   H("Pena"),
-  M("Lalu ia merogoh tasnya", "Di dalamnya, di atas segumpal kapas"),
+  M("Lalu dia merogoh tasnya", "Di dalamnya, di atas segumpal kapas"),
   T(["“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Ahli hukum sudah punya banyak pena, *Dik*. Kamu yang butuh, buat surat-suratmu. Dan buat menulis resep, suatu hari nanti.”",
-     "*Seorang nona. Bayar tunai.*",
+     "*…seorang nona. Dia bayar tunai.*",
      "“Apoteker tidak menulis resep,” kataku sambil menangis. “Yang menulis resep itu dokter.”",
      "“Itu aku,” kata Yenny.",
      "“Kalau begitu, buat menulis labelnya,” kata Cici.",
      "Sesudah itu aku tidak bisa berkata apa-apa lagi. Jadi kupeluk kakakku kuat-kuat, kotak itu terjepit di antara kami, sampai kondektur meniup peluit kedua."]),
-  M("“Terus siram bunga-bungaku,”", "“Pas,” kata Cici"),
+  M("“Tolong siramin bunga-bungaku", "“Pas,” kata Cici"),
   Q('bp6', "**◆ Pilihan 6: Apa kata-kata terakhir Alin kepada Cici?**", "Apa kata-kata terakhirku kepada Cici?", [
    ('write', "“Tulis duluan. Nanti aku balas lebih cepat.”", "Kubenamkan mukaku di bahu Cici. Waktunya cuma cukup untuk satu kalimat."),
    ('canals', "“Ingat, kanalnya membeku. Jangan sampai kecebur.”", "Aku teringat bisikan Cici dalam gelap, berbulan-bulan lalu, tentang orang yang meluncur di atas kanal beku."),

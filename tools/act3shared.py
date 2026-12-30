@@ -17,11 +17,11 @@ def rest_of_money(L, when): return M(START[L][15][0], when=when)
 def buy_diary(L): return pick(L, 15, DIARY, 'braga')
 def give_mama(L): return pick(L, 15, HUG, 'shop')
 # The box with the pen, up to Cici's "I saw you looking at it".
-def pen_box(L): return next(p for p in parts(L, 16) if p['k'] == 'main' and p['first'].startswith(('Then she reached', 'Lalu ia merogoh')))
-# From "And water my flowers" to Papa's aeroplane. `after` goes in once the train has left, before Mama speaks.
+def pen_box(L): return next(p for p in parts(L, 16) if p['k'] == 'main' and p['first'].startswith(('Then she reached', 'Lalu dia merogoh')))
+# From "Water my flowers" to Papa's aeroplane. `after` goes in once the train has left, before Mama speaks.
 def goodbye(L, after=()):
     ps = parts(L, 16)
-    a = next(i for i, p in enumerate(ps) if p['k'] == 'main' and p['first'].startswith(('“And water', '“Terus siram')))
+    a = next(i for i, p in enumerate(ps) if p['k'] == 'main' and p['first'].startswith(('“Water my', '“Tolong siram')))
     return ps[a:-2] + list(after) + ps[-2:]  # the last two: Mama and the bow, then Papa and the plane
 PHOTO = {'en': ("Inside was a photograph.", "Under her arm was a sketchbook with a marbled cover, worn soft at the corners."),
          'id': ("Di dalamnya ada selembar foto.", "Di kepitan lengannya ada buku sketsa bersampul marmer, sudut-sudutnya sudah lembut karena sering dipegang.")}
