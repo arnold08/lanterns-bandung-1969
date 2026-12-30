@@ -3534,7 +3534,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“He has charged me that since you started university,” said Papa.",
-       "“Then he’s been winning since I started university.” She put the bill down. “I was twelve when you first sent me to him. It took me the whole morning to bring the price down. Halfway through he poured me a glass of tea, so I’d have the strength to go on.” She laughed, and then she stopped. “Who am I going to argue with about pepper in Leiden?”"
+       "“Then he’s been winning since I started university.” She put the bill down. “I was twelve when you first sent me to him. It took me the whole morning to bring the price down. While we haggled he poured me a glass of tea, so I’d have the strength to go on.” She laughed, and then she stopped. “Who am I going to argue with about pepper in Leiden?”"
       ],
       "bg": "shop"
      },
@@ -3624,7 +3624,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.",
+       "On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter remembered her. He wrapped the tulip diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.",
        "There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside."
       ],
       "when": {
@@ -3676,7 +3676,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
+       "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “That’s for answering your Cici’s letters,” said Mama."
       ],
       "when": {
        "bp5": "hug"
@@ -3999,7 +3999,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.",
+        "On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter remembered her. He wrapped the tulip diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.",
         "There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside."
        ],
        "when": {
@@ -4052,7 +4052,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
+        "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “That’s for answering your Cici’s letters,” said Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -4227,7 +4227,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“In Leiden nobody will know what tepung beras is,” said Oma Lies on Tuesday. There had been a delivery for Dago, and Alin had brought the cards. “She must ask for rijstebloem. Give me your pencil, Lientje.”",
-        "She fetched a tin with a windmill on the lid to put them in. “My sister sent me biscuits in this, before the war. It came from there. It may as well go back, with something better inside.”"
+        "She fetched a tin with a windmill on the lid to put them in. “My sister sent me biscuits in this, before the war. It came from there. Now it can go home, with something better inside.”"
        ],
        "when": {
         "bp5": "recipes"
@@ -4297,7 +4297,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.",
+        "On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter remembered her. He wrapped the tulip diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.",
         "There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside."
        ],
        "when": {
@@ -4350,7 +4350,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
+        "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “That’s for answering your Cici’s letters,” said Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -4540,7 +4540,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.",
+        "On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter remembered her. He wrapped the tulip diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.",
         "There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside."
        ],
        "when": {
@@ -4593,7 +4593,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
+        "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “That’s for answering your Cici’s letters,” said Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -4674,7 +4674,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pak Hendra read it with his pencil in his hand. He crossed out two things from the top shelf. He added vitamins. “Plasters,” he said. “New shoes, long streets.” Then he worked out the price to the last sen and let her pay it, and Alin stood up a little straighter, because he hadn’t offered it for nothing."
+        "Pak Hendra read it with his pencil in his hand. He crossed out two things from the top shelf. He added vitamins. “Plasters,” he said. “New shoes, long streets.” Then he worked out the price to the last sen and let her pay it, and Alin stood more firmly on her own two feet, because he hadn’t given her any of it for nothing."
        ],
        "when": {
         "bp5": "tin"
@@ -4693,7 +4693,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Oma Lies went to a cupboard and came back with one that had a windmill on the lid. “My sister sent me biscuits in this, before the war. It came from there. It may as well go back.”"
+        "Oma Lies went to a cupboard and came back with one that had a windmill on the lid. “My sister sent me biscuits in this, before the war. It came from there. Now it can go home.”"
        ],
        "when": {
         "bp5": "tin"
@@ -4724,7 +4724,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“My husband drew houses, and people said, what an artist. But he only wanted everyone to be dry when it rained. Do what you love. It’s nearly always for somebody.”"
+        "“My husband drew houses, and people said, what an artist. But he only wanted everyone to be dry when it rained. Do what you love. It will nearly always do somebody else some good.”"
        ],
        "when": {
         "bp5": "tin"
@@ -4824,7 +4824,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.",
+        "On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter remembered her. He wrapped the tulip diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.",
         "There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside."
        ],
        "when": {
@@ -4875,7 +4875,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama."
+        "Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote Alin. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “That’s for answering your Cici’s letters,” said Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -5140,7 +5140,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, Dik. You need one for your letters. And for your drawings.”"
+       "“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. You need this pen more than I do, Dik. It’s for your letters. And for your drawings.”"
       ],
       "bg": "penbox"
      },
@@ -5461,7 +5461,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, Dik. You need one for your letters. And for labelling your photographs.”",
+        "“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. You need this pen more than I do, Dik. It’s for your letters. And for labelling your photographs.”",
         "“Only on the back,” said Alin, crying."
        ],
        "bg": "penbox"
@@ -5819,7 +5819,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, Dik. You need one for your letters. And for your accounts, Bu Bos.”",
+        "“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. You need this pen more than I do, Dik. It’s for your letters. And for your accounts, Bu Bos.”",
         "“Not you as well,” said Alin, crying."
        ],
        "bg": "penbox"
@@ -6131,7 +6131,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, Dik. You need one for your letters. And write the notes down for me. All your songs. I want to know how they go.”",
+        "“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. You need this pen more than I do, Dik. It’s for your letters. And write the notes down for me. All your songs. I want to know how they go.”",
         "“They’re only numbers,” said Alin, crying. “One to six.”"
        ],
        "bg": "penbox"
@@ -6438,7 +6438,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, Dik. You need one for your letters. And for writing prescriptions, one day.”",
+        "“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. You need this pen more than I do, Dik. It’s for your letters. And for writing prescriptions, one day.”",
         "“Pharmacists don’t write prescriptions,” said Alin, crying. “Doctors do.”"
        ],
        "bg": "penbox"
@@ -12014,7 +12014,7 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "“Sejak kamu kuliah memang segitu harganya,” kata Papa.",
-       "“Berarti sejak aku kuliah dia menang terus.” Cici meletakkan bon itu. “Waktu pertama kali Papa suruh aku ke sana, umurku dua belas. Sepagian aku menawar sampai harganya turun. Di tengah-tengah, Mang Ujang menuangkan segelas teh buatku, supaya aku kuat menawar lagi.” Dia tertawa, lalu tawanya berhenti. “Nanti di Leiden, aku menawar lada sama siapa?”"
+       "“Berarti sejak aku kuliah dia menang terus, dong.” Cici meletakkan bon itu. “Waktu pertama kali Papa suruh aku ke sana, umurku dua belas. Sepagian aku menawar sampai harganya turun. Sambil tawar-menawar, Mang Ujang menuangkan segelas teh buatku, supaya aku kuat menawar lagi.” Dia tertawa, lalu tawanya berhenti. “Nanti di Leiden, aku menawar lada sama siapa?”"
       ],
       "bg": "shop"
      },
@@ -12065,7 +12065,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
       ],
       "when": {
        "bp5": "sketchbook"
@@ -12122,7 +12122,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Dengan uangku kubeli setumpuk kertas surat pos udara berwarna biru muda di kantor pos, supaya Cici tidak punya alasan untuk tidak menulis. Kubelikan Bun Bun celengan tanah yang baru, kali ini berbentuk kucing, dan kumasukkan kembali tiga puluh tujuh rupiah miliknya ke dalamnya, ditambah sedikit. Sisanya kuberikan kepada Mama. Mama menatapku dengan raut wajah yang belum pernah kulihat, tidak berkata apa-apa, dan meremas tanganku. Kurasa itu raut wajah seorang ibu yang baru sadar anaknya sudah tumbuh, tidak tahu harus bangga atau sedih, lalu memutuskan untuk menjadi keduanya."
+       "Dengan uangku kubeli setumpuk kertas surat pos udara berwarna biru muda di kantor pos, supaya Cici tidak punya alasan untuk tidak menulis. Kubelikan Bun Bun celengan baru, kali ini berbentuk kucing, dan kumasukkan kembali tiga puluh tujuh rupiah miliknya ke dalamnya, ditambah sedikit. Sisanya kuberikan kepada Mama. Mama menatapku dengan raut wajah yang belum pernah kulihat, tidak berkata apa-apa, dan meremas tanganku. Kurasa itu raut wajah seorang ibu yang baru sadar anaknya sudah tumbuh, tidak tahu harus bangga atau sedih, lalu memutuskan untuk menjadi keduanya."
       ],
       "when": {
        "bp5": "sketchbook"
@@ -12131,7 +12131,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Hari Senin sepulang sekolah aku naik bemo lagi ke Braga, dan kali ini aku tidak menoleh ke beludru yang kosong itu. Bapak di balik meja membungkus buku harian itu dengan kertas tipis. Bukunya cantik. Cici pasti suka. Begitu kataku kepada diriku sendiri, sepanjang jalan pulang."
+       "Hari Senin sepulang sekolah aku naik bemo lagi ke Braga, dan kali ini aku tidak menoleh ke beludru yang kosong itu. Bapak di balik mejanya masih ingat. Dia bungkus buku harian bersampul tulip itu dengan kertas tipis. Bukunya cantik. Cici pasti suka. Begitu kataku kepada diriku sendiri, sepanjang jalan pulang."
       ],
       "when": {
        "bp5": "diary"
@@ -12171,7 +12171,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
       ],
       "when": {
        "bp5": "diary"
@@ -12202,7 +12202,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
+       "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Buat balas surat dari cicimu nanti,” kata Mama."
       ],
       "when": {
        "bp5": "hug"
@@ -12232,7 +12232,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+       "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
       ],
       "when": {
        "bp5": "hug"
@@ -12463,7 +12463,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
        ],
        "when": {
         "bp5": "portrait"
@@ -12553,7 +12553,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Dengan uangku kubeli setumpuk kertas surat pos udara berwarna biru muda di kantor pos, supaya Cici tidak punya alasan untuk tidak menulis. Kubelikan Bun Bun celengan tanah yang baru, kali ini berbentuk kucing, dan kumasukkan kembali tiga puluh tujuh rupiah miliknya ke dalamnya, ditambah sedikit. Sisanya kuberikan kepada Mama. Mama menatapku dengan raut wajah yang belum pernah kulihat, tidak berkata apa-apa, dan meremas tanganku. Kurasa itu raut wajah seorang ibu yang baru sadar anaknya sudah tumbuh, tidak tahu harus bangga atau sedih, lalu memutuskan untuk menjadi keduanya."
+        "Dengan uangku kubeli setumpuk kertas surat pos udara berwarna biru muda di kantor pos, supaya Cici tidak punya alasan untuk tidak menulis. Kubelikan Bun Bun celengan baru, kali ini berbentuk kucing, dan kumasukkan kembali tiga puluh tujuh rupiah miliknya ke dalamnya, ditambah sedikit. Sisanya kuberikan kepada Mama. Mama menatapku dengan raut wajah yang belum pernah kulihat, tidak berkata apa-apa, dan meremas tanganku. Kurasa itu raut wajah seorang ibu yang baru sadar anaknya sudah tumbuh, tidak tahu harus bangga atau sedih, lalu memutuskan untuk menjadi keduanya."
        ],
        "when": {
         "bp5": "portrait"
@@ -12562,7 +12562,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Hari Senin sepulang sekolah aku naik bemo lagi ke Braga, dan kali ini aku tidak menoleh ke beludru yang kosong itu. Bapak di balik meja membungkus buku harian itu dengan kertas tipis. Bukunya cantik. Cici pasti suka. Begitu kataku kepada diriku sendiri, sepanjang jalan pulang."
+        "Hari Senin sepulang sekolah aku naik bemo lagi ke Braga, dan kali ini aku tidak menoleh ke beludru yang kosong itu. Bapak di balik mejanya masih ingat. Dia bungkus buku harian bersampul tulip itu dengan kertas tipis. Bukunya cantik. Cici pasti suka. Begitu kataku kepada diriku sendiri, sepanjang jalan pulang."
        ],
        "when": {
         "bp5": "diary"
@@ -12602,7 +12602,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
        ],
        "when": {
         "bp5": "diary"
@@ -12634,7 +12634,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
+        "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Buat balas surat dari cicimu nanti,” kata Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -12664,7 +12664,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
        ],
        "when": {
         "bp5": "hug"
@@ -12819,7 +12819,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“Di Leiden tidak ada yang tahu apa itu tepung beras,” kata Oma Lies hari Selasa. Ada antaran ke Dago, dan kartu-kartu itu kubawa. “Dia harus minta rijstebloem. Sini pensilnya, Lientje.”",
-        "Untuk tempatnya, Oma Lies mengambil sebuah kaleng bergambar kincir angin di tutupnya. “Dulu adik Oma mengirim biskuit pakai ini, sebelum perang. Datangnya dari sana. Biar sekarang pulang ke sana, dengan isi yang lebih enak.”"
+        "Untuk tempatnya, Oma Lies mengambil sebuah kaleng bergambar kincir angin di tutupnya. “Dulu adik Oma mengirim biskuit pakai ini, sebelum perang. Datangnya dari sana. Sekarang dia bisa pulang ke sana, dengan isi yang lebih enak.”"
        ],
        "when": {
         "bp5": "recipes"
@@ -12870,7 +12870,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
        ],
        "when": {
         "bp5": "recipes"
@@ -12890,7 +12890,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Dengan uangku kubeli setumpuk kertas surat pos udara berwarna biru muda di kantor pos, supaya Cici tidak punya alasan untuk tidak menulis. Kubelikan Bun Bun celengan tanah yang baru, kali ini berbentuk kucing, dan kumasukkan kembali tiga puluh tujuh rupiah miliknya ke dalamnya, ditambah sedikit. Sisanya kuberikan kepada Mama. Mama menatapku dengan raut wajah yang belum pernah kulihat, tidak berkata apa-apa, dan meremas tanganku. Kurasa itu raut wajah seorang ibu yang baru sadar anaknya sudah tumbuh, tidak tahu harus bangga atau sedih, lalu memutuskan untuk menjadi keduanya."
+        "Dengan uangku kubeli setumpuk kertas surat pos udara berwarna biru muda di kantor pos, supaya Cici tidak punya alasan untuk tidak menulis. Kubelikan Bun Bun celengan baru, kali ini berbentuk kucing, dan kumasukkan kembali tiga puluh tujuh rupiah miliknya ke dalamnya, ditambah sedikit. Sisanya kuberikan kepada Mama. Mama menatapku dengan raut wajah yang belum pernah kulihat, tidak berkata apa-apa, dan meremas tanganku. Kurasa itu raut wajah seorang ibu yang baru sadar anaknya sudah tumbuh, tidak tahu harus bangga atau sedih, lalu memutuskan untuk menjadi keduanya."
        ],
        "when": {
         "bp5": "recipes"
@@ -12899,7 +12899,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Hari Senin sepulang sekolah aku naik bemo lagi ke Braga, dan kali ini aku tidak menoleh ke beludru yang kosong itu. Bapak di balik meja membungkus buku harian itu dengan kertas tipis. Bukunya cantik. Cici pasti suka. Begitu kataku kepada diriku sendiri, sepanjang jalan pulang."
+        "Hari Senin sepulang sekolah aku naik bemo lagi ke Braga, dan kali ini aku tidak menoleh ke beludru yang kosong itu. Bapak di balik mejanya masih ingat. Dia bungkus buku harian bersampul tulip itu dengan kertas tipis. Bukunya cantik. Cici pasti suka. Begitu kataku kepada diriku sendiri, sepanjang jalan pulang."
        ],
        "when": {
         "bp5": "diary"
@@ -12939,7 +12939,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
        ],
        "when": {
         "bp5": "diary"
@@ -12971,7 +12971,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
+        "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Buat balas surat dari cicimu nanti,” kata Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -13001,7 +13001,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
        ],
        "when": {
         "bp5": "hug"
@@ -13147,7 +13147,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
        ],
        "when": {
         "bp5": "sol"
@@ -13177,7 +13177,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Dengan uangku kubeli setumpuk kertas surat pos udara berwarna biru muda di kantor pos, supaya Cici tidak punya alasan untuk tidak menulis. Kubelikan Bun Bun celengan tanah yang baru, kali ini berbentuk kucing, dan kumasukkan kembali tiga puluh tujuh rupiah miliknya ke dalamnya, ditambah sedikit. Sisanya kuberikan kepada Mama. Mama menatapku dengan raut wajah yang belum pernah kulihat, tidak berkata apa-apa, dan meremas tanganku. Kurasa itu raut wajah seorang ibu yang baru sadar anaknya sudah tumbuh, tidak tahu harus bangga atau sedih, lalu memutuskan untuk menjadi keduanya."
+        "Dengan uangku kubeli setumpuk kertas surat pos udara berwarna biru muda di kantor pos, supaya Cici tidak punya alasan untuk tidak menulis. Kubelikan Bun Bun celengan baru, kali ini berbentuk kucing, dan kumasukkan kembali tiga puluh tujuh rupiah miliknya ke dalamnya, ditambah sedikit. Sisanya kuberikan kepada Mama. Mama menatapku dengan raut wajah yang belum pernah kulihat, tidak berkata apa-apa, dan meremas tanganku. Kurasa itu raut wajah seorang ibu yang baru sadar anaknya sudah tumbuh, tidak tahu harus bangga atau sedih, lalu memutuskan untuk menjadi keduanya."
        ],
        "when": {
         "bp5": "sol"
@@ -13186,7 +13186,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Hari Senin sepulang sekolah aku naik bemo lagi ke Braga, dan kali ini aku tidak menoleh ke beludru yang kosong itu. Bapak di balik meja membungkus buku harian itu dengan kertas tipis. Bukunya cantik. Cici pasti suka. Begitu kataku kepada diriku sendiri, sepanjang jalan pulang."
+        "Hari Senin sepulang sekolah aku naik bemo lagi ke Braga, dan kali ini aku tidak menoleh ke beludru yang kosong itu. Bapak di balik mejanya masih ingat. Dia bungkus buku harian bersampul tulip itu dengan kertas tipis. Bukunya cantik. Cici pasti suka. Begitu kataku kepada diriku sendiri, sepanjang jalan pulang."
        ],
        "when": {
         "bp5": "diary"
@@ -13226,7 +13226,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
        ],
        "when": {
         "bp5": "diary"
@@ -13258,7 +13258,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
+        "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Buat balas surat dari cicimu nanti,” kata Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -13288,7 +13288,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
        ],
        "when": {
         "bp5": "hug"
@@ -13349,7 +13349,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pak Hendra membacanya dengan pensil di tangan. Dua barang dari rak paling atas dicoretnya. Vitamin ditambahkannya. “Plester,” katanya. “Sepatu baru, jalannya panjang-panjang.” Lalu dia menghitung harganya sampai ke sen terakhir dan membiarkanku membayar. Aku berdiri sedikit lebih tegak, justru karena dia tidak memberikannya cuma-cuma."
+        "Pak Hendra membacanya dengan pensil di tangan. Dua barang dari rak paling atas dicoretnya. Vitamin ditambahkannya. “Plester,” katanya. “Sepatu baru, jalannya panjang-panjang.” Lalu dia menghitung harganya sampai ke sen terakhir dan membiarkanku membayar. Aku lebih mantap berdiri di atas kakiku sendiri, karena dia tidak memberikan semua itu gratis."
        ],
        "when": {
         "bp5": "tin"
@@ -13368,7 +13368,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Oma Lies membuka lemari dan kembali membawa sebuah kaleng bergambar kincir angin di tutupnya. “Dulu adik Oma mengirim biskuit pakai ini, sebelum perang. Datangnya dari sana. Biar saja sekarang pulang ke sana.”"
+        "Oma Lies membuka lemari dan kembali membawa sebuah kaleng bergambar kincir angin di tutupnya. “Dulu adik Oma mengirim biskuit pakai ini, sebelum perang. Datangnya dari sana. Sekarang dia bisa pulang ke sana.”"
        ],
        "when": {
         "bp5": "tin"
@@ -13399,7 +13399,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Suami Oma menggambar rumah, dan orang bilang, wah, seniman. Padahal dia cuma ingin semua orang tidak kehujanan. Kerjakan apa yang kamu suka, Lientje. Hampir selalu ada orangnya di ujung sana.”"
+        "“Suami Oma menggambar rumah, dan orang bilang, wah, seniman. Padahal dia cuma ingin semua orang tidak kehujanan. Kerjakan apa yang kamu suka, Lientje. Hampir selalu akan bermanfaat untuk orang lain.”"
        ],
        "when": {
         "bp5": "tin"
@@ -13429,7 +13429,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
        ],
        "when": {
         "bp5": "tin"
@@ -13440,7 +13440,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "Di dalam kaleng itu ada obat untuk batuk, untuk kaki lecet, untuk masuk angin. Untuk yang satu itu tidak ada.",
-        "“Pak,” tanyaku sore berikutnya, “kalau orang rindu rumah, obatnya apa?”"
+        "“Pak,” tanyaku sore berikutnya, “kalau orang kangen rumah, obatnya apa?”"
        ],
        "when": {
         "bp5": "tin"
@@ -13449,7 +13449,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Pak Hendra berhenti menggerus. “Heimwee,” katanya, seperti membaca label yang sudah tua sekali. Dia menyusuri rak-raknya dengan mata, sampai ke ujung, lalu kembali lagi. “Di sini tidak ada. Di mana-mana juga tidak ada.” Dia mengambil alunya lagi. “Yang manis-manis menolong. Dan surat.”"
+        "Pak Hendra berhenti menggerus. “Heimwee,” katanya, seperti membaca label yang sudah tua sekali. Dia menyusuri rak-raknya dengan mata, sampai ke ujung, lalu kembali lagi. “Di sini tidak ada. Di mana-mana juga tidak ada.” Dia mengambil alunya lagi. “Yang manis-manis menolong. Dan juga surat.”"
        ],
        "when": {
         "bp5": "tin"
@@ -13458,8 +13458,8 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Jadi kubeli sebungkus permen jahe dan kupotong setumpuk kertas. Sudut ke sudut, lipat bagian atas dua kali, selipkan ujung-ujungnya, tekan dengan kuku jempol. Di separuh bungkus kugambar matahari kecil, di separuhnya lagi bulan kecil. Rabu malam jumlahnya sudah enam puluh, dan tidak ada yang terbuka satu pun.",
-        "Di labelnya kutulis: Untuk rindu rumah. Satu pagi, satu malam. Cukup untuk sebulan. Kalau habis, tulis surat."
+        "Jadi aku beli sebungkus permen jahe dan kupotong setumpuk kertas. Sudut ke sudut, lipat bagian atas dua kali, selipkan ujung-ujungnya, tekan dengan kuku jempol. Di separuh bungkus kugambar matahari kecil, di separuhnya lagi bulan kecil. Rabu malam jumlahnya sudah enam puluh, dan tidak ada yang terbuka satu pun.",
+        "Di labelnya kutulis: Untuk kangen rumah. Satu pagi, satu malam. Cukup untuk sebulan. Kalau habis, tulis surat."
        ],
        "when": {
         "bp5": "tin"
@@ -13469,7 +13469,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Di rumah kami menyimpan rahasia memang tidak pernah gampang. Waktu kubuka kaleng itu untuk menghitung semuanya sekali lagi, ada dua barang di dalamnya yang bukan aku yang menaruh.",
+        "Di rumah kami, menyimpan rahasia memang tidak pernah gampang. Waktu aku periksa lagi kaleng itu untuk kuhitung ulang, ada dua barang di dalamnya yang bukan aku yang menaruh.",
         "Yang satu sebuah kancing, dibungkus sobekan buku berhitung. UNTUK KEADAAN DARURAT, begitu labelnya, dengan huruf kapital Bun Bun yang besar-besar. JANGAN DIMAKAN."
        ],
        "when": {
@@ -13490,7 +13490,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Dengan sisa uangku kubeli setumpuk kertas surat pos udara berwarna biru muda di kantor pos, supaya Cici tidak punya alasan untuk tidak menulis. Kubelikan Bun Bun celengan tanah yang baru, kali ini berbentuk kucing, dan kumasukkan kembali tiga puluh tujuh rupiah miliknya ke dalamnya, ditambah sedikit. Selebihnya kuberikan kepada Mama. Mama menatapku dengan raut wajah yang belum pernah kulihat, tidak berkata apa-apa, dan meremas tanganku."
+        "Dengan sisa uangku kubeli setumpuk kertas surat pos udara berwarna biru muda di kantor pos, supaya Cici tidak punya alasan untuk tidak menulis. Kubelikan Bun Bun celengan baru, kali ini berbentuk kucing, dan kumasukkan kembali tiga puluh tujuh rupiah miliknya ke dalamnya, ditambah sedikit. Selebihnya kuberikan kepada Mama. Mama menatapku dengan raut wajah yang belum pernah kulihat, tidak berkata apa-apa, dan meremas tanganku."
        ],
        "when": {
         "bp5": "tin"
@@ -13500,7 +13500,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Hari Senin sepulang sekolah aku naik bemo lagi ke Braga, dan kali ini aku tidak menoleh ke beludru yang kosong itu. Bapak di balik meja membungkus buku harian itu dengan kertas tipis. Bukunya cantik. Cici pasti suka. Begitu kataku kepada diriku sendiri, sepanjang jalan pulang."
+        "Hari Senin sepulang sekolah aku naik bemo lagi ke Braga, dan kali ini aku tidak menoleh ke beludru yang kosong itu. Bapak di balik mejanya masih ingat. Dia bungkus buku harian bersampul tulip itu dengan kertas tipis. Bukunya cantik. Cici pasti suka. Begitu kataku kepada diriku sendiri, sepanjang jalan pulang."
        ],
        "when": {
         "bp5": "diary"
@@ -13540,7 +13540,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
        ],
        "when": {
         "bp5": "diary"
@@ -13550,7 +13550,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Paginya kupotong selembar kertas dan kulipat membungkus sebutir permen jahe, sudut ke sudut, tanpa sebutir gula pun yang lolos. Kugambar matahari kecil di atasnya, lalu kuselipkan di antara dua halaman pertama buku harian itu. Tidak seberapa. Tapi cuma itu bagian dari hadiahku yang tidak bisa dibeli orang lain."
+        "Paginya kupotong selembar kertas dan kulipat untuk membungkus sebutir permen jahe, sudut ke sudut, tanpa sebutir gula pun yang lolos. Kugambar matahari kecil di atasnya, lalu kuselipkan di antara dua halaman pertama buku harian itu. Tidak seberapa. Tapi cuma itu bagian dari hadiahku yang tidak bisa dibeli orang lain."
        ],
        "when": {
         "bp5": "diary"
@@ -13570,7 +13570,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Percuma cicimu menulis kalau tidak ada yang membalas,” kata Mama."
+        "Lama Mama memandangi uang itu. Dia menulis jumlahnya di buku, dan di sebelahnya, di tempat nama pelanggan, dia menulis Alin. Besoknya ada setumpuk kertas surat pos udara berwarna biru muda di atas bantalku. “Buat balas surat dari cicimu nanti,” kata Mama."
        ],
        "when": {
         "bp5": "hug"
@@ -13600,7 +13600,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: membiarkannya mengira tidak ada yang melihat."
+        "Aku pura-pura tidur. Kadang-kadang itulah satu-satunya hadiah yang bisa kita berikan kepada orang yang sedang sedih: sedikit ruang dan waktu untuk mereka sendiri."
        ],
        "when": {
         "bp5": "hug"
@@ -13610,7 +13610,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Paginya kupotong selembar kertas, kulipat membungkus sebutir permen jahe, dan kugambar matahari kecil di depannya. Tidak kuberikan kepada siapa-siapa. Kumasukkan ke saku, kusimpan untuk di stasiun."
+        "Paginya kupotong selembar kertas, kulipat untuk membungkus sebutir permen jahe, dan kugambar matahari kecil di depannya. Tidak kuberikan kepada siapa-siapa. Kumasukkan ke saku, kusimpan untuk di stasiun."
        ],
        "when": {
         "bp5": "hug"
@@ -13845,7 +13845,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Ahli hukum sudah punya banyak pena, Dik. Kamu yang butuh, buat surat-suratmu. Dan buat gambar-gambarmu.”",
+       "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Kamu lebih butuh pena ini, Dik. Buat surat-suratmu. Dan buat gambar-gambarmu.”",
        "…seorang nona. Dia bayar tunai."
       ],
       "bg": "penbox"
@@ -13874,7 +13874,7 @@ window.STORY = {
        {
         "id": "write",
         "key": "A",
-        "label": "“Tulis duluan. Nanti aku balas lebih cepat.”",
+        "label": "“Tulis surat duluan. Nanti aku balas lebih cepat.”",
         "hint": "",
         "main": false,
         "written": true,
@@ -13883,7 +13883,7 @@ window.STORY = {
        {
         "id": "canals",
         "key": "B",
-        "label": "“Ingat, kanalnya membeku. Jangan sampai kecebur.”",
+        "label": "“Ingat, kanalnya bisa beku. Jangan sampai kecebur.”",
         "hint": "",
         "main": false,
         "written": true,
@@ -13904,7 +13904,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“Tulis duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
+       "“Tulis surat duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
        "Kereta mulai bergerak. Cici mencondongkan badan dari jendela dengan buku sketsa didekap di dada, melambai, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
       ],
       "when": {
@@ -13916,7 +13916,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“Tulis duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
+       "“Tulis surat duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
        "Kereta mulai bergerak. Cici mencondongkan badan dari jendela, buku harian itu didekap di dada, melambai, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
       ],
       "when": {
@@ -13928,7 +13928,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“Tulis duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
+       "“Tulis surat duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
        "Kereta mulai bergerak. Cici mencondongkan badan dari jendela, melambai dengan kedua tangan, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
       ],
       "when": {
@@ -13940,7 +13940,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”",
+       "“Ingat, kanalnya bisa beku,” kataku di bahunya. “Jangan sampai kecebur.”",
        "Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
       ],
       "when": {
@@ -14161,7 +14161,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Ahli hukum sudah punya banyak pena, Dik. Kamu yang butuh, buat surat-suratmu. Dan buat menulisi foto-fotomu.”",
+        "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Kamu lebih butuh pena ini, Dik. Buat surat-suratmu. Dan buat menulisi foto-fotomu.”",
         "…seorang nona. Dia bayar tunai."
        ],
        "bg": "penbox"
@@ -14204,7 +14204,7 @@ window.STORY = {
         {
          "id": "write",
          "key": "A",
-         "label": "“Tulis duluan. Nanti aku balas lebih cepat.”",
+         "label": "“Tulis surat duluan. Nanti aku balas lebih cepat.”",
          "hint": "",
          "main": false,
          "written": true,
@@ -14213,7 +14213,7 @@ window.STORY = {
         {
          "id": "canals",
          "key": "B",
-         "label": "“Ingat, kanalnya membeku. Jangan sampai kecebur.”",
+         "label": "“Ingat, kanalnya bisa beku. Jangan sampai kecebur.”",
          "hint": "",
          "main": false,
          "written": true,
@@ -14234,7 +14234,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Tulis duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
+        "“Tulis surat duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
         "Kereta mulai bergerak. Cici mencondongkan badan dari jendela, melambai, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
        ],
        "when": {
@@ -14245,7 +14245,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”",
+        "“Ingat, kanalnya bisa beku,” kataku di bahunya. “Jangan sampai kecebur.”",
         "Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
        ],
        "when": {
@@ -14528,7 +14528,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Ahli hukum sudah punya banyak pena, Dik. Kamu yang butuh, buat surat-suratmu. Dan buat pembukuanmu, Bu Bos.”",
+        "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Kamu lebih butuh pena ini, Dik. Buat surat-suratmu. Dan buat pembukuanmu, Bu Bos.”",
         "…seorang nona. Dia bayar tunai."
        ],
        "bg": "penbox"
@@ -14571,7 +14571,7 @@ window.STORY = {
         {
          "id": "write",
          "key": "A",
-         "label": "“Tulis duluan. Nanti aku balas lebih cepat.”",
+         "label": "“Tulis surat duluan. Nanti aku balas lebih cepat.”",
          "hint": "",
          "main": false,
          "written": true,
@@ -14580,7 +14580,7 @@ window.STORY = {
         {
          "id": "canals",
          "key": "B",
-         "label": "“Ingat, kanalnya membeku. Jangan sampai kecebur.”",
+         "label": "“Ingat, kanalnya bisa beku. Jangan sampai kecebur.”",
          "hint": "",
          "main": false,
          "written": true,
@@ -14601,7 +14601,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Tulis duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
+        "“Tulis surat duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
         "Kereta mulai bergerak. Cici mencondongkan badan dari jendela, melambai, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
        ],
        "when": {
@@ -14612,7 +14612,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”",
+        "“Ingat, kanalnya bisa beku,” kataku di bahunya. “Jangan sampai kecebur.”",
         "Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
        ],
        "when": {
@@ -14841,7 +14841,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Ahli hukum sudah punya banyak pena, Dik. Kamu yang butuh, buat surat-suratmu. Dan tuliskan nada-nadanya buat aku. Semua lagumu. Aku mau tahu bunyinya.”",
+        "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Kamu lebih butuh pena ini, Dik. Buat surat-suratmu. Dan tuliskan nada-nadanya buat aku. Semua lagumu. Aku mau tahu bunyinya.”",
         "…seorang nona. Dia bayar tunai."
        ],
        "bg": "penbox"
@@ -14884,7 +14884,7 @@ window.STORY = {
         {
          "id": "write",
          "key": "A",
-         "label": "“Tulis duluan. Nanti aku balas lebih cepat.”",
+         "label": "“Tulis surat duluan. Nanti aku balas lebih cepat.”",
          "hint": "",
          "main": false,
          "written": true,
@@ -14893,7 +14893,7 @@ window.STORY = {
         {
          "id": "canals",
          "key": "B",
-         "label": "“Ingat, kanalnya membeku. Jangan sampai kecebur.”",
+         "label": "“Ingat, kanalnya bisa beku. Jangan sampai kecebur.”",
          "hint": "",
          "main": false,
          "written": true,
@@ -14914,7 +14914,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Tulis duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
+        "“Tulis surat duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
         "Kereta mulai bergerak. Cici mencondongkan badan dari jendela, melambai, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
        ],
        "when": {
@@ -14925,7 +14925,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”",
+        "“Ingat, kanalnya bisa beku,” kataku di bahunya. “Jangan sampai kecebur.”",
         "Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
        ],
        "when": {
@@ -15096,7 +15096,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Itu untuk rindu rumah,” kataku. “Satu pagi.”",
+        "“Itu untuk kangen rumah,” kataku. “Satu pagi.”",
         "“Cuma ada satu.”"
        ],
        "when": {
@@ -15126,7 +15126,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Itu untuk rindu rumah,” kataku. “Satu pagi. Kalau mau lagi, Cici harus tulis surat.”",
+        "“Itu untuk kangen rumah,” kataku. “Satu pagi. Kalau mau lagi, Cici harus tulis surat.”",
         "“Lin-Lin,” kata Cici. “Lin-Lin.”"
        ],
        "when": {
@@ -15149,7 +15149,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Ahli hukum sudah punya banyak pena, Dik. Kamu yang butuh, buat surat-suratmu. Dan buat menulis resep, suatu hari nanti.”",
+        "“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Kamu lebih butuh pena ini, Dik. Buat surat-suratmu. Dan buat menulis resep, suatu hari nanti.”",
         "…seorang nona. Dia bayar tunai."
        ],
        "bg": "penbox"
@@ -15199,7 +15199,7 @@ window.STORY = {
         {
          "id": "write",
          "key": "A",
-         "label": "“Tulis duluan. Nanti aku balas lebih cepat.”",
+         "label": "“Tulis surat duluan. Nanti aku balas lebih cepat.”",
          "hint": "",
          "main": false,
          "written": true,
@@ -15208,7 +15208,7 @@ window.STORY = {
         {
          "id": "canals",
          "key": "B",
-         "label": "“Ingat, kanalnya membeku. Jangan sampai kecebur.”",
+         "label": "“Ingat, kanalnya bisa beku. Jangan sampai kecebur.”",
          "hint": "",
          "main": false,
          "written": true,
@@ -15229,7 +15229,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Tulis duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
+        "“Tulis surat duluan,” kataku di bahunya. “Nanti aku balas lebih cepat.”",
         "Kereta mulai bergerak. Cici mencondongkan badan dari jendela, melambai, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
        ],
        "when": {
@@ -15240,7 +15240,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Ingat, kanalnya membeku,” kataku di bahunya. “Jangan sampai kecebur.”",
+        "“Ingat, kanalnya bisa beku,” kataku di bahunya. “Jangan sampai kecebur.”",
         "Cici tertawa begitu mendadak sampai cegukan. Dia masih tertawa waktu kereta mulai bergerak, mencondongkan badan dari jendela, dua jarinya pura-pura meluncur di atas kusennya, sampai yang terlihat tinggal tangannya, lalu tinggal keretanya, lalu tinggal suaranya, lalu tidak ada apa-apa lagi selain rel yang berkilat basah."
        ],
        "when": {
@@ -16279,7 +16279,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Dia tetap harus cuci tangan,” kata Bun Bun. “Aku cuma menjagakan tempatnya.”",
+        "“Dia tetap harus cuci tangan,” kata Bun Bun. “Aku cuma jaga tempatnya.”",
         "Untuk bulan Oktober kubuat tabel yang baru, dan barisnya tetap tujuh."
        ],
        "bg": "dusk69"

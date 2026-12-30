@@ -1033,7 +1033,7 @@ On Sunday evening Cici was supposed to be packing. Instead she was behind the sh
 
 “He has charged me that since you started university,” said Papa.
 
-“Then he’s been winning since I started university.” She put the bill down. “I was twelve when you first sent me to him. It took me the whole morning to bring the price down. Halfway through he poured me a glass of tea, so I’d have the strength to go on.” She laughed, and then she stopped. “Who am I going to argue with about pepper in Leiden?”
+“Then he’s been winning since I started university.” She put the bill down. “I was twelve when you first sent me to him. It took me the whole morning to bring the price down. While we haggled he poured me a glass of tea, so I’d have the strength to go on.” She laughed, and then she stopped. “Who am I going to argue with about pepper in Leiden?”
 
 “Professors,” said Papa.
 
@@ -1103,7 +1103,7 @@ Then she reached into her handbag and pressed a small, flat box into Alin’s ha
 
 Inside, on a square of cotton wool, lay a fountain pen, black with a silver clip.
 
-“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, *Dik*. You need one for your letters. And for your drawings.”
+“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. You need this pen more than I do, *Dik*. It’s for your letters. And for your drawings.”
 
 Alin couldn’t say anything at all. So she hugged her sister, hard, the box squashed between them, until the guard blew the second whistle.
 
@@ -1305,7 +1305,7 @@ Storyline A is the main path; here are its other presents and last words. Any op
 
 **If she buys the tulip diary**
 
-On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
+On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter remembered her. He wrapped the tulip diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
 
 There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
 
@@ -1319,7 +1319,7 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 “It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
 
-Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “That’s for answering your Cici’s letters,” said Mama.
 
 That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
@@ -1551,7 +1551,7 @@ Alin knew that picture. She had stood in front of one just like it, on the very 
 
 **If she buys the tulip diary**
 
-On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
+On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter remembered her. He wrapped the tulip diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
 
 There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
 
@@ -1567,7 +1567,7 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 “It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
 
-Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “That’s for answering your Cici’s letters,” said Mama.
 
 That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
@@ -1639,7 +1639,7 @@ Bun Bun put his heels together and saluted. Cici saluted back.
 
 *As the main path, from “Then she reached into her handbag” to the paragraph beginning “Inside, on a square of cotton”.*
 
-“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, *Dik*. You need one for your letters. And for labelling your photographs.”
+“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. You need this pen more than I do, *Dik*. It’s for your letters. And for labelling your photographs.”
 
 “Only on the back,” said Alin, crying.
 
@@ -1843,7 +1843,7 @@ Alin wrote that down too.
 
 “In Leiden nobody will know what *tepung beras* is,” said Oma Lies on Tuesday. There had been a delivery for Dago, and Alin had brought the cards. “She must ask for *rijstebloem*. Give me your pencil, Lientje.”
 
-She fetched a tin with a windmill on the lid to put them in. “My sister sent me biscuits in this, before the war. It came from there. It may as well go back, with something better inside.”
+She fetched a tin with a windmill on the lid to put them in. “My sister sent me biscuits in this, before the war. It came from there. Now it can go home, with something better inside.”
 
 So they sat on the veranda and wrote Dutch on the back of every card. Coconut milk took three lines, because you had to explain the coconut first.
 
@@ -1857,7 +1857,7 @@ By Wednesday night there were forty-one cards. When Alin opened the tin to count
 
 **If she buys the tulip diary**
 
-On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
+On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter remembered her. He wrapped the tulip diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
 
 There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
 
@@ -1873,7 +1873,7 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 “It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
 
-Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “That’s for answering your Cici’s letters,” said Mama.
 
 That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
@@ -1951,7 +1951,7 @@ Cici laughed, and wiped her eyes on her sleeve. “Lin-Lin,” she said. “Lin-
 
 *As the main path, from “Then she reached into her handbag” to the paragraph beginning “Inside, on a square of cotton”.*
 
-“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, *Dik*. You need one for your letters. And for your accounts, *Bu Bos*.”
+“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. You need this pen more than I do, *Dik*. It’s for your letters. And for your accounts, *Bu Bos*.”
 
 “Not you as well,” said Alin, crying.
 
@@ -2147,7 +2147,7 @@ In the morning something was dangling from the bamboo frame on a piece of string
 
 **If she buys the tulip diary**
 
-On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
+On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter remembered her. He wrapped the tulip diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
 
 There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
 
@@ -2163,7 +2163,7 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 “It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
 
-Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “That’s for answering your Cici’s letters,” said Mama.
 
 That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
@@ -2243,7 +2243,7 @@ So she put them round Cici instead. She held on until she could feel Cici’s he
 
 *As the main path, from “Then she reached into her handbag” to the paragraph beginning “Inside, on a square of cotton”.*
 
-“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, *Dik*. You need one for your letters. And write the notes down for me. All your songs. I want to know how they go.”
+“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. You need this pen more than I do, *Dik*. It’s for your letters. And write the notes down for me. All your songs. I want to know how they go.”
 
 “They’re only numbers,” said Alin, crying. “One to six.”
 
@@ -2399,13 +2399,13 @@ Alin looked at the notebook for a long time.
 
 On Monday after school Alin laid a page of her notebook on the counter at Sumber Waras. At the top she had written: *What a person needs in a cold country.*
 
-Pak Hendra read it with his pencil in his hand. He crossed out two things from the top shelf. He added vitamins. “Plasters,” he said. “New shoes, long streets.” Then he worked out the price to the last sen and let her pay it, and Alin stood up a little straighter, because he hadn’t offered it for nothing.
+Pak Hendra read it with his pencil in his hand. He crossed out two things from the top shelf. He added vitamins. “Plasters,” he said. “New shoes, long streets.” Then he worked out the price to the last sen and let her pay it, and Alin stood more firmly on her own two feet, because he hadn’t given her any of it for nothing.
 
 There was a delivery for Dago that afternoon, cough drops for Oma Lies. Oma Lies saw the list sticking out of Alin’s notebook and wanted to know everything: who was leaving, where to, and what went in the tin.
 
 “I haven’t got a tin yet,” said Alin.
 
-Oma Lies went to a cupboard and came back with one that had a windmill on the lid. “My sister sent me biscuits in this, before the war. It came from there. It may as well go back.”
+Oma Lies went to a cupboard and came back with one that had a windmill on the lid. “My sister sent me biscuits in this, before the war. It came from there. Now it can go home.”
 
 She put on her glasses, and they sat on the veranda and did the labels together, Alin’s Indonesian on top and Oma Lies’s Dutch underneath.
 
@@ -2413,7 +2413,7 @@ At *minyak kayu putih* the old lady began to laugh. “*Kajapoetolie*. This one 
 
 When the last label was dry, she held Alin’s hand for a moment and looked at the ink on it.
 
-“My husband drew houses, and people said, what an artist. But he only wanted everyone to be dry when it rained. Do what you love. It’s nearly always for somebody.”
+“My husband drew houses, and people said, what an artist. But he only wanted everyone to be dry when it rained. Do what you love. It will nearly always do somebody else some good.”
 
 That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
@@ -2437,7 +2437,7 @@ With the rest of the money she bought a stack of pale-blue airmail letter sheets
 
 **If she buys the tulip diary**
 
-On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter wrapped the diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
+On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter remembered her. He wrapped the tulip diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.
 
 There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside.
 
@@ -2451,7 +2451,7 @@ First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handk
 
 “It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”
 
-Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “She can’t write to people who don’t answer,” said Mama.
+Mama looked at the money for a long time. She wrote the amount in the book, and beside it, where the customer’s name should go, she wrote *Alin*. The next day a stack of pale-blue airmail letter sheets was lying on Alin’s pillow. “That’s for answering your Cici’s letters,” said Mama.
 
 That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
@@ -2519,7 +2519,7 @@ So she put them round Cici instead. She held on until she could feel Cici’s he
 
 *As the main path, from “Then she reached into her handbag” to the paragraph beginning “Inside, on a square of cotton”.*
 
-“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. Lawyers have plenty of pens, *Dik*. You need one for your letters. And for writing prescriptions, one day.”
+“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. You need this pen more than I do, *Dik*. It’s for your letters. And for writing prescriptions, one day.”
 
 “Pharmacists don’t write prescriptions,” said Alin, crying. “Doctors do.”
 
