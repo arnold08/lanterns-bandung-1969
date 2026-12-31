@@ -70,13 +70,11 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 /* liftQ: weighing the flour (scene 15, the bakery): Mama's face high, Alin's halfway down, so on shorter screens it slides up until Alin's clears the card. */
 .liftQ{top:min(0cqw,100cqh - 366px - 115cqw);bottom:auto;height:217.3cqw;object-position:50% 0;-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent)}.phone:has(.liftQ){background:#1a0f08}
 .peek .liftQ{top:0;height:100%;-webkit-mask-image:none;mask-image:none}
-/* liftTC: the cover, Alin in the shop doorway. On shorter screens it slides up just until her face clears the title: coverFit() measures the words and buttons into --t.
-   Below 780px the title goes on one line, so that TOKO as well as HALIM stays in view (Arnold, on a Galaxy S24).
+/* liftTC: the cover, Alin in the shop doorway. On shorter screens it slides up until her face clears the title; more when there is a third button (Continue).
    Earlier covers, for title in BG: ['img/title-closeup.jpg','liftTC'] and, the first, ['img/title.jpg','lift2']. */
 .liftTC,.liftTC~.title{--t:415px}.liftTC{--h:max(217.3cqw,100cqh);top:min(0px,100cqh - var(--t) - .52*var(--h));bottom:auto;height:var(--h);object-position:50% 0;-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent)}.liftTC:has(~.title #cont),.liftTC~.title:has(#cont){--t:475px}
 /* its shade starts under her chin, so her face stays bright and the title still reads */
-.liftTC~.title{background:linear-gradient(to top,rgba(30,27,23,.92),rgba(30,27,23,.8) 270px,rgba(30,27,23,.62) calc(var(--t) - 30px),transparent calc(var(--t) + 18px));text-shadow:0 1px 6px rgba(20,14,8,.75)}.liftTC~.title .btn{text-shadow:none}.phone:has(.liftTC){background:#1a110a}
-@container (max-height:780px){.liftTC~.title{padding-bottom:12px}.liftTC~.title h1{font-size:min(36px,8.8cqw);white-space:nowrap;margin:2px 0 4px}.liftTC~.title p{margin-bottom:12px;line-height:1.4}.liftTC~.title .col{gap:8px}.liftTC~.title .proto{margin-top:8px;font-size:min(12px,3.1cqw);white-space:nowrap}}
+.liftTC~.title{background:linear-gradient(to top,rgba(30,27,23,.92),rgba(30,27,23,.8) 270px,rgba(30,27,23,.62) calc(var(--t) - 50px),transparent calc(var(--t) + 25px));text-shadow:0 1px 6px rgba(20,14,8,.75)}.liftTC~.title .btn{text-shadow:none}.phone:has(.liftTC){background:#1a110a}
 /* liftI: scene 1 opening, Toko Halim from across the street: slides up on shorter screens until the open door clears the card. */
 .liftI{top:clamp(-56cqw,100cqh - 420px - 122cqw,0cqw);bottom:auto;height:177.8cqw;object-position:50% 0;-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent)}.phone:has(.liftI){background:#17120d}
 .peek .liftI{top:0;height:100%;-webkit-mask-image:none;mask-image:none}
@@ -847,12 +845,7 @@ app.addEventListener('keydown',e=>{if(e.target.id!=='drwPaper')return;const d={A
 function renderTitle(){
   const has=S.s>0||S.p>0;
   app.innerHTML=bg('title')+`<div class="title"><div class="eyebrow">Bandung, 1969</div><h1>Lanterns · Lampion</h1><p>${esc(U().tagline)}</p><div class="col">${has?`<button class="btn" id="cont">${esc(U().cont)}</button><button class="btn alt" id="restart">${esc(U().restart)}</button>`:`<button class="btn" id="go">${esc(U().start)}</button>`}<button class="btn alt" id="lang">${esc(U().lang)}</button></div><div class="proto">${esc(U().proto)}</div></div>`;
-  coverFit();
 }
-// The cover: tells the picture how much of the screen the title's words and buttons take up, so it slides up no further than it has to.
-function coverFit(){const t=app.querySelector('.title'),b=app.querySelector('.liftTC');if(!t||!b)return;
-  const v=Math.ceil(app.getBoundingClientRect().bottom-t.firstElementChild.getBoundingClientRect().top+6)+'px';t.style.setProperty('--t',v);b.style.setProperty('--t',v)}
-addEventListener('resize',coverFit);if(document.fonts)document.fonts.ready.then(coverFit);if(document.fonts)document.fonts.addEventListener('loadingdone',coverFit);
 // Older Alin's reply letter, built from the choices the player made. In the story it is read on two pages (page 1 and 2): the second starts with the path she chose. Without a page it is whole, for the notebook.
 function pickIds(){const r=Object.assign({},S.pid||{});for(const s in BP)if(!r[BP[s]]&&S.picks['s'+s]){const pg=D().scenes[s].pages.find(p=>p.opts);const o=pg&&pg.opts.find(o=>S.picks['s'+s].startsWith(o.label));if(o)r[BP[s]]=o.id}return r}
 function letter(page){const E=EPILOGUE[S.lang],u=U(),ids=pickIds(),keys=Object.keys(E.choices),at=keys.indexOf('bp3'),made=keys.filter(k=>ids[k]&&E.choices[k][ids[k]]),left=keys.length-made.length,here=made.filter(k=>!page||(keys.indexOf(k)<at)===(page===1));
