@@ -1,6 +1,6 @@
 D={"en":{
 "head":"### Storyline D: The angklung (Act Two)",
-"hook":"*The sound of children playing angklung outside a bamboo stall*",
+"hook":"*Children playing angklung outside a bamboo stall*",
 "intro":"Scene 8 is shared. Scenes 9 and 10 replace Koko’s bicycle and Oma Lies, who appears later in this storyline. Mang Udjo (Udjo Ngalagena) is real: he and his wife, Uum Sumiati, founded Saung Angklung Udjo in Padasuka in 1966, and he really did cycle round Braga and Asia Afrika handing out bamboo cards. The children in these scenes are invented.",
 "D9":("9. The bamboo card",[[
 "She had heard it while she waited for the bemo. The sound came from a stall just outside the market gate, where bamboo was stacked up like firewood. Three children, about Bun Bun’s age, stood in a row shaking angklung. Each held a frame of bamboo tubes, and each frame, when it was shaken, gave out a single hollow, rattling note, like rain on a roof that had learned to sing. Together they were playing *Burung Kakatua*, more or less.",

@@ -8,7 +8,7 @@ Dec 19, 2026 · @Arnold K
 
 This is the main path of the story, start to finish, set between June and August 1969. Each **◆ Branch point** marks a choice the finished book will offer. The main path follows the choice in bold, and the other options are listed under Branch points to develop later.
 
-Scenes are numbered so branches can rejoin the main path at fixed moments: the announcement (scene 4), the moon landing (scene 11) and the farewell (scene 15).
+Scenes are numbered so branches can rejoin the main path at fixed moments: the announcement (scene 4), the moon landing (scene 11) and the farewell (scene 16).
 
 ### Cast
 
@@ -34,7 +34,7 @@ Scenes are numbered so branches can rejoin the main path at fixed moments: the a
 - **Heritage:** the Halims are peranakan: Catholic, schooled in Indonesian and a little Dutch, more at home with their Sundanese neighbours than with Hokkien. The old words survive in the family (Engkong, Cici, Koko), and so do the quiet rituals: the painted-over sign, the mooncake, the lantern on the roof.
 - **On paper**, 1969 spelling predates the 1972 reform: Tjitji for Cici, Kiaratjondong for Kiaracondong. Use this on letters, signs and headlines in the artwork.
 
-## Act One: The Announcement
+## Act One: The Halims
 
 ### 1. Toko Halim
 
@@ -319,7 +319,7 @@ Everyone knew Cici. Alin felt it again: the quiet, closed-shutter feeling. On th
 - **Her own drawing of Mang Ujang. She keeps sketching and keeps saving for the pen (main path, Storyline A)**
 - A second parcel from Mang Ujang, for the bakery next to a photo studio (Storyline B)
 - A Rasa bakery van loading spices at the market gate (Storyline C)
-- The sound of children playing angklung outside a bamboo stall (Storyline D)
+- Children playing angklung outside a bamboo stall (Storyline D)
 - The apotek next to the market, where a pharmacist is patiently explaining a prescription to an old woman (Storyline E)
 
 ### 9. Koko’s bicycle
@@ -757,7 +757,7 @@ Then as the main path, from “Every night, while Cici was up on the roof with h
 
 ### Storyline D: The angklung (Act Two)
 
-*The sound of children playing angklung outside a bamboo stall*
+*Children playing angklung outside a bamboo stall*
 
 Scene 8 is shared. Scenes 9 and 10 replace Koko’s bicycle and Oma Lies, who appears later in this storyline. Mang Udjo (Udjo Ngalagena) is real: he and his wife, Uum Sumiati, founded Saung Angklung Udjo in Padasuka in 1966, and he really did cycle round Braga and Asia Afrika handing out bamboo cards. The children in these scenes are invented.
 
@@ -2674,7 +2674,7 @@ The book is built as branch and bottleneck, not a gauntlet: no choice is a mista
 | 3 | End of 8. Pasar Baru | The big split into Storylines A to E | Each storyline rejoins at 11, 16 and the epilogue |
 | 4 | Start of 11. The moon | School hall (main); at home around the shop radio (written, see Act Two branches) | 12 |
 | – | Dinner in 11. The moon | What Alin tells Ci Hwa: an excellent housewife; a businesswoman; a professor. Every storyline has it | Same dinner; changes one line of the 1972 letter |
-| 5 | 14. The Alun-alun | How she spends the money: airmail sheets, Bun Bun’s piggy bank or Mama (main does all three); only one of them | 15 |
+| 5 | 14. The Alun-alun | Finish her own present for Cici and spend the money on the family (main); buy the tulip diary; hand the money to Mama and give Cici a hug | 15 |
 | 6 | 16. Stasiun Bandung | “Write first” (main); a joke about the canals; running beside the train | 17 |
 
 ### Storyline B: The portrait
