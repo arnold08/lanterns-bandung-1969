@@ -46,3 +46,4 @@ Other helpers:
 
 These were working scripts, so some print debugging output. Text changes still have to go into the story files, `content.py` and the doc by hand, in both languages.
 - `tests/tsketch.js` checks Alin's sketches in scene 11 (the hall, or the shop at home): on their own pages only, clear of the text card at six sizes, and that the scene ends where it should.
+- `tests/tlights.js` checks that both faces in scene 5's lights-out picture clear the text card, the top bar and the portraits, on every page in both languages at seven sizes.
