@@ -582,7 +582,7 @@ const WTS=[1000,200,200,100,50,20,10];
 const wsum=()=>S.wts.reduce((a,i)=>a+WTS[i],0);
 function scaleLine(){const e=U().sE,w=wsum(),g=S.grams;
   if(S.scaleDone)return e[3];
-  if(!S.scaleStep)return w>500?U().wOver:w===500?U().wOk:e[0];
+  if(!S.scaleStep)return w>500?U().wOver:w===500?U().wOk:U().wHi;
   if(!g)return U().wOk;if(g>505)return e[1];if(g<495&&S.tries)return e[2];return e[0]}
 // Balance: beans in the left pan, brass weights in the right. The beam tips toward the heavier side.
 // Roberval counter scale, red cast iron with gold trim: brass bowl on the left for the beans,
