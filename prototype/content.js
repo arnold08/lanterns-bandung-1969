@@ -116,7 +116,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Cici had Mama’s hands for it, and anything she planted grew. Secretly Alin hoped her own hands were as good. Secretly she thought they probably weren’t."
+       "Cici had Mama’s green fingers, and anything she planted grew. Secretly Alin hoped her own were as green. Secretly she thought they probably weren’t."
       ],
       "bg": "flowers"
      }
