@@ -2251,9 +2251,9 @@ So she put them round Cici instead. She held on until she could feel Cici’s he
 
 “I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. You need this pen more than I do, *Dik*. It’s for your letters. And write the notes down for me. All your songs. I want to know how they go.”
 
-“They’re only numbers,” said Alin, crying. “One to six.”
+“They’re only numbers,” said Alin, crying. “One to seven.”
 
-“Then the ink will last,” said Cici.
+“Seven is plenty,” said Cici. “You can write whole arrangements with that. And the ink will last.”
 
 After that Alin couldn’t say anything at all. So she hugged her sister, hard, the box squashed between them, until the guard blew the second whistle.
 

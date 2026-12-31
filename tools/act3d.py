@@ -88,8 +88,8 @@ ACT3D['en'] = [
   H("The pen"),
   pen_box('en'),
   T(["“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. You need this pen more than I do, *Dik*. It’s for your letters. And write the notes down for me. All your songs. I want to know how they go.”",
-     "“They’re only numbers,” said Alin, crying. “One to six.”",
-     "“Then the ink will last,” said Cici.",
+     "“They’re only numbers,” said Alin, crying. “One to seven.”",
+     "“Seven is plenty,” said Cici. “You can write whole arrangements with that. And the ink will last.”",
      "After that Alin couldn’t say anything at all. So she hugged her sister, hard, the box squashed between them, until the guard blew the second whistle."]),
   *goodbye('en', [
    T(["Behind them the children had started the song again. Nobody had told them to. There was a small hole in it now, wherever Alin’s note used to be, and they went carefully round it. They played until the train was quite gone."], GIFT),
@@ -221,8 +221,8 @@ ACT3D['id'] = [
   pen_box('id'),
   T(["“Aku lihat kamu memandanginya,” kata Cici, tertawa dan menangis sekaligus. “Di Braga. Kamu memandanginya seperti Koko memandangi mesin. Kamu lebih butuh pena ini, *Dik*. Buat surat-suratmu. Dan tuliskan nada-nadanya buat aku. Semua lagumu. Aku mau tahu bunyinya.”",
      "*…seorang nona. Dia bayar tunai.*",
-     "“Itu cuma angka,” kataku sambil menangis. “Satu sampai enam.”",
-     "“Bagus, jadi tintanya awet,” kata Cici.",
+     "“Itu cuma angka,” kataku sambil menangis. “Satu sampai tujuh.”",
+     "“Tujuh itu sudah cukup buat satu aransemen lengkap,” kata Cici. “Dan tintanya akan awet.”",
      "Sesudah itu aku tidak bisa berkata apa-apa lagi. Jadi kupeluk kakakku kuat-kuat, kotak itu terjepit di antara kami, sampai kondektur meniup peluit kedua."]),
   *goodbye('id', [
    T(["Di belakang kami, anak-anak sudah mulai memainkan lagu itu lagi. Tidak ada yang menyuruh. Sekarang ada lubang kecil di dalamnya, di setiap tempat yang dulu nadaku, dan mereka melewatinya dengan hati-hati. Mereka terus bermain sampai kereta itu benar-benar hilang."], GIFT),

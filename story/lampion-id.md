@@ -2317,9 +2317,9 @@ Jadi tangan itu kulingkarkan ke Cici. Kupeluk dia sampai terasa detak jantungnya
 
 *…seorang nona. Dia bayar tunai.*
 
-“Itu cuma angka,” kataku sambil menangis. “Satu sampai enam.”
+“Itu cuma angka,” kataku sambil menangis. “Satu sampai tujuh.”
 
-“Bagus, jadi tintanya awet,” kata Cici.
+“Tujuh itu sudah cukup buat satu aransemen lengkap,” kata Cici. “Dan tintanya akan awet.”
 
 Sesudah itu aku tidak bisa berkata apa-apa lagi. Jadi kupeluk kakakku kuat-kuat, kotak itu terjepit di antara kami, sampai kondektur meniup peluit kedua.
 

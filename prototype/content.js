@@ -6144,14 +6144,14 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "“I saw you looking at it,” Cici said, laughing and crying at once. “On Braga. You looked at it the way Koko looks at engines. You need this pen more than I do, Dik. It’s for your letters. And write the notes down for me. All your songs. I want to know how they go.”",
-        "“They’re only numbers,” said Alin, crying. “One to six.”"
+        "“They’re only numbers,” said Alin, crying. “One to seven.”"
        ],
        "bg": "penbox"
       },
       {
        "kind": "text",
        "paras": [
-        "“Then the ink will last,” said Cici."
+        "“Seven is plenty,” said Cici. “You can write whole arrangements with that. And the ink will last.”"
        ],
        "bg": "penbox"
       },
@@ -14873,8 +14873,8 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Itu cuma angka,” kataku sambil menangis. “Satu sampai enam.”",
-        "“Bagus, jadi tintanya awet,” kata Cici."
+        "“Itu cuma angka,” kataku sambil menangis. “Satu sampai tujuh.”",
+        "“Tujuh itu sudah cukup buat satu aransemen lengkap,” kata Cici. “Dan tintanya akan awet.”"
        ],
        "bg": "penbox"
       },
