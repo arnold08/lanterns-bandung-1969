@@ -1908,7 +1908,7 @@ window.STORY = {
        "paras": [
         "Late that afternoon Alin took Bun Bun to Padasuka. She had a feeling everyone would be there, and they were. Mang Udjo had put a radio on the bench in the shelter, and at four o’clock it played the whole broadcast again: the crackle, the long silence, the voice."
        ],
-       "bg": "d11"
+       "bg": "d11r"
       },
       {
        "kind": "text",
@@ -10335,7 +10335,7 @@ window.STORY = {
        "paras": [
         "Sore itu aku membawa Bun Bun ke Padasuka. Rasanya semua orang pasti ada di sana, dan memang benar. Mang Udjo menaruh radio di bangku di dalam saung, dan jam empat radio itu memutar seluruh siaran sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu."
        ],
-       "bg": "d11"
+       "bg": "d11r"
       },
       {
        "kind": "text",
@@ -17606,7 +17606,7 @@ window.BRANCHES = {
        "paras": [
         "By half past three she was tying her shoes, ready to leave for Seni Abadi. “Better in time for work, I see,” said Mama, without looking up from the credit book."
        ],
-       "bg": "downstairs"
+       "bg": "shoes"
       },
       [
        "At four o’clock she was in the darkroom at Seni Abadi. Pak Harun stood beside her while she rocked the tray, and they watched the faces come up out of the paper one by one, still listening.",
@@ -17759,7 +17759,7 @@ window.BRANCHES = {
        "paras": [
         "By half past three she was tying her shoes, ready to leave for Rasa. “Better in time for work, I see,” said Mama, without looking up from the credit book."
        ],
-       "bg": "downstairs"
+       "bg": "shoes"
       },
       [
        "At four o’clock Alin was behind the counter at Rasa when the radio on the shelf played it all again: the crackle, the long silence, the voice. The two Dutch ladies put down their forks. The students stopped arguing. Nobody touched their ice cream. It melted slowly in the tall glasses, and nobody minded."
@@ -17912,11 +17912,15 @@ window.BRANCHES = {
        "paras": [
         "By half past three she was tying her shoes. “Better in time for Padasuka, I see,” said Mama, without looking up from the credit book."
        ],
-       "bg": "downstairs"
+       "bg": "shoes"
       },
-      [
-       "Late that afternoon Alin took Bun Bun to Padasuka. She had a feeling everyone would be there, and they were. Mang Udjo had put a radio on the bench in the shelter, and at four o’clock it played the whole broadcast again: the crackle, the long silence, the voice."
-      ],
+      {
+       "kind": "text",
+       "paras": [
+        "Late that afternoon Alin took Bun Bun to Padasuka. She had a feeling everyone would be there, and they were. Mang Udjo had put a radio on the bench in the shelter, and at four o’clock it played the whole broadcast again: the crackle, the long silence, the voice."
+       ],
+       "bg": "d11r"
+      },
       [
        "When it was over, nobody wanted to go home. One of the children shook a single note, softly, the way you might say something in church. Another answered it. Mang Udjo laughed and stood up with his hands raised, and before long the whole yard was making up a song for the moon, slow and high, with Bun Bun’s tiny angklung at the very top of it like a star. It had no words. It didn’t need any."
       ],
@@ -18067,7 +18071,7 @@ window.BRANCHES = {
        "paras": [
         "By half past three she was tying her shoes, ready to leave for Sumber Waras. “Better in time for work, I see,” said Mama, without looking up from the credit book."
        ],
-       "bg": "downstairs"
+       "bg": "shoes"
       },
       [
        "At four o’clock, at Sumber Waras, the radio on the shelf played it all again: the crackle, the long silence, the voice. Pak Hendra turned it up, and they folded packets side by side without speaking while an astronaut walked on the moon for the second time that day. Once Alin looked up and saw that he had stopped folding and was only listening, his hands still on the counter. “Ongelooflijk,” he murmured, to no one in particular. Alin didn’t ask."
@@ -18556,7 +18560,7 @@ window.BRANCHES = {
        "paras": [
         "Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke Seni Abadi. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
        ],
-       "bg": "downstairs"
+       "bg": "shoes"
       },
       [
        "Jam empat sore aku sudah di kamar gelap Seni Abadi. Pak Harun berdiri di sampingku sementara aku menggoyang baki, dan kami melihat wajah-wajah itu muncul dari kertas satu per satu, masih mendengarkan.",
@@ -18709,7 +18713,7 @@ window.BRANCHES = {
        "paras": [
         "Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke Rasa. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
        ],
-       "bg": "downstairs"
+       "bg": "shoes"
       },
       [
        "Jam empat sore aku sedang di balik meja Rasa ketika radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Dua nyonya Belanda meletakkan garpu mereka. Para mahasiswa berhenti berdebat. Tak ada yang menyentuh es krimnya. Es krim itu meleleh pelan-pelan di gelas-gelas tinggi, dan tak ada yang keberatan."
@@ -18862,11 +18866,15 @@ window.BRANCHES = {
        "paras": [
         "Setengah empat aku sudah mengikat tali sepatu. “Sembuhnya pas waktu ke Padasuka, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
        ],
-       "bg": "downstairs"
+       "bg": "shoes"
       },
-      [
-       "Sore itu aku membawa Bun Bun ke Padasuka. Rasanya semua orang pasti ada di sana, dan memang benar. Mang Udjo menaruh radio di bangku di dalam saung, dan jam empat radio itu memutar seluruh siaran sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu."
-      ],
+      {
+       "kind": "text",
+       "paras": [
+        "Sore itu aku membawa Bun Bun ke Padasuka. Rasanya semua orang pasti ada di sana, dan memang benar. Mang Udjo menaruh radio di bangku di dalam saung, dan jam empat radio itu memutar seluruh siaran sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu."
+       ],
+       "bg": "d11r"
+      },
       [
        "Sesudah selesai, tak ada yang mau pulang. Salah seorang anak menggoyang satu nada, pelan, seperti orang berbisik di gereja. Anak lain menjawabnya. Mang Udjo tertawa dan berdiri dengan tangan terangkat, dan tak lama kemudian seisi halaman sudah mengarang lagu untuk bulan, pelan dan tinggi, dengan angklung mungil Bun Bun di puncaknya seperti bintang. Lagu itu tidak ada kata-katanya. Memang tidak perlu."
       ],
@@ -19017,7 +19025,7 @@ window.BRANCHES = {
        "paras": [
         "Setengah empat aku sudah mengikat tali sepatu, siap berangkat ke Sumber Waras. “Sembuhnya pas waktu kerja, ya,” kata Mama, tanpa mengangkat mata dari buku bon."
        ],
-       "bg": "downstairs"
+       "bg": "shoes"
       },
       [
        "Jam empat sore, di Sumber Waras, radio di atas rak memutar semuanya sekali lagi: keresek siarannya, hening yang panjang, lalu suara itu. Pak Hendra mengeraskan suaranya, dan kami melipat bungkus obat berdampingan tanpa bicara, sementara seorang astronot berjalan di bulan untuk kedua kalinya hari itu. Sekali aku mengangkat muka dan melihat Pak Hendra sudah berhenti melipat. Dia hanya mendengarkan, kedua tangannya diam di atas meja. “Ongelooflijk,” gumamnya, entah kepada siapa. Aku tidak bertanya."

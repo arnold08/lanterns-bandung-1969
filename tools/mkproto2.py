@@ -128,6 +128,7 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
                 for pgo in sc['alt'][S][len(alt):]:
                     on=on or any(CODAFROM[S][L] in x for x in pgo.get('paras',[]))
                     if on and pgo.get('bg')!=GATE: pgo['bg']=k
+                if S=='D': next(x for x in sc['alt'][S] if x.get('bg')==k)['bg']='d11r'  # the page with the radio sits lower in the frame
             pages+=tail
             for v in sc['alt'].values(): v+=dinner(a,True)
         if n==12:
@@ -154,7 +155,7 @@ for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
     def homealt(S):
         c=rc(a[S+'11_coda']); tea=[[x.replace('{place}',WORK.get(S,'')) for x in a['home_tea']['D' if S=='D' else 'work']]]; n=1 if S=='B' else 0
         st=lambda pgs:[[strip(x) for x in pg] for pg in pgs]
-        return st(hp[:-1]+c[:n]+[tea[0][:1]])+yn+tp([tea[0][1:]],'downstairs')+st(c[n:])  # half past three: Mama at the credit book, in scene 1's corner picture
+        return st(hp[:-1]+c[:n]+[tea[0][:1]])+yn+tp([tea[0][1:]],'shoes')+(tp(c[:1],'d11r')+st(c[1:]) if S=='D' else st(c[n:]))  # half past three: Mama at the credit book, Alin tying her shoes
     alts={S:homealt(S) for S in 'BCDE'}
     # a storyline's coda keeps its own picture on the stay-home branch too: [first coda page, picture]
     coda={S:rc(a[S+'11_coda']) for S in CODAPIC}
