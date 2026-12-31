@@ -471,7 +471,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "“Neng Maggie used to come here too,” he said. “Twelve years old, and she argued with me about the price of pepper until I missed my lunch. I gave in. What else could I do? Then she went across to the bayam seller, and I sat here and watched. Ten minutes, and he gave in too."
+       "“Neng Maggie used to come here too,” he said. “Twelve years old, and she argued with me about the price of pepper until I missed my lunch. I gave in. What else could I do? Then she went across to the spinach seller, and I sat here and watched. Ten minutes, and he gave in too."
       ]
      },
      {

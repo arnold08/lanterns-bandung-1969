@@ -306,7 +306,7 @@ Her first job was to collect an order from Pasar Baru: cloves, nutmeg and white 
 
 Pasar Baru was a world of its own: shouting, bargaining, the smell of dried fish and jasmine and diesel, and chickens complaining in baskets. Mang Ujang sat cross-legged among his sacks like a king. He tied up the order in brown paper and string, then made her taste a clove until her tongue went numb.
 
-“Neng Maggie used to come here too,” he said. “Twelve years old, and she argued with me about the price of pepper until I missed my lunch. I gave in. What else could I do? Then she went across to the bayam seller, and I sat here and watched. Ten minutes, and he gave in too.
+“Neng Maggie used to come here too,” he said. “Twelve years old, and she argued with me about the price of pepper until I missed my lunch. I gave in. What else could I do? Then she went across to the spinach seller, and I sat here and watched. Ten minutes, and he gave in too.
 
 “The next morning she was back. I thought, *aduh*, what now? But she had done the sum again at home, and I had charged her too little. She put the money in my hand and said, ‘Now it’s fair.’”
 
