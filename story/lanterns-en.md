@@ -312,7 +312,13 @@ Pasar Baru was a world of its own: shouting, bargaining, the smell of dried fish
 
 He shook his head. “Very good arguer. So she really will argue for a living, eh?”
 
-Everyone knew Cici. Alin felt it again: the quiet, closed-shutter feeling. On the bemo home she took a pencil from her satchel and, without really thinking about it, drew Mang Ujang on the back of her school timetable. His cap, his sacks, the scale beside him. It was not bad. It actually looked like him.
+Everyone knew Cici. Alin felt it again: the quiet, closed-shutter feeling.
+
+Alin picked up her order. Beside it lay another, smaller parcel, waiting for someone to take it to the bakery on Jalan Merdeka, next to the photo studio. “That’s very close to my school,” thought Alin.
+
+At the market gate, a cream van with RASA on its side was being loaded with spices. Three children were shaking angklung outside a bamboo stall, more or less in time. Through the green door of the apotek next to the gate, a pharmacist was explaining a prescription to an old woman for the second time, as patiently as the first. Then the bemo came.
+
+On the bemo home she took a pencil from her satchel and, without really thinking about it, drew Mang Ujang on the back of her school timetable. His cap, his sacks, the scale beside him. It was not bad. It actually looked like him.
 
 **◆ Branch point 3, the big choice: what from Pasar Baru stays in Alin’s mind?**
 

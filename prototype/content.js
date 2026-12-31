@@ -490,6 +490,18 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
+       "Alin picked up her order. Beside it lay another, smaller parcel, waiting for someone to take it to the bakery on Jalan Merdeka, next to the photo studio. “That’s very close to my school,” thought Alin."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "At the market gate, a cream van with RASA on its side was being loaded with spices. Three children were shaking angklung outside a bamboo stall, more or less in time. Through the green door of the apotek next to the gate, a pharmacist was explaining a prescription to an old woman for the second time, as patiently as the first. Then the bemo came."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
        "On the bemo home she took a pencil from her satchel and, without really thinking about it, drew Mang Ujang on the back of her school timetable. His cap, his sacks, the scale beside him. It was not bad. It actually looked like him."
       ],
       "bg": "drawing"
@@ -8868,6 +8880,18 @@ window.STORY = {
       "kind": "text",
       "paras": [
        "Perasaan itu datang lagi, sunyi seperti toko yang pintunya sudah ditutup."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Kuambil pesananku. Di sebelahnya ada satu bungkusan lagi, lebih kecil, menunggu orang yang bisa mengantarnya ke toko roti di Jalan Merdeka, sebelah studio foto. “Dekat sekali dengan sekolahku,” pikirku."
+      ]
+     },
+     {
+      "kind": "text",
+      "paras": [
+       "Di gerbang pasar, sebuah mobil krem bertulisan RASA sedang dimuati rempah. Tiga anak menggoyang angklung di depan lapak bambu, kurang lebih kompak. Dari pintu hijau apotek di sebelah gerbang, kulihat seorang apoteker menjelaskan resep kepada seorang nenek untuk kedua kalinya, sesabar yang pertama. Lalu bemoku datang."
       ]
      },
      {

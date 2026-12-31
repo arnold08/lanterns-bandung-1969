@@ -318,7 +318,13 @@ Ia menggeleng-geleng. “Pintar *pisan* nawarnya. Nantinya mau kerja jadi tukang
 
 Semua orang kenal Cici. Bahkan cengkih-cengkih ini rasanya mengenal Cici lebih dulu daripada mengenalku.
 
-Perasaan itu datang lagi, sunyi seperti toko yang pintunya sudah ditutup. Di bemo pulang, aku mengambil pensil dari tas dan lembar jadwal pelajaranku, dan tanpa terlalu berpikir, aku gambar sketsa Mang Ujang di baliknya. Pecinya, karung-karungnya, timbangan di sampingnya, cara dia mengangkat dagu kalau sedang menawar. Kupandangi hasilnya. Lumayan. Malah mirip sekali.
+Perasaan itu datang lagi, sunyi seperti toko yang pintunya sudah ditutup.
+
+Kuambil pesananku. Di sebelahnya ada satu bungkusan lagi, lebih kecil, menunggu orang yang bisa mengantarnya ke toko roti di Jalan Merdeka, sebelah studio foto. “Dekat sekali dengan sekolahku,” pikirku.
+
+Di gerbang pasar, sebuah mobil krem bertulisan RASA sedang dimuati rempah. Tiga anak menggoyang angklung di depan lapak bambu, kurang lebih kompak. Dari pintu hijau apotek di sebelah gerbang, kulihat seorang apoteker menjelaskan resep kepada seorang nenek untuk kedua kalinya, sesabar yang pertama. Lalu bemoku datang.
+
+Di bemo pulang, aku mengambil pensil dari tas dan lembar jadwal pelajaranku, dan tanpa terlalu berpikir, aku gambar sketsa Mang Ujang di baliknya. Pecinya, karung-karungnya, timbangan di sampingnya, cara dia mengangkat dagu kalau sedang menawar. Kupandangi hasilnya. Lumayan. Malah mirip sekali.
 
 Aneh. Aku tidak ingat kapan terakhir kali aku menggambar sesuatu yang tidak disuruh guru.
 
