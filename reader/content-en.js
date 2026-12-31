@@ -258,8 +258,8 @@ window.LANTERNS = {
    "alt": "A sunlit classroom at Santa Angela, Bandung, 1969, seen from Alin’s desk: her open exercise book and pen in front, Yenny smiling back from the next desk, Suster Fransiska by the blackboard behind, tall windows with green shutters."
   },
   {
-   "eyebrow": "Scene 4 of 17 · The announcement",
-   "title": "Scene 4: The announcement",
+   "eyebrow": "Scene 4 of 17 · Seven at the table",
+   "title": "Scene 4: Seven at the table",
    "pages": [
     {
      "kind": "text",

@@ -100,7 +100,7 @@ After lunch a vaccination team arrived with a cool box and a queue of nervous gi
 
 “That’s the idea, *Neng*,” said the nurse. “That’s why we’re here.”
 
-### 4. The announcement
+### 4. Seven at the table
 
 Dinner at the Halims’ was loud. Rice, *sayur asem*, fried tempe, salted fish, and seven people talking over each other above the shop. Well, six. Koko had come in and put his badminton racquet away, and was listening to the talk, only now and then putting in a word. Bun Bun was explaining, with great excitement, the column of ants he had seen that morning, his eyes hunting for anyone who would listen.
 
@@ -218,7 +218,7 @@ They were late. Suster Fransiska looked at the two of them over her glasses as t
 
 Rejoins at *3. Santa Angela*. In scene 3, the first line about Yenny becomes: Yenny sat at the next desk, already writing. Alin knew what it said, because she had heard it that morning: a doctor, like her uncle in Jakarta. In scene 13, the lady on the bemo is simply “A lady with a basket of salted fish”.
 
-### After *4. The announcement*: Asking too loudly
+### After *4. Seven at the table*: Asking too loudly
 
 *Ask loudly, “But who will help Mama with the house?”*
 
@@ -240,7 +240,7 @@ He said nothing else, but he stayed until the last bowl was dry.
 
 Rejoins at *5. The biscuit tin*. In scene 5, Cici’s first whisper becomes: “Lin-Lin,” Cici whispered. “You asked that very loudly tonight.”
 
-### After *4. The announcement*: The roof
+### After *4. Seven at the table*: The roof
 
 *Leave the table and go up to the roof*
 
@@ -2670,7 +2670,7 @@ The book is built as branch and bottleneck, not a gauntlet: no choice is a mista
 | # | Scene | Options | Rejoins at |
 | --- | --- | --- | --- |
 | 1 | 2. The way to school | Bemo (main); becak via Jalan Jawa; walk with Yenny (written, see Act One branches) | 3. Santa Angela |
-| 2 | 4. The announcement | Stay quiet (main); blurt out a worry; slip up to the roof, where Cici follows her (written, see Act One branches) | 5. The biscuit tin |
+| 2 | 4. Seven at the table | Stay quiet (main); blurt out a worry; slip up to the roof, where Cici follows her (written, see Act One branches) | 5. The biscuit tin |
 | 3 | End of 8. Pasar Baru | The big split into Storylines A to E | Each storyline rejoins at 11, 16 and the epilogue |
 | 4 | Start of 11. The moon | School hall (main); at home around the shop radio (written, see Act Two branches) | 12 |
 | – | Dinner in 11. The moon | What Alin tells Ci Hwa: an excellent housewife; a businesswoman; a professor. Every storyline has it | Same dinner; changes one line of the 1972 letter |
@@ -2749,7 +2749,7 @@ These are period details to place in the scenery of each illustration: headlines
 | 1. Toko Halim | *Pikiran Rakyat* on the stool, headline about the Five-Year Plan (Repelita I began in 1969); the painted-over Chinese characters on the shop sign |
 | 2. The way to school | Gedung Merdeka and the Savoy Homann through the bemo window; red-and-white flags left over from a national day |
 | 3. Santa Angela | Crucifix and a portrait of President Suharto above the blackboard; Dutch-era green shutters |
-| 4. The announcement | A small radio on a shelf; a wall calendar from a rice supplier |
+| 4. Seven at the table | A small radio on a shelf; a wall calendar from a rice supplier |
 | 6. Braga | Hand-painted poster for The Rollies’ *Halo Bandung* record (1969) in a record-shop window; the Sumber Hidangan shopfront |
 | 8. Pasar Baru | Hand-lettered price boards; brass scales; posters for traditional medicine (*jamu*) |
 | 9. Koko’s bicycle | Students on the ITB wall with a copy of *Aktuil* (founded in Bandung in 1967); a half-torn *MAHASISWA* banner; Gedung Sate’s tiered roof |

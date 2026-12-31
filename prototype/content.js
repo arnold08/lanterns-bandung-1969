@@ -256,8 +256,8 @@ window.STORY = {
     ]
    },
    {
-    "eyebrow": "Scene 4 of 17 · The announcement",
-    "title": "Scene 4: The announcement",
+    "eyebrow": "Scene 4 of 17 · Seven at the table",
+    "title": "Scene 4: Seven at the table",
     "bg": "dusk",
     "slot": null,
     "pages": [

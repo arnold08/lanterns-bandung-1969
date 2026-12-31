@@ -48,7 +48,7 @@ EN = [
   ["After lunch a vaccination team arrived with a cool box and a queue of nervous girls. The government was trying to stamp out smallpox, the nurse explained, one village and one school at a time. Alin rolled up her sleeve first, as she always did. While the nurse worked, she asked, “With this vaccine, do you think one day nobody will get smallpox at all?”",
    "“That’s the idea, Neng,” said the nurse. “That’s why we’re here.”"],
  ]),
- dict(file="Act1-S4", eyebrow="Scene 4 of 17 · The announcement", title="Scene 4: The announcement",
+ dict(file="Act1-S4", eyebrow="Scene 4 of 17 · Seven at the table", title="Scene 4: Seven at the table",
       slot="Picture to come: dinner above the shop, Alin close by, Cici standing to speak",
       pages=[
   ["Dinner at the Halims’ was loud. Rice, sayur asem, fried tempe, salted fish, and seven people talking over each other above the shop. Well, six. Koko had come in and put his badminton racquet away, and was listening to the talk, only now and then putting in a word. Bun Bun was explaining, with great excitement, the column of ants he had seen that morning, his eyes hunting for anyone who would listen.",
