@@ -602,7 +602,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Before she left, Mang Ujang had pressed a second, smaller parcel into her hands. “White pepper for the bakery on Jalan Merdeka, next to the photo studio. You go past it on the way to school, eh? Save an old man his legs.”"
+        "Before she left, Mang Ujang had pressed the smaller parcel into her hands. “White pepper for the bakery on Jalan Merdeka, next to the photo studio. You go past it on the way to school, eh? Save an old man his legs.”"
        ]
       },
       {
@@ -9011,7 +9011,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Sebelum aku pergi, Mang Ujang sudah menyelipkan bungkusan kedua yang lebih kecil ke tanganku. “Lada putih buat toko roti di Jalan Merdeka, sebelah studio foto. Neng lewat situ kalau ke sekolah, kan? Kasihan kaki orang tua ini.”"
+        "Sebelum aku pergi, Mang Ujang sudah menyelipkan bungkusan yang lebih kecil itu ke tanganku. “Lada putih buat toko roti di Jalan Merdeka, sebelah studio foto. Neng lewat situ kalau ke sekolah, kan? Kasihan kaki orang tua ini.”"
        ]
       },
       {

@@ -545,7 +545,7 @@ Scene 8 is shared. Scenes 9 and 10 replace Koko’s bicycle and Oma Lies, who ap
 
 #### 9. Seni Abadi
 
-Before she left, Mang Ujang had pressed a second, smaller parcel into her hands. “White pepper for the bakery on Jalan Merdeka, next to the photo studio. You go past it on the way to school, eh? Save an old man his legs.”
+Before she left, Mang Ujang had pressed the smaller parcel into her hands. “White pepper for the bakery on Jalan Merdeka, next to the photo studio. You go past it on the way to school, eh? Save an old man his legs.”
 
 So the next day after school Alin carried it along Jalan Merdeka. The bakery was easy to find. So was the studio: a white corner building with *TOKO POTRET SENI ABADI* painted across its upper wall in letters as tall as Bun Bun, and a sign running down the corner so that nobody could miss it.
 

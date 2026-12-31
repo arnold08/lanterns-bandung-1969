@@ -563,7 +563,7 @@ Adegan 8 sama. Adegan 9 dan 10 menggantikan Sepeda Koko dan Oma Lies, yang muncu
 
 #### 9. Seni Abadi
 
-Sebelum aku pergi, Mang Ujang sudah menyelipkan bungkusan kedua yang lebih kecil ke tanganku. “Lada putih buat toko roti di Jalan Merdeka, sebelah studio foto. Neng lewat situ kalau ke sekolah, kan? Kasihan kaki orang tua ini.”
+Sebelum aku pergi, Mang Ujang sudah menyelipkan bungkusan yang lebih kecil itu ke tanganku. “Lada putih buat toko roti di Jalan Merdeka, sebelah studio foto. Neng lewat situ kalau ke sekolah, kan? Kasihan kaki orang tua ini.”
 
 Jadi besoknya sepulang sekolah, aku menyusuri Jalan Merdeka membawa bungkusan itu. Toko rotinya gampang dicari. Studionya juga: sebuah gedung putih di sudut jalan, dengan tulisan *TOKO POTRET SENI ABADI* di dinding atasnya, hurufnya setinggi Bun Bun, dan papan nama yang memanjang ke bawah di sudut gedung supaya tak ada orang yang terlewat.
 
