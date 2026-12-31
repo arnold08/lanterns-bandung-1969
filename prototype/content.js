@@ -214,7 +214,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Papa said the whole city had been cleaned and painted for them. He had stood on Jalan Asia Afrika with Cici on his shoulders, waving a little paper flag as the delegates walked by.",
+       "Papa said the whole city had been scrubbed and painted for them. He had stood on Jalan Asia Afrika with Cici on his shoulders, waving a little paper flag as the delegates walked by.",
        "Cici had been eight already. Alin had been zero. Sometimes it felt as though Cici had been everywhere first, and done everything first."
       ],
       "bg": "merdeka"

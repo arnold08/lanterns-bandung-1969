@@ -35,7 +35,7 @@ EN = [
   ["Alin spotted a hand’s width of bench between a lady with a basket of salted fish and a schoolboy reading a comic. She said excuse me, and somehow or other she was sitting down."],
   ["The bemo rattled off west along Jalan Ahmad Yani and on into Jalan Asia Afrika. They passed the Savoy Homann Hotel, white and curved like the bow of a ship. Then they passed Gedung Merdeka."],
   ["Alin always turned to take a good long look at Gedung Merdeka. Two historic things had happened in 1955: first, Alin was born (!), and second, the Asia-Africa Conference was held in Bandung, the city she was born in. The leaders of twenty-nine nations from Asia and Africa had come to Bandung and met inside this very building."],
-  ["Papa said the whole city had been cleaned and painted for them. He had stood on Jalan Asia Afrika with Cici on his shoulders, waving a little paper flag as the delegates walked by.",
+  ["Papa said the whole city had been scrubbed and painted for them. He had stood on Jalan Asia Afrika with Cici on his shoulders, waving a little paper flag as the delegates walked by.",
    "Cici had been eight already. Alin had been zero. Sometimes it felt as though Cici had been everywhere first, and done everything first."],
  ]),
  dict(file="Act1-S3", eyebrow="Scene 3 of 17 · Santa Angela", title="Scene 3: Santa Angela",
