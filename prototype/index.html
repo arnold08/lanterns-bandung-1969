@@ -127,6 +127,8 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .liftU2{transform:scale(1.5);transform-origin:50% 36.5%;animation:liftU2 1.6s ease-out}@keyframes liftU2{from{transform:none}}.peek .liftU2{transform:none;animation:none}@media (prefers-reduced-motion:reduce){.liftU2{animation:none}}
 .peek .liftU{top:0;height:100%;-webkit-mask-image:none;mask-image:none}
 /* scene 11, at home: Papa by the radio stays clear of the portraits' names and the top bar on short screens */
+/* Counting the savings: on short phones the names would cover Alin's eyes, so only the faces show. */
+@container (max-height:800px){.bg[data-pic*="scene12-savings"]~.cast .fig span{display:none}}
 @container (max-height:760px){.bg[data-pic*="pick-home"]~.cast .fig span{display:none}}@media(max-width:519px){.bg[data-pic*="pick-home"]{bottom:auto;height:max(100%,158.3cqw + 62px)}}
 .lift4R{transform:scale(1.15);transform-origin:100% 100%}
 .liftRR{transform:scale(1.2);transform-origin:100% 100%}
@@ -777,7 +779,7 @@ function sumGo(){const a=sm(),d=a.given.reduce((x,y)=>x+y,0)-due(ORDERS[a.i]);if
   if(d){a.fails++;a.tries++;a.msg=a.fails>1?'hint':d>0?'sumMuch':'sumLess';go();refind('#sumGo')}
   else{const last=a.i===ORDERS.length-1;if(last)S.sumDone=a.tries;else{a.i++;a.given=[];a.fails=0;a.msg=''}go();toast('Pas!');refind(last?'#next':'[data-give]')}}
 // D: writing the moon song down (our own tune, the same as in the yard in scene 10). The children play a line, and the reader writes it as numbers by tapping the angklung that played.
-// What is right stays on the paper, and the line is played again after a miss. Each angklung also shakes as it sounds, so it can be done with the sound off.
+// Finished lines stay on the paper. A miss, or hearing the line again, clears the line being written, so it always starts from its first note. Each angklung also shakes as it sounds, so it can be done with the sound off.
 const LINES=[[[1,1],[3,1],[4,1],[5,2]],[[3,1],[6,1],[6,1],[4,1],[5,2]],[[3,1],[2,1],[3,1],[2,1],[1,2]]];
 const sq=()=>S.seq||(S.seq={row:0,got:[],fails:0,tries:1,msg:'',heard:0});
 let song=null;
@@ -786,12 +788,12 @@ function seqCard(sc){const u=U(),a=sq(),done=S.seqDone;
   const rows=LINES.map((l,i)=>`<div>${l.map(([n],j)=>{const w=done||i<a.row||i===a.row&&j<a.got.length;return `<span class="${!done&&i===a.row&&j===a.got.length&&a.heard?'now':''}${w?'':' dot'}">${w?n:i<=a.row?'·':''}</span>`}).join('')}</div>`).join('');
   return `<section class="card scale noting">${meta(sc)}<h2>${esc(done?u.seqDone:u.seq)}</h2><div class="sheet3" aria-label="${esc(u.seqPaper)}">${rows}</div><div class="ang" id="ang">${angPic().replace(/<g id="hand"[\s\S]*<\/g><\/svg>/,'</svg>')}<div class="keys">${[1,2,3,4,5,6].map(n=>`<button data-note="${n}" aria-label="${n}, ${SOLFA[n-1]}"></button>`).join('')}</div>${muteBtn()}</div><div class="speech" id="sp" aria-live="polite">${esc(done?u.seqGood:a.msg?u[a.msg]:a.heard?u.seqTurn:u.seqHi)}</div>${done?nav(D().ui.next,true):`<div class="row">${backBtn()}${skipBtn('seq')}<button class="btn${a.heard?' alt':''}" id="seqGo">${esc(a.heard?u.seqAgain:u.seqGo)}</button></div>`}</section>`}
 function sound(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}}
-function seqPlay(){const a=sq();if(song||S.seqDone)return;sound();const box=document.getElementById('ang');if(!box)return;const me=song={box};box.classList.add('busy');document.getElementById('sp').textContent=U().seqListen;document.getElementById('seqGo').disabled=true;document.getElementById('seqSkip')?.remove();
+function seqPlay(){const a=sq();if(song||S.seqDone)return;sound();if(a.got.length){a.got=[];go()}const box=document.getElementById('ang');if(!box)return;const me=song={box};box.classList.add('busy');document.getElementById('sp').textContent=U().seqListen;document.getElementById('seqGo').disabled=true;document.getElementById('seqSkip')?.remove();
   const beat=560,l=LINES[a.row];let t=250;l.forEach(([n,b])=>{setTimeout(()=>{if(song===me&&box.isConnected)shakeIt(n,b*beat-150)},t);t+=b*beat});
   setTimeout(()=>{if(song!==me)return;song=null;a.heard=1;a.msg='';save();if(box.isConnected){go();refind('[data-note]')}},t+80)}
 function seqTap(n){const a=sq();sound();if(S.seqDone){shakeIt(n,380);return}if(song)return;if(!a.heard){shakeIt(n,380);return}
   const l=LINES[a.row],ok=l[a.got.length][0]===n;
-  if(!ok){a.fails++;a.tries++;a.heard=0;a.msg='seqNo';go();shakeIt(n,380);return}
+  if(!ok){a.fails++;a.tries++;a.got=[];a.heard=0;a.msg='seqNo';go();shakeIt(n,380);return}
   a.got.push(n);a.msg='';if(a.got.length===l.length){if(a.row===LINES.length-1)S.seqDone=a.tries;else{a.row++;a.got=[];a.fails=0;a.heard=0;a.msg='seqNext'}}
   go();shakeIt(n,380);if(S.seqDone){toast('Pas!');refind('#next')}else refind(a.heard?`[data-note="${n}"]`:'#seqGo')}
 addEventListener('keydown',e=>{if(/^[1-6]$/.test(e.key)&&S&&S.view==='play'&&!S.echo&&!app.querySelector('.sheet')&&P(S.s)[S.p].kind==='seq')seqTap(+e.key)});
