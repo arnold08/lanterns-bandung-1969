@@ -78,7 +78,7 @@ window.LANTERNS = {
      "kind": "text",
      "paras": [
       "Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago.",
-      "Cici looked after them the way she looked after all of them. She knew what each one needed before it began to droop. With Cici there, nobody had to worry about anything. Alin never had.",
+      "Cici took care of her flowers the way she took care of the whole family. She knew what each one needed before it began to droop. With Cici there, nobody had to worry about anything. Alin never had.",
       "Cici had Mama’s green fingers, and anything she planted grew. Secretly Alin hoped her own were as green. Secretly she thought they probably weren’t."
      ]
     }
