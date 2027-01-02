@@ -395,8 +395,6 @@ They looked up at the sky. The moon was already out, faint and pale in the middl
 
 After school, in the back of Oma Lies’s sketchbook, she drew the hall: rows of girls, the radio on its trolley, Suster Fransiska with her hands pressed together. Under it she wrote: *21 Juli 1969. Cici, this is where I was when they walked on the moon.*
 
-It was the first page of something, though she didn’t know it yet.
-
 At dinner that night, Bun Bun wanted to know whether Indonesia would ever have its own thing up in space.
 
 “A rocket?” said Koko.
@@ -443,7 +441,7 @@ On the morning of the seventeenth, before the processions, four hundred girls st
 
 With a pencil, Alin thought, it would be all straight lines: the white pole, its long shadow across the yard, row after row of girls as if someone had used a ruler. Only the flag wouldn’t keep still.
 
-*Slower*, she thought. *Slower.* She wasn’t sure she was still thinking about the flag. It was August already.
+*Slower*, she thought. *Slower.* It was August already.
 
 It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.
 
@@ -451,7 +449,7 @@ Then came the silence for the heroes. The whole yard bowed its head. From the ot
 
 “Not yet,” Cici whispered.
 
-Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and that night Alin drew the two of them side by side. Underneath she wrote: *Where will you be next seventeenth, Ci?* She didn’t know the answer. She only knew it wouldn’t be here.
+Afterwards the school processions marched past the Alun-alun to drums and trumpets, with Alin in the third row. Bun Bun saluted every line from the kerb, as solemn as a general. Cici bought him a little paper flag, and that night Alin drew the two of them side by side. Underneath she wrote: *Where will you be next seventeenth, Ci?*
 
 Then the gamelan started up at the end of the street. As on every seventeenth, the neighbours had put up a stage under a string of light bulbs for a *wayang golek*, with music that went on all night. The whole family went, even Mama, with a mat and a flask of tea. The *dalang* made the wooden puppets fight and weep and sing, doing every voice himself. Bun Bun fell asleep on Koko’s lap before the first battle, but he woke up every time Cepot came on, the red-faced clown who teased everyone, from the common folk to the gods. Cici laughed at all the Sundanese jokes, and Alin watched her laughing and tried to remember exactly how it looked.
 
@@ -461,7 +459,7 @@ Every night, while Cici was up on the roof with her flowers, Alin spread the not
 
 Alin looked at the notes.
 
-“Everything grows in its own time, Alin. You can’t pull it up,” Papa said. “You water it, and you wait.” And he turned off the light.
+“So you water it, Alin,” Papa said, “and you wait.” And he turned off the light.
 
 So far only Papa knew about Alin’s mission for Cici. But no secret lived long in that house; the walls were too thin and there were too many people inside them. Koko took one look at the delivery book and knew, the way he worked out everything. Then, on purpose or not, he mentioned it to Bun Bun. And once Bun Bun knew something, everyone knew.
 
@@ -526,8 +524,6 @@ Alin turned to Koko. “You could build a rocket like that,” she said.
 *Then as the main path, from “An aeroplane, maybe” to Alin’s answer to Ci Hwa.*
 
 Later, in the back of Oma Lies’s sketchbook, she drew the shop as it had been that morning: the radio on the counter, Bu Imas and the baby, the becak driver’s hat in his hands, Papa leaning in to listen. Under it she wrote: *21 Juli 1969. Cici, this is where I was when they walked on the moon. Half the street was there. Only you were missing.*
-
-It was the first page of something, though she didn’t know it yet.
 
 In storylines B to E, “Neither of them said another word about it” is left out. Instead, after Yenny’s visit:
 
@@ -635,7 +631,7 @@ On the morning of the seventeenth, before the processions, four hundred girls st
 
 The box camera was in her satchel, against the classroom wall. If they had let her, Alin would have pressed the lever now, with the flag still on its way. In a photograph it would never reach the top.
 
-*Slower*, she thought. *Slower.* She wasn’t sure she was still thinking about the flag. It was August already.
+*Slower*, she thought. *Slower.* It was August already.
 
 It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.
 
@@ -747,7 +743,7 @@ On the morning of the seventeenth, before the processions, four hundred girls st
 
 You couldn’t hurry dough, the bakers at Rasa always said. But nobody had ever told Alin how to make it wait.
 
-*Slower*, she thought. *Slower.* She wasn’t sure she was still thinking about the flag. It was August already.
+*Slower*, she thought. *Slower.* It was August already.
 
 It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.
 
@@ -857,7 +853,7 @@ On the morning of the seventeenth, before the processions, four hundred girls st
 
 Alin counted what was left of the song in numbers, the way Mang Udjo had taught her, and then the pulls left on the rope. There was far more song than rope.
 
-*Slower*, she thought. *Slower.* She wasn’t sure she was still thinking about the flag. It was August already.
+*Slower*, she thought. *Slower.* It was August already.
 
 It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.
 
@@ -983,7 +979,7 @@ On the morning of the seventeenth, before the processions, four hundred girls st
 
 The girl next to Alin was swaying. The sun was already fierce, and perhaps she hadn’t had breakfast. With her left hand, Alin took hold of the back of her vest. She let the girl lean on her shoulder, and led her out to sit at the side.
 
-“Slowly now, let’s get you to the side,” Alin whispered. *Slowly.* *Slowly.* If only other things could go more slowly too. It was August already.
+“Slowly now, let’s get you to the side,” Alin whispered. *Slowly.* *Slowly.* It was August already.
 
 It reached the top a whole line early, and all the girls went on singing until the song was over. Alin fetched her friend a glass of sweet tea and left her with the first-aid team while she went back to her row.
 
@@ -1131,7 +1127,7 @@ The train pulled out. Cici leaned from the window with the sketchbook held up ag
 
 Mama watched the empty track for a long time. “A bow doesn’t go anywhere,” she said at last. “It stays where it is, and it bends. That’s its job. The arrow’s job is to fly further than the bow ever could.” She put her hand on Alin’s head. “One day you’ll fly too. Don’t keep looking back to see if we’re still standing. We will be.”
 
-Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers. Somebody stays, and bends, so somebody else can fly.
+Alin thought of Ci Hwa folding pillowcases, and the roof full of flowers.
 
 *Only if Alin told Koko “Then an aeroplane. A real one, made here” at the moon-night dinner:*
 
@@ -1165,7 +1161,7 @@ That week Koko had news too. “Koes Bersaudara have a new name,” he said at d
 
 “Must you?” said Mama.
 
-One evening Alin pinned her old school timetable to the wall above the table, with the lessons to the wall and Mang Ujang facing the room. It was only pencil, and his left ear was wrong. But it was where everything had started.
+One evening Alin pinned her old school timetable to the wall above the table, with the lessons to the wall and Mang Ujang facing the room. It was only pencil, and his left ear was wrong.
 
 “He’s watching me eat,” said Bun Bun.
 
@@ -1193,7 +1189,7 @@ The moon came up over the hills, huge and round and close enough to touch.
 
 Papa worked it out aloud. It would still be afternoon in Holland, so not yet. “But soon,” he said. “The same moon. A few hours later, that’s all.”
 
-They stayed up there until the candle in the lantern burned low, the jasmine sweet in the dark, and nobody said very much at all. Alin looked at the little red light swaying among the pots and thought that one lantern, if you hung it in the right place, was enough.
+They stayed up there until the candle in the lantern burned low, the jasmine sweet in the dark, and nobody said very much at all. The little red light went on swaying among the pots.
 
 That morning the postman had brought the first letter from Leiden, two thin blue sheets in Cici’s quick, slanting hand. She had written first, just as Alin had asked. Now it was Alin’s turn to be faster.
 
@@ -1317,7 +1313,7 @@ There was enough left for a stack of pale-blue airmail letter sheets, and for a 
 
 That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
-In the morning she took her school timetable out of her satchel. It had gone soft along the folds. On one side were her lessons, in squares, Monday to Saturday. On the other sat Mang Ujang with his cap and his sacks and his scale. She could copy the lessons from Yenny. She folded the timetable once more and slipped it inside the cover of the diary, and only then did it feel like a present from her.
+In the morning she took her school timetable out of her satchel. It had gone soft along the folds. On one side were her lessons, in squares, Monday to Saturday. On the other sat Mang Ujang with his cap and his sacks and his scale. She could copy the lessons from Yenny. She folded the timetable once more and slipped it inside the cover of the diary.
 
 **If she gives Mama the money**
 
@@ -2449,7 +2445,7 @@ There was enough left for a stack of pale-blue airmail letter sheets, and for a 
 
 That night Alin woke and saw Cici sitting on the floor by her half-packed suitcase. She was holding the old family photograph from Mama’s dresser and crying without a sound. In the daytime, Cici was the one everyone came to, about school fees, about quarrels, about forms in Dutch. Alin had never once seen her cry. Cici had always been everywhere first. Alin had never thought to wonder whether she was frightened when she got there. She pretended to be asleep.
 
-In the morning she cut one square of paper and folded it around a ginger sweet, corner to corner, not a grain of sugar out of place. She drew a little sun on it and slipped it between the first two pages of the diary. It wasn’t much. But it was the only part of the present that nobody else could have bought.
+In the morning she cut one square of paper and folded it around a ginger sweet, corner to corner, not a grain of sugar out of place. She drew a little sun on it and slipped it between the first two pages of the diary.
 
 **If she gives Mama the money**
 

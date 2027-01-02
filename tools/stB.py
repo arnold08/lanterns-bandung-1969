@@ -35,7 +35,7 @@ B={"en":{
 "In the middle of August the whole city dressed itself in red and white. Flags went up on every gate, and paper bunting was strung across the streets.",
 "On the morning of the seventeenth, before the processions, four hundred girls stood in rows in the yard at Santa Angela and sang *Indonesia Raya*. The flag was going up too fast. Everyone in the yard could see it. There was still the whole refrain to sing again, and the flag was already more than halfway. The girl on the rope had begun to slow down, hand over hand, her ears turning pink.",
 "The box camera was in her satchel, against the classroom wall. If they had let her, Alin would have pressed the lever now, with the flag still on its way. In a photograph it would never reach the top.",
-"*Slower*, she thought. *Slower.* She wasn’t sure she was still thinking about the flag. It was August already.",
+"*Slower*, she thought. *Slower.* It was August already.",
 "It reached the top a whole line early. There was nothing to do but stand up straight and go on singing until the song caught up.",
 "Then came the silence for the heroes. The whole yard bowed its head. From the other side of the fence, a small voice asked, “Ci Maggie, is it finished yet, the ceremony?” It had to be Bun Bun.",
 "“Not yet,” Cici whispered.",

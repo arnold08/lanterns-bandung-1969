@@ -43,7 +43,7 @@ ACT3A['en'] = [
   T(["On Monday after school she took the bemo back to Braga, and this time she didn’t look at the empty square of velvet. The man behind the counter remembered her. He wrapped the tulip diary in tissue paper. It was pretty. Cici would like it. Alin told herself so all the way home.",
      "There was enough left for a stack of pale-blue airmail letter sheets, and for a new piggy bank for Bun Bun, a cat this time, with his thirty-seven rupiah back inside."], DIARY, 'braga'),
   T([night_en], DIARY, 'suitcase'),
-  T(["In the morning she took her school timetable out of her satchel. It had gone soft along the folds. On one side were her lessons, in squares, Monday to Saturday. On the other sat Mang Ujang with his cap and his sacks and his scale. She could copy the lessons from Yenny. She folded the timetable once more and slipped it inside the cover of the diary, and only then did it feel like a present from her."], DIARY, 'shop'),
+  T(["In the morning she took her school timetable out of her satchel. It had gone soft along the folds. On one side were her lessons, in squares, Monday to Saturday. On the other sat Mang Ujang with his cap and his sacks and his scale. She could copy the lessons from Yenny. She folded the timetable once more and slipped it inside the cover of the diary."], DIARY, 'shop'),
   H("If she gives Mama the money"),
   T(["First she counted out thirty-seven rupiah for Bun Bun. Then she untied the handkerchief on the shop counter, in front of Mama, and pushed all the rest across.",
      "“It’s for the shop,” said Alin. “For the sugar, or the school fees. Whatever needs it.”",

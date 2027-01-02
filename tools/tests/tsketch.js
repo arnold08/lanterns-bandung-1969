@@ -14,10 +14,11 @@ for(const [w,h,big] of [[390,844],[360,640],[412,915],[1280,600],[1536,730],[390
    if(process.env.SHOT){await pg.waitForTimeout(1500);await pg.screenshot({path:`${process.env.SHOT}/${at.replace(/ /g,'-')}-${seen.length}.png`});
     if(seen.length===2){await pg.click('#peek');await pg.waitForTimeout(700);await pg.screenshot({path:`${process.env.SHOT}/${at.replace(/ /g,'-')}-full.png`});await pg.click('#peekShow')}}}
   const o=await pg.$(`[data-o="${br}"],[data-o="plane"],[data-o="wife"]`);if(o)await o.click();else await pg.click('#next')}
- const draw=st==='A';ok(seen.length===(draw?br==='home'?3:2:0),at+' sheets '+seen.length);
- if(draw){ok(seen.every(x=>x.pic===(br==='home'?'img/scene11-sketch-shop.jpg':'img/scene11-sketch.jpg')),at+' wrong sketch');ok(/^(It was the first page|Gambar itu adalah halaman pertama)/.test(seen[seen.length-1].t),at+' line after it');ok(seen[0].w<=seen[seen.length-1].w,at+' shrinks')}
+ const draw=st==='A';const line=lang==='id'?1:0; // the Indonesian keeps a line of its own after the drawing
+ ok(seen.length===(draw?(br==='home'?2:1)+line:0),at+' sheets '+seen.length);
+ if(draw){ok(seen.every(x=>x.pic===(br==='home'?'img/scene11-sketch-shop.jpg':'img/scene11-sketch.jpg')),at+' wrong sketch');ok((line?/^Gambar itu adalah halaman pertama/:/they walked on the moon/).test(seen[seen.length-1].t),at+' line after it');ok(seen[0].w<=seen[seen.length-1].w,at+' shrinks')}
  const e=last[last.length-1];if(br==='hall'){ok(/scene11-dinner/.test(e.src)&&/Ci Hwa/.test(e.t),at+' ends on '+e.t.slice(0,60))}
- else ok(/first page|halaman pertama/.test(e.t),at+' home ending');
+ else ok(/Only you were missing|halaman pertama/.test(e.t),at+' home ending');
  if(lang==='en'&&w===390&&!big)console.log(at,seen.map(x=>x.w),'| ends:',last.slice(-2).map(x=>x.src.slice(4)+': '+x.t.replace(/\n/g,' ').slice(0,90)));
  await pg.close()}
 console.log(bad?bad+' failures':'pass');await b.close();process.exit(bad?1:0)})();

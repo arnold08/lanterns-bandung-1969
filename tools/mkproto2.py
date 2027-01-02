@@ -72,14 +72,22 @@ def gate(a,S):  # three short pages, split before Yenny speaks, so the text fits
 def withgate(paras,a):  # the main path's pages after the choice, with the courtyard on its own picture
     g=a['gate']; full=[g['open'],g['ask'],g['jobs']['A'],g['end']]; k=paras.index(full[0]); assert paras[k:k+4]==full
     return tp(chunk(paras[:k]))+gate(a,'A')+tp(chunk(paras[k+4:]))
-# the drawing path: Alin's drawing (the hall, or the shop if she stayed at home) lies over the picture on the page where she makes it, and on the line after it, which has a page of its own
-FIRST={'en':'It was the first page of something','id':'Gambar itu adalah halaman pertama'}
+# the drawing path: Alin's drawing (the hall, or the shop if she stayed at home) lies over the picture on the page where she makes it, which is a page of its own; in Indonesian also on the line after it, on another page
+DRAWN={'en':('After school, in the back of Oma Lies’s sketchbook','Later, in the back of Oma Lies’s sketchbook'),'id':()}
+FIRST={'en':None,'id':'Gambar itu adalah halaman pertama'}
 def withsketch(pages,L,name='hall'):
     out=[]
     for p in pages:
-        k=next((i for i,x in enumerate(p.get('paras',[])) if x.startswith(FIRST[L])),None)
+        ps=p.get('paras',[])
+        if L=='en':
+            k=next((i for i,x in enumerate(ps) if x.startswith(DRAWN[L])),None)
+            if k is None: out.append(p); continue
+            for part,sk in ((ps[:k],0),([ps[k]],1),(ps[k+1:],0)):
+                if part: out.append({**p,'paras':part,**({'sketch':name} if sk else {})})
+            continue
+        k=next((i for i,x in enumerate(ps) if x.startswith(FIRST[L])),None)
         if k is None: out.append(p); continue
-        assert k==1 and len(p['paras'])==2; out+=[{**p,'paras':[x],'sketch':name} for x in p['paras']]
+        assert k==1 and len(ps)==2; out+=[{**p,'paras':[x],'sketch':name} for x in ps]
     return out
 NEW={};BR={}
 for L,(path,st,en,eb,ti,cut11,rejoin12) in cfg.items():
