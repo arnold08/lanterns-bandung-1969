@@ -16,7 +16,7 @@ ACT2 = {'en': {'moon_setup': "On Saturday, three men were on their way to the mo
                             ['scholar',
                              '“You could go on studying. You could be a professor.”',
                              "“A professor is like a teacher, only with a very long list of qualifications,” Alin adds. Ci Hwa puts down the bowls and thinks about that for a while."]]},
-        'moon_hall_lead': 'Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley.',
+        'moon_hall_lead': 'Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley. Alin had hoped for the best, and here it came, on one squeaky wheel.',
         # the school option's own moment: Yenny in the courtyard, with a job on the moon for Alin on each storyline
         'gate': {'open': "Yenny had kept quiet for an entire moon landing, as if she were saving up her words for afterwards. By the time they were crossing the courtyard garden on their way home, it was settled. “I’m going to be the first doctor on the moon,” she announced. “My hospital will have enormous windows, so everyone can see the Earth from bed.”",
                  'ask': '“And me?” said Alin.',

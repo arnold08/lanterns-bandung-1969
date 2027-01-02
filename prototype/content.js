@@ -1145,7 +1145,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley."
+       "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley. Alin had hoped for the best, and here it came, on one squeaky wheel."
       ],
       "bg": "hall"
      },
@@ -1385,7 +1385,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley."
+        "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley. Alin had hoped for the best, and here it came, on one squeaky wheel."
        ],
        "bg": "hall"
       },
@@ -1623,7 +1623,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley."
+        "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley. Alin had hoped for the best, and here it came, on one squeaky wheel."
        ],
        "bg": "hall"
       },
@@ -1854,7 +1854,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley."
+        "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley. Alin had hoped for the best, and here it came, on one squeaky wheel."
        ],
        "bg": "hall"
       },
@@ -2091,7 +2091,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley."
+        "Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley. Alin had hoped for the best, and here it came, on one squeaky wheel."
        ],
        "bg": "hall"
       },

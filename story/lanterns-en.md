@@ -379,7 +379,7 @@ If Alin went too, they would probably both miss the news. If she stayed at home,
 - **At school, hoping for the best**
 - At home, close to the radio, with a pretend stomach ache
 
-Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley.
+Just before ten, in the middle of arithmetic, the whole school was called into the hall. They sat on the floor in rows, girls in white blouses, sisters along the walls, and Alin was squashed between Yenny and the window. Then Suster Fransiska wheeled in a radio on a trolley. Alin had hoped for the best, and here it came, on one squeaky wheel.
 
 The broadcast hissed and crackled. Far away, across the whole black sky, an astronaut was climbing down a ladder onto the moon. Someone translated. Then the voice from the moon spoke, and the hall went absolutely silent.
 
