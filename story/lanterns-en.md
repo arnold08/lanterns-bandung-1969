@@ -284,7 +284,7 @@ On the walk back, Alin stopped at a stationer’s window. On a square of green v
 
 “Alin? Come on, the bemo.”
 
-Alin looked at the pen a moment longer. Then she ran to catch up. She had found the gift.
+Alin looked at the pen a moment longer. Then she ran to catch up. She had found the gift. It would be the best one. Alin could already see Ci Hwa’s face when Cici opened it, and Koko’s. It took her a little longer to picture Cici’s.
 
 ### 7. Papa’s support
 
@@ -471,7 +471,7 @@ The next evening, folding laundry together, Alin asked Ci Hwa if she had meant i
 
 Ci Hwa smoothed a pillowcase flat. “I wrote ‘teacher’, because that’s what everyone wrote.” She folded it in half, then in half again. “Ci Maggie is going to Holland. Ko Awan reads about Germany under the blanket with a torch. Papa and Mama can’t send all of us, Alin. And if everyone goes, who looks after the house? The shop, Mama, Bun Bun, Ci Maggie’s flowers?”
 
-She said it simply, the way she read out tomorrow’s list. Alin didn’t know what to say, so she helped her fold the rest.
+She said it simply, the way she read out tomorrow’s list. Alin did the sum before she could stop herself. If Ci Hwa stayed at home, there was one fewer to pay for before it was Alin’s turn. She couldn’t look up after that, so she helped her fold the rest.
 
 One evening, while Cici was out, Bun Bun came into her room carrying his clay piggy bank, a chicken really, painted red and yellow. “Ko Awan says you’re saving for Ci Maggie’s present,” he said solemnly. “I want to be in it.” And before she could stop him he smashed it on the floor.
 

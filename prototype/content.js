@@ -415,7 +415,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Alin looked at the pen a moment longer. Then she ran to catch up. She had found the gift."
+       "Alin looked at the pen a moment longer. Then she ran to catch up. She had found the gift. It would be the best one. Alin could already see Ci Hwa’s face when Cici opened it, and Koko’s. It took her a little longer to picture Cici’s."
       ],
       "bg": "braga"
      }
@@ -2363,7 +2363,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "She said it simply, the way she read out tomorrow’s list. Alin didn’t know what to say, so she helped her fold the rest."
+       "She said it simply, the way she read out tomorrow’s list. Alin did the sum before she could stop herself. If Ci Hwa stayed at home, there was one fewer to pay for before it was Alin’s turn. She couldn’t look up after that, so she helped her fold the rest."
       ],
       "bg": "laundry"
      },
@@ -2494,7 +2494,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "She said it simply, the way she read out tomorrow’s list. Alin didn’t know what to say, so she helped her fold the rest."
+        "She said it simply, the way she read out tomorrow’s list. Alin did the sum before she could stop herself. If Ci Hwa stayed at home, there was one fewer to pay for before it was Alin’s turn. She couldn’t look up after that, so she helped her fold the rest."
        ],
        "bg": "laundry"
       },
@@ -2632,7 +2632,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "She said it simply, the way she read out tomorrow’s list. Alin didn’t know what to say, so she helped her fold the rest."
+        "She said it simply, the way she read out tomorrow’s list. Alin did the sum before she could stop herself. If Ci Hwa stayed at home, there was one fewer to pay for before it was Alin’s turn. She couldn’t look up after that, so she helped her fold the rest."
        ],
        "bg": "laundry"
       },
@@ -2777,7 +2777,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "She said it simply, the way she read out tomorrow’s list. Alin didn’t know what to say, so she helped her fold the rest."
+        "She said it simply, the way she read out tomorrow’s list. Alin did the sum before she could stop herself. If Ci Hwa stayed at home, there was one fewer to pay for before it was Alin’s turn. She couldn’t look up after that, so she helped her fold the rest."
        ],
        "bg": "laundry"
       },
@@ -2937,7 +2937,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "She said it simply, the way she read out tomorrow’s list. Alin didn’t know what to say, so she helped her fold the rest."
+        "She said it simply, the way she read out tomorrow’s list. Alin did the sum before she could stop herself. If Ci Hwa stayed at home, there was one fewer to pay for before it was Alin’s turn. She couldn’t look up after that, so she helped her fold the rest."
        ],
        "bg": "laundry"
       },
