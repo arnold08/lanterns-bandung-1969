@@ -469,7 +469,7 @@ Lalu mengheningkan cipta. Seluruh halaman menunduk. Dari balik pagar terdengar s
 
 “Belum,” bisik Cici.
 
-Sesudah itu, barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: *Tujuh belasan tahun depan, Cici di mana?* Aku tidak tahu jawabannya. Aku hanya tahu, bukan di sini.
+Sesudah itu, barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: *Tujuh belasan tahun depan, Cici di mana?*
 
 Lalu gamelan mulai berbunyi di ujung jalan. Seperti setiap tanggal tujuh belas, para tetangga mendirikan panggung di bawah untaian bola lampu untuk *wayang golek*, dan gamelannya berbunyi semalam suntuk. Seluruh keluarga datang, Mama juga, membawa tikar dan termos teh. Dalangnya membuat boneka-boneka kayu itu berperang, menangis, dan bernyanyi, dan semua suaranya dia sendiri yang bawakan. Bun Bun sudah tertidur di pangkuan Koko sebelum perang pertama, tapi ia terbangun setiap kali Cepot muncul, si badut bermuka merah yang suka meledek semua orang, dari rakyat jelata sampai batara dewa. Cici tertawa mendengar semua lelucon dalam bahasa Sunda, dan aku memperhatikannya tertawa, berusaha mengingat persis seperti apa rupanya.
 
@@ -1159,7 +1159,7 @@ Kereta mulai bergerak. Cici mencondongkan badan dari jendela dengan buku sketsa 
 
 Lama Mama memandangi rel yang kosong. “Busur tidak pergi ke mana-mana,” katanya akhirnya. “Dia tetap di tempatnya, dan melengkung. Memang itu tugasnya. Tugas anak panah adalah melesat lebih jauh daripada yang bisa dicapai busur.” Ia meletakkan tangannya di kepalaku. “Suatu hari kamu juga akan terbang. Jangan terus-terusan menoleh ke belakang untuk melihat apakah kami masih berdiri. Kami pasti masih di sini.”
 
-Aku teringat Ci Hwa yang melipat sarung bantal, dan atap yang penuh bunga. Ada yang tinggal dan melengkung, supaya ada yang bisa terbang. Waktu itu aku belum bisa mengatakannya dengan kalimat. Butuh bertahun-tahun sampai aku bisa.
+Aku teringat Ci Hwa yang melipat sarung bantal, dan atap yang penuh bunga.
 
 *Hanya kalau malam itu aku bilang kepada Koko “Kalau begitu, pesawat. Pesawat sungguhan, buatan sini”:*
 
@@ -1223,7 +1223,7 @@ Bulan naik di atas perbukitan, besar dan bulat dan begitu dekat seakan bisa dise
 
 Papa menghitungnya keras-keras. Di Belanda masih siang, jadi belum. “Tapi sebentar lagi,” katanya. “Bulan yang sama. Cuma beberapa jam kemudian.”
 
-Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup.
+Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Cahaya merah kecil itu terus bergoyang di antara pot-pot.
 
 Pagi itu pak pos mengantarkan surat pertama dari Leiden, dua lembar tipis dengan tulisan tangan Cici yang cepat dan miring. Cici menulis surat duluan, persis seperti yang kuminta. Sekarang giliranku membalas lebih cepat.
 

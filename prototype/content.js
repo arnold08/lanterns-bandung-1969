@@ -10702,7 +10702,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Sesudah itu, barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: Tujuh belasan tahun depan, Cici di mana? Aku tidak tahu jawabannya. Aku hanya tahu, bukan di sini."
+       "Sesudah itu, barisan anak sekolah berbaris melewati Alun-alun diiringi genderang dan terompet. Aku berbaris di deret ketiga, berusaha keras tidak salah langkah. Bun Bun memberi hormat kepada setiap barisan dari pinggir jalan, serius seperti jenderal. Cici membelikannya bendera kertas kecil, dan malamnya kugambar mereka berdua, berdampingan. Di bawahnya kutulis: Tujuh belasan tahun depan, Cici di mana?"
       ],
       "bg": "d12"
      },
@@ -13974,7 +13974,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Aku teringat Ci Hwa yang melipat sarung bantal, dan atap yang penuh bunga. Ada yang tinggal dan melengkung, supaya ada yang bisa terbang. Waktu itu aku belum bisa mengatakannya dengan kalimat. Butuh bertahun-tahun sampai aku bisa."
+       "Aku teringat Ci Hwa yang melipat sarung bantal, dan atap yang penuh bunga."
       ],
       "bg": "track"
      },
@@ -14310,7 +14310,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku teringat Ci Hwa yang melipat sarung bantal, dan atap yang penuh bunga. Ada yang tinggal dan melengkung, supaya ada yang bisa terbang. Waktu itu aku belum bisa mengatakannya dengan kalimat. Butuh bertahun-tahun sampai aku bisa."
+        "Aku teringat Ci Hwa yang melipat sarung bantal, dan atap yang penuh bunga."
        ],
        "bg": "track"
       },
@@ -14646,7 +14646,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku teringat Ci Hwa yang melipat sarung bantal, dan atap yang penuh bunga. Ada yang tinggal dan melengkung, supaya ada yang bisa terbang. Waktu itu aku belum bisa mengatakannya dengan kalimat. Butuh bertahun-tahun sampai aku bisa."
+        "Aku teringat Ci Hwa yang melipat sarung bantal, dan atap yang penuh bunga."
        ],
        "bg": "track"
       },
@@ -14989,7 +14989,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku teringat Ci Hwa yang melipat sarung bantal, dan atap yang penuh bunga. Ada yang tinggal dan melengkung, supaya ada yang bisa terbang. Waktu itu aku belum bisa mengatakannya dengan kalimat. Butuh bertahun-tahun sampai aku bisa."
+        "Aku teringat Ci Hwa yang melipat sarung bantal, dan atap yang penuh bunga."
        ],
        "bg": "track"
       },
@@ -15274,7 +15274,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Aku teringat Ci Hwa yang melipat sarung bantal, dan atap yang penuh bunga. Ada yang tinggal dan melengkung, supaya ada yang bisa terbang. Waktu itu aku belum bisa mengatakannya dengan kalimat. Butuh bertahun-tahun sampai aku bisa."
+        "Aku teringat Ci Hwa yang melipat sarung bantal, dan atap yang penuh bunga."
        ],
        "bg": "track"
       },
@@ -15541,7 +15541,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup."
+       "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Cahaya merah kecil itu terus bergoyang di antara pot-pot."
       ],
       "bg": "lantern"
      },
@@ -15763,7 +15763,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup."
+        "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Cahaya merah kecil itu terus bergoyang di antara pot-pot."
        ],
        "bg": "lantern"
       },
@@ -15984,7 +15984,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup."
+        "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Cahaya merah kecil itu terus bergoyang di antara pot-pot."
        ],
        "bg": "lantern"
       },
@@ -16189,7 +16189,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup."
+        "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Cahaya merah kecil itu terus bergoyang di antara pot-pot."
        ],
        "bg": "lantern"
       },
@@ -16377,7 +16377,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Aku memandangi cahaya merah kecil yang bergoyang di antara pot-pot dan berpikir bahwa satu lampion saja, asal digantung di tempat yang tepat, sudah cukup."
+        "Kami tinggal di atas sana sampai lilin di dalam lampion hampir habis, wangi melati di dalam gelap, dan tidak ada yang banyak bicara. Cahaya merah kecil itu terus bergoyang di antara pot-pot."
        ],
        "bg": "lantern"
       },
