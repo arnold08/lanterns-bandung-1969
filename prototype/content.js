@@ -7797,7 +7797,6 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "And now, before you close this book, a word just for you.",
        "Maybe you have a biscuit tin of your own somewhere, full of places you want to see and things you might become. Maybe you don’t yet know what you’d write under Cita-citaku. That’s all right. Alin didn’t either, not at first."
       ],
       "bg": "roof"
@@ -7805,15 +7804,14 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Here is what the Halims would tell you, if you sat with them on the roof among the flowers. A dream isn’t something someone hands you, like a pen in a little box on a railway platform. It’s more like Cici’s jasmine. You plant your own seed. You water it every morning, even the mornings you’d rather stay in bed. The people who love you will help carry the watering can. Some dreams carry you across the sea, and some keep you right where you are, keeping things growing. Both of them count."
+       "Some of the wishes in this story took a very long time to come true. Families like the Halims waited more than thirty years to hang red lanterns in the street again. But one year, they did."
       ],
       "bg": "roof"
      },
      {
       "kind": "text",
       "paras": [
-       "Some of the wishes in this story took a very long time to come true, much longer than anyone on that roof could have guessed. Families like the Halims waited more than thirty years to hang red lanterns in the street again. But they did come true, one by one. Seeds are like that.",
-       "And one day, when you’ve almost stopped watching, it opens all at once, and the whole roof smells of it."
+       "Some dreams carry you across the sea, and some keep you right where you are. Both of them need watering, even on the mornings you’d rather stay in bed. And one day, when you’ve almost stopped watching, the jasmine opens all at once, and the whole roof smells of it."
       ],
       "bg": "roof"
      }
@@ -7914,7 +7912,6 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "And now, before you close this book, a word just for you.",
         "Maybe you have a biscuit tin of your own somewhere, full of places you want to see and things you might become. Maybe you don’t yet know what you’d write under Cita-citaku. That’s all right. Alin didn’t either, not at first."
        ],
        "bg": "roof"
@@ -7922,15 +7919,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Here is what the Halims would tell you, if you sat with them on the roof among the flowers. A dream isn’t something someone hands you, like a pen in a little box on a railway platform. It’s more like Cici’s jasmine. You plant your own seed. You water it every morning, even the mornings you’d rather stay in bed. The people who love you will help carry the watering can. Some dreams carry you across the sea, and some keep you right where you are, keeping things growing. Both of them count."
+        "Some of the wishes in this story took a very long time to come true. Families like the Halims waited more than thirty years to hang red lanterns in the street again. But one year, they did."
        ],
        "bg": "roof"
       },
       {
        "kind": "text",
        "paras": [
-        "Some of the wishes in this story took a very long time to come true, much longer than anyone on that roof could have guessed. Families like the Halims waited more than thirty years to hang red lanterns in the street again. But they did come true, one by one. Seeds are like that.",
-        "And one day, when you’ve almost stopped watching, it opens all at once, and the whole roof smells of it."
+        "Some dreams carry you across the sea, and some keep you right where you are. Both of them need watering, even on the mornings you’d rather stay in bed. And one day, when you’ve almost stopped watching, the jasmine opens all at once, and the whole roof smells of it."
        ],
        "bg": "roof"
       }
@@ -8033,7 +8029,6 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "And now, before you close this book, a word just for you.",
         "Maybe you have a biscuit tin of your own somewhere, full of places you want to see and things you might become. Maybe you don’t yet know what you’d write under Cita-citaku. That’s all right. Alin didn’t either, not at first."
        ],
        "bg": "roof"
@@ -8041,15 +8036,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Here is what the Halims would tell you, if you sat with them on the roof among the flowers. A dream isn’t something someone hands you, like a pen in a little box on a railway platform. It’s more like Cici’s jasmine. You plant your own seed. You water it every morning, even the mornings you’d rather stay in bed. The people who love you will help carry the watering can. Some dreams carry you across the sea, and some keep you right where you are, keeping things growing. Both of them count."
+        "Some of the wishes in this story took a very long time to come true. Families like the Halims waited more than thirty years to hang red lanterns in the street again. But one year, they did."
        ],
        "bg": "roof"
       },
       {
        "kind": "text",
        "paras": [
-        "Some of the wishes in this story took a very long time to come true, much longer than anyone on that roof could have guessed. Families like the Halims waited more than thirty years to hang red lanterns in the street again. But they did come true, one by one. Seeds are like that.",
-        "And one day, when you’ve almost stopped watching, it opens all at once, and the whole roof smells of it."
+        "Some dreams carry you across the sea, and some keep you right where you are. Both of them need watering, even on the mornings you’d rather stay in bed. And one day, when you’ve almost stopped watching, the jasmine opens all at once, and the whole roof smells of it."
        ],
        "bg": "roof"
       }
@@ -8152,7 +8146,6 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "And now, before you close this book, a word just for you.",
         "Maybe you have a biscuit tin of your own somewhere, full of places you want to see and things you might become. Maybe you don’t yet know what you’d write under Cita-citaku. That’s all right. Alin didn’t either, not at first."
        ],
        "bg": "roof"
@@ -8160,15 +8153,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Here is what the Halims would tell you, if you sat with them on the roof among the flowers. A dream isn’t something someone hands you, like a pen in a little box on a railway platform. It’s more like Cici’s jasmine. You plant your own seed. You water it every morning, even the mornings you’d rather stay in bed. The people who love you will help carry the watering can. Some dreams carry you across the sea, and some keep you right where you are, keeping things growing. Both of them count."
+        "Some of the wishes in this story took a very long time to come true. Families like the Halims waited more than thirty years to hang red lanterns in the street again. But one year, they did."
        ],
        "bg": "roof"
       },
       {
        "kind": "text",
        "paras": [
-        "Some of the wishes in this story took a very long time to come true, much longer than anyone on that roof could have guessed. Families like the Halims waited more than thirty years to hang red lanterns in the street again. But they did come true, one by one. Seeds are like that.",
-        "And one day, when you’ve almost stopped watching, it opens all at once, and the whole roof smells of it."
+        "Some dreams carry you across the sea, and some keep you right where you are. Both of them need watering, even on the mornings you’d rather stay in bed. And one day, when you’ve almost stopped watching, the jasmine opens all at once, and the whole roof smells of it."
        ],
        "bg": "roof"
       }
@@ -8262,7 +8254,6 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "And now, before you close this book, a word just for you.",
         "Maybe you have a biscuit tin of your own somewhere, full of places you want to see and things you might become. Maybe you don’t yet know what you’d write under Cita-citaku. That’s all right. Alin didn’t either, not at first."
        ],
        "bg": "roof"
@@ -8270,15 +8261,14 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Here is what the Halims would tell you, if you sat with them on the roof among the flowers. A dream isn’t something someone hands you, like a pen in a little box on a railway platform. It’s more like Cici’s jasmine. You plant your own seed. You water it every morning, even the mornings you’d rather stay in bed. The people who love you will help carry the watering can. Some dreams carry you across the sea, and some keep you right where you are, keeping things growing. Both of them count."
+        "Some of the wishes in this story took a very long time to come true. Families like the Halims waited more than thirty years to hang red lanterns in the street again. But one year, they did."
        ],
        "bg": "roof"
       },
       {
        "kind": "text",
        "paras": [
-        "Some of the wishes in this story took a very long time to come true, much longer than anyone on that roof could have guessed. Families like the Halims waited more than thirty years to hang red lanterns in the street again. But they did come true, one by one. Seeds are like that.",
-        "And one day, when you’ve almost stopped watching, it opens all at once, and the whole roof smells of it."
+        "Some dreams carry you across the sea, and some keep you right where you are. Both of them need watering, even on the mornings you’d rather stay in bed. And one day, when you’ve almost stopped watching, the jasmine opens all at once, and the whole roof smells of it."
        ],
        "bg": "roof"
       }
@@ -17160,7 +17150,7 @@ window.EPILOGUE = {
     "title": "How Alin got to school",
     "bemo": "I still take the bemo, folded up like paper between strangers. Every time, it takes me back to that year, when all seven of us were still under one roof, squeezed in together and never short of room.",
     "becak": "I still think about that becak ride down Jalan Jawa, past the big Dutch houses where the rich people used to live. One day, when I’ve made something of myself, I’ll ride a becak anywhere I like and never count the rupiah. Maybe I’ll even have a veranda of my own.",
-    "walk": "Yenny and I still walk together some mornings, and she always turns up when I need company. Whatever happens, I know my best friends will be there for me, just as she was that morning."
+    "walk": "Yenny and I still walk together some mornings, and she still talks the whole way. She says there will always be a bed for me in her hospital."
    },
    "bp2": {
     "title": "What Alin did at the table",
@@ -17171,7 +17161,7 @@ window.EPILOGUE = {
    "bp4": {
     "title": "Where Alin heard the moon landing",
     "hall": "I heard the moon landing in the school hall, squashed between Yenny and the window. A man so far away, and all of us holding our breath together. I still think about it.",
-    "home": "I’m still a little ashamed that I pretended to be sick for the moon landing. Then again, I heard it with half the street around the shop radio, and Mama pretended not to know. Some secrets belong to everyone."
+    "home": "I’m still a little ashamed that I pretended to be sick for the moon landing. Then again, I heard it with half the street around the shop radio, and Mama pretended not to know."
    },
    "hwa": {
     "title": "What Alin told Ci Hwa at dinner",
@@ -17184,7 +17174,7 @@ window.EPILOGUE = {
     "A": "I never stopped drawing after that day at Pasar Baru. Mang Ujang still teases me about his portrait. I didn’t know then that a pencil could turn into a plan, but it did: the folder for ITB is on the table as I write.",
     "B": "I still think about the family portraits in that studio window. A photograph doesn’t keep people still. It just helps you remember how they stood together.",
     "C": "Working behind the counter at Rasa taught me sums Papa’s scale never did. It also taught me I’m braver with a tray in my hands than without one.",
-    "D": "When I hear angklung, I still stop walking. One bamboo on its own sounds thin. Only together do they make a song. Our family is like that too.",
+    "D": "When I hear angklung, I still stop walking. One bamboo on its own sounds thin. Only together do they make a song.",
     "E": "I’m still at the apotek by the market most afternoons. Somebody has to explain things patiently to people who are frightened. More and more often, Pak Hendra lets that somebody be me. Yenny is still set on being a doctor, and she keeps saying that when she opens her hospital here in Bandung, I’ll run the apotek. Sometimes I wonder if we really will. I hope so."
    },
    "bp5": {

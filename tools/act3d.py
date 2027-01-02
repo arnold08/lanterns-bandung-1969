@@ -133,7 +133,7 @@ ACT3D['en'] = [
   photo('en', "She had both arms wrapped round herself, as if somebody were hugging her, and from her coat pocket stuck a slip of bamboo.", HUG, "if she gave Mama the money"),
   M("*Tell Bun Bun,*", "*Tell Papa,*", 'leiden'),
   dict(k='letter', md="*Then her reply, with one passage for each choice, and the closing words, as the main path. On this path the lines for choice 5 are:*\n\n- The angklung: *{sol}*\n- Money to Mama: *{hug_D}*\n- The tulip diary: *as the main path*"),
-  M("And now, before you close", "And one day, when you’ve almost", 'roof'),
+  M("Maybe you have a biscuit tin", "Some dreams carry you across", 'roof'),
  ]),
 ]
 # ---------------------------------------------------------------- Indonesian (Alin tells it herself)

@@ -121,7 +121,7 @@ ACT3A['en'] = [
   SUB("Inside was a photograph.", photo_en, "She had both arms wrapped round herself, as if somebody were hugging her, and from her coat pocket stuck the corner of an old school timetable.", HUG, 'leiden', "if she gave Mama the money"),
   M("*Tell Bun Bun,*", "*Tell Papa,*", 'leiden'),
   dict(k='letter', md="*Then her reply and the closing words, as the main path. If she gave Mama the money, the line for choice 5 is:*\n\n- Money to Mama: *{hug_A}*"),
-  M("And now, before you close", "And one day, when you’ve almost", 'roof'),
+  M("Maybe you have a biscuit tin", "Some dreams carry you across", 'roof'),
  ]),
 ]
 # ---------------------------------------------------------------- Indonesian (Alin tells it herself)
