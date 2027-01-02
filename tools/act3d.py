@@ -66,7 +66,7 @@ ACT3D['en'] = [
      "“Ladies and gentlemen!” he shouted. “And people from Jakarta!” It was Cepot’s voice, so quick and so rude that two porters put down their loads to listen. “For my sister, who is going to a country with no fried cassava!”",
      "Cici stared at him. “So *that’s* where you were,” she said slowly. “All those Sundays.”"]),
   T(["The children came out from behind the baskets in a ragged row, and Alin stepped into the gap they had left for her. There was no Mang Udjo in front, with his hands up. Nobody pointed to anybody. They only listened, each of them, for the note before their own.",
-     "And *Manuk Dadali* went up under the station roof, as if a bird had got in and decided to stay."]),
+     "And *Manuk Dadali*, which is a song about a bird, flew up under the station roof and decided to stay."]),
   T(["The porters stood still. A woman selling *kue* began to hum. Cici was singing at the top of her voice, laughing and crying and getting the words wrong, and when *sol* came round, Alin was ready for it.",
      "Papa, for once, wasn’t looking at the roof. “In fifty-five they played bamboo for the guests, too,” he said to nobody in particular. “Maggie was on my shoulders. She asked me who was making it rain.”"]),
   H("The present: the angklung"),

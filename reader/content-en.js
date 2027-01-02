@@ -70,7 +70,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Alin went round the table with the brown bottle of cod liver oil and a measuring spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
+      "For five minutes every morning the breakfast table was Alin’s ward, and she went round it with the brown bottle of cod liver oil and a measuring spoon. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
       "Then Cici called up the stairs, “Ayo, everyone. We’ll be late,” and everybody moved at once."
      ]
     },
@@ -191,7 +191,7 @@ window.LANTERNS = {
     {
      "kind": "text",
      "paras": [
-      "Alin’s bemo came puttering up with its little snout, coughing smoke from its exhaust. Even from a distance she could see it was full, but the driver waved her in anyway. A Bandung bemo seemed to defy the laws of physics: it was never truly full. There was always room for one more, as long as that one was willing to fold up like an acrobat."
+      "Alin’s bemo came puttering up with its little snout, coughing smoke from its exhaust. Even from a distance she could see it was full, but the driver waved her in anyway. A Bandung bemo seemed to defy the laws of physics: it was never truly full. There was always room for one more, as long as that one could be folded."
      ]
     },
     {
@@ -313,10 +313,10 @@ window.LANTERNS = {
        "branch": [
         [
          "Bun Bun stopped cheering. Cici’s smile wavered.",
-         "“There’s Koko, and there’s Ah Hwa,” Mama said gently. “We’ll all help.” Across the table, Ci Hwa simply nodded, the way she checked a list, as if she had already written it down. And Koko, Alin was almost sure, winked at her. A rare event. Maybe he saved signals like that for when she really needed calming down, like a superhero in the comics."
+         "“There’s Koko, and there’s Ah Hwa,” Mama said gently. “We’ll all help.” Across the table, Ci Hwa simply nodded. It was already on her list. And Koko, Alin was almost sure, winked at her. A rare event. Maybe he saved signals like that for when she really needed calming down, like a superhero in the comics."
         ],
         [
-         "Alin’s face burned. She gathered up the empty bowls, fled to the kitchen and dumped them all in the sink. She scrubbed the rice pot harder than usual, as if all of this were its fault.",
+         "Alin’s face burned. She gathered up the empty bowls, fled to the kitchen and dumped them all in the sink. The rice pot, which had done nothing wrong, got the scrubbing of its life.",
          "After a while Koko came in, took a cloth off the hook and began to dry beside her.", "“Don’t worry,” he said. “Ci Maggie’s amazing.”",
          "He said nothing else, but he stayed until the last bowl was dry."
         ]

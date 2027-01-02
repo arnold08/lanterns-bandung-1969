@@ -19,7 +19,7 @@ EN = [
   ["Cici came down the stairs with her university law books under one arm, kissed Mama, stole a peanut from the bucket and winked at Alin. “Don’t be late, Alin. Suster Fransiska will make you write lines.” Alin took off her apron and went upstairs.",
    "Upstairs, breakfast ran the way it always did. Ci Hwa, already buttoned into the red vest the senior girls wore to school, had pinned the week’s list to the wall: who swept the shop, who fetched water, who walked Bun Bun to school."],
   ["Koko sat at the end of the table, saying nothing, eating rice with one hand and turning a broken padlock over in the other. He frowned at it as though it had just said something rude. Bun Bun put Papa’s reading glasses on the end of his nose, held up a newspaper upside down and said “Hmm. Hmm. Prices,” in Papa’s deepest voice. Even Koko snorted into his rice."],
-  ["Alin went round the table with the brown bottle of cod liver oil and a measuring spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
+  ["For five minutes every morning the breakfast table was Alin’s ward, and she went round it with the brown bottle of cod liver oil and a measuring spoon. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
    "Then Cici called up the stairs, “Ayo, everyone. We’ll be late,” and everybody moved at once."],
   ["Cici had already been up on the flat roof before breakfast, watering her flowers: jasmine, two roses, a row of chrysanthemums in old biscuit tins, and an orchid Mama had given her years ago.", "Cici took care of her flowers the way she took care of the whole family. She knew what each one needed before it began to droop. With Cici there, nobody had to worry about anything. Alin never had.",
    "Cici had Mama’s green fingers, and anything she planted grew. Secretly Alin hoped her own were as green. Secretly she thought they probably weren’t."],
@@ -31,7 +31,7 @@ EN = [
    "“Take your little brother to the end of the road, will you?” Mama called. “Then go.”",
    "Alin walked him to the gate of his primary school, then hurried back to the main road with her satchel bumping on her hip. There were three ways she could get to school."],
   dict(kind="pins"),
-  ["Alin’s bemo came puttering up with its little snout, coughing smoke from its exhaust. Even from a distance she could see it was full, but the driver waved her in anyway. A Bandung bemo seemed to defy the laws of physics: it was never truly full. There was always room for one more, as long as that one was willing to fold up like an acrobat."],
+  ["Alin’s bemo came puttering up with its little snout, coughing smoke from its exhaust. Even from a distance she could see it was full, but the driver waved her in anyway. A Bandung bemo seemed to defy the laws of physics: it was never truly full. There was always room for one more, as long as that one could be folded."],
   ["Alin spotted a hand’s width of bench between a lady with a basket of salted fish and a schoolboy reading a comic. She said excuse me, and somehow or other she was sitting down."],
   ["The bemo rattled off west along Jalan Ahmad Yani and on into Jalan Asia Afrika. They passed the Savoy Homann Hotel, white and curved like the bow of a ship. Then they passed Gedung Merdeka."],
   ["Alin always turned to take a good long look at Gedung Merdeka. Two historic things had happened in 1955: first, Alin was born (!), and second, the Asia-Africa Conference was held in Bandung, the city she was born in. The leaders of twenty-nine nations from Asia and Africa had come to Bandung and met inside this very building."],
@@ -308,8 +308,8 @@ ACT1_BRANCHES = {
    "o0": {"rejoin": "Scene 5", "pages": [["“I’m really happy for you,” Alin said, in a voice that was trying desperately to hide her feelings. It was like patching a leaking dam with paper."]]},
    "o1": {"rejoin": "Scene 5", "swap": ["“Lin-Lin,” Cici whispered. “Are you still awake?”", "“Lin-Lin,” Cici whispered. “You asked that very loudly tonight.”"], "pages": [
     ["Bun Bun stopped cheering. Cici’s smile wavered.",
-     "“There’s Koko, and there’s Ah Hwa,” Mama said gently. “We’ll all help.” Across the table, Ci Hwa simply nodded, the way she checked a list, as if she had already written it down. And Koko, Alin was almost sure, winked at her. A rare event. Maybe he saved signals like that for when she really needed calming down, like a superhero in the comics."],
-    ["Alin’s face burned. She gathered up the empty bowls, fled to the kitchen and dumped them all in the sink. She scrubbed the rice pot harder than usual, as if all of this were its fault.",
+     "“There’s Koko, and there’s Ah Hwa,” Mama said gently. “We’ll all help.” Across the table, Ci Hwa simply nodded. It was already on her list. And Koko, Alin was almost sure, winked at her. A rare event. Maybe he saved signals like that for when she really needed calming down, like a superhero in the comics."],
+    ["Alin’s face burned. She gathered up the empty bowls, fled to the kitchen and dumped them all in the sink. The rice pot, which had done nothing wrong, got the scrubbing of its life.",
      "After a while Koko came in, took a cloth off the hook and began to dry beside her.", "“Don’t worry,” he said. “Ci Maggie’s amazing.”",
      "He said nothing else, but he stayed until the last bowl was dry."]]},
    "o2": {"rejoin": "Scene 5", "swap": ["“Lin-Lin,” Cici whispered. “Are you still awake?”", "“Lin-Lin,” Cici whispered. “Thank you for eating with me up on the roof.”"], "pages": [
@@ -366,7 +366,7 @@ ACT2 = {'en': {'moon_setup': "On Saturday, three men were on their way to the mo
                    'open_alt': 'At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.',
                    'koko': ['“An aeroplane, maybe. They teach that at ITB.”'],
                    'koko_q': 'What does Alin say to Koko?',
-                   'koko_opts': [['plane', '“Then an aeroplane. A real one, made here.”', '“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”'],
+                   'koko_opts': [['plane', '“Then an aeroplane. A real one, made here.”', '“Made here,” Koko repeats, and chews on the words for a while. “Hm.” He takes more rice. “And after that, maybe Germany.”'],
                                  ['car', '“Or something we can use. A car.”', '“That’s ITB too. Mechanical engineering,” says Koko, and takes more rice. “And after that, maybe Germany.”'],
                                  ['country', '“Or help build the country, so one day we can send someone up there too.”', '“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”']],
                    'lady': [['“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”', "“She would have hidden,” said Mama. “With that noisy rocket.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"], ['“Will there be lanterns this year?”', 'Papa glanced at the open window. “Eat your rice,” said Mama, quite gently.', 'Bun Bun ate his rice.']],
@@ -487,7 +487,7 @@ ACT2 = {'en': {'moon_setup': "On Saturday, three men were on their way to the mo
                   "“Neng,” said Mang Udjo kindly, “you’re trying to play the whole song by yourself. You can’t. That’s the beauty of angklung.” He tapped his ear. “Listen to the music, and watch for the note before yours. Get ready. Then you’ll know when to come in.”",
                   'All the way home on the bemo, Alin thought about it. For weeks she had been trying to be like Cici, to find something as big and clear as Leiden and the law. Maybe it didn’t work '
                   'like that. Maybe you only had to find your own note, and know when to play it.'],
-                 ['Bun Bun, meanwhile, amazed everyone. He was given the smallest angklung in the yard, which played the highest note, and he held it as seriously as a soldier holds a rifle. He '
+                 ['Bun Bun, meanwhile, amazed everyone. He was given the smallest angklung in the yard, which played the highest note, and from that moment he was a soldier on duty. He '
                   'never came in early. He never came in late. When his note came he shook it with his whole body and his eyes squeezed shut, and the other children started cheering every time he '
                   'played.',
                   'One Sunday in July, a family in the kampung below the yard held a *wayang golek*, and everyone was invited. Bun Bun sat at the very front. He didn’t care about the princes, the '

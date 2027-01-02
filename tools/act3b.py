@@ -75,7 +75,7 @@ ACT3B['en'] = [
      "Cici undid the string. There they all were on one bench, shaking with laughter, and there she was in the middle, crying. She laughed so much that she nearly did it again.",
      "“I look terrible,” she said.",
      "“Yes,” said Bun Bun proudly. He held out his button. “For emergencies.”"], GIFT),
-  T(["She went along the bench slowly, one face at a time, as if she were counting. At Papa she stopped. In all their photographs, nobody had ever caught Papa laughing. She put her hand over her mouth and looked at him, and Papa looked very hard at the roof of the station.",
+  T(["She went along the bench slowly, one face at a time, taking stock. At Papa she stopped. In all their photographs, nobody had ever caught Papa laughing. She put her hand over her mouth and looked at him, and Papa looked very hard at the roof of the station.",
      "“Seven,” she said. “That’s everyone.”",
      "“You can stand us on your desk,” said Alin. “We’ll watch you study.”",
      "“Lin-Lin,” said Cici. “Lin-Lin.”"], GIFT),

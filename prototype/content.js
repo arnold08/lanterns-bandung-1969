@@ -100,7 +100,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Alin went round the table with the brown bottle of cod liver oil and a measuring spoon, like a nurse on a ward. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
+       "For five minutes every morning the breakfast table was Alin’s ward, and she went round it with the brown bottle of cod liver oil and a measuring spoon. “Everyone. One spoon.” Bun Bun clutched his throat and pretended to choke. “And wash your hands,” Alin added. “Koko, you’ve been fiddling with that lock since dawn.” Alin liked holding the spoon and dosing her brothers and sisters one by one. Helping everyone stay healthy felt calming, like a calling.",
        "Then Cici called up the stairs, “Ayo, everyone. We’ll be late,” and everybody moved at once."
       ],
       "bg": "breakfast"
@@ -189,7 +189,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Alin’s bemo came puttering up with its little snout, coughing smoke from its exhaust. Even from a distance she could see it was full, but the driver waved her in anyway. A Bandung bemo seemed to defy the laws of physics: it was never truly full. There was always room for one more, as long as that one was willing to fold up like an acrobat."
+       "Alin’s bemo came puttering up with its little snout, coughing smoke from its exhaust. Even from a distance she could see it was full, but the driver waved her in anyway. A Bandung bemo seemed to defy the laws of physics: it was never truly full. There was always room for one more, as long as that one could be folded."
       ]
      },
      {
@@ -387,7 +387,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "Braga was not as grand as it had been in Papa’s stories. In the old days, Papa said, the Dutch had called Bandung the Paris of Java, and Braga was its heart, where ladies strolled in hats and white gloves. The hats were gone now, but the shop windows were still tall and the awnings were still up. On the corner a white building curved like a wave, with a tower as slim as a pencil. If Alin narrowed her eyes and used a little imagination, she could still see Paris."
+       "Braga was not as grand as it had been in Papa’s stories. In the old days, Papa said, the Dutch had called Bandung the Paris of Java, and Braga was its heart, where ladies strolled in hats and white gloves. The hats were gone now, but the shop windows were still tall and the awnings were still up. On the corner a long white wave of a building rolled round into the side street, and its tower drew a thin line up the sky. If Alin narrowed her eyes and used a little imagination, she could still see Paris."
       ]
      },
      {
@@ -839,7 +839,7 @@ window.STORY = {
      {
       "kind": "text",
       "paras": [
-       "She paid for the pandan and the palm sugar, asked whether Meitje had started packing for Leiden (nobody but Oma Lies called Cici that), then insisted they stay for teh manis. While Koko knelt at the garden gate, which hadn’t locked for a year, and took the latch apart as if it were a puzzle set especially for him, Oma Lies noticed the drawing sticking out of Alin’s satchel."
+       "She paid for the pandan and the palm sugar, asked whether Meitje had started packing for Leiden (nobody but Oma Lies called Cici that), then insisted they stay for teh manis. While Koko knelt at the garden gate, which hadn’t locked for a year, and unwrapped the latch piece by piece, a present meant just for him, Oma Lies noticed the drawing sticking out of Alin’s satchel."
       ]
      },
      {
@@ -977,7 +977,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Bun Bun, meanwhile, amazed everyone. He was given the smallest angklung in the yard, which played the highest note, and he held it as seriously as a soldier holds a rifle. He never came in early. He never came in late. When his note came he shook it with his whole body and his eyes squeezed shut, and the other children started cheering every time he played."
+        "Bun Bun, meanwhile, amazed everyone. He was given the smallest angklung in the yard, which played the highest note, and from that moment he was a soldier on duty. He never came in early. He never came in late. When his note came he shook it with his whole body and his eyes squeezed shut, and the other children started cheering every time he played."
        ]
       },
       {
@@ -995,7 +995,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "“Is that true?” asked Mang Udjo. Alin opened her mouth to say no. Then she looked at the row of children with their bamboo, and the idea arrived all at once, whole, like a note that had been waiting for her. “It might be,” she said."
+        "“Is that true?” asked Mang Udjo. Alin opened her mouth to say no. Then she looked at the row of children with their bamboo, and the idea arrived all at once, whole. Her note had come round, and it was her turn to shake. “It might be,” she said."
        ]
       }
      ],
@@ -1239,7 +1239,7 @@ window.STORY = {
         "hint": "",
         "main": false,
         "written": true,
-        "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+        "echo": "“Made here,” Koko repeats, and chews on the words for a while. “Hm.” He takes more rice. “And after that, maybe Germany.”"
        },
        {
         "id": "car",
@@ -1478,7 +1478,7 @@ window.STORY = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+         "echo": "“Made here,” Koko repeats, and chews on the words for a while. “Hm.” He takes more rice. “And after that, maybe Germany.”"
         },
         {
          "id": "car",
@@ -1709,7 +1709,7 @@ window.STORY = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+         "echo": "“Made here,” Koko repeats, and chews on the words for a while. “Hm.” He takes more rice. “And after that, maybe Germany.”"
         },
         {
          "id": "car",
@@ -1946,7 +1946,7 @@ window.STORY = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+         "echo": "“Made here,” Koko repeats, and chews on the words for a while. “Hm.” He takes more rice. “And after that, maybe Germany.”"
         },
         {
          "id": "car",
@@ -2177,7 +2177,7 @@ window.STORY = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+         "echo": "“Made here,” Koko repeats, and chews on the words for a while. “Hm.” He takes more rice. “And after that, maybe Germany.”"
         },
         {
          "id": "car",
@@ -4340,7 +4340,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "In the morning Alin asked Mama how to make bolu kukus, the little steamed cakes that split open like flowers. She weighed Mama’s handful of flour, and wrote it all down on a card cut from a Rasa cake box. At the bottom she put: Don’t lift the lid. Wait.",
+        "In the morning Alin asked Mama how to make bolu kukus, the little cakes that burst into bloom in the steamer. She weighed Mama’s handful of flour, and wrote it all down on a card cut from a Rasa cake box. At the bottom she put: Don’t lift the lid. Wait.",
         "Then she slipped the card between the first two pages of the diary."
        ],
        "when": {
@@ -4392,7 +4392,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "In the morning Alin asked Mama how to make bolu kukus, the little steamed cakes that split open like flowers. She weighed Mama’s handful of flour, and wrote it all down on a card cut from a Rasa cake box. At the bottom she put: Don’t lift the lid. Wait.",
+        "In the morning Alin asked Mama how to make bolu kukus, the little cakes that burst into bloom in the steamer. She weighed Mama’s handful of flour, and wrote it all down on a card cut from a Rasa cake box. At the bottom she put: Don’t lift the lid. Wait.",
         "She didn’t give it to anyone. She put it in her pocket and kept it for the station."
        ],
        "when": {
@@ -5371,7 +5371,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "She went along the bench slowly, one face at a time, as if she were counting. At Papa she stopped. In all their photographs, nobody had ever caught Papa laughing. She put her hand over her mouth and looked at him, and Papa looked very hard at the roof of the station.",
+        "She went along the bench slowly, one face at a time, taking stock. At Papa she stopped. In all their photographs, nobody had ever caught Papa laughing. She put her hand over her mouth and looked at him, and Papa looked very hard at the roof of the station.",
         "“Seven,” she said. “That’s everyone.”"
        ],
        "when": {
@@ -6020,7 +6020,7 @@ window.STORY = {
        "kind": "text",
        "paras": [
         "The children came out from behind the baskets in a ragged row, and Alin stepped into the gap they had left for her. There was no Mang Udjo in front, with his hands up. Nobody pointed to anybody. They only listened, each of them, for the note before their own.",
-        "And Manuk Dadali went up under the station roof, as if a bird had got in and decided to stay."
+        "And Manuk Dadali, which is a song about a bird, flew up under the station roof and decided to stay."
        ],
        "bg": "song"
       },
@@ -7972,7 +7972,7 @@ window.STORY = {
       {
        "kind": "text",
        "paras": [
-        "Inside was a photograph. There was Cici, in a long winter coat, standing in front of a sea of tulips, laughing at whoever held the camera. Three Dutch friends were squeezed in beside her with their mouths full, and in her hands, held out to the camera like a prize, was a plate of bolu kukus, every one of them open like a flower. And on the front of her coat, if you looked closely, one button didn’t match the others."
+        "Inside was a photograph. There was Cici, in a long winter coat, standing in front of a sea of tulips, laughing at whoever held the camera. Three Dutch friends were squeezed in beside her with their mouths full, and in her hands, held out to the camera, was her prize: a plate of bolu kukus, every one of them in full bloom. And on the front of her coat, if you looked closely, one button didn’t match the others."
        ],
        "when": {
         "bp5": "recipes"
@@ -17363,10 +17363,10 @@ window.BRANCHES = {
     "pages": [
      [
       "Bun Bun stopped cheering. Cici’s smile wavered.",
-      "“There’s Koko, and there’s Ah Hwa,” Mama said gently. “We’ll all help.” Across the table, Ci Hwa simply nodded, the way she checked a list, as if she had already written it down. And Koko, Alin was almost sure, winked at her. A rare event. Maybe he saved signals like that for when she really needed calming down, like a superhero in the comics."
+      "“There’s Koko, and there’s Ah Hwa,” Mama said gently. “We’ll all help.” Across the table, Ci Hwa simply nodded. It was already on her list. And Koko, Alin was almost sure, winked at her. A rare event. Maybe he saved signals like that for when she really needed calming down, like a superhero in the comics."
      ],
      [
-      "Alin’s face burned. She gathered up the empty bowls, fled to the kitchen and dumped them all in the sink. She scrubbed the rice pot harder than usual, as if all of this were its fault.",
+      "Alin’s face burned. She gathered up the empty bowls, fled to the kitchen and dumped them all in the sink. The rice pot, which had done nothing wrong, got the scrubbing of its life.",
       "After a while Koko came in, took a cloth off the hook and began to dry beside her.",
       "“Don’t worry,” he said. “Ci Maggie’s amazing.”",
       "He said nothing else, but he stayed until the last bowl was dry."
@@ -17466,7 +17466,7 @@ window.BRANCHES = {
         "hint": "",
         "main": false,
         "written": true,
-        "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+        "echo": "“Made here,” Koko repeats, and chews on the words for a while. “Hm.” He takes more rice. “And after that, maybe Germany.”"
        },
        {
         "id": "car",
@@ -17637,7 +17637,7 @@ window.BRANCHES = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+         "echo": "“Made here,” Koko repeats, and chews on the words for a while. “Hm.” He takes more rice. “And after that, maybe Germany.”"
         },
         {
          "id": "car",
@@ -17790,7 +17790,7 @@ window.BRANCHES = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+         "echo": "“Made here,” Koko repeats, and chews on the words for a while. “Hm.” He takes more rice. “And after that, maybe Germany.”"
         },
         {
          "id": "car",
@@ -17949,7 +17949,7 @@ window.BRANCHES = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+         "echo": "“Made here,” Koko repeats, and chews on the words for a while. “Hm.” He takes more rice. “And after that, maybe Germany.”"
         },
         {
          "id": "car",
@@ -18102,7 +18102,7 @@ window.BRANCHES = {
          "hint": "",
          "main": false,
          "written": true,
-         "echo": "“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”"
+         "echo": "“Made here,” Koko repeats, and chews on the words for a while. “Hm.” He takes more rice. “And after that, maybe Germany.”"
         },
         {
          "id": "car",

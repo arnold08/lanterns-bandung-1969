@@ -3,7 +3,7 @@ ACT2 = {'en': {'moon_setup': "On Saturday, three men were on their way to the mo
                    'open_alt': 'At dinner that night everyone was still talking about the moon. “You could build a rocket like that,” Alin said to Koko.',
                    'koko': ['“An aeroplane, maybe. They teach that at ITB.”'],
                    'koko_q': 'What does Alin say to Koko?',
-                   'koko_opts': [['plane', '“Then an aeroplane. A real one, made here.”', '“Made here,” Koko repeats, as if he’s tasting the words. “Hm.” He takes more rice. “And after that, maybe Germany.”'],
+                   'koko_opts': [['plane', '“Then an aeroplane. A real one, made here.”', '“Made here,” Koko repeats, and chews on the words for a while. “Hm.” He takes more rice. “And after that, maybe Germany.”'],
                                  ['car', '“Or something we can use. A car.”', '“That’s ITB too. Mechanical engineering,” says Koko, and takes more rice. “And after that, maybe Germany.”'],
                                  ['country', '“Or help build the country, so one day we can send someone up there too.”', '“Roads and bridges first, then. Civil engineering, at Ci Maggie’s campus.” Koko takes more rice. “And after that, maybe Germany.”']],
                    'lady': [['“Did the men on the moon see the lady?” asked Bun Bun. “The one who lives up there with the rabbit?”', "“She would have hidden,” said Mama. “With that noisy rocket.” She was smiling. “Your Emak used to show her to me, on the night of the lanterns.”"], ['“Will there be lanterns this year?”', 'Papa glanced at the open window. “Eat your rice,” said Mama, quite gently.', 'Bun Bun ate his rice.']],
@@ -124,7 +124,7 @@ ACT2 = {'en': {'moon_setup': "On Saturday, three men were on their way to the mo
                   "“Neng,” said Mang Udjo kindly, “you’re trying to play the whole song by yourself. You can’t. That’s the beauty of angklung.” He tapped his ear. “Listen to the music, and watch for the note before yours. Get ready. Then you’ll know when to come in.”",
                   'All the way home on the bemo, Alin thought about it. For weeks she had been trying to be like Cici, to find something as big and clear as Leiden and the law. Maybe it didn’t work '
                   'like that. Maybe you only had to find your own note, and know when to play it.'],
-                 ['Bun Bun, meanwhile, amazed everyone. He was given the smallest angklung in the yard, which played the highest note, and he held it as seriously as a soldier holds a rifle. He '
+                 ['Bun Bun, meanwhile, amazed everyone. He was given the smallest angklung in the yard, which played the highest note, and from that moment he was a soldier on duty. He '
                   'never came in early. He never came in late. When his note came he shook it with his whole body and his eyes squeezed shut, and the other children started cheering every time he '
                   'played.',
                   'One Sunday in July, a family in the kampung below the yard held a *wayang golek*, and everyone was invited. Bun Bun sat at the very front. He didn’t care about the princes, the '
