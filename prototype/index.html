@@ -353,7 +353,6 @@ h2{font-size:20px;line-height:1.25;margin:0}
 .eyebrow{font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
 .portrait{width:96px;height:96px;border-radius:50%;border:4px solid var(--cream);object-fit:cover;margin-bottom:12px}
 .col{display:flex;flex-direction:column;gap:10px}
-.proto{font:500 12px Inter,sans-serif;opacity:.75;margin-top:12px;text-align:center}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -863,7 +862,7 @@ app.addEventListener('keydown',e=>{if(e.target.id!=='drwPaper')return;const d={A
   else if(e.key==='Enter'||e.key===' '){e.preventDefault();if(drwAim)hanPoint(...drwAim);else{drwAim=[160,170];drwCross()}}});
 function renderTitle(){
   const has=S.s>0||S.p>0;
-  app.innerHTML=bg('title')+`<div class="title"><div class="eyebrow">Bandung, 1969</div><h1>Lanterns · Lampion</h1><p>${esc(U().tagline)}</p><div class="col">${has?`<button class="btn" id="cont">${esc(U().cont)}</button><button class="btn alt" id="restart">${esc(U().restart)}</button>`:`<button class="btn" id="go">${esc(U().start)}</button>`}<button class="btn alt" id="lang">${esc(U().lang)}</button></div><div class="proto">${esc(U().proto)}</div></div>`;
+  app.innerHTML=bg('title')+`<div class="title"><div class="eyebrow">Bandung, 1969</div><h1>Lanterns · Lampion</h1><p>${esc(U().tagline)}</p><div class="col">${has?`<button class="btn" id="cont">${esc(U().cont)}</button><button class="btn alt" id="restart">${esc(U().restart)}</button>`:`<button class="btn" id="go">${esc(U().start)}</button>`}<button class="btn alt" id="lang">${esc(U().lang)}</button></div></div>`;
 }
 // Older Alin's reply letter, built from the choices the player made. In the story it is read on two pages (page 1 and 2): the second starts with the path she chose. Without a page it is whole, for the notebook.
 function pickIds(){const r=Object.assign({},S.pid||{});for(const s in BP)if(!r[BP[s]]&&S.picks['s'+s]){const pg=D().scenes[s].pages.find(p=>p.opts);const o=pg&&pg.opts.find(o=>S.picks['s'+s].startsWith(o.label));if(o)r[BP[s]]=o.id}return r}
